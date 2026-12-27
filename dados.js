@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: casamento de Manuel José Teixeira e Ana Joaquina Lopes, a 19/01/1794, em Telões. Dá os oito avós dos noivos, todos novos na árvore.",
   "Avô António: Luís Pacheco foi batizado a 28 de outubro de 1685, em Nevogilde, Lousada, e o padrinho foi o abade. Era um de pelo menos cinco irmãos, do lugar de Lagoas.",
   "Avó Arminda: Josefa Moreira, do Vilar, morreu a 12 de abril de 1817, na Covilhã (Telões, Amarante), com 49 anos.",
   "Avô António: mais uma geração em Lodares, Lousada. Santos Nunes e Maria Gonçalves, de Melote, casaram a 27 de janeiro de 1613. São, muito provavelmente, os pais de Anastácia Nunes, batizada em 1616.",
@@ -1842,22 +1843,24 @@ const DADOS = {
    "nome": "Manuel José Teixeira",
    "datas": "† 27/12/1836",
    "notas": [
+    "Casou em Telões a 19/01/1794. O registo chama-lhe filho natural e dá os quatro avós.",
     "Morreu a 27 de dezembro de 1836, no lugar do Assento, em Telões. O registo chama-lhe só Manuel José, casado com Ana Mendes. Muito provável: batem o nome, o da mulher e o lugar.",
     "A mãe era solteira, mas o padre escreveu o nome do pai no batismo da neta Custódia.",
     "Vivia no lugar do Mosteiro, em Telões, Amarante."
    ],
-   "fonte": "óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
   },
   "475": {
    "nome": "Ana Mendes",
    "datas": "† 27/07/1850",
    "notas": [
+    "Casou em Telões a 19/01/1794, com o nome de Ana Joaquina Lopes. O registo dá os quatro avós.",
     "Morreu a 27/07/1850, no Mosteiro, já viúva, e foi sepultada na igreja de Telões. Muito provável: o registo não diz o nome do marido, mas ele tinha morrido em 1836.",
     "Em 1810 vivia no lugar do Assento, em Telões.",
     "Vivia no lugar do Mosteiro, em Telões, Amarante."
    ],
-   "fonte": "óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Óbitos de Telões (Amarante), 1843–1859, imagem 29, Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Óbitos de Telões (Amarante), 1843–1859, imagem 29, Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
   },
   "476": {
@@ -2685,33 +2688,36 @@ const DADOS = {
   "948": {
    "nome": "Custódio Teixeira",
    "notas": [
+    "Era do lugar da Venda Nova, em Britelo.",
     "Natural de Britelo, segundo o batismo da neta Custódia, em 1810."
    ],
-   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
    "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
   },
   "949": {
    "nome": "Sebastiana Gonçalves",
    "notas": [
+    "Era do lugar da Cerdeirinha, em Codeçoso.",
     "Solteira, natural de Santo André de Codeçoso."
    ],
-   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
    "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
   },
   "950": {
-   "nome": "João Lopes (?)",
+   "nome": "João Lopes",
    "notas": [
-    "Natural de São Pedro de Aboim. O apelido está borrado no registo: por confirmar."
+    "Natural de São Pedro de Aboim. O casamento da filha Ana, em 1794, confirma o apelido. Vivia no lugar do Assento, em Telões."
    ],
-   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
    "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
   },
   "951": {
    "nome": "Maria Mendes",
    "notas": [
+    "Era filha de gente de Telões, dos dois lados.",
     "Natural de Telões. Vivia no lugar do Assento."
    ],
-   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
    "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
   },
   "952": {
@@ -4045,6 +4051,70 @@ const DADOS = {
     "Natural de Telões, Amarante."
    ],
    "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; óbito de Clara Carvalha, 6/10/1736, Telões, Amarante (óbitos 1729–1770, imagem 22), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1896": {
+   "nome": "João Teixeira",
+   "notas": [
+    "Natural de Britelo, segundo o casamento do neto Manuel José, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1897": {
+   "nome": "Fabiana Ribeiro",
+   "notas": [
+    "Natural de Britelo, segundo o casamento do neto Manuel José, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1898": {
+   "nome": "Francisco Gonçalves",
+   "notas": [
+    "Natural de Codeçoso, segundo o casamento do neto Manuel José, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1899": {
+   "nome": "Ângela Jorge",
+   "notas": [
+    "Natural de Codeçoso, segundo o casamento do neto Manuel José, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1900": {
+   "nome": "Jacinto Lopes",
+   "notas": [
+    "Natural de São Pedro de Aboim, segundo o casamento da neta Ana, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1901": {
+   "nome": "Sebastiana Ribeiro",
+   "notas": [
+    "Natural de São Pedro de Aboim, segundo o casamento da neta Ana, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1902": {
+   "nome": "António Mendes",
+   "notas": [
+    "Natural de Telões, segundo o casamento da neta Ana, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1903": {
+   "nome": "Rosa Maria Cerqueira",
+   "notas": [
+    "Natural de Telões, segundo o casamento da neta Ana, em 1794."
+   ],
+   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1904": {
