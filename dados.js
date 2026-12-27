@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: apareceram o casamento dos pais da Polónia, em 1871, e o batismo de Ana Luísa, em Touguinhó, em 1816.",
+  "Bisavô Joaquim: apareceu o batismo da avó Polónia, em 1874, com os nomes dos quatro avós dela.",
   "Bisavó Adelina: mais 14 antepassados e oito casamentos, de 1672 a 1731. O ramo chega agora aos pais de quem casou em 1672.",
   "Bisavó Adelina: apareceram o batismo de Senhorinha Nogueira, em 1690, e quatro casamentos de 1740 a 1753. Entraram 16 lugares novos na árvore.",
   "Bisavó Adelina: mais dois casamentos em São Mamede de Infesta, em 1775 e 1776.",
@@ -523,12 +525,13 @@ const DADOS = {
   },
   "17": {
    "nome": "Apolónia (Polónia) Ferreira",
-   "datas": "n. cerca de 1874",
+   "datas": "20/04/1874 – 9/01/1957",
    "notas": [
+    "Nasceu no lugar do Agueto, em Paranhos, à uma da noite. Morreu em Paranhos a 9/01/1957, aos 82 anos.",
     "Natural de Paranhos. Era jornaleira, de 22 anos, quando casou.",
     "O registo do casamento chama-lhe «Polónia», tal como o avô Manuel."
    ],
-   "fonte": "casamento de 1896, Paranhos (imagem 38)",
+   "fonte": "Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto; casamento de 1896, Paranhos (imagem 38)",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
   },
   "18": {
@@ -697,17 +700,19 @@ const DADOS = {
   "34": {
    "nome": "João dos Santos",
    "notas": [
+    "Casou em Paranhos a 10/04/1871, com 22 anos. Era criado de lavoura e assinou com uma cruz. Em 1874 já era caseiro de terras.",
     "De Santo Ildefonso, no Porto."
    ],
-   "fonte": "casamento de 1896, Paranhos (imagem 38)",
+   "fonte": "Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto; casamento de 1896, Paranhos (imagem 38)",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
   },
   "35": {
    "nome": "Ana Ferreira",
    "notas": [
+    "Casou em Paranhos a 10/04/1871, com 23 anos. Era criada de servir e não sabia escrever.",
     "De Fajões, Oliveira de Azeméis."
    ],
-   "fonte": "casamento de 1896, Paranhos (imagem 38)",
+   "fonte": "Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto; casamento de 1896, Paranhos (imagem 38)",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
   },
   "36": {
@@ -933,10 +938,12 @@ const DADOS = {
   },
   "65": {
    "nome": "Ana Luísa",
+   "datas": "n. 14/09/1816",
    "notas": [
+    "Do lugar de Vila Verde. Casou com 19 anos.",
     "De Touguinhó, Vila do Conde."
    ],
-   "fonte": "casamento de 1836, Beiriz (imagens 72 e 73)",
+   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; casamento de 1836, Beiriz (imagens 72 e 73)",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "66": {
@@ -954,6 +961,42 @@ const DADOS = {
    ],
    "fonte": "casamento da filha, 1869, Beiriz (imagem 15)",
    "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
+  },
+  "68": {
+   "nome": "João dos Santos",
+   "notas": [
+    "De São Tiago de Beduído, em Estarreja.",
+    "Avô paterno de Polónia."
+   ],
+   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
+  },
+  "69": {
+   "nome": "Ana Rita",
+   "notas": [
+    "De São Tiago de Beduído, em Estarreja.",
+    "Avó paterna de Polónia."
+   ],
+   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
+  },
+  "70": {
+   "nome": "António Ferreira",
+   "notas": [
+    "De Fajões, Oliveira de Azeméis.",
+    "Avô materno de Polónia."
+   ],
+   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
+  },
+  "71": {
+   "nome": "Margarida de Jesus",
+   "notas": [
+    "De Fajões, Oliveira de Azeméis.",
+    "Avó materna de Polónia."
+   ],
+   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
   },
   "72": {
    "nome": "José Nogueira",
@@ -1327,17 +1370,19 @@ const DADOS = {
   "130": {
    "nome": "José António Luís",
    "notas": [
+    "Do lugar de Vila Verde. Antes tinha sido casado com Custódia Maria das Neves, de quem teve filhos em 1809 e 1812.",
     "De Touguinhó. O apelido «Luís» só aparece num dos registos."
    ],
-   "fonte": "batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "131": {
-   "nome": "Maria Luísa",
+   "nome": "Maria Luísa (ou Maria Teresa Martins)",
    "notas": [
-    "De Touguinhó."
+    "Os registos dão-lhe três nomes: Maria Luísa, Maria Teresa e Maria Martins. Em 1819 teve gémeos, Custódio e Marcelina.",
+    "Os pais eram do Outeiro, em Beiriz."
    ],
-   "fonte": "batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "132": {
@@ -1986,6 +2031,38 @@ const DADOS = {
    ],
    "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "260": {
+   "nome": "Manuel Francisco",
+   "notas": [
+    "Do lugar de Vila Verde, em Touguinhó."
+   ],
+   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
+  },
+  "261": {
+   "nome": "Mariana Antónia",
+   "notas": [
+    "Do lugar de Vila Verde, em Touguinhó."
+   ],
+   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
+  },
+  "262": {
+   "nome": "António Martins",
+   "notas": [
+    "Do lugar do Outeiro, em Beiriz."
+   ],
+   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
+  },
+  "263": {
+   "nome": "Teresa Maria",
+   "notas": [
+    "Do lugar do Outeiro, em Beiriz."
+   ],
+   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
   },
   "288": {
    "nome": "José Lucas de Andrade",
@@ -12546,6 +12623,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O criado de lavoura e a criada de servir",
+   "grau": "Provado",
+   "texto": "Os pais da Polónia casaram em Paranhos a 10 de abril de 1871. Ele, João, tinha 22 anos e era criado de lavoura, filho de gente de Estarreja. Ela, Ana, tinha 23 e viera de Fajões para servir. Ele assinou com uma cruz. Três anos depois já cultivavam terras como caseiros.",
+   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fe1bc2431660408daa3a4170dbe8522f"
+  },
   {
    "titulo": "Dois irmãos para duas irmãs",
    "grau": "Provado",
