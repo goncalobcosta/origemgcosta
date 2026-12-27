@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Paredes: Gaspar João nasceu em Besteiros a 23/09/1606 e Isabel Antónia em Bitarães a 23/01/1611. Os pais dele casaram a 28/01/1601. Correção: a mãe chamava-se Maria João, e não Maria Jerónima.",
   "Bitarães, Paredes: encontrado o casamento de Isabel Antónia, a 11/10/1637. Há cinco antepassados novos do avô António, de Cabo Vila (Bitarães), Besteiros e Lagoas (Nevogilde).",
   "Aboim, Amarante: provado que Jacinto Lopes era filho de Domingos João, que morreu em 1690. Encontrada também a morte de Domingas Francisca (1707) e a história de um irmão que caiu de um castanheiro.",
   "Aboim, Amarante: Jacinto Lopes deve ter nascido em 1656, filho de Domingos João e Benta Lopes, um casal que já estava na árvore por outra filha. Nova também a mãe de Domingos, Maria João, que morreu em 1664.",
@@ -5011,26 +5012,27 @@ const DADOS = {
   },
   "3496": {
    "nome": "Gaspar João",
-   "datas": "† 15/03/1665",
+   "datas": "23/09/1606 – 15/03/1665",
    "notas": [
-    "Casou a 11 de outubro de 1637, em Bitarães, Paredes. Era de Besteiros. Nesse registo e nos batismos dos dois primeiros filhos chamam-lhe Gaspar Jerónimo; a partir de 1643, Gaspar João.",
-    "Muito provável que seja o mesmo homem: a mulher tem o mesmo nome e as mesmas pessoas da família dela aparecem nos dois lados.",
+    "Nasceu a 23 de setembro de 1606, em Besteiros, Paredes, e foi batizado a 28. O apelido João veio da mãe.",
+    "Casou a 11 de outubro de 1637, em Bitarães, Paredes. Tinha 31 anos e era de Besteiros.",
     "Muito provável: morreu a 15 de março de 1665, sem testamento. Batem o nome e o lugar, mas o registo não diz o nome da mulher.",
     "Teve em Nevogilde pelo menos António (1643), Isabel (1646), Catarina (1648), João (1649), Gonçalo (1651) e Gaspar (1654).",
     "Era do lugar de Lagoas, em Nevogilde, Lousada. Já tinha morrido em abril de 1674. O filho tinha o mesmo nome."
    ],
-   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; batismos de Maria, 10/04/1639, e de Manuel, 4/10/1640, Nevogilde, Lousada (batismos 1598–1720, imagens 57 e 58), Arquivo Distrital do Porto; óbito de Gaspar João, 15/03/1665, Nevogilde, Lousada (óbitos 1580–1696, imagem 44), Arquivo Distrital do Porto; batismos dos filhos, 1643–1654, Nevogilde (batismos 1598–1720, imagens 61, 64, 67, 69, 71 e 75), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "batismo de Gaspar, 23/09/1606, Besteiros, Paredes (batismos 1587–1723, imagem 16), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; batismos de Maria, 10/04/1639, e de Manuel, 4/10/1640, Nevogilde, Lousada (batismos 1598–1720, imagens 57 e 58), Arquivo Distrital do Porto; óbito de Gaspar João, 15/03/1665, Nevogilde, Lousada (óbitos 1580–1696, imagem 44), Arquivo Distrital do Porto; batismos dos filhos, 1643–1654, Nevogilde (batismos 1598–1720, imagens 61, 64, 67, 69, 71 e 75), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3497": {
    "nome": "Isabel Antónia",
-   "datas": "† 8/06/1687",
+   "datas": "23/01/1611 – 8/06/1687",
    "notas": [
+    "Nasceu a 23 de janeiro de 1611, em Cabo Vila, e foi batizada a 27. Viveu 76 anos.",
     "Era de Cabo Vila, em Bitarães, Paredes, e casou lá a 11 de outubro de 1637. A irmã Gracia foi madrinha da primeira filha, em 1639.",
     "Morreu a 8 de junho de 1687, em Lagoas, sem testamento. O filho Gaspar João ficou encarregado das missas por alma dela.",
     "Era do lugar de Lagoas, em Nevogilde, Lousada."
    ],
-   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; batismos de Maria, 10/04/1639, e de Manuel, 4/10/1640, Nevogilde, Lousada (batismos 1598–1720, imagens 57 e 58), Arquivo Distrital do Porto; óbito de Isabel Antónia, 8/06/1687, Nevogilde, Lousada (óbitos 1580–1696, imagem 53), Arquivo Distrital do Porto; batismo da filha Isabel, maio de 1646, Nevogilde (batismos 1598–1720, imagem 64), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "batismo de Isabel, 27/01/1611, Bitarães, Paredes (batismos 1599–1680, imagem 18), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; batismos de Maria, 10/04/1639, e de Manuel, 4/10/1640, Nevogilde, Lousada (batismos 1598–1720, imagens 57 e 58), Arquivo Distrital do Porto; óbito de Isabel Antónia, 8/06/1687, Nevogilde, Lousada (óbitos 1580–1696, imagem 53), Arquivo Distrital do Porto; batismo da filha Isabel, maio de 1646, Nevogilde (batismos 1598–1720, imagem 64), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3498": {
@@ -6018,38 +6020,40 @@ const DADOS = {
   },
   "6992": {
    "nome": "Gaspar Pires",
-   "datas": "† antes de 10/1637",
+   "datas": "† 9/01/1637",
    "notas": [
-    "De São Cosme de Besteiros, em Paredes. Já tinha morrido quando o filho casou.",
-    "Muito provável: depende de Gaspar Jerónimo e Gaspar João serem o mesmo homem."
+    "Casou a 28 de janeiro de 1601, em Besteiros, Paredes. Teve pelo menos Bernardo (1601) e Gaspar (1606).",
+    "Morreu a 9 de janeiro de 1637, no lugar de Paços. Deixou testamento, fez herdeiro o filho Bernardo e mandou dizer duas missas para sempre.",
+    "Muito provável que o Gaspar Pires de Paços do óbito seja este: batem o nome, a terra, o filho Bernardo e a data."
    ],
-   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
+   "fonte": "óbito de Gaspar Pires, 9/01/1637, Besteiros, Paredes (óbitos 1587–1723, imagem 8), Arquivo Distrital do Porto; casamento de Gaspar Pires e Maria João, 28/01/1601, Besteiros, Paredes (casamentos 1587–1723, imagem 27), Arquivo Distrital do Porto; batismo de Gaspar, 23/09/1606, Besteiros, Paredes (batismos 1587–1723, imagem 16), Arquivo Distrital do Porto; batismo de Bernardo, outubro de 1601, Besteiros, Paredes (batismos 1587–1723, imagem 13), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79bf0bdf1d8341ba88281dfe990452ed"
   },
   "6993": {
-   "nome": "Maria Jerónima",
+   "nome": "Maria João",
    "notas": [
-    "De São Cosme de Besteiros, em Paredes. O filho usou o nome dela: Gaspar Jerónimo.",
-    "Muito provável: depende de Gaspar Jerónimo e Gaspar João serem o mesmo homem."
+    "Casou a 28 de janeiro de 1601, em Besteiros, Paredes. O filho Gaspar usou o apelido dela.",
+    "Um tio, António Martins, solteiro, viveu e trabalhou sempre em casa dela e do marido. Morreu em 1623, com quase 90 anos."
    ],
-   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
+   "fonte": "casamento de Gaspar Pires e Maria João, 28/01/1601, Besteiros, Paredes (casamentos 1587–1723, imagem 27), Arquivo Distrital do Porto; batismo de Gaspar, 23/09/1606, Besteiros, Paredes (batismos 1587–1723, imagem 16), Arquivo Distrital do Porto; óbito de António Martins, 12/02/1623, Besteiros, Paredes (óbitos 1587–1723, imagem 5), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99df47045a3c4a5e813d88cfc1d96fad"
   },
   "6994": {
    "nome": "Gonçalo António",
    "notas": [
     "Vivia em Cabo Vila, na freguesia de Bitarães, Paredes. Entre 1612 e 1618 foi padrinho de muitas crianças da terra.",
-    "Teve pelo menos duas filhas: Gracia (1613) e Isabel."
+    "Teve pelo menos três filhas: uma batizada em janeiro de 1609, Isabel (1611) e Gracia (1613)."
    ],
-   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto; batismo de Gracia, maio de 1613, Bitarães, Paredes (batismos 1599–1680, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "batismo de uma filha, 5/01/1609, Bitarães, Paredes (batismos 1599–1680, imagem 15), Arquivo Distrital do Porto; batismo de Isabel, 27/01/1611, Bitarães, Paredes (batismos 1599–1680, imagem 18), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto; batismo de Gracia, maio de 1613, Bitarães, Paredes (batismos 1599–1680, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
   },
   "6995": {
    "nome": "Catarina Gaspar",
    "notas": [
+    "Já estava casada em janeiro de 1609, quando batizou uma filha.",
     "Vivia em Cabo Vila, na freguesia de Bitarães, Paredes."
    ],
-   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto",
+   "fonte": "batismo de uma filha, 5/01/1609, Bitarães, Paredes (batismos 1599–1680, imagem 15), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
   },
   "7000": {
@@ -7558,6 +7562,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O tio que ficou até aos 90",
+   "grau": "Muito provável",
+   "texto": "António Martins, solteiro, morreu a 12 de fevereiro de 1623, em Paços, Besteiros, com quase 90 anos. Morreu em casa de Gaspar Pires, «onde sempre serviu». Era tio da mulher dele, Maria João. Como não deixou testamento, foi o Gaspar quem ficou de pagar as missas.",
+   "fonte": "óbito de António Martins, 12/02/1623, Besteiros, Paredes (óbitos 1587–1723, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79bf0bdf1d8341ba88281dfe990452ed"
+  },
   {
    "titulo": "A queda do castanheiro",
    "grau": "Muito provável",
