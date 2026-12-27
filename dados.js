@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: João Duarte, de Meinedo, casou duas vezes, em 1704 e em 1714. A mãe dele era Francisca Cardosa, e não Cordeira.",
   "Avó Arminda: apareceu o batismo de Nuno, um dos seis irmãos fidalgos, em Veade, a 9 de junho de 1675.",
   "Avó Arminda: a primeira família nobre, muito provável. O Egas Coelho da árvore deve ser Egas Moniz Coelho da Silva, moço fidalgo em 1698.",
   "Regadas, Fafe, 1724: um Egas Moniz Coelho da Silva assinou um casamento. Pode ser o nosso Egas Coelho, mas falta provar.",
@@ -2697,20 +2698,22 @@ const DADOS = {
   "1674": {
    "nome": "João Duarte",
    "notas": [
+    "Era de Ronfe, em Meinedo. Casou duas vezes: a 7/01/1704 com Catarina Coelha e, já viúvo, a 9/04/1714 com Mariana Fernandes, de quem descende a família.",
     "Do lugar de Estremadouro, em Meinedo, Lousada.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "1675": {
    "nome": "Mariana Fernandes",
    "notas": [
+    "Casou a 9/04/1714, com 21 anos, em Meinedo, com João Duarte, que era viúvo. O pai dela já tinha morrido.",
     "Foi batizada a 21 de setembro de 1692, em Macieira, filha de Domingos Peixoto e de Catarina Fernandes, do lugar de Talhos de Cima.",
     "Do lugar de Estremadouro, em Meinedo, Lousada. Os pais eram de Macieira.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "1676": {
@@ -2846,20 +2849,22 @@ const DADOS = {
   "1690": {
    "nome": "João Duarte",
    "notas": [
+    "Era de Ronfe, em Meinedo. Casou duas vezes: a 7/01/1704 com Catarina Coelha e, já viúvo, a 9/04/1714 com Mariana Fernandes, de quem descende a família.",
     "Do lugar de Estremadouro, em Meinedo, Lousada.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "1691": {
    "nome": "Mariana Fernandes",
    "notas": [
+    "Casou a 9/04/1714, com 21 anos, em Meinedo, com João Duarte, que era viúvo. O pai dela já tinha morrido.",
     "Foi batizada a 21 de setembro de 1692, em Macieira, filha de Domingos Peixoto e de Catarina Fernandes, do lugar de Talhos de Cima.",
     "Do lugar de Estremadouro, em Meinedo, Lousada. Os pais eram de Macieira.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "1692": {
@@ -3727,19 +3732,19 @@ const DADOS = {
   "3348": {
    "nome": "Domingos Duarte",
    "notas": [
-    "O registo diz de que lugar era, mas não consegui ler o nome com certeza.",
+    "Vivia no lugar de Ronfe, em Meinedo.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "3349": {
-   "nome": "Francisca Cordeira",
+   "nome": "Francisca Cardosa",
    "notas": [
-    "O apelido lê-se mal: parece Cordeira, mas também pode ser Cardosa.",
+    "Os dois casamentos do filho, em 1704 e 1714, tiram a dúvida: chamava-se Francisca Cardosa.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "3350": {
@@ -3914,19 +3919,19 @@ const DADOS = {
   "3380": {
    "nome": "Domingos Duarte",
    "notas": [
-    "O registo diz de que lugar era, mas não consegui ler o nome com certeza.",
+    "Vivia no lugar de Ronfe, em Meinedo.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "3381": {
-   "nome": "Francisca Cordeira",
+   "nome": "Francisca Cardosa",
    "notas": [
-    "O apelido lê-se mal: parece Cordeira, mas também pode ser Cardosa.",
+    "Os dois casamentos do filho, em 1704 e 1714, tiram a dúvida: chamava-se Francisca Cardosa.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "3382": {
