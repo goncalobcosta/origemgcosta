@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: António da Silveira e Maria Pinheira, do lugar de Santiago, em Tabuado, terão casado a 16/04/1673 (muito provável).",
   "Avó Maria: quatro casamentos novos em Soalhães, de 1677, 1688, 1699 e 1722. O de Luís Pinheiro com Joana Nogueira deu mais quatro antepassados, dois deles de Tabuado.",
   "Avó Maria: o casamento de António José e Josefa Maria, em Soalhães, a 12 de março de 1749, e os quatro avós dela, do lugar de Quintela.",
   "Avó Maria: os Teixeira do lugar do Burgo recuam até ao casamento de João Teixeira e Isabel Pires, em 1629.",
@@ -6209,17 +6210,19 @@ const DADOS = {
   "2620": {
    "nome": "António da Silveira",
    "notas": [
+    "Casou a 16/04/1673 em Tabuado, onde vivia no lugar de Santiago. Muito provável: nesse registo o apelido lê-se «Cerveira», e no do filho, de 1699, «da Silveira». O nome da mulher e a freguesia são os mesmos.",
     "Era da freguesia de Tabuado, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1699, 25 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Tabuado, 1673, 16 de abril, Arquivo Distrital do Porto; Casamentos de Soalhães, 1699, 25 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/99adb6fa7a084af9baa86621527736cb"
   },
   "2621": {
    "nome": "Maria Pinheira",
    "notas": [
+    "Casou a 16/04/1673 em Tabuado. Era do lugar de Santiago, tal como o marido. O registo não diz os pais dos noivos.",
     "Era da freguesia de Tabuado, no Marco de Canaveses. O filho usou o apelido dela."
    ],
-   "fonte": "Casamentos de Soalhães, 1699, 25 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Tabuado, 1673, 16 de abril, Arquivo Distrital do Porto; Casamentos de Soalhães, 1699, 25 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/99adb6fa7a084af9baa86621527736cb"
   },
   "2622": {
