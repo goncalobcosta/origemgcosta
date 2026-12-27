@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Aboim, Amarante: seis datas de morte novas e uma antepassada nova, Domingas, dos Vales, solteira, que deixou os bens ao neto José Rodrigues em 1744.",
   "Paredes: Gaspar João nasceu em Besteiros a 23/09/1606 e Isabel Antónia em Bitarães a 23/01/1611. Os pais dele casaram a 28/01/1601. Correção: a mãe chamava-se Maria João, e não Maria Jerónima.",
   "Bitarães, Paredes: encontrado o casamento de Isabel Antónia, a 11/10/1637. Há cinco antepassados novos do avô António, de Cabo Vila (Bitarães), Besteiros e Lagoas (Nevogilde).",
   "Aboim, Amarante: provado que Jacinto Lopes era filho de Domingos João, que morreu em 1690. Encontrada também a morte de Domingas Francisca (1707) e a história de um irmão que caiu de um castanheiro.",
@@ -2716,10 +2717,11 @@ const DADOS = {
    "nome": "João Lopes",
    "datas": "n. 6/06/1728",
    "notas": [
+    "Ficou sem mãe e sem pai em maio de 1732, antes de fazer 4 anos.",
     "Nasceu a 6/06/1728 no Outeiro do Moinho, em Aboim, e foi batizado a 13/06/1728.",
     "Natural de São Pedro de Aboim. O casamento da filha Ana, em 1794, confirma o apelido. Vivia no lugar do Assento, em Telões."
    ],
-   "fonte": "batismo de João, 13/06/1728, Aboim, Amarante (batismos 1713–1744, imagem 21), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "fonte": "óbito de Ana Gonçalves e Jacinto Lopes, 3 e 26/05/1732, Aboim, Amarante (óbitos 1701–1765, imagem 13), Arquivo Distrital do Porto; batismo de João, 13/06/1728, Aboim, Amarante (batismos 1713–1744, imagem 21), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
    "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
   },
   "951": {
@@ -4105,22 +4107,24 @@ const DADOS = {
   },
   "1900": {
    "nome": "Jacinto Lopes",
-   "datas": "bat. 25/07/1679",
+   "datas": "bat. 25/07/1679 – † 26/05/1732",
    "notas": [
+    "Morreu a 26 de maio de 1732, com 52 anos, 23 dias depois da mulher. Deixou testamento.",
     "Do Outeiro do Moinho, em Aboim. Casou a 7/02/1715, com 35 anos, com Ana Gonçalves.",
     "Teve pelo menos três filhos: Custódio (1716), Francisco (1722), que morreu no Brasil, e João (1728)."
    ],
-   "fonte": "batismo de Ana Joaquina, 7/04/1775, Telões, Amarante (batismos 1772–1790, imagens 42–43), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto; batismos de Aboim, Amarante, 1655–1713, imagem 17",
+   "fonte": "óbito de Jacinto Lopes, 26/05/1732, Aboim, Amarante (óbitos 1701–1765, imagem 13), Arquivo Distrital do Porto; batismo de Ana Joaquina, 7/04/1775, Telões, Amarante (batismos 1772–1790, imagens 42–43), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto; batismos de Aboim, Amarante, 1655–1713, imagem 17",
    "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
   },
   "1901": {
    "nome": "Ana Gonçalves",
-   "datas": "bat. 12/04/1689",
+   "datas": "bat. 12/04/1689 – † 3/05/1732",
    "notas": [
+    "Morreu a 3 de maio de 1732, com 43 anos, no Outeiro do Moinho. O marido morreu 23 dias depois.",
     "Do lugar da Aldeia, em Aboim.",
     "O casamento da neta, em 1794, chama a esta avó «Sebastiana Ribeira», mas o batismo da mesma neta, em 1775, e o batismo do filho João, em 1728, dizem Ana Gonçalves. Fica o nome dos registos mais antigos."
    ],
-   "fonte": "batismo de Ana Joaquina, 7/04/1775, Telões, Amarante (batismos 1772–1790, imagens 42–43), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto; batismos de Aboim, Amarante, 1655–1713, imagem 23",
+   "fonte": "óbito de Ana Gonçalves, 3/05/1732, Aboim, Amarante (óbitos 1701–1765, imagem 13), Arquivo Distrital do Porto; batismo de Ana Joaquina, 7/04/1775, Telões, Amarante (batismos 1772–1790, imagens 42–43), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto; batismos de Aboim, Amarante, 1655–1713, imagem 23",
    "url": "https://digitarq.arquivos.pt/documentDetails/c15ad952e1cf46d493d3a4ba6961c95c"
   },
   "1902": {
@@ -5143,7 +5147,7 @@ const DADOS = {
    "notas": [
     "Muito provavelmente é o José batizado a 31/08/1659, filho de José Pereira e Cecília Antónia: teria 24 anos no casamento e o apelido viria da mãe.",
     "Vivia no lugar da Aldeia, em Aboim. Já tinha morrido quando o filho Jacinto casou, em 1741.",
-    "Muito provavelmente casou em Aboim a 15/04/1684 e morreu a 18/10/1725. O registo de casamento não diz quem eram os pais.",
+    "Muito provavelmente casou em Aboim a 15/04/1684. Morreu a 18/10/1725, na Aldeia; o óbito dá-o como marido de Jerónima Coelha. O registo de casamento não diz quem eram os pais.",
     "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
    ],
    "fonte": "Batismo de José, 31/08/1659, Aboim, Amarante (batismos de 1655 a 1713, imagem 6), Arquivo Distrital do Porto; Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Casamento, 15/04/1684, Aboim (casamentos de 1658 a 1706, imagem 8); Óbito, 18/10/1725, Aboim (transcrição do Arquivo Distrital do Porto)",
@@ -5154,7 +5158,7 @@ const DADOS = {
    "notas": [
     "Muito provavelmente é a Jerónima batizada a 16/04/1672, filha de Álvaro Coelho e Maria Lopes. Se for, casou com 12 anos, a idade mínima da Igreja, e o primeiro filho conhecido só nasceu em 1693.",
     "O filho Jacinto ficou com o apelido dela, e não com o do pai.",
-    "Muito provavelmente casou em Aboim a 15/04/1684 e morreu a 22/12/1742.",
+    "Muito provavelmente casou em Aboim a 15/04/1684. Morreu a 22/12/1742, viúva, na Aldeia.",
     "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
    ],
    "fonte": "Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto; Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Casamento, 15/04/1684, Aboim (casamentos de 1658 a 1706, imagem 8); Óbito, 22/12/1742, Aboim (transcrição do Arquivo Distrital do Porto)",
@@ -5162,18 +5166,20 @@ const DADOS = {
   },
   "3626": {
    "nome": "Bartolomeu Francisco",
+   "datas": "† 5/07/1746",
    "notas": [
+    "Morreu de repente a 5 de julho de 1746, viúvo, na Portela. O padre escreveu que era «homem pobre».",
     "Vivia no lugar da Portela, em Aboim.",
     "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
    ],
-   "fonte": "Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto",
+   "fonte": "óbito de Bartolomeu Francisco, 5/07/1746, Aboim, Amarante (óbitos 1701–1765, imagem 19), Arquivo Distrital do Porto; Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
   },
   "3627": {
    "nome": "Maria Álvares",
    "notas": [
     "Já tinha morrido quando a filha casou, em 1741.",
-    "Deve ser a mulher de Bartolomeu Francisco, da Portela, que morreu a 23/06/1740, embora esse registo lhe dê outro apelido, difícil de ler.",
+    "Deve ser a mulher de Bartolomeu Francisco, da Portela, que morreu a 23/06/1740, embora os óbitos dos dois lhe chamem Maria de Araújo.",
     "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
    ],
    "fonte": "Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Óbito, 23/06/1740, Aboim (óbitos de 1701 a 1765, imagem 16), Arquivo Distrital do Porto",
@@ -5328,6 +5334,16 @@ const DADOS = {
    "fonte": "Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42)",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004933"
   },
+  "3699": {
+   "nome": "Domingas",
+   "datas": "† 29/04/1744",
+   "notas": [
+    "Do lugar dos Vales, em Aboim. Era solteira. Morreu de repente a 29 de abril de 1744 e já tinha dado os bens ao neto, José Rodrigues.",
+    "Muito provável que seja a mãe de Rosária: o neto vivia nos Vales, e Rosária era de lá. O registo não diz o apelido da Domingas nem o nome da filha."
+   ],
+   "fonte": "óbito de Domingas, solteira, 29/04/1744, Aboim, Amarante (óbitos 1701–1765, imagem 18), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2a0d8d328b5141eead44e1a68ad7f987"
+  },
   "3776": {
    "nome": "Rodrigues (nome próprio ilegível)",
    "notas": [
@@ -5478,13 +5494,14 @@ const DADOS = {
   },
   "3800": {
    "nome": "Jacinto Lopes",
-   "datas": "bat. 8/10/1656",
+   "datas": "bat. 8/10/1656 – † 24/12/1720",
    "notas": [
+    "Morreu na véspera de Natal de 1720, viúvo, com 64 anos. O padre escreveu que morreu «quase de pé», sem tempo para a extrema-unção.",
     "Foi batizado a 8 de outubro de 1656, em Aboim. Em 1690, no óbito do pai, aparece como filho, com a irmã Maria Lopes.",
     "Vivia no Outeiro do Moinho, em Aboim. O filho tinha o mesmo nome.",
     "Teve também Custódio (1683) e Isabel."
    ],
-   "fonte": "óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "óbito de Jacinto Lopes, 24/12/1720, Aboim, Amarante (óbitos 1701–1765, imagem 8), Arquivo Distrital do Porto; óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
   },
   "3801": {
@@ -5510,10 +5527,12 @@ const DADOS = {
   },
   "3803": {
    "nome": "Maria Gonçalves",
+   "datas": "† 2/12/1729",
    "notas": [
+    "Morreu a 2 de dezembro de 1729, viúva, no lugar da Aldeia, 56 anos depois de casar. Teve também Luís, que morreu solteiro em 1717, e João, que herdou.",
     "De Paradela, na freguesia de Fervença (Celorico de Basto). Casou em Aboim a 26/07/1673."
    ],
-   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Gonçalves, 2/12/1729, Aboim, Amarante (óbitos 1701–1765, imagem 11), Arquivo Distrital do Porto; óbito de Luís Gonçalves, 17/12/1717, Aboim, Amarante (óbitos 1701–1765, imagem 6), Arquivo Distrital do Porto; casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
   },
   "3820": {
@@ -6156,12 +6175,12 @@ const DADOS = {
   "7251": {
    "nome": "Maria Lopes",
    "notas": [
-    "Deve ser a Maria Lopes, viúva, do lugar da Aldeia, que morreu em Aboim a 3/10/1713.",
+    "Morreu a 3/10/1713, viúva, no lugar da Aldeia. O óbito fala da filha Jerónima Coelha, a quem tinha feito uma escritura.",
     "Em 1690, no óbito do pai, aparece com o irmão Jacinto Lopes.",
     "Casou em Aboim a 12/07/1662.",
     "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
    ],
-   "fonte": "óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; óbito de Maria Lopes, 3/10/1713, Aboim, Amarante (óbitos 1657–1773, imagem 19), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Lopes, 3/10/1713, Aboim, Amarante (óbitos 1701–1765, imagem 4), Arquivo Distrital do Porto; óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; óbito de Maria Lopes, 3/10/1713, Aboim, Amarante (óbitos 1657–1773, imagem 19), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
   },
   "7560": {
@@ -7562,6 +7581,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Maio de 1732",
+   "grau": "Certo",
+   "texto": "Ana Gonçalves morreu a 3 de maio de 1732, no Outeiro do Moinho, em Aboim. O marido, Jacinto Lopes, morreu 23 dias depois. O registo não diz de quê. O filho João, que é nosso antepassado, ainda não tinha 4 anos.",
+   "fonte": "óbito de Ana Gonçalves e Jacinto Lopes, 3 e 26/05/1732, Aboim, Amarante (óbitos 1701–1765, imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2a0d8d328b5141eead44e1a68ad7f987"
+  },
   {
    "titulo": "O tio que ficou até aos 90",
    "grau": "Muito provável",
