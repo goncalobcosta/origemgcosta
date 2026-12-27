@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: Josefa Moreira, do Vilar, morreu a 12 de abril de 1817, na Covilhã (Telões, Amarante), com 49 anos.",
   "Avô António: mais uma geração em Lodares, Lousada. Santos Nunes e Maria Gonçalves, de Melote, casaram a 27 de janeiro de 1613. São, muito provavelmente, os pais de Anastácia Nunes, batizada em 1616.",
   "Avó Arminda: Manuel José Teixeira, do Assento (Telões, Amarante), morreu a 27 de dezembro de 1836. E uma história nova: a passagem dos franceses por Telões, em 1809.",
   "Avô António: Catarina da Costa, das Lages (Sobrosa, Paredes), morreu a 1 de novembro de 1762. O marido, Manuel Rodrigues, deixou as terras ao filho José, em testamento.",
@@ -1818,6 +1819,7 @@ const DADOS = {
   "472": {
    "nome": "Manuel Carvalho Coutinho",
    "notas": [
+    "Ficou viúvo a 12 de abril de 1817.",
     "Casou em Telões, Amarante, a 2/02/1796. Os pais eram de Fregim. Foi viver para a Covilhã, o lugar dos avós maternos, em Telões.",
     "Um filho com o mesmo nome candidatou-se a padre em 1811. Deve ser o reitor de Telões, tio da neta Ana."
    ],
@@ -1826,11 +1828,13 @@ const DADOS = {
   },
   "473": {
    "nome": "Josefa Moreira",
+   "datas": "12/09/1767 – 12/04/1817",
    "notas": [
+    "Morreu a 12 de abril de 1817, na Covilhã, em Telões, com 49 anos, sem testamento. O marido ainda era vivo.",
     "Nasceu a 12/09/1767, no Vilar, e foi batizada como Josefa Eugénia pelo padre Manuel Moreira, do mesmo lugar. O registo dá os quatro avós. Casou com 28 anos.",
     "Era do Vilar, em Freixo de Baixo, Amarante. Casou em Telões a 2/02/1796."
    ],
-   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "óbito de Josefa Moreira, 12/04/1817, Telões, Amarante (óbitos 1808–1822, imagem 99), Arquivo Distrital do Porto; batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "474": {
@@ -7505,7 +7509,7 @@ const DADOS = {
   {
    "titulo": "O tio reitor de Telões",
    "grau": "Documentado",
-   "texto": "A família teve padres com o mesmo nome em gerações seguidas. Um Manuel Carvalho Coutinho, filho de Boaventura de Carvalho, tem processo de padre de 1778. Um Manuel Carvalho, sobrinho-neto dele, tem outro de 1811. Em 1844, o reitor Manuel Carvalho Coutinho foi padrinho de Ana Moreira de Carvalho, e o registo diz que era tio dela. Em 1871, um reitor com o mesmo nome batizou Maria, sobrinha de Ana e bisavó da avó Arminda, e foi também o padrinho.",
+   "texto": "A família teve padres com o mesmo nome em gerações seguidas. Um Manuel Carvalho Coutinho, filho de Boaventura de Carvalho, tem processo de padre de 1778. Deve ser o padre desse nome que morreu na Covilhã no verão de 1812. Um Manuel Carvalho, sobrinho-neto dele, tem outro processo, de 1811. Em 1844, o reitor Manuel Carvalho Coutinho foi padrinho de Ana Moreira de Carvalho, e o registo diz que era tio dela. Em 1871, um reitor com o mesmo nome batizou Maria, sobrinha de Ana e bisavó da avó Arminda, e foi também o padrinho.",
    "fonte": "batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante; batismo de Maria, outubro de 1871, Telões",
    "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
   },
