@@ -1,6 +1,9 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Mais um século na família da avó Maria: os Seabra, de Leça do Balio, recuam agora até um casamento de 25 de janeiro de 1719. Entram mais 12 antepassados.",
+  "Avó Maria: dois casamentos em Leça do Balio, de 1829 e de 1793, trazem mais 16 antepassados. Aparece a família Seabra, de Requarém de Baixo.",
+  "Avó Maria: encontrado em Leça da Palmeira o casamento de José dos Santos e Rosa Maria da Silva, de 1855. Entram mais seis antepassados, de Custóias, Leça do Balio e Válega.",
   "Avó Maria: o Jacob, carpinteiro, foi deixado em bebé na Roda da Feira. Casou em Leça da Palmeira em 1878. A família da mulher vinha de Custóias, de Leça do Balio e de Válega, em Ovar.",
   "Avó Maria: encontrados os pais do bisavô Pedro. O Francisco nasceu em Gouveia, Amarante, em 1886, e a Francelina em Leça da Palmeira, em 1885. Entram dez antepassados novos. As pistas anteriores ficaram excluídas.",
   "Avó Arminda: o ramo dos Leite, de Fervença, chega a 1677, com os casamentos de Sebastião Álvares e de Gonçalo Leite.",
@@ -898,17 +901,19 @@ const DADOS = {
   "86": {
    "nome": "José dos Santos Milhara",
    "notas": [
+    "Casou com a Rosa Maria em Leça da Palmeira, a 29/05/1855, às nove da manhã.",
     "Carpinteiro, natural de Custóias, Matosinhos. O apelido «Milhara» só aparece no batismo da neta e lê-se mal."
    ],
-   "fonte": "Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2a384a016a794b10b8725b36d61e7617"
   },
   "87": {
    "nome": "Rosa Maria da Silva",
    "notas": [
+    "Casou com o José em Leça da Palmeira, a 29/05/1855. Pelo lado da mãe, o padre escreveu «avós incógnitos».",
     "Natural de Válega, Ovar. Tinha o mesmo nome da mãe."
    ],
-   "fonte": "Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2a384a016a794b10b8725b36d61e7617"
   },
   "96": {
@@ -1203,17 +1208,19 @@ const DADOS = {
   "172": {
    "nome": "Joaquim dos Santos",
    "notas": [
+    "Casou com a Joaquina em Leça do Balio, a 26/02/1829.",
     "Natural de Custóias, Matosinhos."
    ],
-   "fonte": "Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
   },
   "173": {
    "nome": "Joaquina de Sousa",
    "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio, quando casou, a 26/02/1829.",
     "Natural de Leça do Balio, Matosinhos."
    ],
-   "fonte": "Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
   },
   "174": {
@@ -1633,6 +1640,56 @@ const DADOS = {
    ],
    "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "344": {
+   "nome": "Manuel dos Santos",
+   "notas": [
+    "Natural de Custóias, Matosinhos. Já tinha morrido em 1855."
+   ],
+   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
+  },
+  "345": {
+   "nome": "Ana Joaquina",
+   "notas": [
+    "Natural de Custóias, Matosinhos. Já tinha morrido em 1855."
+   ],
+   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
+  },
+  "346": {
+   "nome": "José de Seabra",
+   "notas": [
+    "Casou com a Custódia em Leça do Balio, em novembro de 1793. Em 1829 aparece como José Seabra da Cruz.",
+    "Natural de Leça do Balio, Matosinhos. Já tinha morrido em 1855."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
+  },
+  "347": {
+   "nome": "Custódia de Sousa",
+   "notas": [
+    "Era do lugar de Araújo, em Leça do Balio. Casou em novembro de 1793.",
+    "Natural de Leça do Balio, Matosinhos. Já tinha morrido em 1855."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
+  },
+  "348": {
+   "nome": "António da Silva",
+   "notas": [
+    "Natural de Válega, Ovar."
+   ],
+   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
+  },
+  "349": {
+   "nome": "Jacinta da Silva",
+   "notas": [
+    "Natural de Válega, Ovar."
+   ],
+   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
   },
   "384": {
    "nome": "Manuel Coelho",
@@ -2351,6 +2408,73 @@ const DADOS = {
    ],
    "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "688": {
+   "nome": "… dos Santos",
+   "notas": [
+    "Natural de Leça do Balio. O nome próprio está tapado por um borrão de tinta no registo."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+  },
+  "689": {
+   "nome": "Maria Teresa",
+   "notas": [
+    "Natural de Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+  },
+  "690": {
+   "nome": "António Ferreira",
+   "notas": [
+    "Natural de São João de Ver, na Feira. O nome próprio lê-se mal, por causa da tinta."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+  },
+  "691": {
+   "nome": "Josefa Maria",
+   "notas": [
+    "Natural de São João de Ver, na Feira."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+  },
+  "692": {
+   "nome": "João de Seabra",
+   "notas": [
+    "Vivia em Requarém de Baixo, em Leça do Balio.",
+    "Já tinha morrido em novembro de 1793."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "693": {
+   "nome": "Leonarda de Sousa",
+   "notas": [
+    "Vivia em Requarém de Baixo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "694": {
+   "nome": "Bernardo de Sousa",
+   "notas": [
+    "Casou com a Margarida em Leça do Balio, a 12/02/1749.",
+    "Vivia no lugar da Rua do Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1749, 12 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "695": {
+   "nome": "Margarida Duarte",
+   "notas": [
+    "Era do lugar de Araújo quando casou, a 12/02/1749.",
+    "Vivia no lugar da Rua do Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1749, 12 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "772": {
    "nome": "Manuel Borges",
@@ -3542,6 +3666,76 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1384": {
+   "nome": "Agostinho de Seabra",
+   "notas": [
+    "Casou com a Francisca em Custóias, a 25/01/1719. O padre Miguel de Sousa, irmão dele, esteve na cerimónia.",
+    "Natural de Leça do Balio. Vivia em Requarém de Baixo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1385": {
+   "nome": "Francisca Domingues",
+   "notas": [
+    "Era do lugar de Custóias. O registo do casamento, de 1719, chama-lhe Francisca Domingues da Surreição.",
+    "Natural de Custóias. Vivia em Requarém de Baixo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1386": {
+   "nome": "João Bernardes",
+   "notas": [
+    "Casou com a Maria em Leça do Balio, a 21/03/1732.",
+    "Natural de Custóias."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro; Casamentos de Leça do Balio, 1791, casamento de uma filha, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1387": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "Era do lugar de Araújo quando casou, a 21/03/1732.",
+    "Natural de Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro; Casamentos de Leça do Balio, 1791, casamento de uma filha, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1388": {
+   "nome": "Luís de Sousa",
+   "notas": [
+    "Era do lugar de Araújo. Casou com a Ana em Leça do Balio, a 6/10/1723.",
+    "Natural de Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1389": {
+   "nome": "Ana da Silva",
+   "notas": [
+    "Era de Requarém de Cima. Já era viúva de Manuel Álvares quando casou com o Luís, em 1723. Morreu antes de fevereiro de 1749.",
+    "Natural de Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1390": {
+   "nome": "Manuel Fernandes",
+   "notas": [
+    "Natural de São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1391": {
+   "nome": "Isabel Duarte",
+   "notas": [
+    "Natural de Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1568": {
    "nome": "João de Sampaio",
@@ -5375,6 +5569,103 @@ const DADOS = {
    ],
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2768": {
+   "nome": "João de Seabra",
+   "notas": [
+    "Vivia em Requarém de Baixo, em Leça do Balio. Já tinha morrido em janeiro de 1719.",
+    "Teve um filho padre, Miguel de Sousa."
+   ],
+   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2769": {
+   "nome": "Catarina da Silva",
+   "notas": [
+    "Vivia em Requarém de Baixo, em Leça do Balio. Era viúva em janeiro de 1719."
+   ],
+   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2770": {
+   "nome": "Manuel Domingues",
+   "notas": [
+    "Vivia no lugar de Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2771": {
+   "nome": "Domingas Antónia",
+   "notas": [
+    "Vivia no lugar de Custóias. Foi a primeira mulher do Manuel."
+   ],
+   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2772": {
+   "nome": "Manuel da Silva",
+   "notas": [
+    "Era de Custóias."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2773": {
+   "nome": "Domingas Francisca",
+   "notas": [
+    "Era de Custóias."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2774": {
+   "nome": "Manuel Rodrigues",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2775": {
+   "nome": "Isabel de Sousa",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2776": {
+   "nome": "António Dias Peixoto",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em outubro de 1723."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2777": {
+   "nome": "Domingas Coelha",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2778": {
+   "nome": "Domingos António",
+   "notas": [
+    "Vivia em Requarém de Cima, em Leça do Balio. Já tinha morrido em outubro de 1723."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2779": {
+   "nome": "Isabel Antónia",
+   "notas": [
+    "Vivia em Requarém de Cima, em Leça do Balio. Já tinha morrido em outubro de 1723."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "3164": {
    "nome": "Francisco Soares",
@@ -9448,6 +9739,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Um irmão padre no casamento",
+   "grau": "Documentado",
+   "texto": "Agostinho de Seabra casou em Custóias a 25 de janeiro de 1719. O irmão dele, o padre Miguel de Sousa, esteve na cerimónia. Eram de Requarém de Baixo, em Leça do Balio, e a família ainda lá vivia em 1793, quando casou o neto José.",
+   "fonte": "Casamentos de Custóias, 1719; Casamentos de Leça do Balio, 1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
   {
    "titulo": "O carpinteiro que não tinha apelido",
    "grau": "Documentado",
