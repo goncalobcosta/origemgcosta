@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Amarante, 1680: outro filho de Maria Brochada, António, batizado como filho do padre João de Araújo.",
   "Avó Maria: Pedro Jorge já vivia na Longra em 1578. É o registo mais antigo deste ramo.",
   "Avó Maria: o antepassado de nome ilegível chamava-se Pedro Jorge. Vivia na Longra, em Várzea da Ovelha, e em 1588 já batizava filhos com Maria Pires.",
   "Avó Maria: batismos de Maria Nogueira, em 1630, e da filha Luísa, em 1666. A família do Arco, na Folhada, já lá vivia em 1587.",
@@ -6218,17 +6219,19 @@ const DADOS = {
   "2576": {
    "nome": "João de Araújo",
    "notas": [
+    "Já era padre em janeiro de 1680, quando foi batizado António, outro filho de Maria Brochada. O pároco escreveu que ela disse ser ele o pai.",
     "Era padre, em Amarante. O registo de casamento do filho, em 1697, diz «filho do padre João de Araújo e de Maria Brochada». Ligação muito provável."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Gonçalo de Amarante, 1680, 21 de janeiro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
   },
   "2577": {
    "nome": "Maria Brochada",
    "notas": [
+    "Teve mais dois filhos batizados em São Gonçalo de Amarante: João, a 21 de junho de 1668, quando vivia no Campo da Feira, e António, a 21 de janeiro de 1680. No de João não se lê o nome do pai; no de António, disse que era o padre João de Araújo.",
     "Era da vila de Amarante. O registo não lhe chama mulher do padre. Ligação muito provável."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Gonçalo de Amarante, 1680, 21 de janeiro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
   },
   "2578": {
@@ -11699,7 +11702,7 @@ const DADOS = {
   {
    "titulo": "O filho do padre de Amarante",
    "grau": "Muito provável",
-   "texto": "Em junho de 1697, Francisco de Araújo casou em São João da Folhada, no Marco. O pároco escreveu sem rodeios de quem era filho: do padre João de Araújo e de Maria Brochada, da vila de Amarante. Não chamou a Maria mulher do padre. O registo não diz se João já era padre quando o filho nasceu.",
+   "texto": "Em junho de 1697, Francisco de Araújo casou em São João da Folhada, no Marco. O pároco escreveu sem rodeios de quem era filho: do padre João de Araújo e de Maria Brochada, da vila de Amarante. Não chamou a Maria mulher do padre. E o Francisco não foi o único: a 21 de janeiro de 1680, em São Gonçalo de Amarante, foi batizado António, filho de Maria Brochada, que «disse ser seu pai o padre João de Araújo». O batismo de Francisco ainda não apareceu.",
    "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
   },
