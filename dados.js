@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: quatro casamentos de Várzea da Ovelha, entre 1703 e 1736, e um capitão com quinta própria, Gaspar Pinheiro de Carvalho.",
   "Avó Maria: António Pinheiro e Maria Teixeira casaram a 30 de julho de 1753, em Várzea da Ovelha. O registo dá os nomes dos oito avós dos noivos.",
   "Avó Maria: mais dois casamentos, um em Soalhães em 1835 e outro em Várzea da Ovelha em 1781, e dez antepassados novos no Marco de Canaveses.",
   "Avó Maria: o casamento de José Pinheiro com Ana Monteira, a 6 de novembro de 1805, deu os nomes dos oito avós dos noivos.",
@@ -2550,36 +2551,40 @@ const DADOS = {
   "640": {
    "nome": "Luís Pinheiro",
    "notas": [
+    "Casou com Rosa de Oliveira a 21 de julho de 1721.",
     "Em 1753 vivia no lugar do Brunhedo.",
     "Vivia no lugar da Longra, em Várzea da Ovelha.",
     "O nome vem dos casamentos de dois netos, em 1794 e 1805."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "641": {
    "nome": "Rosa de Oliveira",
    "notas": [
+    "Casou com Luís Pinheiro a 21 de julho de 1721.",
     "Em 1753 vivia no lugar do Brunhedo.",
     "Vivia no lugar da Longra, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "642": {
    "nome": "João Teixeira",
    "notas": [
+    "Casou com Isabel Fernandes a 11 de fevereiro de 1733.",
     "Vivia no lugar de Agrochão, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1733, 11 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "643": {
    "nome": "Isabel Fernandes",
    "notas": [
+    "Casou com João Teixeira a 11 de fevereiro de 1733. Era de Vinheiros, em Soalhães, e já vivia em Agrochão.",
     "Vivia no lugar de Agrochão, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1733, 11 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "644": {
@@ -2603,19 +2608,21 @@ const DADOS = {
   "646": {
    "nome": "Manuel Pinheiro",
    "notas": [
+    "Casou com Maria Monteira a 6 de março de 1736. O registo não diz que os pais dele fossem casados.",
     "Vivia no lugar do Pinheiro, em Várzea da Ovelha. Já tinha morrido em outubro de 1783.",
     "Era natural de Tabuado, no Marco de Canaveses. Não se sabe se era parente dos Pinheiro da Longra."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "647": {
    "nome": "Maria Monteiro",
    "notas": [
+    "Casou com Manuel Pinheiro a 6 de março de 1736. O registo não diz que os pais dela fossem casados.",
     "Vivia no lugar do Pinheiro. Já tinha morrido em outubro de 1783.",
     "Era de Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "688": {
@@ -3899,9 +3906,10 @@ const DADOS = {
   "1282": {
    "nome": "João de Oliveira",
    "notas": [
+    "Foi testemunha do casamento da filha, em 1721, um João de Oliveira do Brunhedo que assinou com uma cruz; pode ser ele.",
     "Vivia no lugar do Brunhedo, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1283": {
@@ -3915,17 +3923,19 @@ const DADOS = {
   "1284": {
    "nome": "João Teixeira",
    "notas": [
+    "Casou com Teresa Nogueira a 3 de setembro de 1703.",
     "Nasceu no lugar do Burgo e vivia no lugar do Souto, em Várzea da Ovelha. O filho teve o mesmo nome."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1285": {
    "nome": "Teresa Nogueira",
    "notas": [
+    "Casou com João Teixeira a 3 de setembro de 1703. Já tinha morrido em fevereiro de 1733.",
     "Vivia no lugar do Souto, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1286": {
@@ -3979,9 +3989,10 @@ const DADOS = {
   "1292": {
    "nome": "Manuel Pinheiro de Carvalho",
    "notas": [
+    "Era capitão.",
     "Vivia no lugar de São Mamede, em Tabuado, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1293": {
@@ -3995,17 +4006,19 @@ const DADOS = {
   "1294": {
    "nome": "António Coelho Monteiro de Carvalho",
    "notas": [
+    "Em 1715 casou com outra mulher, Maria Teresa Pinto da Conceição, no bispado de Lamego. Não foi à cerimónia: um padre representou-o, com procuração.",
     "Vivia no lugar do Pinheiro, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1295": {
    "nome": "Maria Monteira",
    "notas": [
+    "Em 1736 vivia no lugar de Merelhe Pequeno, em São João da Folhada.",
     "Era de Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1378": {
@@ -5969,6 +5982,56 @@ const DADOS = {
    ],
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2568": {
+   "nome": "João Teixeira",
+   "notas": [
+    "Vivia no lugar do Burgo, em Várzea da Ovelha. O filho e o neto tiveram o mesmo nome."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
+  "2569": {
+   "nome": "Antónia Pires",
+   "notas": [
+    "Vivia no lugar do Burgo, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
+  "2570": {
+   "nome": "Belchior Nogueira",
+   "notas": [
+    "Vivia no lugar do Souto, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
+  "2571": {
+   "nome": "Maria Dias",
+   "notas": [
+    "Vivia no lugar do Souto, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
+  "2588": {
+   "nome": "Gaspar Pinheiro de Carvalho",
+   "notas": [
+    "Era capitão e vivia na sua Quinta do Pinheiro, em Várzea da Ovelha.",
+    "Muito provável: o nome vem do casamento do filho, António Coelho de Carvalho, em 1715, e o nome, o lugar e a época coincidem."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
+  "2589": {
+   "nome": "Maria Coelho",
+   "notas": [
+    "Vivia na Quinta do Pinheiro, em Várzea da Ovelha. Já tinha morrido em novembro de 1715.",
+    "Muito provável, pela mesma razão do marido."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2756": {
    "nome": "Manuel António",
@@ -10887,6 +10950,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O noivo que não foi ao casamento",
+   "grau": "Muito provável",
+   "texto": "Em novembro de 1715, António Coelho de Carvalho, da Quinta do Pinheiro, casou no bispado de Lamego sem lá estar: um padre disse o «sim» por ele, com uma procuração. Já tinha, ou veio a ter, uma filha de outra mulher, Maria Monteira. É dessa filha que descende a família.",
+   "fonte": "Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
   {
    "titulo": "O padre que sentiu a terra tremer",
    "grau": "Documentado",
