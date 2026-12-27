@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Mais 16 antepassados à volta de Penafiel: dois casamentos em Santiago, de 1804 e 1807, dão outra geração inteira.",
+  "António Coelho de Oliveira nasceu a 13/01/1851, em Novelhe, Penafiel.",
   "Doze antepassados novos em Santiago, Penafiel: o casamento de António de Oliveira e Maria Coelho, de 1845, dá os pais e os avós dos dois.",
   "Quatro antepassados novos do lado do avô António: os avós da trisavó Cândida, de Santiago (Penafiel) e de Beire (Paredes). O batismo também corrige as datas dela: 1890 a 1945.",
   "Avó Arminda: Egas Moniz Coelho teve um filho feito fidalgo cavaleiro em 1748. Deve ser o Egas da árvore.",
@@ -647,11 +649,13 @@ const DADOS = {
   },
   "54": {
    "nome": "António Coelho de Oliveira",
+   "datas": "13/01/1851 –",
    "notas": [
+    "Nasceu a 13/01/1851 em Novelhe e foi batizado dois dias depois. Os padrinhos foram dois tios maternos.",
     "Proprietário, natural de Santiago, Penafiel. Vivia no lugar de Novelhe.",
     "O nome vem da nota de casamento da filha Cândida."
    ],
-   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto; batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "fonte": "batismo de António, 15/01/1851, Santiago de Subarrifana, Penafiel (imagem 92), Arquivo Distrital do Porto; batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto; batismo de Joaquim, 1887, Aveleda (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
   },
   "55": {
@@ -1205,17 +1209,19 @@ const DADOS = {
   "218": {
    "nome": "Agostinho José Nunes",
    "notas": [
+    "Casou a 5/10/1807 na igreja de Santiago. Os pais dos dois noivos foram as testemunhas.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "219": {
-   "nome": "Maria Coelho",
+   "nome": "Maria Joaquina Coelho",
    "notas": [
+    "Casou a 5/10/1807.",
     "De Santiago, Penafiel. A filha tinha o mesmo nome."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "226": {
@@ -1601,65 +1607,73 @@ const DADOS = {
   "432": {
    "nome": "Custódio de Oliveira",
    "notas": [
+    "Vivia em Novelhe. Em 1804 uma filha casou com um filho de Manuel José da Rocha: dois casamentos entre as mesmas famílias.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "433": {
    "nome": "Custódia Maria Barbosa",
    "notas": [
+    "O registo de 1804 di-la natural de Bustelo, Penafiel; o de 1845, de Meinedo, a terra do pai.",
     "Natural de Meinedo, Lousada."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "434": {
    "nome": "Manuel José da Rocha",
    "notas": [
+    "Muito provável: é o pai do noivo de 1804, do lugar de Carrazedo, em Novelas. Batem os nomes do casal, a freguesia e a família da noiva.",
     "De Novelas, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "435": {
    "nome": "Ana Maria",
    "notas": [
+    "Ana Maria de Sousa no registo de 1804.",
     "De Novelas, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "436": {
    "nome": "Custódio José Nunes",
    "notas": [
+    "Foi testemunha do casamento do filho, em 1807, e assinou o nome.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "437": {
    "nome": "Maria de Jesus",
    "notas": [
+    "Maria de Jesus de Sousa no registo de 1807, que a diz natural de Lodares, Lousada.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "438": {
    "nome": "Custódio Coelho",
    "notas": [
+    "Foi testemunha do casamento da filha, em 1807. Assinou com uma cruz.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "439": {
    "nome": "Clara Maria",
    "notas": [
+    "Clara Maria da Costa no registo de 1807, que a diz natural de Sobrosa, Paredes.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "452": {
@@ -2284,6 +2298,138 @@ const DADOS = {
    ],
    "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto; batismo de Maria, 9/05/1798, Airães (imagem 93)",
    "url": "https://digitarq.arquivos.pt/documentDetails/4ed1ae4bd7d74bbca8cb762678ab6812"
+  },
+  "864": {
+   "nome": "Manuel de Oliveira",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "865": {
+   "nome": "Mariana Nunes",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "866": {
+   "nome": "Manuel Barbosa",
+   "notas": [
+    "Natural de Meinedo, Lousada."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "867": {
+   "nome": "Maria Coelho",
+   "notas": [
+    "Natural de Beire, Paredes."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "868": {
+   "nome": "António da Rocha",
+   "notas": [
+    "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
+    "Natural de Novelas, Penafiel."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "869": {
+   "nome": "Joana Maria de Sousa",
+   "notas": [
+    "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
+    "Natural de Bitarães, Paredes."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "870": {
+   "nome": "António de Sousa",
+   "notas": [
+    "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
+    "Natural de Novelas, Penafiel."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "871": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
+    "Natural de Bustelo, Penafiel."
+   ],
+   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "872": {
+   "nome": "Manuel Nunes",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "873": {
+   "nome": "Josefa Pinto",
+   "notas": [
+    "Natural de Castelões de Cepeda, Paredes."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "874": {
+   "nome": "Luís Pacheco",
+   "notas": [
+    "De Nevogilde, Lousada."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "875": {
+   "nome": "Maria Nunes de Sousa",
+   "notas": [
+    "De Lodares, Lousada."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "876": {
+   "nome": "Brás Coelho",
+   "notas": [
+    "De Castelões de Cepeda, Paredes. Um registo de 1809 chama-lhe José Coelho; os de 1807 e 1814 dizem Brás."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "877": {
+   "nome": "Maria Barbosa",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "878": {
+   "nome": "Manuel Rodrigues",
+   "notas": [
+    "De Sobrosa, Paredes."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
+  },
+  "879": {
+   "nome": "Catarina da Costa",
+   "notas": [
+    "Natural de Ferreira."
+   ],
+   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "904": {
    "nome": "Jerónimo da Costa",
