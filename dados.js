@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o apelido Fonseca recua até 1602, em São João da Folhada. Pedro da Fonseca casou em 1655 e os pais dele a 22/09/1619. Sete antepassados novos.",
   "Avó Maria: António da Silveira e Maria Pinheira, do lugar de Santiago, em Tabuado, terão casado a 16/04/1673 (muito provável).",
   "Avó Maria: quatro casamentos novos em Soalhães, de 1677, 1688, 1699 e 1722. O de Luís Pinheiro com Joana Nogueira deu mais quatro antepassados, dois deles de Tabuado.",
   "Avó Maria: o casamento de António José e Josefa Maria, em Soalhães, a 12 de março de 1749, e os quatro avós dela, do lugar de Quintela.",
@@ -6136,17 +6137,19 @@ const DADOS = {
   "2578": {
    "nome": "Pedro da Fonseca",
    "notas": [
+    "Casou em maio de 1655, na Folhada; o dia lê-se mal, parece 23. O registo dá os pais dos dois noivos.",
     "Vivia no lugar de Cima de Vila, em São João da Folhada. Ligação muito provável."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1655, maio, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
   },
   "2579": {
    "nome": "Isabel Fernandes",
    "notas": [
+    "Casou em maio de 1655. Era do lugar da Abobreira, na Folhada.",
     "Vivia no lugar de Cima de Vila, em São João da Folhada. A filha usou o apelido do pai ao casar e o da mãe mais tarde. Ligação muito provável."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1655, maio, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
   },
   "2588": {
@@ -8275,6 +8278,39 @@ const DADOS = {
    "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
   },
+  "5156": {
+   "nome": "Domingos da Fonseca",
+   "notas": [
+    "Casou a 22/09/1619 na Folhada. Vinha de Paredes, em São Simão de Gouveia.",
+    "Viveu no lugar de Cima de Vila, na Folhada. Um Domingos da Fonseca voltou a casar em 1640, com Maria Pinheira, do mesmo lugar; pode ser ele, já viúvo."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1619, 22 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "5157": {
+   "nome": "Francisca Dias",
+   "notas": [
+    "Casou a 22/09/1619, na Folhada. O registo do filho Pedro, de 1655, confirma o nome."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1619, 22 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "5158": {
+   "nome": "Francisco Fernandes",
+   "notas": [
+    "Vivia no lugar da Abobreira, na Folhada."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1655, maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "5159": {
+   "nome": "Catarina Dias",
+   "notas": [
+    "Vivia no lugar da Abobreira, na Folhada."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1655, maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
   "5512": {
    "nome": "Manuel António",
    "notas": [
@@ -9616,6 +9652,30 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
+  },
+  "10312": {
+   "nome": "Domingos (nome por confirmar)",
+   "notas": [
+    "Era de Paredes, em São Simão de Gouveia. O nome está abreviado e lê-se mal. O registo não diz o nome da mulher."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1619, 22 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "10314": {
+   "nome": "Francisco Dias",
+   "notas": [
+    "Era da Folhada. Muito provável: é o Francisco Dias de Cima de Vila que casou outra filha, Maria, a 1/09/1602."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1619, 22 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "10315": {
+   "nome": "Ana Fernandes",
+   "notas": [
+    "Muito provável: era mulher de Francisco Dias, de Cima de Vila, em 1602. O registo de 1619 não diz o nome da mãe da noiva."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1602, 1 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "11052": {
    "nome": "António Fernandes",
@@ -11206,6 +11266,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Quase cem anos em Cima de Vila",
+   "grau": "Muito provável",
+   "texto": "Francisco Dias vivia no lugar de Cima de Vila, na Folhada, em 1602. A filha casou em 1619 com um rapaz da freguesia vizinha, e foi ali que ficaram. O neto Pedro da Fonseca casou em 1655, e a bisneta Isabel, que casou em 1697, ainda era do mesmo lugar.",
+   "fonte": "Casamentos de São João da Folhada, 1602, 1619, 1655 e 1697, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
   {
    "titulo": "As duas filhas do capitão",
    "grau": "Muito provável",
