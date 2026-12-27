@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: Manuel Carvalho Coutinho, da Covilhã (Telões, Amarante), morreu a 6/03/1845, de apoplexia, e Ana Mendes, do Mosteiro, a 27/07/1850.",
   "Clara Maria nasceu a 5 de dezembro de 1747, no lugar das Lages, em Sobrosa, e morreu no dia de Natal de 1822, aos 75 anos.",
   "Maria da Costa, de Gilhe, em Ferreira, morreu a 31 de julho de 1729, aos 59 anos, e foi sepultada dentro da igreja do mosteiro.",
   "Avô António: descobri quando morreram três antepassados de Ferreira, Paços de Ferreira. António Freire em 1679, Manuel Velho em 1687 e Serafina da Costa em 1723, viúva há mais de 35 anos.",
@@ -1813,16 +1814,19 @@ const DADOS = {
   },
   "472": {
    "nome": "Manuel Carvalho Coutinho",
+   "datas": "† 6/03/1845",
    "notas": [
+    "Morreu a 6/03/1845, na Covilhã, já viúvo, de uma apoplexia (hoje dir-se-ia um AVC). Teve ofício de corpo presente com dez padres. O registo é assinado pelo reitor Manuel Carvalho Coutinho, que deve ser o filho. Muito provável: batem o nome, o lugar e a freguesia.",
     "Casou em Telões, Amarante, a 2/02/1796. Os pais eram de Fregim. Foi viver para a Covilhã, o lugar dos avós maternos, em Telões.",
     "Um filho com o mesmo nome candidatou-se a padre em 1811. Deve ser o reitor de Telões, tio da neta Ana."
    ],
-   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "Óbitos de Telões (Amarante), 1843–1859, imagem 10, Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "473": {
    "nome": "Josefa Moreira",
    "notas": [
+    "Morreu antes de março de 1845: o marido já era viúvo.",
     "Nasceu a 12/09/1767, no Vilar, e foi batizada como Josefa Eugénia pelo padre Manuel Moreira, do mesmo lugar. O registo dá os quatro avós. Casou com 28 anos.",
     "Era do Vilar, em Freixo de Baixo, Amarante. Casou em Telões a 2/02/1796."
    ],
@@ -1840,11 +1844,13 @@ const DADOS = {
   },
   "475": {
    "nome": "Ana Mendes",
+   "datas": "† 27/07/1850",
    "notas": [
+    "Morreu a 27/07/1850, no Mosteiro, já viúva, e foi sepultada na igreja de Telões. Muito provável: batem o nome, o lugar e a freguesia, mas o registo não diz o nome do marido.",
     "Em 1810 vivia no lugar do Alento, em Telões.",
     "Vivia no lugar do Mosteiro, em Telões, Amarante."
    ],
-   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "Óbitos de Telões (Amarante), 1843–1859, imagem 29, Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
   },
   "476": {
