@@ -8873,6 +8873,13 @@ const DADOS = {
  },
  "pistas": [
   {
+   "titulo": "Quem era o padre Manuel Rodrigues, de Amarante",
+   "grau": "Por provar",
+   "texto": "Dois homens da vila de Amarante com este nome tiveram processo para padre quase ao mesmo tempo. Manuel Rodrigues Carneiro, em 1689, era filho de António Rodrigues Carneiro e Faustina Carneiro. Manuel Rodrigues Pereira, em 1690, era filho de António Rodrigues Carvalho e Ana Maria Pereira. Um deles pode ser o pai de José Rodrigues, nascido em 1707, mas falta um registo que diga qual.",
+   "fonte": "Inquirições de genere 08174 e 14801, Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/"
+  },
+  {
    "titulo": "Os pais de Manuel Borges, da Fonte",
    "grau": "Por provar",
    "texto": "A 2 de julho de 1718 casou em Idães, Felgueiras, um Manuel Borges do lugar da Fonte, em Silvares, filho de Manuel Borges e Maria Manuel. É o mesmo nome e o mesmo lugar do nosso Manuel Borges, pai de Francisco. Falta um registo que prove que é a mesma pessoa.",
