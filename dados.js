@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: um antepassado padre, João de Araújo, de Amarante, pai de Francisco, que casou na Folhada em 1697 (muito provável). E o casamento de Manuel de Araújo e Maria de Queirós, em 1723.",
   "Avó Maria: quatro casamentos de Várzea da Ovelha, entre 1703 e 1736, e um capitão com quinta própria, Gaspar Pinheiro de Carvalho.",
   "Avó Maria: António Pinheiro e Maria Teixeira casaram a 30 de julho de 1753, em Várzea da Ovelha. O registo dá os nomes dos oito avós dos noivos.",
   "Avó Maria: mais dois casamentos, um em Soalhães em 1835 e outro em Várzea da Ovelha em 1781, e dez antepassados novos no Marco de Canaveses.",
@@ -2590,19 +2591,21 @@ const DADOS = {
   "644": {
    "nome": "Manuel de Araújo",
    "notas": [
+    "Casou com Maria de Queirós a 12 de novembro de 1723, em São João da Folhada.",
     "Vivia no lugar de Cima de Vila, na Folhada. Já tinha morrido em dezembro de 1778.",
     "Era de São João da Folhada, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1723, 12 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "645": {
    "nome": "Maria de Queirós",
    "notas": [
+    "Casou com Manuel de Araújo a 12 de novembro de 1723. Antes vivia no lugar de Travassos.",
     "Vivia no lugar de Cima de Vila, na Folhada. Já tinha morrido em dezembro de 1778.",
     "Quatro registos chamam-lhe Maria; só o de um neto, em 1804, lhe chama Isabel."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1723, 12 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "646": {
@@ -3957,25 +3960,28 @@ const DADOS = {
   "1288": {
    "nome": "Francisco de Araújo",
    "notas": [
+    "Era da vila de Amarante e casou em junho de 1697, na Folhada. Ligação muito provável: batem os nomes, o lugar e a época, mas em 1697 ela aparece como Isabel da Fonseca e em 1723 como Isabel Fernandes, o apelido da mãe.",
     "Vivia no lugar de Cima de Vila, em São João da Folhada."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1289": {
    "nome": "Isabel Fernandes",
    "notas": [
+    "Casou em junho de 1697 com o nome Isabel da Fonseca. Ligação muito provável: batem os nomes, o lugar e a época, mas em 1697 ela aparece como Isabel da Fonseca e em 1723 como Isabel Fernandes, o apelido da mãe.",
     "Vivia no lugar de Cima de Vila, em São João da Folhada."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1290": {
    "nome": "Domingos Fernandes",
    "notas": [
-    "Vivia no lugar de Travassos, em São João da Folhada (nome do lugar por confirmar)."
+    "O casamento da filha, em 1723, confirma o lugar.",
+    "Vivia no lugar de Travassos, em São João da Folhada."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1723, 12 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1291": {
@@ -6014,6 +6020,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
+  "2576": {
+   "nome": "João de Araújo",
+   "notas": [
+    "Era padre, em Amarante. O registo de casamento do filho, em 1697, diz «filho do padre João de Araújo e de Maria Brochada». Ligação muito provável."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
+  "2577": {
+   "nome": "Maria Brochada",
+   "notas": [
+    "Era da vila de Amarante. O registo não lhe chama mulher do padre. Ligação muito provável."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
+  "2578": {
+   "nome": "Pedro da Fonseca",
+   "notas": [
+    "Vivia no lugar de Cima de Vila, em São João da Folhada. Ligação muito provável."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
+  "2579": {
+   "nome": "Isabel Fernandes",
+   "notas": [
+    "Vivia no lugar de Cima de Vila, em São João da Folhada. A filha usou o apelido do pai ao casar e o da mãe mais tarde. Ligação muito provável."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
   },
   "2588": {
    "nome": "Gaspar Pinheiro de Carvalho",
@@ -10950,6 +10988,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O filho do padre de Amarante",
+   "grau": "Muito provável",
+   "texto": "Em junho de 1697, Francisco de Araújo casou em São João da Folhada, no Marco. O pároco escreveu sem rodeios de quem era filho: do padre João de Araújo e de Maria Brochada, da vila de Amarante. Não chamou a Maria mulher do padre. O registo não diz se João já era padre quando o filho nasceu.",
+   "fonte": "Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
   {
    "titulo": "O noivo que não foi ao casamento",
    "grau": "Muito provável",
