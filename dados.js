@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: a morte de cinco antepassados em Telões, Amarante, entre 1627 e 1654, e a história de uma queda de uma árvore em 1639.",
   "Outro livro de óbitos de Novelas, Penafiel, dá a morte de treze antepassados do avô António, entre 1644 e 1722, e a história de um filho que morreu no Brasil.",
   "O livro de óbitos de Novelas, Penafiel, dá a morte de cinco antepassados do avô António, entre 1612 e 1641, e um nome novo: João Martins, que morreu em 1612 e deixou testamento.",
   "O apelido Fonseca da avó Arminda recua mais uma geração, até Pedro da Fonseca e Inês Gomes, do lugar da Grã, em Telões. Vem de um casamento de 3 de agosto de 1639.",
@@ -6243,35 +6244,39 @@ const DADOS = {
   "15124": {
    "nome": "Sebastião Carvalho",
    "notas": [
+    "Morreu a 16 de janeiro de 1654, no lugar que se lê «Catatém», quatro meses antes de o filho Domingos casar. A mulher ficou obrigada às missas.",
     "Era do lugar da Longra, em Telões, Amarante. Casou a 25 de agosto de 1625; o registo chama-lhe «Bastião».",
     "A irmã Helena casou em maio de 1626 e o irmão António em outubro de 1625."
    ],
-   "fonte": "casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "fonte": "óbito de Sebastião Carvalho, 16/01/1654, Telões, Amarante (óbitos de 1616 a 1658, imagem 56), Arquivo Distrital do Porto; casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15125": {
    "nome": "Maria Francisca",
    "notas": [
+    "Ficou viúva a 16 de janeiro de 1654.",
     "Casou em Telões, Amarante, a 25 de agosto de 1625. O lugar dela, que se lê «Catatém», é o mesmo onde o casal vivia em 1654."
    ],
-   "fonte": "casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "fonte": "óbito de Sebastião Carvalho, 16/01/1654, Telões, Amarante (óbitos de 1616 a 1658, imagem 56), Arquivo Distrital do Porto; casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15126": {
    "nome": "Manuel João",
    "notas": [
+    "Morreu a 29 de janeiro de 1647, na Covilhã. A mulher, Catarina Coelha, ficou obrigada às missas.",
     "Vivia na Covilhã, em Telões, Amarante. Casou duas vezes."
    ],
-   "fonte": "casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "fonte": "óbito de Manuel João, 29/01/1647, Telões, Amarante (óbitos de 1616 a 1658, imagem 47), Arquivo Distrital do Porto; casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15127": {
    "nome": "Catarina Coelha",
    "notas": [
+    "Ficou viúva em janeiro de 1647 e ainda vivia em fevereiro de 1655, quando lhe morreu um filho solteiro.",
     "Vivia na Covilhã, em Telões, Amarante. Foi a segunda mulher de Manuel João.",
     "O nome vem abreviado, «C.na». A neta teve o mesmo nome."
    ],
-   "fonte": "casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "fonte": "óbito de um filho de Manuel João e de Catarina Coelha, fevereiro de 1655, Telões, Amarante (óbitos de 1616 a 1658, imagem 58), Arquivo Distrital do Porto; casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15132": {
@@ -6295,21 +6300,23 @@ const DADOS = {
   "15134": {
    "nome": "André Fernandes",
    "notas": [
+    "Ficou viúvo a 21 de março de 1644 e herdou os bens da mulher.",
     "Casou a 3/08/1639, em Telões. O registo dá os pais dele e os da noiva.",
     "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
     "Do lugar da Grã, em Telões, Amarante."
    ],
-   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
+   "fonte": "óbito de Paula da Fonseca, 21/03/1644, Telões, Amarante (óbitos de 1616 a 1658, imagem 40), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15135": {
    "nome": "Paula da Fonseca",
    "notas": [
+    "Morreu de repente a 21 de março de 1644, sem tempo para os sacramentos. Estava casada há menos de cinco anos.",
     "Casou a 3/08/1639. A filha Paula foi batizada menos de três meses depois, a 24 de outubro.",
     "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
     "Do lugar da Grã, em Telões, Amarante. No registo de 1657 o apelido está cortado, mas o casamento de 1639 confirma-o."
    ],
-   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
+   "fonte": "óbito de Paula da Fonseca, 21/03/1644, Telões, Amarante (óbitos de 1616 a 1658, imagem 40), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15148": {
@@ -6531,10 +6538,11 @@ const DADOS = {
   "30249": {
    "nome": "Catarina Carvalha",
    "notas": [
+    "Morreu a 23 de fevereiro de 1627, já viúva. Só recebeu a extrema-unção, «por falta de juízo», e não fez testamento.",
     "Era a segunda mulher de Salvador, segundo o registo de casamento da filha Maria, em 1611.",
     "Vivia na Longra, em Telões, Amarante, em 1625. O apelido Carvalho deste ramo vem dela, não do marido."
    ],
-   "fonte": "casamento da filha Maria Carvalha, 11/04/1611, Telões, Amarante (livro de 1590 a 1623, imagem 11); casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
+   "fonte": "óbito de Catarina Carvalha, 23/02/1627, Telões, Amarante (óbitos de 1616 a 1658, imagem 16), Arquivo Distrital do Porto; casamento da filha Maria Carvalha, 11/04/1611, Telões, Amarante (livro de 1590 a 1623, imagem 11); casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "30250": {
@@ -6573,19 +6581,21 @@ const DADOS = {
   "30270": {
    "nome": "Pedro da Fonseca",
    "notas": [
+    "Já tinha morrido em julho de 1645, quando morreu a mulher.",
     "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
     "Vivia no lugar da Grã, em Telões, Amarante. Teve pelo menos mais dois filhos, André, que casou em maio de 1639, e António, que casou em 1647."
    ],
-   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
+   "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "30271": {
    "nome": "Inês Gomes",
    "notas": [
+    "Morreu a 6 de julho de 1645, já viúva (o mês também se pode ler junho). O filho António herdou os bens e ficou obrigado às missas.",
     "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
     "Vivia no lugar da Grã, em Telões, Amarante."
    ],
-   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
+   "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "54668": {
@@ -6752,6 +6762,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A queda da árvore",
+   "grau": "Documentado",
+   "texto": "A 3 de outubro de 1639, na Covilhã, em Telões, morreu Francisca, filha de Manuel João. O padre escreveu que não se confessou porque morreu «de uma queda que deu de uma árvore abaixo». Era irmã ou meia-irmã de Maria Coelha, antepassada da avó Arminda.",
+   "fonte": "óbito de Francisca, 3/10/1639, Telões, Amarante (óbitos de 1616 a 1658, imagem 34), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2227dd106e3342f7b3babbefb4cb490a"
+  },
   {
    "titulo": "O filho que morreu no Brasil",
    "grau": "Muito provável",
