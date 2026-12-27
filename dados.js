@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: a morte de oito antepassados em Novelas, Penafiel, entre 1739 e 1793, e duas histórias do tempo das invasões francesas.",
   "Avó Arminda: a morte de cinco antepassados em Telões, Amarante, entre 1627 e 1654, e a história de uma queda de uma árvore em 1639.",
   "Outro livro de óbitos de Novelas, Penafiel, dá a morte de treze antepassados do avô António, entre 1644 e 1722, e a história de um filho que morreu no Brasil.",
   "O livro de óbitos de Novelas, Penafiel, dá a morte de cinco antepassados do avô António, entre 1612 e 1641, e um nome novo: João Martins, que morreu em 1612 e deixou testamento.",
@@ -2349,41 +2350,45 @@ const DADOS = {
   "868": {
    "nome": "António da Rocha",
    "notas": [
+    "Morreu a 20 de junho de 1790, viúvo, em Carrazedo, menos de seis meses depois da mulher.",
     "O casamento de 1778, em Novelas, confirma o nome e dá também os pais.",
     "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
     "Natural de Novelas, Penafiel."
    ],
-   "fonte": "casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "óbito de António da Rocha, 20/06/1790, Novelas, Penafiel (óbitos 1781–1815, imagem 26), Arquivo Distrital do Porto; casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "869": {
    "nome": "Joana Maria de Sousa",
    "notas": [
+    "Morreu no primeiro dia de 1790, em Carrazedo.",
     "O casamento de 1778, em Novelas, confirma o nome e dá também os pais.",
     "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
     "Natural de Bitarães, Paredes."
    ],
-   "fonte": "casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "óbito de Joana de Sousa, 1/01/1790, Novelas, Penafiel (óbitos 1781–1815, imagem 25), Arquivo Distrital do Porto; casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "870": {
    "nome": "António de Sousa",
    "notas": [
+    "Muito provável: morreu a 16 de novembro de 1792, em Arcozelo. Batem o nome, o lugar e o nome da viúva. Deixou testamento e tinha dezasseis mil réis emprestados a juros.",
     "O casamento de 1778, em Novelas, confirma o nome e dá também os pais.",
     "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
     "Natural de Novelas, Penafiel."
    ],
-   "fonte": "casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "óbito de António de Sousa, 16/11/1792, Novelas, Penafiel (óbitos 1781–1815, imagem 28), Arquivo Distrital do Porto; casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "871": {
    "nome": "Maria de Sousa",
    "notas": [
+    "Muito provável: morreu a 23 de fevereiro de 1793, em Arcozelo, três meses depois do marido. Deixou testamento.",
     "O casamento de 1778, em Novelas, confirma o nome e dá também os pais.",
     "Muito provável: os nomes vêm do casamento de 1804 de um filho de Manuel José da Rocha e Ana Maria, de Novelas, que devem ser os mesmos.",
     "Natural de Bustelo, Penafiel."
    ],
-   "fonte": "casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria de Sousa, 23/02/1793, Novelas, Penafiel (óbitos 1781–1815, imagem 28), Arquivo Distrital do Porto; casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "872": {
@@ -3492,19 +3497,21 @@ const DADOS = {
   "1736": {
    "nome": "Bento da Rocha",
    "notas": [
+    "Morreu a 1 de novembro de 1739, em Carrazedo. A mulher ficou de tratar das missas.",
     "Casou a 29/05/1701. Vivia no lugar de Carrazedo, em Novelas."
    ],
-   "fonte": "casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "óbito de Bento da Rocha, 1/11/1739, Novelas, Penafiel (óbitos 1729–1780, imagem 29), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
   },
   "1737": {
    "nome": "Grácia de Sousa",
    "datas": "n. 19/07/1670",
    "notas": [
+    "Morreu a 27 de maio de 1755, viúva, em Carrazedo. O filho António da Rocha, do mesmo lugar, mandou logo fazer três ofícios de dez padres. Se nasceu em 1670, tinha 84 anos.",
     "Muito provável: nasceu a 19/07/1670. O casal já tinha batizado outra Grácia em outubro de 1665, que deve ter morrido em pequena.",
     "Casou a 29/05/1701. No registo de 1778 parece ler-se Engrácia."
    ],
-   "fonte": "batismo de Grácia, Novelas, Penafiel (batismos 1643–1729, imagem 26), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "óbito de Grácia de Sousa, 27/05/1755, Novelas, Penafiel (óbitos 1729–1780, imagem 58), Arquivo Distrital do Porto; batismo de Grácia, Novelas, Penafiel (batismos 1643–1729, imagem 26), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d0200d14ab874c47ba76e033a766497b"
   },
   "1738": {
@@ -3526,19 +3533,21 @@ const DADOS = {
   "1740": {
    "nome": "Manuel de Sousa",
    "notas": [
+    "Morreu a 19 de janeiro de 1752, viúvo, no lugar do Ingueiro, a terra da mulher. Um genro, também António de Sousa, ficou obrigado às missas.",
     "Casou a 8/04/1709. Era de Arcozelo, em Novelas. O pároco estava doente e pediu ao prior de Bustelo que os casasse.",
     "Já tinha morrido em 1752."
    ],
-   "fonte": "casamento de Manuel de Sousa e Antónia Rodrigues, 8/04/1709, Novelas, Penafiel (casamentos 1643–1726, imagem 32), Arquivo Distrital do Porto",
+   "fonte": "óbito de Manuel de Sousa, 19/01/1752, Novelas, Penafiel (óbitos 1729–1780, imagem 52), Arquivo Distrital do Porto; casamento de Manuel de Sousa e Antónia Rodrigues, 8/04/1709, Novelas, Penafiel (casamentos 1643–1726, imagem 32), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
   },
   "1741": {
    "nome": "Antónia Rodrigues",
    "notas": [
+    "Morreu a 31 de maio de 1750, no lugar do Ingueiro.",
     "Casou a 8/04/1709. Era do lugar do Ingueiro, em Novelas.",
     "Já tinha morrido em 1752."
    ],
-   "fonte": "casamento de Manuel de Sousa e Antónia Rodrigues, 8/04/1709, Novelas, Penafiel (casamentos 1643–1726, imagem 32), Arquivo Distrital do Porto",
+   "fonte": "óbito de Antónia Rodrigues, 31/05/1750, Novelas, Penafiel (óbitos 1729–1780, imagem 50), Arquivo Distrital do Porto; casamento de Manuel de Sousa e Antónia Rodrigues, 8/04/1709, Novelas, Penafiel (casamentos 1643–1726, imagem 32), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
   },
   "1742": {
@@ -6762,6 +6771,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O soldado que morreu no hospital do Porto",
+   "grau": "Muito provável",
+   "texto": "António José da Rocha, de Carrazedo, em Novelas, era soldado das milícias de Penafiel no tempo das invasões francesas. Morreu no hospital do Porto a 27 de fevereiro de 1811, pouco mais de seis anos depois de casar. Deve ser irmão de Maria Caetana da Rocha, antepassada do avô António: batem o apelido, as duas terras e a família com quem casaram.",
+   "fonte": "óbito de António José da Rocha, 27/02/1811, Novelas, Penafiel (óbitos 1781–1815, imagem 55), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c965d4d4dcbc449c98cb3aebe802a8ce"
+  },
+  {
+   "titulo": "O dia em que os franceses passaram por Novelas",
+   "grau": "Documentado",
+   "texto": "A 5 de abril de 1809, os soldados franceses mataram seis homens em Novelas, Penafiel, a terra de vários antepassados do avô António. O padre chamou-lhes «tiranos franceses». Um sétimo homem morreu dias depois, das pancadas. Nenhum dos sete é antepassado conhecido, mas eram vizinhos da família.",
+   "fonte": "óbitos de 5/04/1809 e dias seguintes, Novelas, Penafiel (óbitos 1781–1815, imagens 50 e 51), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c965d4d4dcbc449c98cb3aebe802a8ce"
+  },
   {
    "titulo": "A queda da árvore",
    "grau": "Documentado",
