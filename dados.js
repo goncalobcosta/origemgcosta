@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: mais dois casamentos em Fervença, de 1717 e 1722, com oito antepassados novos. Os Leite vinham da Póvoa e de Dafões.",
   "Avó Arminda: encontrado o casamento de Manuel Coelho com Januária Leite, em Fervença, a 17 de junho de 1747. Entram os pais dos dois.",
   "Avó Arminda: encontrado o batismo de Rosa Leite, de 1785, com os nomes dos avós. São Manuel Coelho e Januária Leite, de Fundevila, e Custódia Leite, que era solteira.",
   "Avô António: mais duas gerações em Idães, Felgueiras. João Soares Pereira e Maria Mendes casaram em 1700, na capela do Bom Jesus de Barrosas (muito provável).",
@@ -6676,33 +6677,37 @@ const DADOS = {
   "3736": {
    "nome": "Domingos Coelho",
    "notas": [
+    "Era do lugar de Crugeiras e casou a 26 de novembro de 1717, em Fervença.",
     "Vivia no lugar de Fundevila, em Fervença. Já era viúvo quando o filho Manuel casou, em 1747."
    ],
-   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga; casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
   },
   "3737": {
    "nome": "Maria Álvares",
    "notas": [
+    "Era de Fundevila e casou a 26 de novembro de 1717. O marido foi viver para a terra dela.",
     "Vivia em Fundevila, em Fervença. Morreu antes de junho de 1747."
    ],
-   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga; casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
   },
   "3738": {
    "nome": "José Leite",
    "notas": [
+    "Era do lugar da Póvoa e casou a 30 de maio de 1722, em Fervença.",
     "Vivia no lugar de Dafões, em Fervença. Foi testemunha no casamento da filha Januária, em 1747."
    ],
-   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga; casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
   },
   "3739": {
    "nome": "Luísa Leite",
    "notas": [
+    "Era de Dafões e casou a 30 de maio de 1722, já sem pai nem mãe.",
     "Vivia no lugar de Dafões, em Fervença, com o marido, José Leite."
    ],
-   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga; casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
   },
   "3776": {
@@ -7783,6 +7788,70 @@ const DADOS = {
    ],
    "fonte": "óbito de Maria Lopes, 3/10/1713, Aboim, Amarante (óbitos 1701–1765, imagem 4), Arquivo Distrital do Porto; óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; óbito de Maria Lopes, 3/10/1713, Aboim, Amarante (óbitos 1657–1773, imagem 19), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
+  },
+  "7472": {
+   "nome": "Domingos Álvares",
+   "notas": [
+    "Vivia no lugar de Crugeiras, em Fervença, em 1717. O filho ficou com o apelido da mãe, Coelho."
+   ],
+   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
+  },
+  "7473": {
+   "nome": "Maria Coelho",
+   "notas": [
+    "Vivia no lugar de Crugeiras, em Fervença. Foi dela que veio o apelido Coelho deste ramo."
+   ],
+   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
+  },
+  "7474": {
+   "nome": "Sebastião Álvares",
+   "notas": [
+    "Vivia no lugar de Fundevila, em Fervença, em 1717."
+   ],
+   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
+  },
+  "7475": {
+   "nome": "Francisca",
+   "notas": [
+    "Vivia em Fundevila, em Fervença, e já tinha morrido em novembro de 1717. O apelido lê-se mal: parece «de Melejos»."
+   ],
+   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
+  },
+  "7476": {
+   "nome": "António Leite",
+   "notas": [
+    "Vivia no lugar da Póvoa, em Fervença, em 1722."
+   ],
+   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
+  },
+  "7477": {
+   "nome": "Francisca Carvalho",
+   "notas": [
+    "Vivia no lugar da Póvoa, em Fervença, com o marido, António Leite."
+   ],
+   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
+  },
+  "7478": {
+   "nome": "Gonçalo Leite",
+   "notas": [
+    "Vivia no lugar de Dafões, em Fervença. Morreu antes de maio de 1722."
+   ],
+   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
+  },
+  "7479": {
+   "nome": "Maria de Moura",
+   "notas": [
+    "Vivia no lugar de Dafões, em Fervença. Morreu antes de maio de 1722."
+   ],
+   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
   },
   "7560": {
    "nome": "António Carvalho",
