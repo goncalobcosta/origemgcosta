@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: oito antepassados novos na Folhada e em Salvador do Monte. O casamento mais antigo é de 20 de fevereiro de 1656.",
   "Avó Maria: Teresa Nogueira nasceu a 21 de outubro de 1673. O padrinho foi o avô, Gaspar Dias, da Folhada.",
   "Avó Maria: Rosa de Oliveira nasceu a 31 de março de 1691, no lugar do Brunhedo, em Várzea da Ovelha.",
   "O ramo Queirós, da avó Maria, recuou até 1672: veio de São Simão de Gouveia, em Amarante.",
@@ -2576,13 +2577,15 @@ const DADOS = {
   },
   "640": {
    "nome": "Luís Pinheiro",
+   "datas": "1699 – ?",
    "notas": [
+    "Foi batizado em novembro de 1699, no lugar de Cruéis.",
     "Casou com Rosa de Oliveira a 21 de julho de 1721.",
     "Em 1753 vivia no lugar do Brunhedo.",
     "Vivia no lugar da Longra, em Várzea da Ovelha.",
     "O nome vem dos casamentos de dois netos, em 1794 e 1805."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1699, novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "641": {
@@ -3950,18 +3953,22 @@ const DADOS = {
   },
   "1280": {
    "nome": "António Francisco",
+   "datas": "1664 – ?",
    "notas": [
-    "Era de Várzea da Ovelha. O filho usou o apelido Pinheiro, que não vem de nenhum dos pais."
+    "Foi batizado a 24 de abril de 1664. A mãe era solteira e disse ao padre quem era o pai.",
+    "Casou com Luísa Nogueira na Folhada, em agosto de 1684. Viviam no lugar de Cruéis.",
+    "Era de Várzea da Ovelha. O filho usou o apelido Pinheiro, que era o da bisavó Maria Pinheira, do Arco."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1664, 24 de abril, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1684, agosto, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1281": {
    "nome": "Luísa Nogueira",
    "notas": [
+    "Casou com António Francisco na Folhada, em agosto de 1684.",
     "Nasceu no lugar do Arco, em São João da Folhada, e vivia em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1684, agosto, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1282": {
@@ -6124,6 +6131,39 @@ const DADOS = {
    ],
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2560": {
+   "nome": "António Francisco",
+   "notas": [
+    "Vivia no lugar de Cruéis, em Várzea da Ovelha. Não era casado com a mãe do filho."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1684, agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
+  "2561": {
+   "nome": "Francisca Fernandes",
+   "notas": [
+    "Vivia no lugar de Cruéis, em Várzea da Ovelha. O registo de 1684 chama-lhe «solteira»."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1684, agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
+  "2562": {
+   "nome": "André Pinto",
+   "notas": [
+    "Casou com Maria Nogueira a 20 de fevereiro de 1656, na Folhada.",
+    "Era da freguesia de Salvador do Monte, em Amarante."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "2563": {
+   "nome": "Maria Nogueira",
+   "notas": [
+    "Casou com André Pinto a 20 de fevereiro de 1656. Era do lugar do Arco, na Folhada."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "2568": {
    "nome": "João Teixeira",
@@ -8353,6 +8393,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
    "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
+  },
+  "5124": {
+   "nome": "António Pinto",
+   "notas": [
+    "Era da freguesia de Salvador do Monte, em Amarante."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "5125": {
+   "nome": "Maria Dias",
+   "notas": [
+    "Era da freguesia de Salvador do Monte, em Amarante."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "5126": {
+   "nome": "António Nogueira",
+   "notas": [
+    "Vivia no lugar do Arco, na Folhada."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "5127": {
+   "nome": "Maria Pinheira",
+   "notas": [
+    "Vivia no lugar do Arco, na Folhada. O bisneto Luís, nascido em 1699, usou o apelido dela."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "5136": {
    "nome": "João Teixeira",
@@ -11429,6 +11501,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O apelido que saltou gerações",
+   "grau": "Muito provável",
+   "texto": "Luís Pinheiro, batizado em 1699, era filho de António Francisco e Luísa Nogueira. Nenhum dos pais se chamava Pinheiro. O casamento dos avós, em 1656, explica: o apelido era o da bisavó, Maria Pinheira. Voltou três gerações depois.",
+   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
   {
    "titulo": "O abade que se enganou na data",
    "grau": "Provado",
