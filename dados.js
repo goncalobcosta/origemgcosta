@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: os Sampaio recuam mais uma geração, em Moure, Felgueiras. O marido e a mulher eram ambos Sampaio, e nenhum dos dois era filho de pais casados.",
   "Avô António: o batismo de uma filha, em 1756, dá os pais do capitão António Pinto de Sousa e os da mulher.",
   "Avô António: Josefa Maria de Sousa, que casou em 1787 em Silvares, era filha do capitão António Pinto de Sousa.",
   "Avô António: Francisco Borges casou com Águeda Gonçalves de Meireles em 1754, na Ordem, e o registo dá os pais dos dois.",
@@ -1112,11 +1113,12 @@ const DADOS = {
   "196": {
    "nome": "António José de Sampaio",
    "notas": [
+    "Deve ser o António nascido a 1 de novembro de 1751, no lugar do Monte, em Moure. Antes dele os pais tiveram gémeos, António e Francisco, nascidos a 9 de agosto de 1748. O nome foi repetido, por isso o primeiro António deve ter morrido em criança.",
     "Casou a 15 de janeiro de 1787, em Silvares. Vinha do lugar do Monte, em Moure, Felgueiras.",
     "Era do lugar da Barrada, em Silvares.",
     "Vivia em Silvares, Lousada."
    ],
-   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "197": {
@@ -1533,19 +1535,21 @@ const DADOS = {
   "392": {
    "nome": "Francisco de Sampaio",
    "notas": [
+    "Os pais não eram casados. Em agosto de 1748 foi pai de gémeos.",
     "Vivia no lugar do Monte, em Moure, Felgueiras.",
     "Avô paterno de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "393": {
    "nome": "Antónia Ferreira",
    "notas": [
+    "Também os pais dela não eram casados. Era Sampaio, como o marido.",
     "No casamento do filho chamam-lhe Antónia Ferreira de Sampaio. Vivia no lugar do Monte, em Moure, Felgueiras.",
     "Avó paterna de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "394": {
@@ -2238,6 +2242,39 @@ const DADOS = {
    ],
    "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5a0de82c46614e4db62672a3766dbfad"
+  },
+  "784": {
+   "nome": "Manuel de Sampaio",
+   "notas": [
+    "Nasceu no lugar da Quebrada, em Cramos (São Martinho), e vivia no lugar de Argonda, em Moure, Felgueiras.",
+    "Não era casado com a mãe do filho Francisco, mas o padre escreveu o nome dele."
+   ],
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
+  },
+  "785": {
+   "nome": "Maria",
+   "notas": [
+    "Era solteira. O padre não escreveu o apelido, só que era filha de Francisco Leão, do lugar da Vinha Morta, em Moure, Felgueiras."
+   ],
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
+  },
+  "786": {
+   "nome": "António Ferreira de Sampaio",
+   "notas": [
+    "Era do lugar do Souto, na freguesia que o registo chama «Pedrozo». Não era casado com a mãe da filha Antónia."
+   ],
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
+  },
+  "787": {
+   "nome": "Catarina de Almeida",
+   "notas": [
+    "Era solteira e vivia no lugar do Souto, na freguesia que o registo chama «Pedrozo»."
+   ],
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
   },
   "788": {
    "nome": "António Pinto",
@@ -3339,6 +3376,14 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1570": {
+   "nome": "Francisco Leão",
+   "notas": [
+    "Vivia no lugar da Vinha Morta, em Moure, Felgueiras."
+   ],
+   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
   },
   "1600": {
    "nome": "Manuel de Bessa",
@@ -8806,6 +8851,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Os pais de Manuel Borges, da Fonte",
+   "grau": "Por provar",
+   "texto": "A 2 de julho de 1718 casou em Idães, Felgueiras, um Manuel Borges do lugar da Fonte, em Silvares, filho de Manuel Borges e Maria Manuel. É o mesmo nome e o mesmo lugar do nosso Manuel Borges, pai de Francisco. Falta um registo que prove que é a mesma pessoa.",
+   "fonte": "casamento de Manuel Borges e Maria Monteira, 2/07/1718, Idães, Felgueiras (casamentos 1705–1744, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a62efb1b97ae498b8b22a22f75f301cf"
+  },
   {
    "titulo": "Os pais de Manuel Vieira, de Cerqueda",
    "grau": "Por provar",
