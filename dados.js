@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô Manuel, ramo da mãe: mais 12 antepassados. José Ferreira dos Santos e Rosa casaram a 30 de setembro de 1860, em Paranhos. O pai dele já era pedreiro.",
   "Avô Manuel, ramo da mãe: 15 antepassados novos. José Nogueira e Felizarda casaram em 1850, e os pais dela em 1822, em Custóias. O pai dela, Francisco Moreira de Paiva, era mestre ferreiro.",
   "Avô Manuel: a avó materna dele, Ana da Silva de Jesus, nasceu a 4 de dezembro de 1862 e morreu a 23 de março de 1937. O batismo dá os quatro avós dela.",
   "Ramo da bisavó Adelina: batismo do pai dela, Domingos, a 28 de julho de 1861, com os quatro avós.",
@@ -725,18 +726,20 @@ const DADOS = {
   "38": {
    "nome": "José Ferreira dos Santos",
    "notas": [
+    "Casou a 30 de setembro de 1860, em Paranhos, com 22 anos. Assinou com uma cruz.",
     "Casou com Rosa em Paranhos, no Porto, antes de dezembro de 1862.",
     "Pedreiro, de Paranhos. Em 1903 já era viúvo e foi padrinho da neta Adelina."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "39": {
    "nome": "Rosa da Silva de Jesus",
    "notas": [
+    "Foi batizada em São Mamede de Infesta. Casou a 30 de setembro de 1860, em Paranhos, com 20 anos. Assinou com uma cruz.",
     "De São Mamede de Infesta. Morreu antes de fevereiro de 1903."
    ],
-   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "40": {
@@ -948,19 +951,21 @@ const DADOS = {
   "72": {
    "nome": "José Nogueira",
    "notas": [
+    "Natural do lugar da Corogeira, em São Mamede de Infesta. Três filhas casaram na freguesia: Joaquina Rita (1826), Maria Joaquina e Albina (1835).",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avô paterno de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "73": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Natural do lugar de Moalde, em São Mamede de Infesta.",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avó paterna de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "74": {
@@ -984,17 +989,19 @@ const DADOS = {
   "76": {
    "nome": "Manuel Ferreira dos Santos",
    "notas": [
+    "Pedreiro, do lugar de Lamas, em Paranhos.",
     "Avô paterno de Ana, segundo o batismo de 1862."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "77": {
    "nome": "Maria Francisca",
    "notas": [
+    "Do lugar de Lamas, em Paranhos.",
     "Avó paterna de Ana, segundo o batismo de 1862."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "78": {
@@ -1359,33 +1366,37 @@ const DADOS = {
   "144": {
    "nome": "Manuel Nogueira",
    "notas": [
+    "Natural de Vila Nova, em São Lourenço das Pias.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "145": {
    "nome": "Maria Antónia",
    "notas": [
+    "Do lugar da Corogeira, em São Mamede de Infesta.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "146": {
-   "nome": "José dos Santos",
+   "nome": "António José dos Santos",
    "notas": [
+    "Do lugar da Aldeia. Os casamentos de três netas chamam-lhe António José dos Santos; o do neto José, em 1850, só José dos Santos.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "147": {
    "nome": "Ana Maria",
    "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "148": {
@@ -1419,6 +1430,70 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "152": {
+   "nome": "José Ferreira",
+   "notas": [
+    "De Rio Tinto, Gondomar."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
+  },
+  "153": {
+   "nome": "Maria de Jesus",
+   "notas": [
+    "De Rio Tinto, Gondomar."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
+  },
+  "154": {
+   "nome": "Manuel José dos Santos",
+   "notas": [
+    "Avô materno de José Ferreira dos Santos, segundo o casamento de 1860."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
+  },
+  "155": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Avó materna de José Ferreira dos Santos, segundo o casamento de 1860."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
+  },
+  "156": {
+   "nome": "José dos Santos",
+   "notas": [
+    "Avô paterno de Rosa, segundo o casamento de 1860. Viveu na Ventiela e no Telheiro, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
+  },
+  "157": {
+   "nome": "Eufrásia Maria de Jesus",
+   "notas": [
+    "Avó paterna de Rosa, segundo o casamento de 1860. De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
+  },
+  "158": {
+   "nome": "Bernardo Ferreira",
+   "notas": [
+    "Avô materno de Rosa, segundo o casamento de 1860."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
+  },
+  "159": {
+   "nome": "Vitória da Silva de Jesus",
+   "notas": [
+    "Avó materna de Rosa, segundo o casamento de 1860."
+   ],
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "160": {
    "nome": "José Pinheiro",
@@ -1948,6 +2023,38 @@ const DADOS = {
     "De Leça do Balio. O nome do marido está por confirmar: os casamentos de duas netas dizem Estêvão da Silva, mas o padre notou à margem que o batismo da neta Margarida diz José de Sousa."
    ],
    "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "312": {
+   "nome": "Simão dos Santos",
+   "notas": [
+    "De São Mamede de Infesta. O nome vem do casamento da neta Joaquina, em 1814."
+   ],
+   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "313": {
+   "nome": "Maria Rosa",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "314": {
+   "nome": "Francisco José da Silva",
+   "notas": [
+    "Do lugar do Carril Branco, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "315": {
+   "nome": "Rosa Maria",
+   "notas": [
+    "Do lugar do Carril Branco, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "320": {
