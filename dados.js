@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Cinco batismos em Novelas, de 1620 a 1670, dão datas de nascimento a antepassados do avô António e confirmam ligações. O apelido Rangel recua até à Madalena, em Paredes.",
   "Mais quatro antepassados da avó Arminda em Telões, Amarante: os pais de um casal que casou a 19 de agosto de 1657. O apelido Fonseca recua mais uma geração.",
   "Mais 44 antepassados do avô António em Novelas, Penafiel: oito casamentos, de 1627 a 1778.",
   "Encontrado o batismo de António Teixeira de Araújo, do lado da avó Arminda: nasceu no Rego, Celorico de Basto, a 11 de março de 1720. O registo confirma os pais, João Teixeira e Mariana de Araújo.",
@@ -3494,11 +3495,13 @@ const DADOS = {
   },
   "1737": {
    "nome": "Grácia de Sousa",
+   "datas": "n. 19/07/1670",
    "notas": [
+    "Muito provável: nasceu a 19/07/1670. O casal já tinha batizado outra Grácia em outubro de 1665, que deve ter morrido em pequena.",
     "Casou a 29/05/1701. No registo de 1778 parece ler-se Engrácia."
    ],
-   "fonte": "casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
+   "fonte": "batismo de Grácia, Novelas, Penafiel (batismos 1643–1729, imagem 26), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d0200d14ab874c47ba76e033a766497b"
   },
   "1738": {
    "nome": "Manuel de Sousa",
@@ -4660,19 +4663,23 @@ const DADOS = {
   },
   "3474": {
    "nome": "Matias de Sousa",
+   "datas": "n. 25/02/1636",
    "notas": [
+    "Nasceu a 25/02/1636, filho de João António, de Outeiro de Velhas, e de Camila Gaspar.",
     "De Carrazedo, em Novelas. Já tinha morrido em abril de 1698."
    ],
-   "fonte": "casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
+   "fonte": "batismo de Matias, Novelas, Penafiel (batismos 1614–1643, imagem 17), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8b59b7fdff1a4596a84c4a4487b62019"
   },
   "3475": {
    "nome": "Catarina de Sousa",
+   "datas": "n. 30/11/1631",
    "notas": [
+    "Nasceu a 30/11/1631, filha de António Delgado, de Carrazedo, e de Catarina Fernandes.",
     "Já tinha morrido em abril de 1698."
    ],
-   "fonte": "casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
+   "fonte": "batismo de Catarina, Novelas, Penafiel (batismos 1614–1643, imagem 14), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8b59b7fdff1a4596a84c4a4487b62019"
   },
   "3480": {
    "nome": "Matias de Sousa",
@@ -4684,11 +4691,13 @@ const DADOS = {
   },
   "3481": {
    "nome": "Ana de Sousa",
+   "datas": "n. 30/08/1644",
    "notas": [
+    "Nasceu a 30/08/1644, filha de Gaspar Francisco e de Catarina Pedra, de Arcozelo.",
     "Casou a 4/10/1671. Já tinha morrido em 1709."
    ],
-   "fonte": "casamento de Matias de Sousa e Ana de Sousa, 4/10/1671, Novelas, Penafiel (casamentos 1643–1726, imagem 11), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
+   "fonte": "batismo de Ana, Novelas, Penafiel (batismos 1643–1729, imagem 4), Arquivo Distrital do Porto; casamento de Matias de Sousa e Ana de Sousa, 4/10/1671, Novelas, Penafiel (casamentos 1643–1726, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d0200d14ab874c47ba76e033a766497b"
   },
   "3482": {
    "nome": "Francisco de Sousa",
@@ -5429,10 +5438,11 @@ const DADOS = {
   "6948": {
    "nome": "João António",
    "notas": [
+    "Em 1670, o padrinho da neta Grácia era filho solteiro de um João António de Outeiro de Velhas, o que reforça a ligação.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
     "Casou a 27/02/1628. Vivia em Outeiro de Velhas, em Novelas."
    ],
-   "fonte": "casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "batismo de Grácia, Novelas, Penafiel (batismos 1643–1729, imagem 26), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "6949": {
@@ -5474,16 +5484,18 @@ const DADOS = {
   },
   "6961": {
    "nome": "Maria Rangel",
+   "datas": "n. 24/03/1620",
    "notas": [
+    "Muito provável: nasceu a 24/03/1620. O casal já tinha tido outra Maria, em novembro de 1618, que deve ter morrido em pequena.",
     "Casou a 8/03/1649. Era de Arcozelo, em Novelas."
    ],
-   "fonte": "casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
+   "fonte": "batismo de Maria, Novelas, Penafiel (batismos 1614–1643, imagem 8), Arquivo Distrital do Porto; casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8b59b7fdff1a4596a84c4a4487b62019"
   },
   "6962": {
    "nome": "Gaspar Francisco",
    "notas": [
-    "Muito provável: vem do casamento de 1631. Batem os nomes do casal e a terra.",
+    "O batismo da filha Ana, em 1644, confirma que era deste casal, de Arcozelo.",
     "Casou a 17/02/1631. Era de Arcozelo. Já tinha morrido em 1671."
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
@@ -5492,7 +5504,7 @@ const DADOS = {
   "6963": {
    "nome": "Catarina Pedra",
    "notas": [
-    "Muito provável: vem do casamento de 1631. Batem os nomes do casal e a terra.",
+    "O batismo da filha Ana, em 1644, confirma que era deste casal, de Arcozelo.",
     "Casou a 17/02/1631. Já tinha morrido em 1671."
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
@@ -6118,25 +6130,26 @@ const DADOS = {
   "13922": {
    "nome": "Baltasar Rangel",
    "notas": [
+    "Muito provável: voltou a casar a 24/04/1633, com Catarina Antónia. Foi esse registo que deu os pais dele.",
     "Muito provável: vem do casamento de 1649. O noivo aparece como Francisco Gonçalves, mas outra mão acrescentou «de Sousa», e o nome da noiva é raro.",
     "De Arcozelo, em Novelas."
    ],
-   "fonte": "casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "casamento de Baltasar Rangel e Catarina Antónia, 24/04/1633, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto; casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
   },
   "13923": {
    "nome": "Isabel Gonçalves",
    "notas": [
+    "Teve a última filha conhecida em agosto de 1631. O marido voltou a casar em 1633.",
     "Muito provável: vem do casamento de 1649. O noivo aparece como Francisco Gonçalves, mas outra mão acrescentou «de Sousa», e o nome da noiva é raro.",
     "Já tinha morrido em 1649."
    ],
-   "fonte": "casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "batismo de Catarina, última filha conhecida, Novelas, Penafiel (batismos 1614–1643, imagem 14), Arquivo Distrital do Porto; casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
   },
   "13924": {
    "nome": "Gaspar (apelido por confirmar)",
    "notas": [
-    "Muito provável: vem do casamento de 1631. Batem os nomes do casal e a terra.",
     "De Arcozelo. O apelido está abreviado; talvez Afonso."
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
@@ -6145,7 +6158,6 @@ const DADOS = {
   "13925": {
    "nome": "Maria Brás",
    "notas": [
-    "Muito provável: vem do casamento de 1631. Batem os nomes do casal e a terra.",
     "De Arcozelo."
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
@@ -6154,7 +6166,6 @@ const DADOS = {
   "13926": {
    "nome": "Pedro Gonçalves",
    "notas": [
-    "Muito provável: vem do casamento de 1631. Batem os nomes do casal e a terra.",
     "Do lugar de Novelas."
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
@@ -6163,7 +6174,6 @@ const DADOS = {
   "13927": {
    "nome": "Catarina Gonçalves",
    "notas": [
-    "Muito provável: vem do casamento de 1631. Batem os nomes do casal e a terra.",
     "Do lugar de Novelas."
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
@@ -6437,6 +6447,24 @@ const DADOS = {
    ],
    "fonte": "Casamento de Domingos Ribeiro e Ana Soares, 12/01/1620, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 19), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "27844": {
+   "nome": "Pedro Rangel",
+   "notas": [
+    "Muito provável: vem do segundo casamento do filho, em 1633. O nome é raro e o lugar é o mesmo, mas o registo não diz que ele era viúvo.",
+    "Da freguesia da Madalena, em Paredes. Já tinha morrido em 1633."
+   ],
+   "fonte": "casamento de Baltasar Rangel e Catarina Antónia, 24/04/1633, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "27845": {
+   "nome": "Isabel Dias",
+   "notas": [
+    "Muito provável: vem do segundo casamento do filho, em 1633. O nome é raro e o lugar é o mesmo, mas o registo não diz que ele era viúvo.",
+    "Da freguesia da Madalena, em Paredes. Já tinha morrido em 1633."
+   ],
+   "fonte": "casamento de Baltasar Rangel e Catarina Antónia, 24/04/1633, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "29000": {
    "nome": "Domingos Vaz",
