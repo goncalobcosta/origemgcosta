@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o casamento de 1632 de Domingos André e Domingas Gonçalves, em Leça do Balio, dá quatro antepassados novos. Um tinha a alcunha de «Larache». O Domingos estava no site como Domingos António, por erro de leitura; já está corrigido.",
   "Avó Maria: Domingas Coelha nasceu em Leça do Balio em julho de 1666, com uma irmã gémea que morreu.",
   "Avó Maria: Agostinho de Seabra foi batizado em Leça do Balio a 27/10/1690. O irmão Miguel, que veio a ser padre, em 1688.",
   "Avó Maria: batismos de Ana da Silva (1700), Luís de Sousa e Maria de Sousa (1703), em Leça do Balio.",
@@ -9904,21 +9905,24 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11110": {
-   "nome": "Domingos António",
+   "nome": "Domingos André",
    "notas": [
+    "Casou com a Domingas em Leça do Balio, a 28/09/1632. Era da aldeia de Goimil. Muito provável: batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia.",
+    "Teve filhos batizados em 1637, 1640 e 1643, na aldeia de Real.",
     "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em novembro de 1659.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11111": {
    "nome": "Domingas Gonçalves",
    "notas": [
+    "Casou com o Domingos a 28/09/1632, quando já não tinha pai nem mãe. Era da aldeia de Real.",
     "Vivia no lugar de Araújo, em Leça do Balio.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "12816": {
@@ -10814,6 +10818,43 @@ const DADOS = {
    "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
   },
+  "22220": {
+   "nome": "André Fernandes",
+   "notas": [
+    "Vivia na aldeia de Goimil, em Leça do Balio. Morreu entre 1632 e novembro de 1636.",
+    "Teve outro filho, também André Fernandes, que casou em 1636 com Luísa de Sousa.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "22221": {
+   "nome": "Francisca Gonçalves",
+   "notas": [
+    "Vivia na aldeia de Goimil, em Leça do Balio.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "22222": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Tinha a alcunha de «Larache». Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "22223": {
+   "nome": "Isabel Martins",
+   "notas": [
+    "Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632. O apelido está abreviado; a leitura mais provável é Martins.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   "26804": {
    "nome": "Gonçalo Álvares",
    "notas": [
@@ -11316,6 +11357,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O avô a quem chamavam «Larache»",
+   "grau": "Documentado",
+   "texto": "No casamento da filha, em 1632, em Leça do Balio, o padre chamou «Larache» a Domingos Gonçalves, da aldeia de Real. Larache é uma cidade de Marrocos, que esteve em mãos espanholas a partir de 1610, quando Portugal tinha o mesmo rei. O registo não explica a alcunha: pode ter lá estado, mas isso não está provado.",
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   {
    "titulo": "A gémea que sobreviveu",
    "grau": "Muito provável",
