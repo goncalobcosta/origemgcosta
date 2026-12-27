@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Encontrado o batismo de Luís Pinheiro, em Tabuado, a 8 de outubro de 1672: nasceu antes de os pais casarem.",
   "Nova história: um criado, uma moça solteira e um casamento três anos depois, em Tabuado, no século XVII.",
   "Nova pista: Maria Pinheira, de Tabuado, pode ter sido uma gémea batizada em casa em 1647, filha de mãe solteira.",
   "Avó Maria: o apelido Fonseca recua até 1602, em São João da Folhada. Pedro da Fonseca casou em 1655 e os pais dele a 22/09/1619. Sete antepassados novos.",
@@ -4109,11 +4110,12 @@ const DADOS = {
   "1310": {
    "nome": "Luís Pinheiro",
    "notas": [
+    "Foi batizado a 8 de outubro de 1672 em Tabuado, seis meses antes de os pais casarem. Teve dois irmãos, António (1675) e Manuel (1676).",
     "Casou com Joana Nogueira a 25 de outubro de 1699. Tinha vindo de Tabuado, no Marco de Canaveses.",
     "Casou outra filha, Maria Pinheira, em janeiro de 1727.",
     "Vivia no lugar de Quintela, em Soalhães."
    ],
-   "fonte": "Casamentos de Soalhães, 1699, 25 de outubro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1727, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Tabuado, 1672, 8 de outubro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1699, 25 de outubro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1727, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
   },
   "1311": {
@@ -6213,10 +6215,10 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/e8f034081f4a4a229f6cca32ce01ed86"
   },
   "2620": {
-   "nome": "António da Silveira",
+   "nome": "António da Silveira (ou Cerveira)",
    "notas": [
     "Em 1670 era criado de João Correia de Sousa, no lugar de Santiago. Teve uma filha, Antónia, com a Maria Pinheira, três anos antes de casarem.",
-    "Casou a 16/04/1673 em Tabuado, onde vivia no lugar de Santiago. Nesse registo o apelido lê-se «Cerveira», mas em 1670 e em 1699 está escrito «Silveira». Muito provável.",
+    "Casou a 16/04/1673 em Tabuado, onde vivia no lugar de Santiago. O apelido muda de registo para registo: «Silveira» em 1670 e 1699, «Cerveira» entre 1672 e 1676. A mulher, o lugar e o filho Luís batem certo.",
     "Era da freguesia de Tabuado, no Marco de Canaveses."
    ],
    "fonte": "Batismos de Tabuado, 1670, março, Arquivo Distrital do Porto; Casamentos de Tabuado, 1673, 16 de abril, Arquivo Distrital do Porto; Casamentos de Soalhães, 1699, 25 de outubro, Arquivo Distrital do Porto",
@@ -11278,9 +11280,9 @@ const DADOS = {
  ],
  "historias": [
   {
-   "titulo": "Primeiro a filha, depois o casamento",
+   "titulo": "Primeiro os filhos, depois o casamento",
    "grau": "Muito provável",
-   "texto": "Em março de 1670, no lugar de Santiago, em Tabuado, Maria Pinheira batizou a filha Antónia. Era solteira, mas deu o nome do pai: António da Silveira, criado de João Correia de Sousa. Casaram a 16 de abril de 1673. O filho Luís usou o apelido da mãe e foi viver para Soalhães.",
+   "texto": "Em março de 1670, no lugar de Santiago, em Tabuado, Maria Pinheira batizou a filha Antónia. Era solteira, mas deu o nome do pai: António da Silveira, criado de João Correia de Sousa. Em outubro de 1672 batizaram o Luís, antepassado da família, e só casaram a 16 de abril de 1673. O Luís usou o apelido da mãe e foi viver para Soalhães.",
    "fonte": "Batismos de Tabuado, 1670, março, Arquivo Distrital do Porto; Casamentos de Tabuado, 1673, 16 de abril",
    "url": "https://digitarq.arquivos.pt/documentDetails/b37c1c6ff03545d39c3d6ffe5df050aa"
   },
