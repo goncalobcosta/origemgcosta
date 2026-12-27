@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Amarante, 1665: Joana, outra filha de Maria Brochada. E uma pista para a mãe de Maria: Paula Brochada.",
   "Amarante, 1680: outro filho de Maria Brochada, António, batizado como filho do padre João de Araújo.",
   "Avó Maria: Pedro Jorge já vivia na Longra em 1578. É o registo mais antigo deste ramo.",
   "Avó Maria: o antepassado de nome ilegível chamava-se Pedro Jorge. Vivia na Longra, em Várzea da Ovelha, e em 1588 já batizava filhos com Maria Pires.",
@@ -6228,10 +6229,11 @@ const DADOS = {
   "2577": {
    "nome": "Maria Brochada",
    "notas": [
+    "Em dezembro de 1665 já tinha batizado uma filha, Joana, em São Gonçalo de Amarante. O registo não diz quem era o pai.",
     "Teve mais dois filhos batizados em São Gonçalo de Amarante: João, a 21 de junho de 1668, quando vivia no Campo da Feira, e António, a 21 de janeiro de 1680. No de João não se lê o nome do pai; no de António, disse que era o padre João de Araújo.",
     "Era da vila de Amarante. O registo não lhe chama mulher do padre. Ligação muito provável."
    ],
-   "fonte": "Batismos de São Gonçalo de Amarante, 1680, 21 de janeiro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Gonçalo de Amarante, 1665, dezembro, Arquivo Distrital do Porto; Batismos de São Gonçalo de Amarante, 1680, 21 de janeiro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
   },
   "2578": {
@@ -11382,6 +11384,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Paula Brochada, talvez a mãe de Maria Brochada",
+   "grau": "Por provar",
+   "texto": "A 8 de fevereiro de 1649, em Amarante, a madrinha de um batismo foi «Maria, filha da Brochada». Nesses anos, uma Paula Brochada, da vila, é madrinha muitas vezes, sempre sem se falar de marido. Maria pode ser filha dela, mas falta o batismo que o prove.",
+   "fonte": "Batismos de São Gonçalo de Amarante, 1643 a 1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f6553e6d3824a49bb2d1f7182d30f12"
+  },
   {
    "titulo": "Os pais de Pedro Jorge",
    "grau": "Por provar",
