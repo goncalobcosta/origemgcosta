@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: um antepassado enjeitado, Joaquim José dos Santos, casou em Leça do Balio a 18/11/1761 com uma viúva de Custóias. Os pais dela casaram em 1735, e entram mais quatro antepassados.",
   "Avó Maria: o casamento de Manuel dos Santos e Ana Joaquina, em Custóias, a 28/02/1796, revela o nome que um borrão tapava, Joaquim José dos Santos, e traz mais seis antepassados.",
   "Mais um século na família da avó Maria: os Seabra, de Leça do Balio, recuam agora até um casamento de 25 de janeiro de 1719. Entram mais 12 antepassados.",
   "Avó Maria: dois casamentos em Leça do Balio, de 1829 e de 1793, trazem mais 16 antepassados. Aparece a família Seabra, de Requarém de Baixo.",
@@ -2415,19 +2416,21 @@ const DADOS = {
   "688": {
    "nome": "Joaquim José dos Santos",
    "notas": [
-    "Vivia em Leça do Balio. No casamento do filho, em 1796, o padre escreveu que os pais dele eram desconhecidos.",
-    "No registo do casamento do neto, em 1829, o nome próprio está tapado por um borrão de tinta. Foi o de 1796 que o revelou."
+    "Foi enjeitado: o registo do casamento diz que era filho de pais desconhecidos. Vivia em Esposade de Cima, Custóias.",
+    "Casou com a Maria Teresa em Leça do Balio, a 18/11/1761, de tarde.",
+    "No casamento do neto, em 1829, o nome próprio está tapado por um borrão de tinta. Foi o registo de 1796 que o revelou."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+   "fonte": "Casamentos de Leça do Balio, 1761, 18 de novembro; Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03784a054d1a4823aae568510fc90177"
   },
   "689": {
    "nome": "Maria Teresa de Jesus",
    "notas": [
-    "Vivia em Leça do Balio."
+    "Era viúva de Domingos da Silva, do lugar de Goimil, quando casou com o Joaquim José, a 18/11/1761. Não houve bênçãos, por ela já ter sido casada.",
+    "Os pais eram de Gondivinho, Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+   "fonte": "Casamentos de Leça do Balio, 1761, 18 de novembro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03784a054d1a4823aae568510fc90177"
   },
   "690": {
    "nome": "António Ferreira",
@@ -3674,18 +3677,21 @@ const DADOS = {
   "1378": {
    "nome": "José da Silva",
    "notas": [
-    "Era da comarca da Maia. O registo não diz a freguesia."
+    "Casou com a Maria da Silva em Custóias, a 14/07/1735. Era da aldeia do Seixo, em Ramalde.",
+    "Viveu em Gondivinho, Custóias.",
+    "Ligação muito provável ao casamento de 1735: batem os nomes, a freguesia, o lugar e as datas, mas são nomes comuns."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+   "fonte": "Casamentos de Custóias, 1735, 14 de julho; Casamentos de Leça do Balio, 1761, 18 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1379": {
    "nome": "Maria da Silva",
    "notas": [
-    "Era da comarca da Maia. O registo não diz a freguesia."
+    "Era de Gondivinho, Custóias. Casou com o José a 14/07/1735.",
+    "Ligação muito provável ao casamento de 1735: batem os nomes, a freguesia, o lugar e as datas, mas são nomes comuns."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+   "fonte": "Casamentos de Custóias, 1735, 14 de julho; Casamentos de Leça do Balio, 1761, 18 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1380": {
    "nome": "Manuel Ferreira",
@@ -5621,6 +5627,38 @@ const DADOS = {
    ],
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2756": {
+   "nome": "Manuel António",
+   "notas": [
+    "Vivia na aldeia do Seixo, em Ramalde. Já tinha morrido em julho de 1735."
+   ],
+   "fonte": "Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2757": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Vivia na aldeia do Seixo, em Ramalde."
+   ],
+   "fonte": "Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2758": {
+   "nome": "Domingos António",
+   "notas": [
+    "Vivia em Gondivinho, Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2759": {
+   "nome": "Inácia da Silva",
+   "notas": [
+    "Vivia em Gondivinho, Custóias. Já tinha morrido em julho de 1735."
+   ],
+   "fonte": "Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2768": {
    "nome": "João de Seabra",
@@ -9791,6 +9829,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O enjeitado de Esposade",
+   "grau": "Documentado",
+   "texto": "Joaquim José dos Santos foi abandonado em criança e nunca se soube quem eram os pais. A 18 de novembro de 1761, à tarde, casou em Leça do Balio com Maria Teresa, uma viúva. Trinta e cinco anos depois, no casamento do filho, o padre voltou a escrever que os pais dele eram desconhecidos.",
+   "fonte": "Casamentos de Leça do Balio, 1761, 18 de novembro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03784a054d1a4823aae568510fc90177"
+  },
   {
    "titulo": "O nome debaixo do borrão",
    "grau": "Documentado",
