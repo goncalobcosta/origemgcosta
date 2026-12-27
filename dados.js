@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Agostinho de Seabra foi batizado em Leça do Balio a 27/10/1690. O irmão Miguel, que veio a ser padre, em 1688.",
   "Avó Maria: batismos de Ana da Silva (1700), Luís de Sousa e Maria de Sousa (1703), em Leça do Balio.",
   "Avó Maria: João de Seabra e Leonarda de Sousa casaram em Leça do Balio a 20/06/1757. Eram parentes.",
   "Avó Maria: já se sabe quem eram os pais do capitão Manuel Pinheiro de Carvalho. Domingos Pinheiro e Maria Delgada casaram em Tabuado em 1643.",
@@ -4193,12 +4194,14 @@ const DADOS = {
   },
   "1384": {
    "nome": "Agostinho de Seabra",
+   "datas": "batizado a 27/10/1690",
    "notas": [
+    "Foi batizado em Leça do Balio a 27/10/1690.",
     "Teve também uma filha, Catarina, que casou em 1765. Esse registo confirma os nomes dos pais dele.",
     "Casou com a Francisca em Custóias, a 25/01/1719. O padre Miguel de Sousa, irmão dele, esteve na cerimónia.",
     "Natural de Leça do Balio. Vivia em Requarém de Baixo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1765, 16 de janeiro, casamento da filha Catarina, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1690, 27 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1765, 16 de janeiro, casamento da filha Catarina, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1385": {
@@ -6393,18 +6396,20 @@ const DADOS = {
   "2768": {
    "nome": "João de Seabra",
    "notas": [
+    "Teve pelo menos cinco filhos batizados em Leça do Balio: Rafaela (1686), Miguel (1688), Agostinho (1690), José (1692) e João (1693).",
     "Vivia em Requarém de Baixo, em Leça do Balio. Já tinha morrido em janeiro de 1719.",
     "Teve um filho padre, Miguel de Sousa."
    ],
-   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2769": {
    "nome": "Catarina da Silva",
    "notas": [
+    "Já estava casada em outubro de 1686, quando batizou a filha Rafaela.",
     "Vivia em Requarém de Baixo, em Leça do Balio. Era viúva em janeiro de 1719."
    ],
-   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2770": {
@@ -6520,17 +6525,19 @@ const DADOS = {
   "2782": {
    "nome": "Manuel Duarte",
    "notas": [
+    "Teve pelo menos três filhos batizados em Leça do Balio: Maria (1692), Manuel (1694) e António (1696).",
     "Vivia no lugar de Santeiro, em Leça do Balio. Já tinha morrido em outubro de 1727."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1692, 5 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2783": {
    "nome": "Bárbara Barbosa",
    "notas": [
+    "Já estava casada em setembro de 1692, quando batizou a filha Maria.",
     "Vivia no lugar de Santeiro, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1692, 5 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "3164": {
@@ -11308,7 +11315,7 @@ const DADOS = {
   {
    "titulo": "O padre que já tinha dois filhos",
    "grau": "Muito provável",
-   "texto": "Miguel de Sousa, irmão do antepassado Agostinho de Seabra, teve dois filhos em Leça do Balio quando era solteiro, de duas mulheres: António em 1711, com a Vicência, e Manuel em 1713, com a Maria. O segundo registo diz que a paternidade era «notória». Em 1719, no casamento do Agostinho, o irmão Miguel de Sousa já aparece como padre. O nome, os pais e o lugar batem certo.",
+   "texto": "Miguel de Sousa, irmão do antepassado Agostinho de Seabra, teve dois filhos em Leça do Balio quando era solteiro, de duas mulheres: António em 1711, com a Vicência, e Manuel em 1713, com a Maria. O segundo registo diz que a paternidade era «notória». Em 1719, no casamento do Agostinho, o irmão Miguel de Sousa já aparece como padre. Deve ser o Miguel batizado em outubro de 1688: tinha 22 anos quando nasceu o primeiro filho. O nome, os pais e o lugar batem certo.",
    "fonte": "Batismos de Leça do Balio, 27 de julho de 1711 e 23 de julho de 1713; Casamentos de Custóias, 25 de janeiro de 1719, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/abe96ffccff4459ca7ffb3ae3934f749"
   },
