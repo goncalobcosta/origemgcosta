@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: batismos de Maria Nogueira, em 1630, e da filha Luísa, em 1666. A família do Arco, na Folhada, já lá vivia em 1587.",
   "Avó Maria: mais quatro antepassados na Folhada, num casamento de 14 de novembro de 1616. Um deles era padre: João Pinheiro, antigo abade de Bustelo.",
   "Avó Maria: a família do Ribeiro, em Salvador do Monte, já lá vivia em 1593. Apareceram os batismos de dois filhos de Guiomar Dias.",
   "Avó Maria: apareceu o batismo de André Pinto, a 13 de março de 1622. A ligação ao casamento de 1620 fica provada.",
@@ -3968,11 +3969,13 @@ const DADOS = {
   },
   "1281": {
    "nome": "Luísa Nogueira",
+   "datas": "batizada a 31/01/1666",
    "notas": [
+    "Foi batizada a 31 de janeiro de 1666. A madrinha era de Salvador do Monte, a terra do pai. Casou com 18 anos.",
     "Casou com António Francisco na Folhada, em agosto de 1684.",
     "Nasceu no lugar do Arco, em São João da Folhada, e vivia em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1684, agosto, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João da Folhada, 1666, 31 de janeiro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1684, agosto, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1282": {
@@ -6165,10 +6168,12 @@ const DADOS = {
   },
   "2563": {
    "nome": "Maria Nogueira",
+   "datas": "batizada a 27/01/1630",
    "notas": [
+    "Foi batizada a 27 de janeiro de 1630 e casou com 26 anos. O ano está mal escrito no registo, mas os da mesma página são de 1629 e 1630.",
     "Casou com André Pinto a 20 de fevereiro de 1656. Era do lugar do Arco, na Folhada."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João da Folhada, 1630, 27 de janeiro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "2568": {
@@ -9850,15 +9855,16 @@ const DADOS = {
   "10252": {
    "nome": "Gonçalo Fernandes",
    "notas": [
+    "Já vivia no Arco em 1587. Chamavam-lhe então «o novo». Teve também Maria, batizada a 21 de setembro de 1587, Tomás, em março de 1594, e Polónia, a 10 de maio de 1598.",
     "Era do lugar do Arco, na Folhada."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João da Folhada, 1587, 1594 e 1598, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "10253": {
    "nome": "Iria Nogueira",
    "notas": [
-    "Vivia no lugar do Arco, na Folhada. O nome próprio lê-se com alguma dúvida."
+    "Vivia no lugar do Arco, na Folhada. O nome está escrito «Irea» no batismo do filho Tomás, em 1594."
    ],
    "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
@@ -11367,6 +11373,20 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "O batismo de Maria Dias",
+   "grau": "Por provar",
+   "texto": "A 8 de setembro de 1641 foi batizada na Folhada uma Maria, filha de Gaspar Dias, do Vale. O padrinho era do Burgo, na freguesia onde Maria Dias veio a viver. O registo não diz o nome da mãe, e o pai da nossa Maria aparece depois no lugar de Aldegão.",
+   "fonte": "Batismos de São João da Folhada, 1641, 8 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f46257b4003e425b9d46edd566923535"
+  },
+  {
+   "titulo": "Os pais de Iria Nogueira",
+   "grau": "Por provar",
+   "texto": "Tomás Nogueira, filho de Gonçalo Nogueira, da quinta do Vinhal, foi padrinho de dois filhos de Iria, em 1594 e 1598. As irmãs dele, Maria e Inês, foram madrinhas. Iria pode ser irmã deles, mas nenhum registo o diz.",
+   "fonte": "Batismos de São João da Folhada, 1587, 1594 e 1598, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f46257b4003e425b9d46edd566923535"
+  },
   {
    "titulo": "Os pais de António de Queirós",
    "grau": "Por provar",
