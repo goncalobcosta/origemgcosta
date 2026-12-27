@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô Manuel, ramo da mãe: 15 antepassados novos. José Nogueira e Felizarda casaram em 1850, e os pais dela em 1822, em Custóias. O pai dela, Francisco Moreira de Paiva, era mestre ferreiro.",
   "Avô Manuel: a avó materna dele, Ana da Silva de Jesus, nasceu a 4 de dezembro de 1862 e morreu a 23 de março de 1937. O batismo dá os quatro avós dela.",
   "Ramo da bisavó Adelina: batismo do pai dela, Domingos, a 28 de julho de 1861, com os quatro avós.",
   "Amarante, 1654 a 1680: pode ter havido duas Marias Brochadas, mãe e filha. Falta saber qual delas teve filhos do padre João de Araújo.",
@@ -704,19 +705,21 @@ const DADOS = {
   "36": {
    "nome": "José Nogueira",
    "notas": [
+    "Casou a 3 de julho de 1850, em Custóias. Ainda não tinha a idade da lei: precisou do consentimento do pai e de provar que não estava recrutado para a tropa.",
     "Era carpinteiro, do lugar da Aldeia. Casou com Felizarda em Custóias. Outro filho, Manuel, nasceu a 11 de dezembro de 1863.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "37": {
    "nome": "Felizarda de Jesus",
    "notas": [
+    "Casou a 3 de julho de 1850, em Custóias.",
     "Era do lugar do Souto, em Custóias.",
     "De Custóias, Matosinhos."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "38": {
@@ -945,33 +948,37 @@ const DADOS = {
   "72": {
    "nome": "José Nogueira",
    "notas": [
+    "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avô paterno de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "73": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avó paterna de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "74": {
    "nome": "Francisco Moreira de Paiva",
    "notas": [
+    "Mestre ferreiro no lugar do Souto, em Custóias. Sabia escrever: assinou como testemunha em 1830 e em 1850. Casou a 2 de maio de 1822.",
     "Avô materno de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "75": {
    "nome": "Margarida Rosa",
    "notas": [
+    "Casou a 2 de maio de 1822, em Custóias. Pelo menos três filhas casaram na mesma igreja: Maria Joaquina (1847), Felizarda (1850) e Ana Joaquina (1856).",
     "Avó materna de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "76": {
@@ -1348,6 +1355,70 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "144": {
+   "nome": "Manuel Nogueira",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "145": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "146": {
+   "nome": "José dos Santos",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "147": {
+   "nome": "Ana Maria",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "148": {
+   "nome": "José Moreira de Paiva",
+   "notas": [
+    "Natural de São Pedro Fins, na Maia. Em 1822 vivia com a mulher na Rua das Taipas, em Matosinhos."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "149": {
+   "nome": "Ana Joaquina",
+   "notas": [
+    "Natural de São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "150": {
+   "nome": "José Domingues",
+   "notas": [
+    "Do lugar da Fonte, em Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "151": {
+   "nome": "Josefa Maria da Silva",
+   "notas": [
+    "Natural de Leça do Balio. Viveu no lugar da Fonte, em Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "160": {
    "nome": "José Pinheiro",
@@ -1822,6 +1893,62 @@ const DADOS = {
    ],
    "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "296": {
+   "nome": "Manuel Moreira de Paiva",
+   "notas": [
+    "De São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "297": {
+   "nome": "Quitéria Maria de Jesus",
+   "notas": [
+    "De São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "298": {
+   "nome": "Manuel Lopes",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "299": {
+   "nome": "Ana dos Reis",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "300": {
+   "nome": "Manuel Domingues",
+   "notas": [
+    "De Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "301": {
+   "nome": "Inácia Maria",
+   "notas": [
+    "De Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "303": {
+   "nome": "Antónia Maria da Silva",
+   "notas": [
+    "De Leça do Balio. O nome do marido está por confirmar: os casamentos de duas netas dizem Estêvão da Silva, mas o padre notou à margem que o batismo da neta Margarida diz José de Sousa."
+   ],
+   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "320": {
    "nome": "António Pinheiro",
@@ -11695,6 +11822,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O mestre ferreiro que sabia assinar",
+   "grau": "Provado",
+   "texto": "Francisco Moreira de Paiva era mestre ferreiro no Souto, em Custóias. Muitos vizinhos assinavam com uma cruz, mas ele escrevia o nome completo: fê-lo como testemunha de casamentos em 1830 e em 1850.",
+   "fonte": "Casamentos de Custóias, 1830 e 11/04/1850, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
   {
    "titulo": "O apelido que saltou gerações",
    "grau": "Muito provável",
