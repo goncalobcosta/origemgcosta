@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bitarães, Paredes: encontrado o casamento de Isabel Antónia, a 11/10/1637. Há cinco antepassados novos do avô António, de Cabo Vila (Bitarães), Besteiros e Lagoas (Nevogilde).",
   "Aboim, Amarante: provado que Jacinto Lopes era filho de Domingos João, que morreu em 1690. Encontrada também a morte de Domingas Francisca (1707) e a história de um irmão que caiu de um castanheiro.",
   "Aboim, Amarante: Jacinto Lopes deve ter nascido em 1656, filho de Domingos João e Benta Lopes, um casal que já estava na árvore por outra filha. Nova também a mãe de Domingos, Maria João, que morreu em 1664.",
   "Nevogilde, Lousada: Gaspar João nasceu a 19/08/1654. Encontrados também os óbitos da mulher, Maria Pacheca (1706), da mãe, Isabel Antónia (1687), e muito provavelmente do pai (1665).",
@@ -5012,21 +5013,24 @@ const DADOS = {
    "nome": "Gaspar João",
    "datas": "† 15/03/1665",
    "notas": [
+    "Casou a 11 de outubro de 1637, em Bitarães, Paredes. Era de Besteiros. Nesse registo e nos batismos dos dois primeiros filhos chamam-lhe Gaspar Jerónimo; a partir de 1643, Gaspar João.",
+    "Muito provável que seja o mesmo homem: a mulher tem o mesmo nome e as mesmas pessoas da família dela aparecem nos dois lados.",
     "Muito provável: morreu a 15 de março de 1665, sem testamento. Batem o nome e o lugar, mas o registo não diz o nome da mulher.",
     "Teve em Nevogilde pelo menos António (1643), Isabel (1646), Catarina (1648), João (1649), Gonçalo (1651) e Gaspar (1654).",
     "Era do lugar de Lagoas, em Nevogilde, Lousada. Já tinha morrido em abril de 1674. O filho tinha o mesmo nome."
    ],
-   "fonte": "óbito de Gaspar João, 15/03/1665, Nevogilde, Lousada (óbitos 1580–1696, imagem 44), Arquivo Distrital do Porto; batismos dos filhos, 1643–1654, Nevogilde (batismos 1598–1720, imagens 61, 64, 67, 69, 71 e 75), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; batismos de Maria, 10/04/1639, e de Manuel, 4/10/1640, Nevogilde, Lousada (batismos 1598–1720, imagens 57 e 58), Arquivo Distrital do Porto; óbito de Gaspar João, 15/03/1665, Nevogilde, Lousada (óbitos 1580–1696, imagem 44), Arquivo Distrital do Porto; batismos dos filhos, 1643–1654, Nevogilde (batismos 1598–1720, imagens 61, 64, 67, 69, 71 e 75), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3497": {
    "nome": "Isabel Antónia",
    "datas": "† 8/06/1687",
    "notas": [
+    "Era de Cabo Vila, em Bitarães, Paredes, e casou lá a 11 de outubro de 1637. A irmã Gracia foi madrinha da primeira filha, em 1639.",
     "Morreu a 8 de junho de 1687, em Lagoas, sem testamento. O filho Gaspar João ficou encarregado das missas por alma dela.",
     "Era do lugar de Lagoas, em Nevogilde, Lousada."
    ],
-   "fonte": "óbito de Isabel Antónia, 8/06/1687, Nevogilde, Lousada (óbitos 1580–1696, imagem 53), Arquivo Distrital do Porto; batismo da filha Isabel, maio de 1646, Nevogilde (batismos 1598–1720, imagem 64), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; batismos de Maria, 10/04/1639, e de Manuel, 4/10/1640, Nevogilde, Lousada (batismos 1598–1720, imagens 57 e 58), Arquivo Distrital do Porto; óbito de Isabel Antónia, 8/06/1687, Nevogilde, Lousada (óbitos 1580–1696, imagem 53), Arquivo Distrital do Porto; batismo da filha Isabel, maio de 1646, Nevogilde (batismos 1598–1720, imagem 64), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3498": {
@@ -6012,6 +6016,42 @@ const DADOS = {
    "fonte": "casamento de Francisco de Sousa e Maria Rodrigues, 23/04/1674, Novelas, Penafiel (casamentos 1643–1726, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
   },
+  "6992": {
+   "nome": "Gaspar Pires",
+   "datas": "† antes de 10/1637",
+   "notas": [
+    "De São Cosme de Besteiros, em Paredes. Já tinha morrido quando o filho casou.",
+    "Muito provável: depende de Gaspar Jerónimo e Gaspar João serem o mesmo homem."
+   ],
+   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
+  },
+  "6993": {
+   "nome": "Maria Jerónima",
+   "notas": [
+    "De São Cosme de Besteiros, em Paredes. O filho usou o nome dela: Gaspar Jerónimo.",
+    "Muito provável: depende de Gaspar Jerónimo e Gaspar João serem o mesmo homem."
+   ],
+   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
+  },
+  "6994": {
+   "nome": "Gonçalo António",
+   "notas": [
+    "Vivia em Cabo Vila, na freguesia de Bitarães, Paredes. Entre 1612 e 1618 foi padrinho de muitas crianças da terra.",
+    "Teve pelo menos duas filhas: Gracia (1613) e Isabel."
+   ],
+   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto; batismo de Gracia, maio de 1613, Bitarães, Paredes (batismos 1599–1680, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
+  },
+  "6995": {
+   "nome": "Catarina Gaspar",
+   "notas": [
+    "Vivia em Cabo Vila, na freguesia de Bitarães, Paredes."
+   ],
+   "fonte": "casamento de Gaspar Jerónimo e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
+  },
   "7000": {
    "nome": "João António",
    "notas": [
@@ -6795,6 +6835,15 @@ const DADOS = {
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "13988": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Do lugar de Lagoas, em Nevogilde, Lousada. Foi para esse lugar que a neta Isabel foi viver depois de casar.",
+    "Muito provável: num batismo de 1613, os padrinhos são Gonçalo António, de Cabo Vila de Bitarães, e a irmã Ana, filhos dele. A página está manchada nessa linha."
+   ],
+   "fonte": "batismo de um filho de Gaspar Gonçalves, 9/12/1613, Nevogilde, Lousada (batismos 1598–1720, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9f348e258f1c46e781cd654541f34088"
   },
   "14000": {
    "nome": "Domingos António",
