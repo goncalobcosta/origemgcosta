@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: encontrado em Custóias o casamento de Manuel Moreira de Paiva e Quitéria Maria, de 1 de março de 1772. Entraram mais 12 antepassados.",
   "Ramo da bisavó Adelina: mais 24 antepassados e três casamentos encontrados em São Mamede de Infesta, de 1792, 1798 e 1800. Um deles era neto de um abade.",
   "Avô Manuel, ramo da mãe: mais 12 antepassados. José Ferreira dos Santos e Rosa casaram a 30 de setembro de 1860, em Paranhos. O pai dele já era pedreiro.",
   "Avô Manuel, ramo da mãe: 15 antepassados novos. José Nogueira e Felizarda casaram em 1850, e os pais dela em 1822, em Custóias. O pai dela, Francisco Moreira de Paiva, era mestre ferreiro.",
@@ -2043,18 +2044,20 @@ const DADOS = {
   "296": {
    "nome": "Manuel Moreira de Paiva",
    "notas": [
+    "Casou a 1 de março de 1772, em Custóias, e viveu no lugar do Souto. Ficou viúvo e voltou a casar a 14 de novembro de 1780.",
     "Natural do lugar dos Arcos.",
     "De São Pedro Fins, na Maia."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1/03/1772 e 14/11/1780, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "297": {
    "nome": "Quitéria Maria de Jesus",
    "notas": [
+    "Casou a 1 de março de 1772, em Custóias. Morreu antes de novembro de 1780.",
     "Natural do lugar da Aldeia, em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1/03/1772 e 14/11/1780, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "298": {
@@ -3028,6 +3031,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "600": {
+   "nome": "Manuel Domingues",
+   "notas": [
+    "De Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "601": {
+   "nome": "Ana Barbosa de Jesus",
+   "notas": [
+    "De Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "602": {
+   "nome": "Damião Lopes",
+   "notas": [
+    "De Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "603": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "De Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "624": {
    "nome": "Manuel Moreira",
@@ -4436,6 +4471,70 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1184": {
+   "nome": "Manuel Moreira",
+   "notas": [
+    "De São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1185": {
+   "nome": "Maria Moreira",
+   "notas": [
+    "De São Pedro Fins, na Maia. O segundo casamento do neto, em 1780, chama-lhe Maria do Sacramento."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1186": {
+   "nome": "António Domingues",
+   "notas": [
+    "Natural de São Vicente de Alfena, em Valongo. O segundo casamento do neto, em 1780, dá outro nome a este avô: Manuel da Silva."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1187": {
+   "nome": "Isabel da Silva",
+   "notas": [
+    "Da freguesia do Salvador de Folgosa, na Maia."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1188": {
+   "nome": "Manuel João",
+   "notas": [
+    "De Custóias. Confirmado pelos casamentos de três netos, em 1772, 1777 e 1778."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1189": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "O casamento de um neto, em 1778, diz que era de Santa Cruz do Bispo."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1190": {
+   "nome": "António João",
+   "notas": [
+    "De São Martinho de Aldoar."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1191": {
+   "nome": "Joana da Costa",
+   "notas": [
+    "De São Martinho de Aldoar."
+   ],
+   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1192": {
    "nome": "Manuel Lopes",
