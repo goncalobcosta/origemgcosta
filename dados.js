@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: mais 24 antepassados em Lustosa, Lousada, e a história de um espanhol que entrou na família em 1816.",
   "Avô António: 16 antepassados novos em Lousada, encontrados em três casamentos, de 1827, 1834 e 1845.",
   "Avó Arminda: uma pista nova, por provar. Maria Cerqueira, de Telões, pode ser da família de um reitor de Mancelos.",
   "Avô António: Catarina Gaspar morreu em 1649 e o marido, Gonçalo António, em 1656, em Bitarães, Paredes. Os bens dele ficaram com o genro.",
@@ -1178,17 +1179,19 @@ const DADOS = {
   "204": {
    "nome": "José Pereira de Castro",
    "notas": [
+    "Casou a 23 de janeiro de 1812, em Lustosa. Os noivos eram parentes em quarto grau e precisaram de licença da Igreja.",
     "Era do lugar do Pinheiro, em Lustosa, Lousada. O filho tinha o mesmo nome."
    ],
-   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "casamento de José Pereira de Castro e Joaquina Monteiro, 23/01/1812, Lustosa, Lousada (casamentos 1802–1818, imagem 32), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
   },
   "205": {
    "nome": "Joaquina Monteiro",
    "notas": [
+    "Casou a 23 de janeiro de 1812, em Lustosa. Os noivos eram parentes em quarto grau e precisaram de licença da Igreja.",
     "Era do lugar do Pinheiro, em Lustosa, Lousada."
    ],
-   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "casamento de José Pereira de Castro e Joaquina Monteiro, 23/01/1812, Lustosa, Lousada (casamentos 1802–1818, imagem 32), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
   },
   "206": {
@@ -1546,17 +1549,19 @@ const DADOS = {
   "396": {
    "nome": "Manuel Gonçalves",
    "notas": [
+    "Era do lugar da Bouça, na Ordem. Ficou viúvo e voltou a casar a 22 de julho de 1799, com Maria Nunes.",
     "Avô paterno de Ana Joaquina, da Ordem, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel Gonçalves e Maria Nunes, 22/07/1799, Ordem, Lousada (casamentos 1713–1810, imagem 55), Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "397": {
    "nome": "Teodora Nunes",
    "notas": [
+    "Já tinha morrido em julho de 1799, quando o marido voltou a casar.",
     "Avó paterna de Ana Joaquina, da Ordem, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel Gonçalves e Maria Nunes, 22/07/1799, Ordem, Lousada (casamentos 1713–1810, imagem 55), Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "398": {
@@ -1649,6 +1654,41 @@ const DADOS = {
    ],
    "fonte": "Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "408": {
+   "nome": "António Pereira de Castro",
+   "datas": "n. 24/04/1751",
+   "notas": [
+    "Nasceu no lugar do Pinheiro, em Lustosa, e casou a 9 de janeiro de 1775.",
+    "Uma filha casou em 1816 com um espanhol que vivia em Massarelos, no Porto."
+   ],
+   "fonte": "batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70); casamento de António Pereira e Maria Joaquina Luísa, 9/01/1775, Lustosa, Lousada (casamentos 1760–1803, imagem 47), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "409": {
+   "nome": "Maria Joaquina Pereira",
+   "datas": "n. 30/09/1754",
+   "notas": [
+    "Nasceu no lugar de Leirós, em Lustosa. O padrinho foi o abade da freguesia. Já tinha morrido em março de 1806."
+   ],
+   "fonte": "batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94); casamento de António Pereira e Maria Joaquina Luísa, 9/01/1775, Lustosa, Lousada (casamentos 1760–1803, imagem 47), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "410": {
+   "nome": "António José Monteiro",
+   "notas": [
+    "Era do lugar das Lajes, em Lustosa. Casou a 29 de abril de 1784."
+   ],
+   "fonte": "casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
+  },
+  "411": {
+   "nome": "Maria Luís Neta",
+   "notas": [
+    "Era do lugar de São Mede, em Lustosa. Casou a 29 de abril de 1784."
+   ],
+   "fonte": "casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "416": {
    "nome": "Filipe Cardoso",
@@ -2206,6 +2246,70 @@ const DADOS = {
    ],
    "fonte": "Casamento em Raimonda, Paços de Ferreira, 3/03/1715 (casamentos de 1651 a 1733, imagem 36), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "816": {
+   "nome": "José Ferreira de Castro",
+   "notas": [
+    "Era do lugar do Pinheiro, em Lustosa. Casou a 3 de agosto de 1750."
+   ],
+   "fonte": "casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81); batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "817": {
+   "nome": "Maria Pereira",
+   "notas": [
+    "Era do lugar do Cabo, em Lustosa. Casou a 3 de agosto de 1750."
+   ],
+   "fonte": "casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81); batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "818": {
+   "nome": "Manuel Francisco Pereira",
+   "notas": [
+    "Veio de São Mamede de Negrelos. Casou em Lustosa a 23 de setembro de 1751 e viveu em Leirós."
+   ],
+   "fonte": "casamento de Manuel Francisco e Joana Ferreira Luís de Leão, 23/09/1751, Lustosa, Lousada (casamentos 1710–1759, imagem 83); batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "819": {
+   "nome": "Joana Ferreira Luís de Leão",
+   "notas": [
+    "Era do lugar das Lajes, em Lustosa. Casou a 23 de setembro de 1751."
+   ],
+   "fonte": "casamento de Manuel Francisco e Joana Ferreira Luís de Leão, 23/09/1751, Lustosa, Lousada (casamentos 1710–1759, imagem 83); batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "820": {
+   "nome": "Domingos Monteiro",
+   "notas": [
+    "Era do lugar das Lajes, em Lustosa."
+   ],
+   "fonte": "casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
+  },
+  "821": {
+   "nome": "Catarina Antónia",
+   "notas": [
+    "Era do lugar das Lajes, em Lustosa."
+   ],
+   "fonte": "casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
+  },
+  "822": {
+   "nome": "Manuel Luís",
+   "notas": [
+    "Era do lugar da Gandra, em Lustosa. Casou em fevereiro de 1756."
+   ],
+   "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "823": {
+   "nome": "Teresa Neta Pimenta",
+   "notas": [
+    "Era do lugar de São Mede, em Lustosa. Casou em fevereiro de 1756."
+   ],
+   "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "832": {
    "nome": "Francisco Cardoso",
@@ -3159,6 +3263,102 @@ const DADOS = {
    ],
    "fonte": "Casamento em Raimonda, Paços de Ferreira, 1684 (casamentos de 1651 a 1733, imagem 23), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1632": {
+   "nome": "João de Castro",
+   "notas": [
+    "Nasceu numa freguesia de Santa Maria do termo de Barcelos, que parece ser Gardizela, e viveu no Pinheiro, em Lustosa. Sabia assinar."
+   ],
+   "fonte": "batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70); casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1633": {
+   "nome": "Maria Ferreira",
+   "notas": [
+    "Nasceu no lugar do Pinheiro, em Lustosa."
+   ],
+   "fonte": "batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70); casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1634": {
+   "nome": "Domingos António",
+   "notas": [
+    "Nasceu no lugar do Cabo, em Lustosa. Já tinha morrido em agosto de 1750."
+   ],
+   "fonte": "batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70); casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1635": {
+   "nome": "Maria Pereira",
+   "notas": [
+    "Nasceu no lugar da Pereira, em Lustosa. Estava viúva em 1751."
+   ],
+   "fonte": "batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70); casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1636": {
+   "nome": "António Francisco Seixas",
+   "notas": [
+    "Nasceu no lugar de Leirós, em Lustosa. Casou mais do que uma vez: Brízida foi a primeira mulher."
+   ],
+   "fonte": "batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94); casamento de Manuel Francisco e Joana Ferreira Luís de Leão, 23/09/1751, Lustosa, Lousada (casamentos 1710–1759, imagem 83), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1637": {
+   "nome": "Brízida Pereira",
+   "notas": [
+    "Nasceu em São Mamede de Negrelos."
+   ],
+   "fonte": "batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94); casamento de Manuel Francisco e Joana Ferreira Luís de Leão, 23/09/1751, Lustosa, Lousada (casamentos 1710–1759, imagem 83), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1638": {
+   "nome": "Gaspar Luís",
+   "notas": [
+    "Nasceu no lugar da Gandra, em Lustosa, e viveu nas Lajes. Assinou como testemunha no batismo da neta, em 1754."
+   ],
+   "fonte": "batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94); casamento de Manuel Francisco e Joana Ferreira Luís de Leão, 23/09/1751, Lustosa, Lousada (casamentos 1710–1759, imagem 83), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1639": {
+   "nome": "Maria Ferreira de Leão",
+   "notas": [
+    "Nasceu em Lustosa e viveu no lugar das Lajes."
+   ],
+   "fonte": "batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94); casamento de Manuel Francisco e Joana Ferreira Luís de Leão, 23/09/1751, Lustosa, Lousada (casamentos 1710–1759, imagem 83), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  "1644": {
+   "nome": "Miguel Luís",
+   "notas": [
+    "Era do lugar da Gandra, em Lustosa. Já tinha morrido em fevereiro de 1756."
+   ],
+   "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1645": {
+   "nome": "Maria Luís",
+   "notas": [
+    "Era do lugar da Gandra, em Lustosa."
+   ],
+   "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1646": {
+   "nome": "João Neto Pimenta",
+   "notas": [
+    "Era do lugar de São Mede, em Lustosa. Casou duas vezes e já tinha morrido em fevereiro de 1756."
+   ],
+   "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1647": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Era do lugar de São Mede, em Lustosa. Foi a segunda mulher de João Neto Pimenta."
+   ],
+   "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "1664": {
    "nome": "Domingos António",
@@ -7793,6 +7993,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O espanhol que casou em Lustosa",
+   "grau": "Documentado",
+   "texto": "A 5 de agosto de 1816, Ana Joaquina Pereira, da família do avô António, casou em Lustosa com Lucas Coral. Ele nascera em Borobia, no bispado de Osma, em Espanha, e vivia em Massarelos, no Porto. O padre escreveu de onde vinham os pais e os avós do noivo: Valladolid, Calatayud, Madrid e Olot. Ana Joaquina era irmã de José Pereira de Castro, antepassado do avô António.",
+   "fonte": "Casamentos de Lustosa, Lousada, 1802–1818, imagem 46, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73907b49519e4f8786ecd84cfb980801"
+  },
   {
    "titulo": "A menina da Roda do Porto",
    "grau": "Documentado",
