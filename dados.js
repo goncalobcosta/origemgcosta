@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Aboim, Amarante: Jacinto Lopes deve ter nascido em 1656, filho de Domingos João e Benta Lopes, um casal que já estava na árvore por outra filha. Nova também a mãe de Domingos, Maria João, que morreu em 1664.",
   "Nevogilde, Lousada: Gaspar João nasceu a 19/08/1654. Encontrados também os óbitos da mulher, Maria Pacheca (1706), da mãe, Isabel Antónia (1687), e muito provavelmente do pai (1665).",
   "Avó Arminda: oito antepassados novos em Aboim (Amarante) e Fervença, até 1673. O batismo de Ana Joaquina (1775) corrigiu o nome de uma avó: era Ana Gonçalves, e não Sebastiana Ribeiro.",
   "Avô António: Maria Pacheca deve ser a Maria batizada a 21/03/1651, em Figueiras, Lousada (muito provável).",
@@ -5470,11 +5471,13 @@ const DADOS = {
   },
   "3800": {
    "nome": "Jacinto Lopes",
+   "datas": "bat. 8/10/1656",
    "notas": [
+    "Muito provável: foi batizado a 8 de outubro de 1656, em Aboim. O nome era raro, a mãe era Lopes e a idade bate, mas nenhum registo adulto diz o nome dos pais.",
     "Vivia no Outeiro do Moinho, em Aboim. O filho tinha o mesmo nome.",
     "Teve também Custódio (1683) e Isabel."
    ],
-   "fonte": "casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
   },
   "3801": {
@@ -6203,6 +6206,27 @@ const DADOS = {
    "fonte": "Batismo de Clara, fim de 1679, Telões, Amarante (batismos de 1652 a 1679, imagem 136), Arquivo Distrital do Porto; Batismo de Sebastiana, 24/01/1646, Telões, Amarante (batismos de 1620 a 1653, imagem 105), Arquivo Distrital do Porto; Batismo dos gémeos Jacinto e Maria, 10/03/1646, Telões, Amarante (batismos de 1620 a 1653, imagem 106), Arquivo Distrital do Porto; Batismo de João, 4/11/1649, Telões, Amarante (batismos de 1620 a 1653, imagem 128), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6597323ccaf9407b8f440311eeaca796"
   },
+  "7600": {
+   "nome": "Domingos João",
+   "notas": [
+    "Vivia em Aboim. Em 1664 ficou herdeiro e testamenteiro da mãe.",
+    "Muito provável: depende de Jacinto Lopes ser o menino batizado em 1656.",
+    "Entra duas vezes na árvore: é também antepassado por outro filho do casal, Maria Lopes."
+   ],
+   "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; batismo de Cecília, 12/02/1663, Aboim (batismos 1655–1713, imagem 7), Arquivo Distrital do Porto; óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/76ea142c24334596b9871fdff550f446"
+  },
+  "7601": {
+   "nome": "Benta Lopes",
+   "datas": "† 8/08/1669",
+   "notas": [
+    "Morreu em Aboim, com testamento. O apelido do filho, Lopes, vem dela.",
+    "Muito provável: depende de Jacinto Lopes ser o menino batizado em 1656.",
+    "Entra duas vezes na árvore: é também antepassada por outro filho do casal, Maria Lopes."
+   ],
+   "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; óbito de Benta Lopes, 8/08/1669, Aboim, Amarante (óbitos 1657–1773, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/76ea142c24334596b9871fdff550f446"
+  },
   "7604": {
    "nome": "António Gonçalves",
    "notas": [
@@ -6876,20 +6900,23 @@ const DADOS = {
   "14502": {
    "nome": "Domingos João",
    "notas": [
-    "Vivia em Aboim. Teve pelo menos três filhos: Maria, Ângela e mais um, batizado em 1663.",
+    "Entra duas vezes na árvore: é também antepassado por outro filho do casal, Jacinto Lopes.",
+    "Vivia em Aboim. Teve pelo menos quatro filhos: Maria, Ângela, Jacinto (1656) e Cecília (1663). Em 1664 ficou herdeiro da mãe.",
     "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
    ],
-   "fonte": "Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; batismo de Cecília, 12/02/1663, Aboim (batismos 1655–1713, imagem 7), Arquivo Distrital do Porto; óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
   },
   "14503": {
    "nome": "Benta Lopes",
+   "datas": "† 8/08/1669",
    "notas": [
+    "Entra duas vezes na árvore: é também antepassada por outro filho do casal, Jacinto Lopes.",
     "Já tinha morrido em 1676, quando a filha Ângela casou.",
-    "Deve ser a Benta Lopes que morreu em Aboim a 8/08/1669, segundo a transcrição do arquivo.",
+    "Deve ser a Benta Lopes que morreu em Aboim a 8/08/1669, com testamento.",
     "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
    ],
-   "fonte": "Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "óbito de Benta Lopes, 8/08/1669, Aboim, Amarante (óbitos 1657–1773, imagem 7), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
   },
   "15124": {
@@ -6979,6 +7006,17 @@ const DADOS = {
    ],
    "fonte": "Óbito de Gonçalo João, 3/03/1641, Telões, Amarante (óbitos de 1616 a 1658, imagem 37), Arquivo Distrital do Porto; Batismo de João, 18/09/1642, Telões, Amarante (batismos de 1620 a 1653, imagem 93), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6597323ccaf9407b8f440311eeaca796"
+  },
+  "15201": {
+   "nome": "Maria João",
+   "datas": "† 15/01/1664",
+   "notas": [
+    "Morreu viúva, em Aboim. Deixou como herdeiro e testamenteiro o filho Domingos João.",
+    "Muito provável: o registo não diz mais nada sobre o filho, mas em Aboim só encontrei um Domingos João nesses anos.",
+    "Entra duas vezes na árvore, por dois netos: Jacinto e Maria Lopes."
+   ],
+   "fonte": "óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2b4f40b4c3d746ba97da434d88735a17"
   },
   "16388": {
    "nome": "Manuel Gonçalves",
@@ -7186,6 +7224,17 @@ const DADOS = {
    ],
    "fonte": "Batismo de Domingos, 6/12/1609, Codeçoso, Celorico de Basto (batismos de 1609 a 1718, imagem 2), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013185"
+  },
+  "29005": {
+   "nome": "Maria João",
+   "datas": "† 15/01/1664",
+   "notas": [
+    "Morreu viúva, em Aboim. Deixou como herdeiro e testamenteiro o filho Domingos João.",
+    "Muito provável: o registo não diz mais nada sobre o filho, mas em Aboim só encontrei um Domingos João nesses anos.",
+    "Entra duas vezes na árvore, por dois netos: Jacinto e Maria Lopes."
+   ],
+   "fonte": "óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2b4f40b4c3d746ba97da434d88735a17"
   },
   "30248": {
    "nome": "Salvador Rodrigues",
