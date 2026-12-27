@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Martim Coelho, de Avioso, na Maia, casou em Leça do Balio a 17/11/1659 com Maria Francisca. O registo dá mais quatro antepassados.",
   "Avó Maria: António Dias Peixoto veio de Braga e casou em Leça do Balio a 27/08/1685 com Domingas Coelha. O registo dá os pais dos dois.",
   "Avó Maria: Manuel da Silva e Domingas Francisca, de Custóias, casaram a 29/01/1709. O registo dá mais quatro antepassados.",
   "Avó Maria: o casamento de Manuel Ferreira e Águeda da Silva, em São João de Ver, a 5/11/1719, deu mais quatro antepassados.",
@@ -7745,17 +7746,20 @@ const DADOS = {
   "5554": {
    "nome": "Martim Coelho",
    "notas": [
+    "Este registo chama-lhe Martinho. Era de Santa Maria de Avioso, na Maia, e casou com a Maria em Leça do Balio, a 17/11/1659. Os pais dele estavam na igreja.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "5555": {
    "nome": "Maria Francisca",
    "notas": [
+    "Casou com o Martim a 17/11/1659. O pai dela já tinha morrido.",
     "Vivia no lugar de Araújo, em Leça do Balio. Tem o mesmo nome da mãe do genro, mas são duas pessoas."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "6408": {
@@ -8893,6 +8897,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11108": {
+   "nome": "Gaspar Gonçalves",
+   "notas": [
+    "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11109": {
+   "nome": "Catarina Pires",
+   "notas": [
+    "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11110": {
+   "nome": "Domingos António",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em novembro de 1659.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11111": {
+   "nome": "Domingas Gonçalves",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "12816": {
    "nome": "Pero Freire",
