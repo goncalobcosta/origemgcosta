@@ -1,7 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
-  "Avó Maria: há uma pista para a mãe do bisavô Pedro, uma Francelina nascida em Leça da Palmeira em 1892. Falta provar.",
+  "Avó Maria: há uma pista para o pai do bisavô Pedro, um Francisco nascido em Leça em 1892, filho de Augusto Pinheiro, de Amarante. Para a mãe há agora duas candidatas. Falta provar.",
   "Avó Arminda: o ramo dos Leite, de Fervença, chega a 1677, com os casamentos de Sebastião Álvares e de Gonçalo Leite.",
   "Avó Arminda: mais dois casamentos em Fervença, de 1717 e 1722, com oito antepassados novos. Os Leite vinham da Póvoa e de Dafões.",
   "Avó Arminda: encontrado o casamento de Manuel Coelho com Januária Leite, em Fervença, a 17 de junho de 1747. Entram os pais dos dois.",
@@ -9120,10 +9120,17 @@ const DADOS = {
  },
  "pistas": [
   {
-   "titulo": "Será esta a Francelina, mãe do bisavô Pedro?",
+   "titulo": "Será este o Francisco Pinheiro, pai do bisavô Pedro?",
    "grau": "Por provar",
-   "texto": "Uma Francelina nasceu em Leça da Palmeira a 23 de dezembro de 1892. O pai era Manuel Baltazar Leite, padeiro, de Ribeira de Pena, e a mãe Ana Rosa da Silva, do concelho de Ovar. Batem certo o nome, o apelido Rosa da Silva, a terra e a idade: teria 21 anos quando o Pedro nasceu, por volta de 1914. Falta um registo que a ligue a Francisco Pinheiro.",
-   "fonte": "Batismos de Leça da Palmeira, 1892, assento n.º 95, Arquivo Distrital do Porto",
+   "texto": "Um Francisco nasceu em Leça da Palmeira a 6 de setembro de 1892. O pai era Augusto Pinheiro, trabalhador, de Padornelo, e a mãe Ana de Jesus, de Gouveia. As duas terras são em Amarante, e o casal casou em Gondar. Viviam na Rua de Fuzelhas, em Leça. Os avós eram Manuel Pinheiro e Ana Pereira, José Monteiro de Miranda e Delfina de Jesus. Batem certo o nome, a terra e a idade: teria uns 21 anos quando o Pedro nasceu. Falta um registo que o ligue ao Pedro ou à Francelina.",
+   "fonte": "Batismos de Leça da Palmeira, 1892, assento n.º 75, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/413ee758b1a24c738315120658fef1a8"
+  },
+  {
+   "titulo": "Qual destas é a Francelina, mãe do bisavô Pedro?",
+   "grau": "Por provar",
+   "texto": "Há duas candidatas fortes, ambas nascidas em Leça da Palmeira. A primeira nasceu a 16 de agosto de 1888, filha de Francisco da Silva e Amélia Vieira, de Ancede, em Baião. Vivia na Rua de Fuzelhas, a mesma rua da família do Francisco Pinheiro. A segunda nasceu a 23 de dezembro de 1892, filha de Manuel Baltazar Leite, padeiro, de Ribeira de Pena, e de Ana Rosa da Silva, do concelho de Ovar. Falta um registo que diga qual casou com o Francisco.",
+   "fonte": "Batismos de Leça da Palmeira, 1888, assento n.º 72, e 1892, assento n.º 95, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/413ee758b1a24c738315120658fef1a8"
   },
   {
