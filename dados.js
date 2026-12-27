@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: há um galego na família. Narciso Garcia, de perto de Pontevedra, casou em Lustosa em 1753. Mais oito casamentos, de 1707 a 1742, levam os Camelo e os Monteiro para lá de 1700.",
   "Avô António: três casamentos novos em Lustosa, de 1764, 1774 e 1801, com doze antepassados. Entre eles estão os Camelo, do lugar de Sequeiros.",
   "O ramo de Lustosa, do avô António, recuou de 1750 até 1672, com nove casamentos novos. Entre os antepassados há um mercador, Francisco João Pereira.",
   "Avô António: mais 24 antepassados em Lustosa, Lousada, e a história de um espanhol que entrou na família em 1816.",
@@ -1680,10 +1681,12 @@ const DADOS = {
   },
   "410": {
    "nome": "António José Monteiro",
+   "datas": "nasceu a 5/08/1765",
    "notas": [
+    "Muito provável: o batismo de 1765 tem os mesmos pais, mas teria só 18 anos quando casou.",
     "Era do lugar das Lajes, em Lustosa. Casou a 29 de abril de 1784."
    ],
-   "fonte": "casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "fonte": "batismo de António José, agosto de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 193), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "411": {
@@ -1697,19 +1700,21 @@ const DADOS = {
   "412": {
    "nome": "Domingos António Camelo",
    "notas": [
+    "Casou com Quitéria a 10 de fevereiro de 1738, em Lustosa.",
     "Vivia no lugar de Sequeiros, em Lustosa. Sabia escrever: assinou como testemunha em vários casamentos.",
-    "Do mesmo lugar era o padre José António Camelo, que foi abade de Lustosa. O parentesco entre os dois ainda não está provado.",
+    "Um dos filhos chamava-se José António Camelo e assinou como padrinho em 1759. É, muito provavelmente, o padre com o mesmo nome e do mesmo lugar que veio a ser abade de Lustosa.",
     "Teve também uma filha, Rosa Maria Camelo, que casou em 1803."
    ],
-   "fonte": "casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto; casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "413": {
    "nome": "Quitéria Ferreira Barbosa",
    "notas": [
+    "Casou a 10 de fevereiro de 1738, em Lustosa. A mãe já tinha morrido.",
     "Vivia no lugar de Sequeiros, em Lustosa."
    ],
-   "fonte": "casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto; casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "414": {
@@ -2352,36 +2357,75 @@ const DADOS = {
    "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
+  "824": {
+   "nome": "Domingos António",
+   "notas": [
+    "Vivia no lugar do Souto, em Lustosa.",
+    "Teve também uma filha, Maria Antónia Camela, que casou em fevereiro de 1735."
+   ],
+   "fonte": "casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "825": {
+   "nome": "Anastácia Camela",
+   "notas": [
+    "Vivia no lugar do Souto, em Lustosa. O apelido Camelo vem dela."
+   ],
+   "fonte": "casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "826": {
+   "nome": "Francisco Pedro Ferreira",
+   "notas": [
+    "Casou a 11 de janeiro de 1711, em Lustosa. Ele e a noiva eram parentes em 4.º grau e precisaram de dispensa da Igreja.",
+    "Vivia no lugar de Sequeiros. Sabia assinar e foi testemunha de vários casamentos."
+   ],
+   "fonte": "casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4); casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "827": {
+   "nome": "Maria Ferreira Barbosa",
+   "notas": [
+    "Casou a 11 de janeiro de 1711, em Lustosa, com um parente em 4.º grau. Já tinha morrido em fevereiro de 1738.",
+    "Era do lugar de Sequeiros."
+   ],
+   "fonte": "casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4); casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
   "828": {
    "nome": "Domingos Monteiro",
    "notas": [
+    "Casou a 10 de novembro de 1742, em Lustosa.",
     "Vivia no lugar do Cavo, em Lustosa."
    ],
-   "fonte": "casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos Monteiro e Ana Ferreira, 10/11/1742, Lustosa, Lousada (casamentos 1710–1759, imagem 65); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "829": {
    "nome": "Ana Ferreira",
    "notas": [
+    "Casou a 10 de novembro de 1742, em Lustosa.",
     "Vivia no lugar do Cavo, em Lustosa."
    ],
-   "fonte": "casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos Monteiro e Ana Ferreira, 10/11/1742, Lustosa, Lousada (casamentos 1710–1759, imagem 65); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "830": {
    "nome": "Narciso Garcia",
    "notas": [
+    "Era galego, de Santa Maria de Tourón, perto de Pontevedra. Casou em Lustosa a 6 de outubro de 1753.",
     "Vivia no lugar da Bouça, em Lustosa. O padre escreveu «Narciso Gracia»."
    ],
-   "fonte": "casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "831": {
    "nome": "Maria Pereira",
    "notas": [
+    "Casou a 6 de outubro de 1753, em Lustosa. Os pais não eram casados.",
     "Vivia no lugar da Bouça, em Lustosa."
    ],
-   "fonte": "casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "832": {
@@ -3410,33 +3454,37 @@ const DADOS = {
   "1640": {
    "nome": "Domingos Monteiro",
    "notas": [
+    "Casou a 4 de março de 1737, em Lustosa.",
     "Vivia no lugar de Penelas, em Lustosa."
    ],
-   "fonte": "casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos Monteiro e Maria Ferreira, 4/03/1737, Lustosa, Lousada (casamentos 1710–1759, imagem 55); batismo de Custódio, fevereiro de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 134), Arquivo Distrital do Porto; casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "1641": {
    "nome": "Maria Ferreira",
    "notas": [
+    "Casou a 4 de março de 1737, em Lustosa.",
     "Vivia no lugar de Penelas, em Lustosa."
    ],
-   "fonte": "casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos Monteiro e Maria Ferreira, 4/03/1737, Lustosa, Lousada (casamentos 1710–1759, imagem 55); batismo de Custódio, fevereiro de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 134), Arquivo Distrital do Porto; casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "1642": {
    "nome": "António João",
    "notas": [
+    "Casou a 30 de dezembro de 1708, em Lustosa. Muito provável: é o único casamento com estes nomes que encontrei em Lustosa. O batismo do neto, em 1765, confirma que ele era da Refonteira, mas dá outro lugar de nascimento à mulher.",
     "Vivia no lugar da Refonteira, em Lustosa."
    ],
-   "fonte": "casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33); batismo de António José, agosto de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 193), Arquivo Distrital do Porto; casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "1643": {
    "nome": "Maria Antónia",
    "notas": [
+    "Casou a 30 de dezembro de 1708, em Lustosa. Muito provável: é o único casamento com estes nomes que encontrei em Lustosa. O batismo do neto, em 1765, confirma que ele era da Refonteira, mas dá outro lugar de nascimento à mulher.",
     "Vivia no lugar da Refonteira, em Lustosa."
    ],
-   "fonte": "casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33); batismo de António José, agosto de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 193), Arquivo Distrital do Porto; casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "1644": {
@@ -3473,6 +3521,107 @@ const DADOS = {
     "Era do lugar de São Mede, em Lustosa. Foi a segunda mulher de João Neto Pimenta."
    ],
    "fonte": "casamento de João Neto Pimenta e Maria Francisca Freire, 26/01/1727, Lustosa, Lousada (casamentos 1710–1759, imagem 40); casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1652": {
+   "nome": "Francisco Pedro",
+   "notas": [
+    "Casou mais do que uma vez: Ângela foi a primeira mulher."
+   ],
+   "fonte": "casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1653": {
+   "nome": "Ângela Ferreira",
+   "notas": [
+    "Já tinha morrido em janeiro de 1711."
+   ],
+   "fonte": "casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1654": {
+   "nome": "Serafim Ferreira de Meireles",
+   "notas": [
+    "Vivia no lugar de Sequeiros, em Lustosa. Já tinha morrido em janeiro de 1711."
+   ],
+   "fonte": "casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1655": {
+   "nome": "Serafina Ferreira Barbosa",
+   "notas": [
+    "Vivia no lugar de Sequeiros, em Lustosa."
+   ],
+   "fonte": "casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1656": {
+   "nome": "Manuel Ferreira",
+   "notas": [
+    "Casou a 15 de outubro de 1707, em Lustosa.",
+    "Nasceu no lugar do Canto e viveu no do Loureiro."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "1657": {
+   "nome": "Joana Monteira",
+   "notas": [
+    "Casou a 15 de outubro de 1707, em Lustosa.",
+    "Nasceu no lugar do Loureiro. O filho Domingos ficou com o apelido dela."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "1658": {
+   "nome": "Paulo Gonçalves",
+   "notas": [
+    "Casou a 2 de junho de 1707, em Lustosa.",
+    "Nasceu no lugar da Vela e viveu no de Bustares. Em 1742 assinou de cruz no casamento da filha."
+   ],
+   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "1659": {
+   "nome": "Rosária Ferreira",
+   "notas": [
+    "Casou a 2 de junho de 1707, em Lustosa.",
+    "Nasceu no lugar da Longra."
+   ],
+   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "1660": {
+   "nome": "Domingos Garcia",
+   "notas": [
+    "Era galego, de Santa Maria de Tourón, perto de Pontevedra."
+   ],
+   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1661": {
+   "nome": "Mena do Bral",
+   "notas": [
+    "Era galega, de Santa Maria de Tourón, perto de Pontevedra. O nome está escrito de duas maneiras nos registos e pode ser Elena."
+   ],
+   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1662": {
+   "nome": "Manuel de Ceipos",
+   "notas": [
+    "Só aparece no casamento da filha, em 1753. O apelido é de leitura difícil."
+   ],
+   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "1663": {
+   "nome": "Teodósia Pereira",
+   "notas": [
+    "Nunca casou. Em 1765 foi madrinha do neto Pedro António.",
+    "Nasceu no lugar de Paredes Secas, em Lustosa, e viveu no da Bouça."
+   ],
+   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "1664": {
@@ -4954,18 +5103,92 @@ const DADOS = {
   "3278": {
    "nome": "Frutuoso Ferreira",
    "notas": [
+    "Entra duas vezes na árvore, porque a família descende de duas das filhas: Maria e Custódia, que casaram as duas em 1715.",
     "Era do lugar do Pedregal, em Lustosa. Já tinha morrido em abril de 1715."
    ],
-   "fonte": "casamento de Gaspar Luís e Maria Ferreira de Leão, 5/04/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 16), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto; casamento de Gaspar Luís e Maria Ferreira de Leão, 5/04/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "3279": {
    "nome": "Ana de Leão",
    "notas": [
+    "Entra duas vezes na árvore, porque a família descende de duas das filhas: Maria e Custódia, que casaram as duas em 1715.",
     "Era do lugar do Pedregal, em Lustosa."
    ],
-   "fonte": "casamento de Gaspar Luís e Maria Ferreira de Leão, 5/04/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 16), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto; casamento de Gaspar Luís e Maria Ferreira de Leão, 5/04/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "3280": {
+   "nome": "Domingos Monteiro",
+   "notas": [
+    "Casou a 30 de novembro de 1715, em Lustosa.",
+    "Nasceu no lugar do Loureiro e viveu no da Bargiela."
+   ],
+   "fonte": "casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17); batismo de Custódio, fevereiro de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 134), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "3281": {
+   "nome": "Custódia Ferreira de Leão",
+   "notas": [
+    "Casou a 30 de novembro de 1715, em Lustosa.",
+    "Nasceu no lugar do Pedregal. Era irmã de Maria Ferreira de Leão, também antepassada."
+   ],
+   "fonte": "casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17); batismo de Custódio, fevereiro de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 134), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "3282": {
+   "nome": "Santos Francisco",
+   "notas": [
+    "Casou a 1 de novembro de 1713, em Lustosa. Ele e a noiva eram parentes em 4.º grau e precisaram de dispensa da Igreja.",
+    "Vivia no lugar de Talhos. O batismo do neto, em 1759, diz que nasceu na Longra."
+   ],
+   "fonte": "casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14); batismo de Custódio, fevereiro de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 134), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "3283": {
+   "nome": "Serafina Ferreira",
+   "notas": [
+    "Casou a 1 de novembro de 1713, em Lustosa, com um parente em 4.º grau.",
+    "Nasceu no lugar de Penelas."
+   ],
+   "fonte": "casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14); batismo de Custódio, fevereiro de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 134), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "3284": {
+   "nome": "Serafim João",
+   "notas": [
+    "Muito provável, tal como o casamento de 1708.",
+    "Vivia no lugar da Refonteira, em Lustosa."
+   ],
+   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3285": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Muito provável, tal como o casamento de 1708.",
+    "Vivia no lugar da Refonteira, em Lustosa."
+   ],
+   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3286": {
+   "nome": "Manuel António",
+   "notas": [
+    "Muito provável, tal como o casamento de 1708.",
+    "Vivia no lugar do Pinheiro, em Lustosa. Já tinha morrido em dezembro de 1708."
+   ],
+   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3287": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Muito provável, tal como o casamento de 1708.",
+    "Vivia no lugar do Pinheiro, em Lustosa. Já tinha morrido em dezembro de 1708."
+   ],
+   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "3288": {
    "nome": "Manuel Luís",
@@ -5030,6 +5253,73 @@ const DADOS = {
    ],
    "fonte": "casamento de João Neto Pimenta e Maria Francisca Freire, 26/01/1727, Lustosa, Lousada (casamentos 1710–1759, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "3312": {
+   "nome": "Serafim Ferreira",
+   "notas": [
+    "Lavrador no lugar do Canto, em Lustosa."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3313": {
+   "nome": "Marta Antónia",
+   "notas": [
+    "Vivia no lugar do Canto, em Lustosa."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3314": {
+   "nome": "Domingos Monteiro",
+   "notas": [
+    "Lavrador no lugar do Loureiro, em Lustosa. Já tinha morrido em novembro de 1715.",
+    "Entra duas vezes na árvore, porque a família descende de dois dos filhos: Joana, que casou em 1707, e Domingos, que casou em 1715."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3315": {
+   "nome": "Ana Duarte",
+   "notas": [
+    "Vivia no lugar do Loureiro, em Lustosa.",
+    "Entra duas vezes na árvore, porque a família descende de dois dos filhos: Joana, que casou em 1707, e Domingos, que casou em 1715."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3316": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Era jornaleiro: trabalhava à jorna, ou seja, pago ao dia.",
+    "Vivia no lugar de Bustares, em Lustosa."
+   ],
+   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3317": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Vivia no lugar de Bustares, em Lustosa."
+   ],
+   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3318": {
+   "nome": "Manuel Pedro",
+   "notas": [
+    "Vivia no lugar da Longra, em Lustosa."
+   ],
+   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "3319": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Vivia no lugar da Longra, em Lustosa."
+   ],
+   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "3336": {
    "nome": "Manuel Aires",
@@ -6469,6 +6759,74 @@ const DADOS = {
    ],
    "fonte": "casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b4b9357ea9ef41c7b53658d885daa8b0"
+  },
+  "6560": {
+   "nome": "Domingos Monteiro",
+   "notas": [
+    "Lavrador no lugar do Loureiro, em Lustosa. Já tinha morrido em novembro de 1715.",
+    "Entra duas vezes na árvore, porque a família descende de dois dos filhos: Joana, que casou em 1707, e Domingos, que casou em 1715."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "6561": {
+   "nome": "Ana Duarte",
+   "notas": [
+    "Vivia no lugar do Loureiro, em Lustosa.",
+    "Entra duas vezes na árvore, porque a família descende de dois dos filhos: Joana, que casou em 1707, e Domingos, que casou em 1715."
+   ],
+   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
+  },
+  "6562": {
+   "nome": "Frutuoso Ferreira",
+   "notas": [
+    "Era do lugar do Pedregal, em Lustosa. Já tinha morrido em abril de 1715.",
+    "Entra duas vezes na árvore, porque a família descende de duas das filhas: Maria e Custódia, que casaram as duas em 1715."
+   ],
+   "fonte": "casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "6563": {
+   "nome": "Ana de Leão",
+   "notas": [
+    "Era do lugar do Pedregal, em Lustosa.",
+    "Entra duas vezes na árvore, porque a família descende de duas das filhas: Maria e Custódia, que casaram as duas em 1715."
+   ],
+   "fonte": "casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "6564": {
+   "nome": "João Francisco",
+   "notas": [
+    "Vivia no lugar de Talhos, em Lustosa. Já tinha morrido em novembro de 1713."
+   ],
+   "fonte": "casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "6565": {
+   "nome": "Francisca Luís",
+   "notas": [
+    "Vivia no lugar de Talhos, em Lustosa. Já tinha morrido em novembro de 1713. O segundo nome está borrado e pode ser outro."
+   ],
+   "fonte": "casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "6566": {
+   "nome": "António Ferreira",
+   "notas": [
+    "Vivia no lugar de Penelas, em Lustosa. Já tinha morrido em novembro de 1713."
+   ],
+   "fonte": "casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
+  },
+  "6567": {
+   "nome": "Maria João",
+   "notas": [
+    "Vivia no lugar de Penelas, em Lustosa. Já tinha morrido em novembro de 1713."
+   ],
+   "fonte": "casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "6576": {
    "nome": "Miguel Luís",
@@ -8432,6 +8790,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O galego de Tourón",
+   "grau": "Documentado",
+   "texto": "Narciso Garcia nasceu na Galiza, em Santa Maria de Tourón, perto de Pontevedra. Casou em Lustosa a 6 de outubro de 1753 com Maria Pereira, filha de mãe solteira, e ficou a viver no lugar da Bouça. Não perdeu o contacto com a terra: em 1765, o padrinho do filho Pedro António foi um homem de Tourón, Pedro de Bouzosa (leitura provável), que assinou pela própria mão. A madrinha foi a avó Teodósia, a mãe solteira da noiva.",
+   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
+  {
+   "titulo": "O padre dos Camelo",
+   "grau": "Muito provável",
+   "texto": "Em fevereiro de 1759, José António Camelo, do lugar de Sequeiros, assinou como padrinho num batismo em Lustosa. O registo diz de quem era filho: Domingos António Camelo, antepassado do avô António. Em 1765 já havia um padre José António Camelo a escrever os assentos da paróquia, e foi ele que registou o nascimento de um António José Monteiro, muito provavelmente outro antepassado. Mais tarde foi abade de Lustosa, até 1797. O nome e o lugar são os mesmos, mas falta um registo que diga de quem o padre era filho.",
+   "fonte": "Batismo de 27/02/1759, Lustosa, Lousada (batismos 1742–1766, imagem 134); batismo de António José, agosto de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 193); casamentos 1760–1803, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
+  },
   {
    "titulo": "O espanhol que casou em Lustosa",
    "grau": "Documentado",
