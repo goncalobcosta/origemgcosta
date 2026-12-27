@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Agostinho Fernandes e Domingas Antónia casaram em São Mamede de Infesta a 23/09/1693.",
   "Avó Maria: casamento de 22/10/1727 em Leça do Balio, com mais quatro antepassados, dois deles de São Mamede de Infesta.",
   "Avó Maria: casamento de 1631 em Avioso, na Maia, com mais quatro antepassados, e um tremor de terra apontado pelo padre.",
   "Avó Maria: a viúva Ana Domingues voltou a casar em 1624, e o registo dá os pais dela, de Barreiros, na Maia.",
@@ -5877,17 +5878,20 @@ const DADOS = {
   "2780": {
    "nome": "Agostinho Fernandes",
    "notas": [
+    "Casou com a Domingas em São Mamede de Infesta, a 23/09/1693.",
+    "Muito provável: batem os nomes, a freguesia e as datas, e uma das testemunhas era da Cavada. O registo não diz os pais dos noivos.",
     "Vivia no lugar da Cavada, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 1693, 23 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2781": {
    "nome": "Domingas Antónia",
    "notas": [
+    "Casou em São Mamede de Infesta, a 23/09/1693. O registo situa o casal no lugar do Carril Branco.",
     "Vivia no lugar da Cavada, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 1693, 23 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2782": {
