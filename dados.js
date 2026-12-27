@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Domingas Antónia nasceu em 1673 e Manuel Domingues em 1679. Quando casaram, em 1696, ela tinha 23 anos e ele 17.",
   "Avó Maria: Francisco André da Torre, viúvo, casou com a criada, Domingas Francisca, em Custóias, a 9/10/1677. São mais quatro antepassados.",
   "Avó Maria: Manuel Domingues e Domingas Antónia casaram em Custóias a 16/05/1696. O registo dá os pais dos dois.",
   "Avó Maria: Martim Coelho, de Avioso, na Maia, casou em Leça do Balio a 17/11/1659 com Maria Francisca. O registo dá mais quatro antepassados.",
@@ -5775,20 +5776,22 @@ const DADOS = {
   "2770": {
    "nome": "Manuel Domingues",
    "notas": [
+    "Nasceu a 18/02/1679, em Custóias. Casou aos 17 anos.",
     "Casou com a Domingas em Custóias, a 16/05/1696. O pai dele já tinha morrido.",
     "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719.",
     "Vivia no lugar de Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 1679, 18 de fevereiro, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2771": {
    "nome": "Domingas Antónia",
    "notas": [
+    "Nasceu a 17/03/1673, em Custóias. Casou aos 23 anos, com um noivo de 17.",
     "Casou com o Manuel em Custóias, a 16/05/1696.",
     "Vivia no lugar de Custóias. Foi a primeira mulher do Manuel."
    ],
-   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 1673, 17 de março, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2772": {
