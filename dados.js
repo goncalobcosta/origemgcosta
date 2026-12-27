@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "O livro de óbitos de Novelas, Penafiel, dá a morte de cinco antepassados do avô António, entre 1612 e 1641, e um nome novo: João Martins, que morreu em 1612 e deixou testamento.",
   "O apelido Fonseca da avó Arminda recua mais uma geração, até Pedro da Fonseca e Inês Gomes, do lugar da Grã, em Telões. Vem de um casamento de 3 de agosto de 1639.",
   "Cinco batismos em Novelas, de 1620 a 1670, dão datas de nascimento a antepassados do avô António e confirmam ligações. O apelido Rangel recua até à Madalena, em Paredes.",
   "Mais quatro antepassados da avó Arminda em Telões, Amarante: os pais de um casal que casou a 19 de agosto de 1657. O apelido Fonseca recua mais uma geração.",
@@ -6059,10 +6060,11 @@ const DADOS = {
   "13898": {
    "nome": "Gervásio Martins",
    "notas": [
+    "Morreu a 14/01/1625, em Outeiro de Velhas, sem deixar testamento.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
     "Já tinha morrido em 1628."
    ],
-   "fonte": "casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "óbito de Gervásio Martins, 14/01/1625, Novelas, Penafiel (óbitos 1601–1643, imagem 11), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "13899": {
@@ -6077,10 +6079,11 @@ const DADOS = {
   "13900": {
    "nome": "Gonçalo Delgado",
    "notas": [
+    "Morreu a 30/08/1632. Mandou dizer trinta missas pela alma, e mais uma no altar de Nossa Senhora da Ajuda.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
     "De Carrazedo, em Novelas."
    ],
-   "fonte": "casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "óbito de Gonçalo Delgado, 30/08/1632, Novelas, Penafiel (óbitos 1601–1643, imagem 13), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "13901": {
@@ -6141,27 +6144,30 @@ const DADOS = {
   "13923": {
    "nome": "Isabel Gonçalves",
    "notas": [
+    "Muito provável: morreu a 30/08/1631, três dias depois de nascer a última filha. O registo diz que era de Arcozelo, mas não dá o nome do marido.",
     "Teve a última filha conhecida em agosto de 1631. O marido voltou a casar em 1633.",
     "Muito provável: vem do casamento de 1649. O noivo aparece como Francisco Gonçalves, mas outra mão acrescentou «de Sousa», e o nome da noiva é raro.",
     "Já tinha morrido em 1649."
    ],
-   "fonte": "batismo de Catarina, última filha conhecida, Novelas, Penafiel (batismos 1614–1643, imagem 14), Arquivo Distrital do Porto; casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "óbito de Isabel Gonçalves, 30/08/1631, Novelas, Penafiel (óbitos 1601–1643, imagem 13), Arquivo Distrital do Porto; batismo de Catarina, última filha conhecida, Novelas, Penafiel (batismos 1614–1643, imagem 14), Arquivo Distrital do Porto; casamento de Francisco Gonçalves e Maria Rangel, 8/03/1649, Novelas, Penafiel (casamentos 1643–1726, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
   },
   "13924": {
-   "nome": "Gaspar (apelido por confirmar)",
+   "nome": "Gaspar Afonso",
    "notas": [
-    "De Arcozelo. O apelido está abreviado; talvez Afonso."
+    "O óbito da mulher, em 1641, confirma o apelido Afonso. Ele ainda era vivo.",
+    "De Arcozelo, em Novelas."
    ],
-   "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Brás, 19/10/1641, Novelas, Penafiel (óbitos 1601–1643, imagem 2), Arquivo Distrital do Porto; casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "13925": {
    "nome": "Maria Brás",
    "notas": [
+    "Morreu a 19/10/1641. O registo diz que era mulher de Gaspar Afonso, de Arcozelo.",
     "De Arcozelo."
    ],
-   "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Brás, 19/10/1641, Novelas, Penafiel (óbitos 1601–1643, imagem 2), Arquivo Distrital do Porto; casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "13926": {
@@ -6451,13 +6457,23 @@ const DADOS = {
    "fonte": "Casamento de Domingos Ribeiro e Ana Soares, 12/01/1620, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 19), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
   },
+  "27796": {
+   "nome": "João Martins",
+   "notas": [
+    "Muito provável: morreu a 14/11/1612, em Outeiro de Velhas. Deixou em testamento como herdeiros os filhos Gervásio Martins e Senhorinha Martins. Batem o nome do filho, que é raro, e o lugar.",
+    "Pediu 14 missas no enterro, 14 ao fim de um mês, 14 ao fim de um ano e mais dez à parte."
+   ],
+   "fonte": "óbito de João Martins, 14/11/1612, Novelas, Penafiel (óbitos 1601–1643, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/577b6d03fb054e93a1b85014ed332a9f"
+  },
   "27844": {
    "nome": "Pedro Rangel",
    "notas": [
+    "O óbito de Isabel Gonçalves, em 1631, explica o segundo casamento do filho e reforça a ligação.",
     "Muito provável: vem do segundo casamento do filho, em 1633. O nome é raro e o lugar é o mesmo, mas o registo não diz que ele era viúvo.",
     "Da freguesia da Madalena, em Paredes. Já tinha morrido em 1633."
    ],
-   "fonte": "casamento de Baltasar Rangel e Catarina Antónia, 24/04/1633, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
+   "fonte": "óbito de Isabel Gonçalves, 30/08/1631, Novelas, Penafiel (óbitos 1601–1643, imagem 13), Arquivo Distrital do Porto; casamento de Baltasar Rangel e Catarina Antónia, 24/04/1633, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "27845": {
@@ -6722,6 +6738,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Três dias depois do parto",
+   "grau": "Muito provável",
+   "texto": "A 27 de agosto de 1631 nasceu em Arcozelo, Novelas, a última filha de Baltasar Rangel e Isabel Gonçalves. Foi a parteira que a batizou em casa. Três dias depois morreu uma Isabel Gonçalves de Arcozelo, quase de certeza a mãe. Baltasar voltou a casar menos de dois anos depois.",
+   "fonte": "óbito de Isabel Gonçalves, 30/08/1631, Novelas, Penafiel (óbitos 1601–1643, imagem 13), Arquivo Distrital do Porto; batismos de Novelas (1614–1643, imagem 14)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/577b6d03fb054e93a1b85014ed332a9f"
+  },
   {
    "titulo": "Século e meio em Novelas",
    "grau": "Muito provável",
