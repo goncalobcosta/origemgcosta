@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: batismo do pai dela, Domingos, a 28 de julho de 1861, com os quatro avós.",
   "Amarante, 1654 a 1680: pode ter havido duas Marias Brochadas, mãe e filha. Falta saber qual delas teve filhos do padre João de Araújo.",
   "Amarante, 1680: outro filho de Maria Brochada, António, batizado como filho do padre João de Araújo.",
   "Avó Maria: Pedro Jorge já vivia na Longra em 1578. É o registo mais antigo deste ramo.",
@@ -522,12 +523,13 @@ const DADOS = {
   },
   "18": {
    "nome": "Domingos Nogueira da Silva",
-   "datas": "n. cerca de 1861",
+   "datas": "21/07/1861",
    "notas": [
+    "Nasceu às oito da noite, no lugar da Aldeia, e foi batizado a 28 de julho de 1861.",
     "Pedreiro, do lugar da Aldeia, em São Mamede de Infesta. Depois viveu no Telheiro.",
     "Casou a 5 de novembro de 1882, com 21 anos."
    ],
-   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "19": {
@@ -700,17 +702,19 @@ const DADOS = {
   "36": {
    "nome": "José Nogueira",
    "notas": [
+    "Era carpinteiro, do lugar da Aldeia. Casou com Felizarda em Custóias. Outro filho, Manuel, nasceu a 11 de dezembro de 1863.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "37": {
    "nome": "Felizarda de Jesus",
    "notas": [
+    "Era do lugar do Souto, em Custóias.",
     "De Custóias, Matosinhos."
    ],
-   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "38": {
@@ -934,6 +938,38 @@ const DADOS = {
    ],
    "fonte": "casamento da filha, 1869, Beiriz (imagem 15)",
    "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
+  },
+  "72": {
+   "nome": "José Nogueira",
+   "notas": [
+    "Avô paterno de Domingos, segundo o batismo de 1861."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
+  },
+  "73": {
+   "nome": "Ana Joaquina",
+   "notas": [
+    "Avó paterna de Domingos, segundo o batismo de 1861."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
+  },
+  "74": {
+   "nome": "Francisco Moreira de Paiva",
+   "notas": [
+    "Avô materno de Domingos, segundo o batismo de 1861."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
+  },
+  "75": {
+   "nome": "Margarida Rosa",
+   "notas": [
+    "Avó materna de Domingos, segundo o batismo de 1861."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "80": {
    "nome": "António Pinheiro",
