@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: quatro casamentos em São Mamede de Infesta, de 1751 a 1762, confirmam os nomes que só vinham dos netos.",
   "Bisavó Adelina: apareceu o batismo do filho do abade das Pias, em 1728. Foi o próprio pai quem o batizou, sem o dizer no registo.",
   "Ramo da bisavó Adelina: encontrado em Custóias o casamento de Manuel Moreira de Paiva e Quitéria Maria, de 1 de março de 1772. Entraram mais 12 antepassados.",
   "Ramo da bisavó Adelina: mais 24 antepassados e três casamentos encontrados em São Mamede de Infesta, de 1792, 1798 e 1800. Um deles era neto de um abade.",
@@ -1371,20 +1372,22 @@ const DADOS = {
   "144": {
    "nome": "Manuel Nogueira",
    "notas": [
+    "Casou a 10/02/1754, em São Mamede de Infesta. Aí o padre já escreveu o nome do pai: José Lucas de Andrade.",
     "Nasceu a 30/09/1728, em Vila Nova, e foi batizado a 3/10/1728. O registo só diz que era filho de Senhorinha, solteira; não diz quem era o pai.",
     "Natural de Vila Nova, em São Lourenço das Pias.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Batismos de São Lourenço das Pias, 3/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 10/02/1754, Arquivo Distrital do Porto; Batismos de São Lourenço das Pias, 3/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "145": {
    "nome": "Maria Antónia",
    "notas": [
+    "Casou a 10/02/1754. O pai já tinha morrido.",
     "Do lugar da Corogeira, em São Mamede de Infesta.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 10/02/1754, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "146": {
@@ -2000,9 +2003,10 @@ const DADOS = {
   "290": {
    "nome": "José de Paiva",
    "notas": [
+    "Morreu antes de fevereiro de 1754.",
     "Natural da Corogeira, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 10/02/1754, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "291": {
@@ -2109,35 +2113,39 @@ const DADOS = {
   "312": {
    "nome": "Simão dos Santos",
    "notas": [
+    "Casou a 6/02/1762, em São Mamede de Infesta.",
     "Natural de São Martinho de Sardoura, no atual concelho de Castelo de Paiva.",
     "De São Mamede de Infesta. O nome vem do casamento da neta Joaquina, em 1814."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 6/02/1762, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "313": {
    "nome": "Maria Clara",
    "notas": [
+    "Casou a 6/02/1762. O registo chama-lhe enjeitada, do lugar do Marco.",
     "Foi exposta: criaram-na no lugar do Marco, em São Mamede de Infesta. O casamento de uma neta, em 1814, chama-lhe Maria Rosa."
    ],
-   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 6/02/1762, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "314": {
    "nome": "Francisco José da Silva",
    "notas": [
+    "Casou a 14/08/1760, em São Mamede de Infesta. O registo diz que foi enjeitado e criado em casa de um padre, em Santiago da Carreira, no arcebispado de Braga.",
     "Natural de Lousada, segundo o casamento da filha. Os pais dele eram desconhecidos.",
     "Do lugar do Carril Branco, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/08/1760, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "315": {
    "nome": "Rosa Maria",
    "notas": [
+    "Casou a 14/08/1760. Era natural de São Miguel do Souto, na Feira.",
     "Do lugar do Carril Branco, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/08/1760, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "320": {
@@ -3025,17 +3033,19 @@ const DADOS = {
   "596": {
    "nome": "José da Silva Lopes",
    "notas": [
+    "Casou a 5/09/1751, em São Mamede de Infesta.",
     "Natural do lugar de Moalde, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 5/09/1751, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "597": {
    "nome": "Maria da Silva",
    "notas": [
+    "Casou a 5/09/1751. O registo diz que os pais viviam no lugar da Bouça.",
     "Natural do lugar da Ermida, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 5/09/1751, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "598": {
@@ -3103,11 +3113,12 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "630": {
-   "nome": "António da Silva",
+   "nome": "António Valente da Cruz",
    "notas": [
+    "Os casamentos de dois filhos, em 1760 e 1762, chamam-lhe António Valente da Cruz; o de uma neta, em 1792, António da Silva.",
     "Chamavam-lhe «o Valente». Era de Santa Maria de Válega, em Ovar."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/08/1760 e 27/01/1762, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "631": {
@@ -4561,9 +4572,10 @@ const DADOS = {
   "1192": {
    "nome": "Manuel Lopes",
    "notas": [
+    "Morreu antes de setembro de 1751.",
     "Veio da cidade de Braga, da freguesia de São Jerónimo. O casamento de outra neta, em 1793, diz que era da Rua da Cónega."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 29/09/1790 (casamento do neto Custódio), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 5/09/1751, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/09/1790 (casamento do neto Custódio), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "1193": {
@@ -12254,6 +12266,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Os enjeitados que casaram em São Mamede",
+   "grau": "Provado",
+   "texto": "Francisco José da Silva casou em 1760 e Maria Clara em 1762. Os dois tinham sido enjeitados: os pais não eram conhecidos. Ele foi criado em casa de um padre, em Santiago da Carreira; ela no lugar do Marco. Em 1792, a filha dele, Eufrásia, casou com o filho dela, José.",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/08/1760 e 6/02/1762, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/51cf735463de4539a2d13c094bfe5668"
+  },
   {
    "titulo": "O abade das Pias",
    "grau": "Provado",
