@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "O apelido Fonseca da avó Arminda recua mais uma geração, até Pedro da Fonseca e Inês Gomes, do lugar da Grã, em Telões. Vem de um casamento de 3 de agosto de 1639.",
   "Cinco batismos em Novelas, de 1620 a 1670, dão datas de nascimento a antepassados do avô António e confirmam ligações. O apelido Rangel recua até à Madalena, em Paredes.",
   "Mais quatro antepassados da avó Arminda em Telões, Amarante: os pais de um casal que casou a 19 de agosto de 1657. O apelido Fonseca recua mais uma geração.",
   "Mais 44 antepassados do avô António em Novelas, Penafiel: oito casamentos, de 1627 a 1778.",
@@ -6274,19 +6275,21 @@ const DADOS = {
   "15134": {
    "nome": "André Fernandes",
    "notas": [
+    "Casou a 3/08/1639, em Telões. O registo dá os pais dele e os da noiva.",
     "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
     "Do lugar da Grã, em Telões, Amarante."
    ],
-   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
+   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15135": {
    "nome": "Paula da Fonseca",
    "notas": [
+    "Casou a 3/08/1639. A filha Paula foi batizada menos de três meses depois, a 24 de outubro.",
     "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
-    "Do lugar da Grã, em Telões, Amarante. O apelido está cortado no fim da linha, mas a filha chamava-se Fonseca."
+    "Do lugar da Grã, em Telões, Amarante. No registo de 1657 o apelido está cortado, mas o casamento de 1639 confirma-o."
    ],
-   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
+   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15148": {
@@ -6520,6 +6523,41 @@ const DADOS = {
    "fonte": "casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
+  "30268": {
+   "nome": "Domingos Fernandes",
+   "notas": [
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã."
+   ],
+   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30269": {
+   "nome": "Maria (apelido por confirmar)",
+   "notas": [
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
+    "O apelido está abreviado e não se lê bem."
+   ],
+   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30270": {
+   "nome": "Pedro da Fonseca",
+   "notas": [
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
+    "Vivia no lugar da Grã, em Telões, Amarante. Teve pelo menos mais dois filhos, André, que casou em maio de 1639, e António, que casou em 1647."
+   ],
+   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30271": {
+   "nome": "Inês Gomes",
+   "notas": [
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
+    "Vivia no lugar da Grã, em Telões, Amarante."
+   ],
+   "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
   "54668": {
    "nome": "Francisco Fernandes",
    "notas": [
@@ -6542,6 +6580,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Um casal de Covelas em 1637",
+   "grau": "Por provar",
+   "texto": "Em 1637 casaram em Telões um Manuel Fernandes, do Lugarinho, e uma Ana Gonçalves, de Covelas. Podem ser os pais do Manuel Fernandes que casou em 1657: batem o nome do pai, o lugar e as primeiras letras do nome da mãe. Mas são nomes muito comuns, e o noivo teria no máximo uns 20 anos. Falta encontrar o batismo dele.",
+   "fonte": "casamento de Manuel Fernandes e Ana Gonçalves, 1637, Telões, Amarante (casamentos de 1622 a 1669, imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
   {
    "titulo": "O batismo de João Duarte",
    "grau": "Por provar",
