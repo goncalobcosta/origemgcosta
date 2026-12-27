@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "O ramo Queirós, da avó Maria, recuou até 1672: veio de São Simão de Gouveia, em Amarante.",
   "Avó Maria: Luís de Sousa, de Leça do Balio, ficou viúvo da Ana da Silva e voltou a casar a 10/10/1736 com uma vizinha dela, de Requarém de Cima.",
   "Avó Maria: Manuel António e Margarida Francisca, de Custóias, já estavam casados em janeiro de 1663, quando nasceu a filha Maria.",
   "Avó Maria: o casamento de 1632 de Domingos André e Domingas Gonçalves, em Leça do Balio, dá quatro antepassados novos. Um tinha a alcunha de «Larache». O Domingos estava no site como Domingos António, por erro de leitura; já está corrigido.",
@@ -2623,11 +2624,12 @@ const DADOS = {
   "645": {
    "nome": "Maria de Queirós",
    "notas": [
+    "Nasceu no lugar de Campos, na Folhada, e foi batizada a 4 de abril de 1699, um ano depois do casamento dos pais.",
     "Casou com Manuel de Araújo a 12 de novembro de 1723. Antes vivia no lugar de Travassos.",
     "Vivia no lugar de Cima de Vila, na Folhada. Já tinha morrido em dezembro de 1778.",
     "Quatro registos chamam-lhe Maria; só o de um neto, em 1804, lhe chama Isabel."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1723, 12 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João da Folhada, 1699, 4 de abril, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1723, 12 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "646": {
@@ -4030,18 +4032,21 @@ const DADOS = {
   "1290": {
    "nome": "Domingos Fernandes",
    "notas": [
+    "Casou com Maria de Queirós a 21 de abril de 1698, em São Simão de Gouveia, Amarante. Era então do lugar de Campos, na Folhada; em 1707 a família já vivia em Travassos.",
     "O casamento da filha, em 1723, confirma o lugar.",
     "Vivia no lugar de Travassos, em São João da Folhada."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1723, 12 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Simão de Gouveia, 1698, 21 de abril, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1723, 12 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1291": {
    "nome": "Maria de Queirós",
    "notas": [
+    "Foi batizada a 24 de julho de 1672, em São Simão de Gouveia. Muito provável: batem os nomes, os lugares e as datas, e os padrinhos dos netos eram Queirós dos mesmos dois lugares.",
+    "Casou com Domingos Fernandes a 21 de abril de 1698. Vinha do lugar de Aldeia Velha, em São Simão de Gouveia, Amarante.",
     "Vivia no mesmo lugar da Folhada que o marido. A filha teve o mesmo nome."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Simão de Gouveia, 1672, 24 de julho, Arquivo Distrital do Porto; Casamentos de São Simão de Gouveia, 1698, 21 de abril, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1292": {
@@ -6174,6 +6179,24 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São João da Folhada, 1655, maio, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
+  "2582": {
+   "nome": "António de Queirós",
+   "notas": [
+    "Casou com Maria Francisca a 11 de fevereiro de 1672, em São Simão de Gouveia. Era do lugar da Bugalheira e foi viver para a terra da mulher, Aldeia Velha.",
+    "Muito provável: batem os nomes, os lugares e as datas, e os padrinhos dos netos eram Queirós dos mesmos dois lugares."
+   ],
+   "fonte": "Casamentos de São Simão de Gouveia, 1672, 11 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b125ca47a1aa47adb980d9eab2ab99d6"
+  },
+  "2583": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Casou com António de Queirós a 11 de fevereiro de 1672. Era de Aldeia Velha, em São Simão de Gouveia. A filha Maria foi batizada cinco meses depois.",
+    "Muito provável: batem os nomes, os lugares e as datas, e os padrinhos dos netos eram Queirós dos mesmos dois lugares."
+   ],
+   "fonte": "Casamentos de São Simão de Gouveia, 1672, 11 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b125ca47a1aa47adb980d9eab2ab99d6"
   },
   "2584": {
    "nome": "Domingos Pinheiro",
