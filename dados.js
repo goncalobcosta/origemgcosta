@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o antepassado de nome ilegível chamava-se Pedro Jorge. Vivia na Longra, em Várzea da Ovelha, e em 1588 já batizava filhos com Maria Pires.",
   "Avó Maria: batismos de Maria Nogueira, em 1630, e da filha Luísa, em 1666. A família do Arco, na Folhada, já lá vivia em 1587.",
   "Avó Maria: mais quatro antepassados na Folhada, num casamento de 14 de novembro de 1616. Um deles era padre: João Pinheiro, antigo abade de Bustelo.",
   "Avó Maria: a família do Ribeiro, em Salvador do Monte, já lá vivia em 1593. Apareceram os batismos de dois filhos de Guiomar Dias.",
@@ -8445,15 +8446,16 @@ const DADOS = {
   "5136": {
    "nome": "João Teixeira",
    "notas": [
-    "Era do lugar do Burgo, em Várzea da Ovelha. Casou com Isabel Pires em 1629. Muito provável: batem os nomes, a época e o lugar do Burgo."
+    "Batizou uma filha Maria em outubro de 1635.",
+    "Era do lugar do Burgo, em Várzea da Ovelha. Casou com Isabel Pires a 5 de maio de 1629. Muito provável: batem os nomes, a época e o lugar do Burgo."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1635, outubro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
   },
   "5137": {
    "nome": "Isabel Pires",
    "notas": [
-    "Casou com João Teixeira em 1629, em Várzea da Ovelha. Muito provável: batem os nomes, a época e o lugar do Burgo."
+    "Casou com João Teixeira a 5 de maio de 1629, em Várzea da Ovelha. Era filha de Pedro Jorge, já falecido, e de Maria Pires. Muito provável: batem os nomes, a época e o lugar do Burgo."
    ],
    "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
@@ -9903,19 +9905,21 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
   },
   "10274": {
-   "nome": "Jorge (nome próprio ilegível)",
+   "nome": "Pedro Jorge",
    "notas": [
-    "Já tinha morrido em 1629. Jorge é o apelido; o nome próprio não se lê bem. Muito provável: batem os nomes, a época e o lugar do Burgo."
+    "Vivia no lugar da Longra, em Várzea da Ovelha. Com Maria Pires batizou Domingas, a 20 de abril de 1588. Teve também António, nascido a 27 de abril de 1590. Muito provável: batem os nomes do casal e a freguesia.",
+    "Já tinha morrido em maio de 1629, quando a filha Isabel casou."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1588, 20 de abril, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
   },
   "10275": {
    "nome": "Maria Pires",
    "notas": [
+    "Já era casada com Pedro Jorge em abril de 1588, quando batizaram a filha Domingas. Viviam no lugar da Longra.",
     "Era de Várzea da Ovelha. Muito provável: batem os nomes, a época e o lugar do Burgo."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1588, 20 de abril, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
   },
   "10312": {
