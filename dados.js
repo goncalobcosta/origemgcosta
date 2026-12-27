@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: em São João de Ver, na Feira, apareceram quatro filhos de António Ferreira e Josefa Maria, de Albarrada. Uma é, muito provavelmente, a nossa Ana Joaquina, nascida a 28/08/1772.",
   "Avó Maria: um antepassado enjeitado, Joaquim José dos Santos, casou em Leça do Balio a 18/11/1761 com uma viúva de Custóias. Os pais dela casaram em 1735, e entram mais quatro antepassados.",
   "Avó Maria: o casamento de Manuel dos Santos e Ana Joaquina, em Custóias, a 28/02/1796, revela o nome que um borrão tapava, Joaquim José dos Santos, e traz mais seis antepassados.",
   "Mais um século na família da avó Maria: os Seabra, de Leça do Balio, recuam agora até um casamento de 25 de janeiro de 1719. Entram mais 12 antepassados.",
@@ -1655,10 +1656,11 @@ const DADOS = {
   "345": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Muito provavelmente é a Ana Custódia que nasceu em Albarrada, São João de Ver, a 28/08/1772: tem os mesmos pais e os mesmos quatro avós, e não encontrei outra Ana desta família entre 1767 e 1777. Casou com 23 anos.",
     "O registo do casamento, de 1796, chama-lhe Ana Joaquina de Jesus e diz que nasceu em São João de Ver, na Feira.",
     "O casamento do neto, em 1855, dá-a como natural de Custóias. Já tinha morrido em 1855."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
   },
   "346": {
@@ -2435,17 +2437,19 @@ const DADOS = {
   "690": {
    "nome": "António Ferreira",
    "notas": [
+    "Era do lugar de Albarrada, São João de Ver. Teve pelo menos quatro filhos com a Josefa: Francisco (1768), Maria (1770), Ana (1772) e Rosa (1776).",
     "Natural de São João de Ver, na Feira."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "691": {
    "nome": "Josefa Maria de São José",
    "notas": [
+    "Nasceu nas Vendas de Baixo, em Lourosa, e viveu em Albarrada, São João de Ver.",
     "Natural de São João de Ver, na Feira."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "692": {
@@ -3696,33 +3700,37 @@ const DADOS = {
   "1380": {
    "nome": "Manuel Ferreira",
    "notas": [
+    "Era do lugar da Cadinha, em Lourosa, e viveu em Albarrada, São João de Ver.",
     "Avô paterno da Ana Joaquina, que nasceu em São João de Ver, na Feira."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1381": {
    "nome": "Águeda da Silva",
    "notas": [
+    "Era de Albarrada, São João de Ver.",
     "Avó paterna da Ana Joaquina, que nasceu em São João de Ver, na Feira."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1382": {
    "nome": "João Pinto da Cruz",
    "notas": [
+    "Era das Vendas de Baixo, em Lourosa.",
     "Era de Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1383": {
    "nome": "Maria Coelha de Jesus",
    "notas": [
+    "Era do lugar do Paço, em Lourosa, e viveu nas Vendas de Baixo.",
     "Era de Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1384": {
