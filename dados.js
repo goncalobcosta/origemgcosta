@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: um casal do Seixo, em Ramalde, casou a 28/04/1694, e o registo dá os pais dos dois.",
   "Avó Maria: Domingas Antónia nasceu em 1673 e Manuel Domingues em 1679. Quando casaram, em 1696, ela tinha 23 anos e ele 17.",
   "Avó Maria: Francisco André da Torre, viúvo, casou com a criada, Domingas Francisca, em Custóias, a 9/10/1677. São mais quatro antepassados.",
   "Avó Maria: Manuel Domingues e Domingas Antónia casaram em Custóias a 16/05/1696. O registo dá os pais dos dois.",
@@ -5654,17 +5655,20 @@ const DADOS = {
   "2756": {
    "nome": "Manuel António",
    "notas": [
+    "Casou com a Maria Antónia em Ramalde, a 28/04/1694. Era natural de Custóias.",
+    "Ligação muito provável: batem os nomes, a aldeia do Seixo e as datas, mas são nomes comuns.",
     "Vivia na aldeia do Seixo, em Ramalde. Já tinha morrido em julho de 1735."
    ],
-   "fonte": "Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Ramalde, 1694, 28 de abril, Arquivo Distrital do Porto; Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2757": {
    "nome": "Maria Antónia",
    "notas": [
+    "Casou em Ramalde, a 28/04/1694. O pai já tinha morrido.",
     "Vivia na aldeia do Seixo, em Ramalde."
    ],
-   "fonte": "Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Ramalde, 1694, 28 de abril, Arquivo Distrital do Porto; Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2758": {
@@ -7628,6 +7632,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
    "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
+  },
+  "5512": {
+   "nome": "Manuel António",
+   "notas": [
+    "Vivia em Custóias. Já era viúvo em abril de 1694."
+   ],
+   "fonte": "Casamentos de Ramalde, 1694, 28 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "5513": {
+   "nome": "Francisca João",
+   "notas": [
+    "De Custóias. Já tinha morrido em abril de 1694."
+   ],
+   "fonte": "Casamentos de Ramalde, 1694, 28 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "5514": {
+   "nome": "Domingos António",
+   "notas": [
+    "Da aldeia do Seixo, em Ramalde. Já tinha morrido em abril de 1694."
+   ],
+   "fonte": "Casamentos de Ramalde, 1694, 28 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "5515": {
+   "nome": "Apolónia António",
+   "notas": [
+    "Da aldeia do Seixo, em Ramalde."
+   ],
+   "fonte": "Casamentos de Ramalde, 1694, 28 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
   "5528": {
    "nome": "Aires Fernandes",
