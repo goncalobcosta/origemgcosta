@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: há uma pista para a mãe do bisavô Pedro, uma Francelina nascida em Leça da Palmeira em 1892. Falta provar.",
   "Avó Arminda: o ramo dos Leite, de Fervença, chega a 1677, com os casamentos de Sebastião Álvares e de Gonçalo Leite.",
   "Avó Arminda: mais dois casamentos em Fervença, de 1717 e 1722, com oito antepassados novos. Os Leite vinham da Póvoa e de Dafões.",
   "Avó Arminda: encontrado o casamento de Manuel Coelho com Januária Leite, em Fervença, a 17 de junho de 1747. Entram os pais dos dois.",
@@ -9118,6 +9119,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Será esta a Francelina, mãe do bisavô Pedro?",
+   "grau": "Por provar",
+   "texto": "Uma Francelina nasceu em Leça da Palmeira a 23 de dezembro de 1892. O pai era Manuel Baltazar Leite, padeiro, de Ribeira de Pena, e a mãe Ana Rosa da Silva, do concelho de Ovar. Batem certo o nome, o apelido Rosa da Silva, a terra e a idade: teria 21 anos quando o Pedro nasceu, por volta de 1914. Falta um registo que a ligue a Francisco Pinheiro.",
+   "fonte": "Batismos de Leça da Palmeira, 1892, assento n.º 95, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/413ee758b1a24c738315120658fef1a8"
+  },
   {
    "titulo": "Quem era o padre Manuel Rodrigues, de Amarante",
    "grau": "Por provar",
