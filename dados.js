@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: encontrados os pais de Rosa Leite, do Eirô, em Fervença. Chamavam-se Manuel Luís e Maria Leite.",
   "Avô António: os Sampaio chegam a 1673, em Caramos, Felgueiras. Manuel de Sampaio nasceu gémeo, e o filho dele também teve gémeos, em 1748.",
   "Avô António: os Sampaio recuam mais uma geração, em Moure, Felgueiras. O marido e a mulher eram ambos Sampaio, e nenhum dos dois era filho de pais casados.",
   "Avô António: o batismo de uma filha, em 1756, dá os pais do capitão António Pinto de Sousa e os da mulher.",
@@ -2099,10 +2100,11 @@ const DADOS = {
   "467": {
    "nome": "Rosa Leite",
    "notas": [
+    "Casou a 1 de fevereiro de 1822, em Fervença, com Domingos de Sousa, de Ardegão. Vinte anos depois, os dois foram padrinhos do neto António.",
     "Vivia no lugar do Eirô, em Fervença. Foi madrinha do neto António, em 1842.",
-    "O registo só dá o nome dela e não diz quem era o avô. A filha Ana talvez tenha nascido fora do casamento."
+    "O batismo do neto só chama avó a Rosa e não chama avô a Domingos. A filha Ana talvez tenha nascido antes deste casamento."
    ],
-   "fonte": "batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga)",
+   "fonte": "Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga; batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga)",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013275"
   },
   "470": {
@@ -3228,6 +3230,23 @@ const DADOS = {
    ],
    "fonte": "casamento, 12/12/1784, Moreira do Castelo, Arquivo de Braga (imagem 4)",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013479"
+  },
+  "934": {
+   "nome": "Manuel Luís",
+   "notas": [
+    "Vivia no lugar do Eirô, em Fervença, quando a filha Rosa casou, em 1822."
+   ],
+   "fonte": "Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013294"
+  },
+  "935": {
+   "nome": "Maria Leite",
+   "notas": [
+    "Vivia no Eirô, em Fervença. Já tinha morrido quando a filha Rosa casou, em 1822.",
+    "O apelido Leite passou dela para a filha Rosa, para a neta Ana e para o bisneto António."
+   ],
+   "fonte": "Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013294"
   },
   "944": {
    "nome": "Manuel Cerqueira",
