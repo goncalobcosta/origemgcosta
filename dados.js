@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o batismo de uma irmã do Francisco Pinheiro, em 1889, diz que o pai deles era de Várzea da Ovelha, no Marco de Canaveses.",
   "Avó Maria: em São João de Ver, na Feira, mais oito antepassados. Manuel Mendes casou aos 19 anos, em 1699, e os avós da mulher dele já lá viviam antes de 1677.",
   "Avó Maria: Agostinho Fernandes e Domingas Antónia casaram em São Mamede de Infesta a 23/09/1693.",
   "Avó Maria: casamento de 22/10/1727 em Leça do Balio, com mais quatro antepassados, dois deles de São Mamede de Infesta.",
@@ -505,12 +506,13 @@ const DADOS = {
    "nome": "Francisco Pinheiro",
    "datas": "26/01/1886 – 17/08/1940",
    "notas": [
+    "Teve uma irmã, Maria, nascida em Gouveia a 17/02/1889, às oito da manhã.",
     "Nasceu às onze da noite no lugar de Paredes, em São Simão de Gouveia, Amarante.",
     "Casou com a Francelina em Matosinhos, a 26/09/1912, com 26 anos. Morreu em Leça da Palmeira.",
     "Ligação muito provável: batem certo os nomes do casal, a terra e as datas. A certidão de nascimento do Pedro confirmaria."
    ],
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7",
-   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto; margem do batismo da mulher, 1885; registo de nascimento da neta Maria, 1942"
+   "fonte": "Batismos de São Simão de Gouveia, 1889, assento n.º 4, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto; margem do batismo da mulher, 1885; registo de nascimento da neta Maria, 1942"
   },
   "21": {
    "nome": "Francelina Rosa da Silva",
@@ -692,18 +694,20 @@ const DADOS = {
   "40": {
    "nome": "António Pinheiro",
    "notas": [
-    "Natural de Gouveia, Amarante. Era caseiro no lugar de Paredes em 1886.",
+    "Natural de Várzea da Ovelha, Marco de Canaveses, segundo o batismo da filha Maria, em 1889. O do filho Francisco, em 1886, dizia que era de Gouveia.",
+    "Era caseiro no lugar de Paredes, em Gouveia, em 1886. Três anos depois vivia no lugar de Belece.",
     "O batismo do filho diz que casou em Gouveia, mas ainda não encontrei o casamento nos livros da freguesia."
    ],
-   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Simão de Gouveia, 1889, assento n.º 4, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
   },
   "41": {
    "nome": "Cristina de Jesus",
    "notas": [
+    "No batismo da filha Maria, em 1889, aparece como Cristina do Carmo.",
     "Natural de Gouveia, Amarante. Era filha de um exposto."
    ],
-   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Simão de Gouveia, 1889, assento n.º 4, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
   },
   "42": {
