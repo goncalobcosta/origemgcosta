@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: apareceram o batismo de Senhorinha Nogueira, em 1690, e quatro casamentos de 1740 a 1753. Entraram 16 lugares novos na árvore.",
   "Bisavó Adelina: mais dois casamentos em São Mamede de Infesta, em 1775 e 1776.",
   "Bisavó Adelina: quatro casamentos em São Mamede de Infesta, de 1751 a 1762, confirmam os nomes que só vinham dos netos.",
   "Bisavó Adelina: apareceu o batismo do filho do abade das Pias, em 1728. Foi o próprio pai quem o batizou, sem o dizer no registo.",
@@ -1997,10 +1998,11 @@ const DADOS = {
   "289": {
    "nome": "Senhorinha Nogueira",
    "notas": [
+    "Nasceu a 23/04/1690 e foi batizada dois dias depois. Tinha 38 anos quando nasceu o filho do abade.",
     "Foi madrinha de batismos nas Pias em 1722 e em 1726. Teve o filho Manuel a 30/09/1728.",
     "Solteira, do lugar de Vila Nova, em São Lourenço das Pias, Lousada. O apelido Nogueira passou dela para os descendentes."
    ],
-   "fonte": "Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Lourenço das Pias, 25/04/1690, Arquivo Distrital do Porto; Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "290": {
@@ -2023,34 +2025,38 @@ const DADOS = {
   "292": {
    "nome": "Manuel dos Santos",
    "notas": [
+    "Casou a 21/01/1745. Era viúvo de Isabel da Silva.",
     "Morreu antes de outubro de 1766, quando casou a filha Maria.",
     "Natural do lugar do Eirado, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 12/10/1766, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 12/10/1766, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "293": {
    "nome": "Quitéria de Paiva",
    "notas": [
+    "Casou a 21/01/1745. Era irmã de Maria da Conceição, que também está na árvore.",
     "Natural do lugar da Lagoa, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "294": {
    "nome": "Manuel Gonçalves",
    "notas": [
+    "Casou a 23/06/1748. A mãe já tinha morrido.",
     "Natural do lugar da Lagoa, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "295": {
    "nome": "Antónia Maria de Jesus",
    "notas": [
+    "Casou a 23/06/1748.",
     "Natural do lugar de Moalde, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "296": {
@@ -2085,7 +2091,7 @@ const DADOS = {
   "299": {
    "nome": "Ana dos Reis",
    "notas": [
-    "Casou a 26/02/1775. Aqui o padre diz que a mãe se chamava Maria Duarte; os casamentos dos filhos, em 1790 e 1798, dizem Maria da Conceição.",
+    "Casou a 26/02/1775. Aqui o padre diz que a mãe se chamava Maria Duarte, mas esse era o nome da avó. A mãe era Maria da Conceição.",
     "Também chamada Ana Maria dos Reis, natural do lugar da Devesa.",
     "De São Mamede de Infesta."
    ],
@@ -2095,17 +2101,19 @@ const DADOS = {
   "300": {
    "nome": "Manuel Domingues",
    "notas": [
+    "Casou a 1/03/1753, na igreja de Leça do Balio. O registo chama-lhe Manuel Domingues de Jesus.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "301": {
    "nome": "Inácia Maria",
    "notas": [
+    "Casou a 1/03/1753. O registo chama-lhe Inácia da Silva, do lugar de Gondivai, em Leça do Balio.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "303": {
@@ -2989,20 +2997,85 @@ const DADOS = {
   "578": {
    "nome": "Francisco Nogueira",
    "notas": [
+    "Já era casado com Maria Fernandes em 1690.",
     "Vivia em Vila Nova, em São Lourenço das Pias, Lousada. Morreu antes de outubro de 1728.",
-    "Muito provável: Senhorinha aparece como filha deles num batismo de 1722. O nome, a idade de solteira e o lugar batem certo."
+    "O batismo de Senhorinha, em 1690, confirma que era filha deles. Tiveram outra filha, Maria, que casou a 22/04/1703."
    ],
-   "fonte": "Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Lourenço das Pias, 25/04/1690, Arquivo Distrital do Porto; Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9c1888cb328642148d7eb450d72c89b6"
   },
   "579": {
    "nome": "Maria Fernandes",
    "notas": [
     "Vivia em Vila Nova, em São Lourenço das Pias, Lousada. Já era viúva em outubro de 1728, quando outra filha, Margarida, foi madrinha do neto.",
-    "Muito provável: Senhorinha aparece como filha deles num batismo de 1722. O nome, a idade de solteira e o lugar batem certo."
+    "O batismo de Senhorinha, em 1690, confirma que era filha deles. Tiveram outra filha, Maria, que casou a 22/04/1703."
    ],
    "fonte": "Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9c1888cb328642148d7eb450d72c89b6"
+  },
+  "584": {
+   "nome": "Domingos António",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "585": {
+   "nome": "Maria Jorge",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "586": {
+   "nome": "André de Paiva",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore: duas filhas dele são antepassadas."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "587": {
+   "nome": "Maria Duarte",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore, com o marido."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "588": {
+   "nome": "Francisco Gonçalves",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Já viúvo, voltou a casar a 4/05/1744, com Josefa Maria de Jesus, que fora enjeitada."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 4/05/1744 e 23/06/1748, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "589": {
+   "nome": "Águeda Pereira",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Morreu antes de maio de 1744."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 4/05/1744 e 23/06/1748, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "590": {
+   "nome": "Manuel Francisco",
+   "notas": [
+    "De Moalde, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "591": {
+   "nome": "Maria Ferreira",
+   "notas": [
+    "De Moalde, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "592": {
    "nome": "Manuel Moreira",
@@ -3057,19 +3130,21 @@ const DADOS = {
   "598": {
    "nome": "António dos Reis",
    "notas": [
+    "Casou a 31/08/1740 com Maria da Conceição, com licença especial da Igreja. Sabia assinar.",
     "Casou duas vezes. O casamento do filho José, em 1774, chama a Maria da Conceição a primeira mulher.",
     "Natural do lugar do Eirado, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 10/08/1774, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 10/08/1774, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "599": {
    "nome": "Maria da Conceição",
    "notas": [
-    "Muito provável: dois registos dão-na como mãe de Ana, mas o casamento da Ana, em 1775, diz Maria Duarte. Pode ser confusão com a madrasta.",
+    "Casou a 31/08/1740. Era viúva de António Marques de Sousa, com quem casara a 8/04/1735.",
+    "Os casamentos de dois netos dão-na como mãe de Ana. Em 1775, um padre escreveu Maria Duarte, que era afinal o nome da avó.",
     "Natural do lugar da Lagoa, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 10/08/1774 e 26/02/1775, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 10/08/1774 e 26/02/1775, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "600": {
@@ -3091,17 +3166,19 @@ const DADOS = {
   "602": {
    "nome": "Damião Lopes",
    "notas": [
+    "Vivia em Gondivai, em Leça do Balio.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "603": {
    "nome": "Maria da Silva",
    "notas": [
+    "Vivia em Gondivai, em Leça do Balio.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "624": {
@@ -4513,6 +4590,38 @@ const DADOS = {
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
+  "1176": {
+   "nome": "Frutuoso Gonçalves",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 4/05/1744, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "1177": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 4/05/1744, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "1178": {
+   "nome": "António Pereira",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 4/05/1744, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "1179": {
+   "nome": "Catarina João",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 4/05/1744, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
   "1184": {
    "nome": "Manuel Moreira",
    "notas": [
@@ -4609,6 +4718,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Mamede de Infesta, 29/09/1790 (casamento do neto Custódio), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "1196": {
+   "nome": "Domingos dos Reis",
+   "notas": [
+    "De São Mamede de Infesta. Pai de António, Basílio, Francisco e Domingos."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "1197": {
+   "nome": "Madalena Antónia",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "1198": {
+   "nome": "André de Paiva",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore: duas filhas dele são antepassadas."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "1199": {
+   "nome": "Maria Duarte",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore, com o marido."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "1280": {
    "nome": "António Francisco",
@@ -12274,6 +12415,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Duas irmãs, uma só árvore",
+   "grau": "Provado",
+   "texto": "Maria da Conceição e Quitéria de Paiva eram irmãs, filhas de André de Paiva e Maria Duarte, da Lagoa, em São Mamede de Infesta. Casaram em 1740 e 1745. Mais de cem anos depois, em 1850, um descendente de Quitéria, José Nogueira, casou com uma descendente de Maria, Felizarda. Eram primos afastados.",
+   "fonte": "Casamentos de São Mamede de Infesta, 31/08/1740 e 21/01/1745, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
   {
    "titulo": "Irmãos que casaram com irmãs",
    "grau": "Provado",
