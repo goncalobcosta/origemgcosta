@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: oito antepassados novos em Aboim (Amarante) e Fervença, até 1673. O batismo de Ana Joaquina (1775) corrigiu o nome de uma avó: era Ana Gonçalves, e não Sebastiana Ribeiro.",
   "Avô António: Maria Pacheca deve ser a Maria batizada a 21/03/1651, em Figueiras, Lousada (muito provável).",
   "Avô António: Gaspar João e Maria Pacheca casaram a 23/04/1674, em Figueiras, Lousada. São quatro antepassados novos, e dois irmãos que casaram com dois irmãos.",
   "Avó Arminda: casamento de Manuel José Teixeira e Ana Joaquina Lopes, a 19/01/1794, em Telões. Dá os oito avós dos noivos, todos novos na árvore.",
@@ -1855,14 +1856,15 @@ const DADOS = {
   },
   "475": {
    "nome": "Ana Mendes",
-   "datas": "† 27/07/1850",
+   "datas": "4/04/1775 – 27/07/1850",
    "notas": [
+    "Nasceu a 4/04/1775 no lugar do Assento, em Telões, e foi batizada três dias depois. O registo diz o nome e a terra dos quatro avós.",
     "Casou em Telões a 19/01/1794, com o nome de Ana Joaquina Lopes. O registo dá os quatro avós.",
     "Morreu a 27/07/1850, no Mosteiro, já viúva, e foi sepultada na igreja de Telões. Muito provável: o registo não diz o nome do marido, mas ele tinha morrido em 1836.",
     "Em 1810 vivia no lugar do Assento, em Telões.",
     "Vivia no lugar do Mosteiro, em Telões, Amarante."
    ],
-   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Óbitos de Telões (Amarante), 1843–1859, imagem 29, Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "batismo de Ana Joaquina, 7/04/1775, Telões, Amarante (batismos 1772–1790, imagens 42–43), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Óbitos de Telões (Amarante), 1843–1859, imagem 29, Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
   },
   "476": {
@@ -2707,10 +2709,12 @@ const DADOS = {
   },
   "950": {
    "nome": "João Lopes",
+   "datas": "n. 6/06/1728",
    "notas": [
+    "Nasceu a 6/06/1728 no Outeiro do Moinho, em Aboim, e foi batizado a 13/06/1728.",
     "Natural de São Pedro de Aboim. O casamento da filha Ana, em 1794, confirma o apelido. Vivia no lugar do Assento, em Telões."
    ],
-   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "fonte": "batismo de João, 13/06/1728, Aboim, Amarante (batismos 1713–1744, imagem 21), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122",
    "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
   },
   "951": {
@@ -4093,19 +4097,23 @@ const DADOS = {
   },
   "1900": {
    "nome": "Jacinto Lopes",
+   "datas": "bat. 25/07/1679",
    "notas": [
-    "Natural de São Pedro de Aboim, segundo o casamento da neta Ana, em 1794."
+    "Do Outeiro do Moinho, em Aboim. Casou a 7/02/1715, com 35 anos, com Ana Gonçalves.",
+    "Teve pelo menos três filhos: Custódio (1716), Francisco (1722), que morreu no Brasil, e João (1728)."
    ],
-   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+   "fonte": "batismo de Ana Joaquina, 7/04/1775, Telões, Amarante (batismos 1772–1790, imagens 42–43), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto; batismos de Aboim, Amarante, 1655–1713, imagem 17",
+   "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
   },
   "1901": {
-   "nome": "Sebastiana Ribeiro",
+   "nome": "Ana Gonçalves",
+   "datas": "bat. 12/04/1689",
    "notas": [
-    "Natural de São Pedro de Aboim, segundo o casamento da neta Ana, em 1794."
+    "Do lugar da Aldeia, em Aboim.",
+    "O casamento da neta, em 1794, chama a esta avó «Sebastiana Ribeira», mas o batismo da mesma neta, em 1775, e o batismo do filho João, em 1728, dizem Ana Gonçalves. Fica o nome dos registos mais antigos."
    ],
-   "fonte": "casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+   "fonte": "batismo de Ana Joaquina, 7/04/1775, Telões, Amarante (batismos 1772–1790, imagens 42–43), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto; batismos de Aboim, Amarante, 1655–1713, imagem 23",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c15ad952e1cf46d493d3a4ba6961c95c"
   },
   "1902": {
    "nome": "António Mendes",
@@ -5451,6 +5459,42 @@ const DADOS = {
    "fonte": "batismos de Manuel, 11/09/1694, Ana, 28/10/1700, e Rosa, 18/06/1702, Telões, Amarante (batismos 1680–1710, imagens 61, 91 e 100), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
+  "3800": {
+   "nome": "Jacinto Lopes",
+   "notas": [
+    "Vivia no Outeiro do Moinho, em Aboim. O filho tinha o mesmo nome.",
+    "Teve também Custódio (1683) e Isabel."
+   ],
+   "fonte": "casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
+  },
+  "3801": {
+   "nome": "Domingas Francisca",
+   "datas": "† antes de 02/1715",
+   "notas": [
+    "Mãe de Jacinto. Já tinha morrido quando o filho casou, em 1715."
+   ],
+   "fonte": "casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
+  },
+  "3802": {
+   "nome": "António Gonçalves",
+   "datas": "† antes de 02/1715",
+   "notas": [
+    "Do lugar da Aldeia, em Aboim. Casou a 26/07/1673.",
+    "Muito provável que este casamento seja o dele: batem os nomes do casal e a terra, e os padrinhos da filha Ana, em 1689, vieram de Paradela, a terra da noiva."
+   ],
+   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
+  },
+  "3803": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "De Paradela, na freguesia de Fervença (Celorico de Basto). Casou em Aboim a 26/07/1673."
+   ],
+   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
+  },
   "3820": {
    "nome": "Domingos Lopes",
    "notas": [
@@ -6149,6 +6193,39 @@ const DADOS = {
    ],
    "fonte": "Batismo de Clara, fim de 1679, Telões, Amarante (batismos de 1652 a 1679, imagem 136), Arquivo Distrital do Porto; Batismo de Sebastiana, 24/01/1646, Telões, Amarante (batismos de 1620 a 1653, imagem 105), Arquivo Distrital do Porto; Batismo dos gémeos Jacinto e Maria, 10/03/1646, Telões, Amarante (batismos de 1620 a 1653, imagem 106), Arquivo Distrital do Porto; Batismo de João, 4/11/1649, Telões, Amarante (batismos de 1620 a 1653, imagem 128), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6597323ccaf9407b8f440311eeaca796"
+  },
+  "7604": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Pai de António, que casou em 1673 e tinha o mesmo nome. Muito provável."
+   ],
+   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
+  },
+  "7605": {
+   "nome": "Maria Gonçalves",
+   "datas": "† antes de 07/1673",
+   "notas": [
+    "Já tinha morrido quando o filho António casou, em 1673. Muito provável."
+   ],
+   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
+  },
+  "7606": {
+   "nome": "Domingos João",
+   "notas": [
+    "De Paradela, em Fervença (Celorico de Basto). Em 1676 foi a Aboim ser padrinho da neta Mariana. Muito provável."
+   ],
+   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto; batismos de Aboim, Amarante, 1655–1713, imagem 14",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
+  },
+  "7607": {
+   "nome": "Catarina Álvares",
+   "notas": [
+    "De Paradela, em Fervença (Celorico de Basto). Muito provável."
+   ],
+   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
   },
   "7640": {
    "nome": "Domingos Lopes",
@@ -7367,6 +7444,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O irmão que morreu no Rio de Janeiro",
+   "grau": "Muito provável",
+   "texto": "Francisco Lopes nasceu em Aboim, Amarante, a 7/11/1722, e emigrou para o Brasil. Morreu em 1756 no Porto do Pilar, no Rio de Janeiro. Em 1770, o irmão Custódio pediu em Lisboa a herança, dizendo-se o único herdeiro. Mas outro irmão, João Lopes, antepassado direto da avó Arminda, ainda teve uma filha em Telões em 1775. Não sabemos porque ficou de fora.",
+   "fonte": "Autos de justificação de Custódio Lopes, 1770, Torre do Tombo (PT/TT/JIM-JJU/002/0132); batismos de Aboim, 1713–1744, imagens 6, 14 e 21",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66a7252f01504455a1a6817e12058624"
+  },
   {
    "titulo": "Dois irmãos casaram com dois irmãos",
    "grau": "Provado",
