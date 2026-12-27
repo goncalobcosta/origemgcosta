@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o casamento de Manuel dos Santos e Ana Joaquina, em Custóias, a 28/02/1796, revela o nome que um borrão tapava, Joaquim José dos Santos, e traz mais seis antepassados.",
   "Mais um século na família da avó Maria: os Seabra, de Leça do Balio, recuam agora até um casamento de 25 de janeiro de 1719. Entram mais 12 antepassados.",
   "Avó Maria: dois casamentos em Leça do Balio, de 1829 e de 1793, trazem mais 16 antepassados. Aparece a família Seabra, de Requarém de Baixo.",
   "Avó Maria: encontrado em Leça da Palmeira o casamento de José dos Santos e Rosa Maria da Silva, de 1855. Entram mais seis antepassados, de Custóias, Leça do Balio e Válega.",
@@ -1644,17 +1645,19 @@ const DADOS = {
   "344": {
    "nome": "Manuel dos Santos",
    "notas": [
+    "Casou com a Ana Joaquina em Custóias, a 28/02/1796. Os pais dele eram de Leça do Balio.",
     "Natural de Custóias, Matosinhos. Já tinha morrido em 1855."
    ],
-   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
   },
   "345": {
    "nome": "Ana Joaquina",
    "notas": [
-    "Natural de Custóias, Matosinhos. Já tinha morrido em 1855."
+    "O registo do casamento, de 1796, chama-lhe Ana Joaquina de Jesus e diz que nasceu em São João de Ver, na Feira.",
+    "O casamento do neto, em 1855, dá-a como natural de Custóias. Já tinha morrido em 1855."
    ],
-   "fonte": "Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
   },
   "346": {
@@ -2410,36 +2413,37 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
   "688": {
-   "nome": "… dos Santos",
+   "nome": "Joaquim José dos Santos",
    "notas": [
-    "Natural de Leça do Balio. O nome próprio está tapado por um borrão de tinta no registo."
+    "Vivia em Leça do Balio. No casamento do filho, em 1796, o padre escreveu que os pais dele eram desconhecidos.",
+    "No registo do casamento do neto, em 1829, o nome próprio está tapado por um borrão de tinta. Foi o de 1796 que o revelou."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "689": {
-   "nome": "Maria Teresa",
+   "nome": "Maria Teresa de Jesus",
    "notas": [
-    "Natural de Leça do Balio."
+    "Vivia em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "690": {
    "nome": "António Ferreira",
    "notas": [
-    "Natural de São João de Ver, na Feira. O nome próprio lê-se mal, por causa da tinta."
+    "Natural de São João de Ver, na Feira."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "691": {
-   "nome": "Josefa Maria",
+   "nome": "Josefa Maria de São José",
    "notas": [
     "Natural de São João de Ver, na Feira."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/bdd8bc35ba8b4fb9be285a48382b387d"
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "692": {
    "nome": "João de Seabra",
@@ -3666,6 +3670,54 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1378": {
+   "nome": "José da Silva",
+   "notas": [
+    "Era da comarca da Maia. O registo não diz a freguesia."
+   ],
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1379": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "Era da comarca da Maia. O registo não diz a freguesia."
+   ],
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1380": {
+   "nome": "Manuel Ferreira",
+   "notas": [
+    "Avô paterno da Ana Joaquina, que nasceu em São João de Ver, na Feira."
+   ],
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1381": {
+   "nome": "Águeda da Silva",
+   "notas": [
+    "Avó paterna da Ana Joaquina, que nasceu em São João de Ver, na Feira."
+   ],
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1382": {
+   "nome": "João Pinto da Cruz",
+   "notas": [
+    "Era de Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "1383": {
+   "nome": "Maria Coelha de Jesus",
+   "notas": [
+    "Era de Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1384": {
    "nome": "Agostinho de Seabra",
@@ -9739,6 +9791,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O nome debaixo do borrão",
+   "grau": "Documentado",
+   "texto": "Em 1829, um borrão de tinta tapou o nome de um avô do noivo no registo de casamento de Joaquim dos Santos, em Leça do Balio. O registo do casamento dos pais do noivo, feito 33 anos antes em Custóias, tem o nome inteiro: Joaquim José dos Santos.",
+   "fonte": "Casamentos de Leça do Balio, 1829; Casamentos de Custóias, 1796, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
   {
    "titulo": "Um irmão padre no casamento",
    "grau": "Documentado",
