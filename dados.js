@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: mais duas gerações em Idães, Felgueiras. João Soares Pereira e Maria Mendes casaram em 1700, na capela do Bom Jesus de Barrosas (muito provável).",
   "Avô António: encontrados os quatro avós do capitão da Barrada, no casamento dos pais dele, em Sousela, em 1732.",
   "Avó Arminda: encontrados os pais de Rosa Leite, do Eirô, em Fervença. Chamavam-se Manuel Luís e Maria Leite.",
   "Avô António: os Sampaio chegam a 1673, em Caramos, Felgueiras. Manuel de Sampaio nasceu gémeo, e o filho dele também teve gémeos, em 1748.",
@@ -2310,9 +2311,10 @@ const DADOS = {
   "791": {
    "nome": "Domingas Mendes Soares",
    "notas": [
+    "Deve ser a Domingas batizada a 27 de novembro de 1702, em Idães, filha de João Soares e Maria Mendes, do lugar do Bom Jesus de Barrosas.",
     "Era do lugar de Barrosas, em Idães, Felgueiras. O apelido Soares passou para a filha."
    ],
-   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
+   "fonte": "Batismo de Domingas em Idães, Felgueiras, 27/11/1702 (batismos de 1655 a 1709, imagem 82), Arquivo Distrital do Porto; batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/134c7cce02a946658430a6dea1c62895"
   },
   "800": {
@@ -3459,6 +3461,25 @@ const DADOS = {
    ],
    "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
+  },
+  "1582": {
+   "nome": "João Soares Pereira",
+   "notas": [
+    "Casou a 8 de fevereiro de 1700, na capela do Bom Jesus de Barrosas. Vinha de Santo Estêvão das Regadas.",
+    "Ficou viúvo e voltou a casar a 27 de julho de 1708, com Maria Freire.",
+    "Ligação muito provável: a Domingas, filha deste casal, nasceu no mesmo lugar, na altura certa, e os apelidos Mendes, Soares e Pereira passaram para ela e para a filha."
+   ],
+   "fonte": "Casamento em Idães, Felgueiras, 8/02/1700 (casamentos de 1657 a 1704, imagens 29 e 30); segundo casamento em Idães, 27/07/1708 (casamentos de 1705 a 1744, imagem 6); batismo de Domingas em Idães, Felgueiras, 27/11/1702 (batismos de 1655 a 1709, imagem 82), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1a0ad76a57a42bf954ab34c42870cac"
+  },
+  "1583": {
+   "nome": "Maria Mendes",
+   "notas": [
+    "Casou a 8 de fevereiro de 1700, na capela do Bom Jesus de Barrosas, no lugar onde vivia. Morreu antes de julho de 1708.",
+    "Ligação muito provável: a Domingas, filha deste casal, nasceu no mesmo lugar, na altura certa, e os apelidos Mendes, Soares e Pereira passaram para ela e para a filha."
+   ],
+   "fonte": "Casamento em Idães, Felgueiras, 8/02/1700 (casamentos de 1657 a 1704, imagens 29 e 30); batismo de Domingas em Idães, Felgueiras, 27/11/1702 (batismos de 1655 a 1709, imagem 82), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1a0ad76a57a42bf954ab34c42870cac"
   },
   "1600": {
    "nome": "Manuel de Bessa",
@@ -5188,6 +5209,39 @@ const DADOS = {
    ],
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "3164": {
+   "nome": "Francisco Soares",
+   "notas": [
+    "Era de Santo Estêvão das Regadas. Morreu antes de julho de 1708."
+   ],
+   "fonte": "Casamento em Idães, Felgueiras, 8/02/1700 (casamentos de 1657 a 1704, imagens 29 e 30); segundo casamento do filho em Idães, 27/07/1708, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1a0ad76a57a42bf954ab34c42870cac"
+  },
+  "3165": {
+   "nome": "Serafina Pereira",
+   "notas": [
+    "Era de Santo Estêvão das Regadas."
+   ],
+   "fonte": "Casamento em Idães, Felgueiras, 8/02/1700 (casamentos de 1657 a 1704, imagens 29 e 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1a0ad76a57a42bf954ab34c42870cac"
+  },
+  "3166": {
+   "nome": "Bento Francisco",
+   "notas": [
+    "Vivia no lugar do Bom Jesus de Barrosas, em Idães."
+   ],
+   "fonte": "Casamento em Idães, Felgueiras, 8/02/1700 (casamentos de 1657 a 1704, imagens 29 e 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1a0ad76a57a42bf954ab34c42870cac"
+  },
+  "3167": {
+   "nome": "Ana Francisca",
+   "notas": [
+    "Vivia no lugar do Bom Jesus de Barrosas, em Idães.",
+    "Em junho de 1700, quatro meses depois de casar a filha Maria, ainda batizou outra filha, Ana. O padrinho foi o genro, João Soares."
+   ],
+   "fonte": "Casamento em Idães, Felgueiras, 8/02/1700 (casamentos de 1657 a 1704, imagens 29 e 30); batismo de Ana em Idães, junho de 1700 (batismos de 1655 a 1709, imagem 77), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1a0ad76a57a42bf954ab34c42870cac"
   },
   "3204": {
    "nome": "Pedro Freire",
