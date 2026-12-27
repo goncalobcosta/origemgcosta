@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Pedro Jorge já vivia na Longra em 1578. É o registo mais antigo deste ramo.",
   "Avó Maria: o antepassado de nome ilegível chamava-se Pedro Jorge. Vivia na Longra, em Várzea da Ovelha, e em 1588 já batizava filhos com Maria Pires.",
   "Avó Maria: batismos de Maria Nogueira, em 1630, e da filha Luísa, em 1666. A família do Arco, na Folhada, já lá vivia em 1587.",
   "Avó Maria: mais quatro antepassados na Folhada, num casamento de 14 de novembro de 1616. Um deles era padre: João Pinheiro, antigo abade de Bustelo.",
@@ -9907,10 +9908,11 @@ const DADOS = {
   "10274": {
    "nome": "Pedro Jorge",
    "notas": [
+    "Já vivia na Longra em 1578. Batizou lá Pedro, a 20 de maio de 1578, e Maria, a 7 de maio de 1581. Estes dois registos não dizem o nome da mãe.",
     "Vivia no lugar da Longra, em Várzea da Ovelha. Com Maria Pires batizou Domingas, a 20 de abril de 1588. Teve também António, nascido a 27 de abril de 1590. Muito provável: batem os nomes do casal e a freguesia.",
     "Já tinha morrido em maio de 1629, quando a filha Isabel casou."
    ],
-   "fonte": "Batismos de Várzea da Ovelha, 1588, 20 de abril, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1578, 20 de maio, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1588, 20 de abril, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
   },
   "10275": {
@@ -11377,6 +11379,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Os pais de Pedro Jorge",
+   "grau": "Por provar",
+   "texto": "Em janeiro de 1562, um Pedro Jorge, do lugar da Quintã, foi padrinho com a irmã em Várzea da Ovelha. Nessa época vivia na Quintã um Jorge Pires. Podem ser o nosso Pedro Jorge e o pai dele, mas falta um registo que ligue a Quintã à Longra.",
+   "fonte": "Batismos de Várzea da Ovelha, 1562, 5 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/75b7b577fa4043a8a53f2792644f5f28"
+  },
   {
    "titulo": "O batismo de Maria Dias",
    "grau": "Por provar",
