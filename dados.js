@@ -3733,7 +3733,7 @@ const DADOS = {
   "3349": {
    "nome": "Francisca Cordeira",
    "notas": [
-    "Leitura provável do apelido.",
+    "O apelido lê-se mal: parece Cordeira, mas também pode ser Cardosa.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
    "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
@@ -3920,7 +3920,7 @@ const DADOS = {
   "3381": {
    "nome": "Francisca Cordeira",
    "notas": [
-    "Leitura provável do apelido.",
+    "O apelido lê-se mal: parece Cordeira, mas também pode ser Cardosa.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
    "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
