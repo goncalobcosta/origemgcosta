@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: António Pinto e Josefa da Cruz casaram em São João de Ver, a 7/05/1712. O registo dá os pais dos dois: mais quatro antepassados.",
   "Avó Maria: os batismos mais antigos de Lourosa levam este ramo a março de 1620. Entram Gaspar André e Margarida Fernandes, de Vila Verde.",
   "Avó Maria: um casamento de 25/07/1649 em Lourosa dá mais quatro antepassados, entre eles Santos de Resende e Gregória Cardosa.",
   "Avó Maria: em Lourosa, dois casamentos de 1681 e 1689 dão oito antepassados novos, entre eles Francisco de França e Maria de Resende.",
@@ -5676,19 +5677,21 @@ const DADOS = {
   "2764": {
    "nome": "António Pinto",
    "notas": [
+    "Casou com a Josefa em São João de Ver, a 7/05/1712, de manhã. Era viúvo de Luísa de Pinho.",
     "Era do lugar de Gueifar, em São João de Ver, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2765": {
    "nome": "Josefa da Cruz",
    "notas": [
+    "Casou com o António em São João de Ver, a 7/05/1712.",
     "Era das Vendas de Baixo, em Lourosa, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2766": {
@@ -7572,6 +7575,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
    "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
+  },
+  "5528": {
+   "nome": "Aires Fernandes",
+   "notas": [
+    "Vivia em São João de Ver, na Feira."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "5529": {
+   "nome": "Catarina Francisca",
+   "notas": [
+    "Vivia em São João de Ver, na Feira."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "5530": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Viveu nas Vendas de Baixo, em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "5531": {
+   "nome": "Mariana Fernandes",
+   "notas": [
+    "Viveu nas Vendas de Baixo, em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
   },
   "5532": {
    "nome": "António Dias Ribeiro",
