@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Teresa Nogueira nasceu a 21 de outubro de 1673. O padrinho foi o avô, Gaspar Dias, da Folhada.",
   "Avó Maria: Rosa de Oliveira nasceu a 31 de março de 1691, no lugar do Brunhedo, em Várzea da Ovelha.",
   "O ramo Queirós, da avó Maria, recuou até 1672: veio de São Simão de Gouveia, em Amarante.",
   "Avó Maria: Luís de Sousa, de Leça do Balio, ficou viúvo da Ana da Silva e voltou a casar a 10/10/1736 com uma vizinha dela, de Requarém de Cima.",
@@ -3984,20 +3985,24 @@ const DADOS = {
   },
   "1284": {
    "nome": "João Teixeira",
+   "datas": "1671 – ?",
    "notas": [
+    "Foi batizado a 30 de agosto de 1671, no lugar do Burgo. Muito provável: batem o nome, os pais e o lugar; o apelido da mãe está muito abreviado.",
     "Casou com Teresa Nogueira a 3 de setembro de 1703.",
     "Nasceu no lugar do Burgo e vivia no lugar do Souto, em Várzea da Ovelha. O filho teve o mesmo nome."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1671, 30 de agosto, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1285": {
    "nome": "Teresa Nogueira",
+   "datas": "21/10/1673 – ?",
    "notas": [
+    "Nasceu a 21 de outubro de 1673 e foi batizada a 26. O padrinho foi o avô, Gaspar Dias.",
     "Casou com João Teixeira a 3 de setembro de 1703. Já tinha morrido em fevereiro de 1733.",
     "Vivia no lugar do Souto, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1673, 26 de outubro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1286": {
@@ -4076,11 +4081,13 @@ const DADOS = {
   },
   "1294": {
    "nome": "António Coelho Monteiro de Carvalho",
+   "datas": "1675 – ?",
    "notas": [
+    "Foi batizado a 9 de abril de 1675, filho de Gaspar Pinheiro e Maria Coelho.",
     "Em 1715 casou com outra mulher, Maria Teresa Pinto da Conceição, no bispado de Lamego. Não foi à cerimónia: um padre representou-o, com procuração.",
     "Vivia no lugar do Pinheiro, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1675, 9 de abril, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1295": {
@@ -6138,19 +6145,21 @@ const DADOS = {
   "2570": {
    "nome": "Belchior Nogueira",
    "notas": [
+    "Em 1667 já tinha uma filha, Maria. O padrinho dela foi o capitão Gaspar Pinheiro.",
     "Já era casado com Maria Dias em fevereiro de 1679, quando batizaram o filho António.",
     "Vivia no lugar do Souto, em Várzea da Ovelha."
    ],
-   "fonte": "Batismos de Várzea da Ovelha, 1679, 9 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1667, 11 de dezembro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1679, 9 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2571": {
    "nome": "Maria Dias",
    "notas": [
+    "O pai, Gaspar Dias, foi padrinho da neta Teresa em 1673.",
     "Já era casada com Belchior Nogueira em fevereiro de 1679, quando batizaram o filho António.",
     "Vivia no lugar do Souto, em Várzea da Ovelha."
    ],
-   "fonte": "Batismos de Várzea da Ovelha, 1679, 9 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1673, 26 de outubro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1679, 9 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2576": {
@@ -8360,6 +8369,24 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
+  },
+  "5142": {
+   "nome": "Gaspar Dias",
+   "notas": [
+    "Vivia no lugar de Aldegão, na Folhada. Em outubro de 1673 foi padrinho da neta Teresa Nogueira, e o padre escreveu «seu avô».",
+    "Muito provável que seja o pai de Maria Dias: o registo não diz de que lado era avô, mas o apelido é o dela."
+   ],
+   "fonte": "Batismos de Várzea da Ovelha, 1673, 26 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72cdab18905346d8a0bdc3bdeb574921"
+  },
+  "5143": {
+   "nome": "Maria de Barros",
+   "notas": [
+    "Em agosto de 1664 era a mulher de Gaspar Dias, de Aldegão, na Folhada. Nesse dia foi madrinha em Várzea da Ovelha.",
+    "Muito provável: nenhum registo diz por escrito que era a mãe de Maria Dias."
+   ],
+   "fonte": "Batismos de Várzea da Ovelha, 1664, 17 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72cdab18905346d8a0bdc3bdeb574921"
   },
   "5156": {
    "nome": "Domingos da Fonseca",
@@ -11402,6 +11429,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O abade que se enganou na data",
+   "grau": "Provado",
+   "texto": "Em outubro de 1673, o abade de Várzea da Ovelha batizou Teresa Nogueira e escreveu mal os dois dias. Fez logo por baixo uma segunda declaração: não nasceu a 14, nasceu a 21; não foi batizada a 21, foi a 26. Graças a ele, sabemos o dia certo 350 anos depois.",
+   "fonte": "Batismos de Várzea da Ovelha, 1673, 26 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72cdab18905346d8a0bdc3bdeb574921"
+  },
   {
    "titulo": "O avô a quem chamavam «Larache»",
    "grau": "Documentado",
