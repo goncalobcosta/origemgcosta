@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: batismos de Ana da Silva (1700), Luís de Sousa e Maria de Sousa (1703), em Leça do Balio.",
   "Avó Maria: João de Seabra e Leonarda de Sousa casaram em Leça do Balio a 20/06/1757. Eram parentes.",
   "Avó Maria: já se sabe quem eram os pais do capitão Manuel Pinheiro de Carvalho. Domingos Pinheiro e Maria Delgada casaram em Tabuado em 1643.",
   "Encontrado o batismo de Luís Pinheiro, em Tabuado, a 8 de outubro de 1672: nasceu antes de os pais casarem.",
@@ -4221,28 +4222,31 @@ const DADOS = {
   "1387": {
    "nome": "Maria de Sousa",
    "notas": [
+    "Batizada em Leça do Balio a 29/03/1703. Casou aos 29 anos. O padrinho, Bernardo de Sousa, vivia na Rua dos Ferradores, no Porto.",
     "Era do lugar de Araújo quando casou, a 21/03/1732.",
     "Natural de Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro; Casamentos de Leça do Balio, 1791, casamento de uma filha, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1703, 29 de março, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro; Casamentos de Leça do Balio, 1791, casamento de uma filha, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1388": {
    "nome": "Luís de Sousa",
    "notas": [
+    "Batizado em Leça do Balio a 28/01/1703. Casou aos 20 anos. O padrinho, Pantaleão Coelho de Sousa, era cirurgião no Porto.",
     "Era do lugar de Araújo. Casou com a Ana em Leça do Balio, a 6/10/1723.",
     "Natural de Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1703, 28 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1389": {
    "nome": "Ana da Silva",
    "notas": [
+    "Batizada em Leça do Balio a 29/04/1700. Muito provável: batem os nomes dos pais, o lugar e a idade. Já era viúva aos 23 anos, quando casou com o Luís.",
     "Era de Requarém de Cima. Já era viúva de Manuel Álvares quando casou com o Luís, em 1723. Morreu antes de fevereiro de 1749.",
     "Natural de Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1700, 29 de abril, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1390": {
@@ -11301,6 +11305,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O padre que já tinha dois filhos",
+   "grau": "Muito provável",
+   "texto": "Miguel de Sousa, irmão do antepassado Agostinho de Seabra, teve dois filhos em Leça do Balio quando era solteiro, de duas mulheres: António em 1711, com a Vicência, e Manuel em 1713, com a Maria. O segundo registo diz que a paternidade era «notória». Em 1719, no casamento do Agostinho, o irmão Miguel de Sousa já aparece como padre. O nome, os pais e o lugar batem certo.",
+   "fonte": "Batismos de Leça do Balio, 27 de julho de 1711 e 23 de julho de 1713; Casamentos de Custóias, 25 de janeiro de 1719, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/abe96ffccff4459ca7ffb3ae3934f749"
+  },
   {
    "titulo": "Casar com um parente, com licença da Igreja",
    "grau": "Provado",
