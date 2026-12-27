@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Vicente Monteiro, abandonado em bebé na Santa Casa do Porto, casou a 27 de abril de 1808 em Soalhães. O registo dá também os avós da noiva.",
   "Avó Maria: um antepassado padre, João de Araújo, de Amarante, pai de Francisco, que casou na Folhada em 1697 (muito provável). E o casamento de Manuel de Araújo e Maria de Queirós, em 1723.",
   "Avó Maria: quatro casamentos de Várzea da Ovelha, entre 1703 e 1736, e um capitão com quinta própria, Gaspar Pinheiro de Carvalho.",
   "Avó Maria: António Pinheiro e Maria Teixeira casaram a 30 de julho de 1753, em Várzea da Ovelha. O registo dá os nomes dos oito avós dos noivos.",
@@ -1267,20 +1268,21 @@ const DADOS = {
   "162": {
    "nome": "Vicente Monteiro",
    "notas": [
+    "Foi abandonado em bebé e criado pela Santa Casa do Porto. Casou com Ana de Oliveira a 27 de abril de 1808, em Soalhães.",
     "O casamento da filha, em 1835, diz que os pais dele eram desconhecidos.",
     "Vivia no lugar de Quintela, em Soalhães, Marco de Canaveses. Já tinha morrido em abril de 1849."
    ],
-   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto; Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
   },
   "163": {
    "nome": "Ana de Oliveira",
    "notas": [
-    "Vivia no lugar de Quintela, em Soalhães.",
+    "Casou com Vicente Monteiro a 27 de abril de 1808.",
     "Vivia no lugar de Quintela, em Soalhães. Já tinha morrido em abril de 1849.",
     "A filha tinha o mesmo nome."
    ],
-   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto; Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
   },
   "172": {
@@ -2627,6 +2629,30 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
+  },
+  "652": {
+   "nome": "António José",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães, no Marco de Canaveses."
+   ],
+   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
+  },
+  "653": {
+   "nome": "Josefa de Oliveira",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães. O filho usou o apelido dela."
+   ],
+   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
+  },
+  "655": {
+   "nome": "Mariana Pinheira",
+   "notas": [
+    "Era solteira e vivia no lugar de Quintela, em Soalhães. O registo não diz quem era o pai da filha."
+   ],
+   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
   },
   "688": {
    "nome": "Joaquim José dos Santos",
@@ -10988,6 +11014,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O enjeitado da Santa Casa do Porto",
+   "grau": "Documentado",
+   "texto": "Vicente Monteiro foi abandonado em bebé e ficou a cargo da Santa Casa do Porto. Foi parar a Soalhães, no Marco, e lá casou a 27 de abril de 1808 com Ana de Oliveira, do lugar de Quintela, onde ele também vivia. Quem eram os pais dele, nem o padre sabia.",
+   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
+  },
   {
    "titulo": "O filho do padre de Amarante",
    "grau": "Muito provável",
