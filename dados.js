@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: mais seis antepassados de Ramalde e Lordelo do Ouro, com casamentos de 1646 e 1676.",
   "Avó Maria: um casal do Seixo, em Ramalde, casou a 28/04/1694, e o registo dá os pais dos dois.",
   "Avó Maria: Domingas Antónia nasceu em 1673 e Manuel Domingues em 1679. Quando casaram, em 1696, ela tinha 23 anos e ele 17.",
   "Avó Maria: Francisco André da Torre, viúvo, casou com a criada, Domingas Francisca, em Custóias, a 9/10/1677. São mais quatro antepassados.",
@@ -7738,19 +7739,22 @@ const DADOS = {
   "5540": {
    "nome": "Domingos Martins",
    "notas": [
+    "Casou com a Margarida André em Ramalde, a 21/09/1676.",
     "Vivia em Custóias. Já tinha morrido em maio de 1696.",
     "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
    ],
-   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Ramalde, 1676, 21 de setembro, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "5541": {
    "nome": "Margarida André",
    "notas": [
+    "Batizada em Ramalde a 26/04/1654. A madrinha foi a tia, Ana Domingues.",
+    "Casou em Ramalde, a 21/09/1676. Era da aldeia do Viso.",
     "Vivia em Custóias.",
     "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
    ],
-   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Ramalde, 1654, 26 de abril, Arquivo Distrital do Porto; Casamentos de Ramalde, 1676, 21 de setembro, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "5542": {
@@ -8982,6 +8986,23 @@ const DADOS = {
    "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
+  "11082": {
+   "nome": "André Afonso, «o novo»",
+   "notas": [
+    "Casou com a Maria João em Ramalde, a 4/06/1646, no mesmo dia que o irmão Bartolomeu. Veio de Lordelo do Ouro.",
+    "Pai muito provável da Margarida: batem os nomes, a aldeia do Viso e as datas."
+   ],
+   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "11083": {
+   "nome": "Maria João",
+   "notas": [
+    "Era da aldeia do Viso, em Ramalde. O pai já tinha morrido quando casou, em 1646."
+   ],
+   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
   "11092": {
    "nome": "Domingos Pires",
    "notas": [
@@ -9880,6 +9901,38 @@ const DADOS = {
    "fonte": "Batismos de Lourosa, 1647, 18 de agosto, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
+  "22164": {
+   "nome": "André Afonso",
+   "notas": [
+    "Da Azenha, em Lordelo do Ouro. Dois filhos casaram no mesmo dia, em 1646."
+   ],
+   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "22165": {
+   "nome": "Maria António",
+   "notas": [
+    "Da Azenha, em Lordelo do Ouro."
+   ],
+   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "22166": {
+   "nome": "Bartolomeu João",
+   "notas": [
+    "Da aldeia do Viso, em Ramalde. Já tinha morrido em junho de 1646."
+   ],
+   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "22167": {
+   "nome": "Ana Domingues",
+   "notas": [
+    "Da aldeia do Viso, em Ramalde."
+   ],
+   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
   "26804": {
    "nome": "Gonçalo Álvares",
    "notas": [
@@ -10359,6 +10412,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos casados no mesmo dia",
+   "grau": "Muito provável",
+   "texto": "A 4 de junho de 1646, os irmãos André e Bartolomeu, da Azenha, em Lordelo do Ouro, casaram em Ramalde com duas moças da aldeia do Viso, Maria João e Ana Domingues. Oito anos depois, a Ana foi madrinha da Margarida, filha do André e da Maria, antepassada da avó Maria.",
+   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
   {
    "titulo": "O viúvo que casou com a criada",
    "grau": "Muito provável",
