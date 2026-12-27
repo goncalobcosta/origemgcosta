@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: apareceu o batismo do filho do abade das Pias, em 1728. Foi o próprio pai quem o batizou, sem o dizer no registo.",
   "Ramo da bisavó Adelina: encontrado em Custóias o casamento de Manuel Moreira de Paiva e Quitéria Maria, de 1 de março de 1772. Entraram mais 12 antepassados.",
   "Ramo da bisavó Adelina: mais 24 antepassados e três casamentos encontrados em São Mamede de Infesta, de 1792, 1798 e 1800. Um deles era neto de um abade.",
   "Avô Manuel, ramo da mãe: mais 12 antepassados. José Ferreira dos Santos e Rosa casaram a 30 de setembro de 1860, em Paranhos. O pai dele já era pedreiro.",
@@ -1370,10 +1371,11 @@ const DADOS = {
   "144": {
    "nome": "Manuel Nogueira",
    "notas": [
+    "Nasceu a 30/09/1728, em Vila Nova, e foi batizado a 3/10/1728. O registo só diz que era filho de Senhorinha, solteira; não diz quem era o pai.",
     "Natural de Vila Nova, em São Lourenço das Pias.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Lourenço das Pias, 3/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "145": {
@@ -1978,19 +1980,21 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "288": {
-   "nome": "José de Andrade",
+   "nome": "José Lucas de Andrade",
    "notas": [
+    "Já era abade das Pias em 1722 e ainda o era em 1734. Foi ele próprio quem batizou o filho, em 1728, sem escrever que era o pai.",
     "Abade de São Lourenço das Pias, em Lousada. Teve um filho, Manuel, com Senhorinha Nogueira, que era solteira. Dizem-no os casamentos de dois netos, em 1793 e em 1800."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Lourenço das Pias, 3/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "289": {
    "nome": "Senhorinha Nogueira",
    "notas": [
+    "Foi madrinha de batismos nas Pias em 1722 e em 1726. Teve o filho Manuel a 30/09/1728.",
     "Solteira, do lugar de Vila Nova, em São Lourenço das Pias, Lousada. O apelido Nogueira passou dela para os descendentes."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "290": {
@@ -2967,6 +2971,24 @@ const DADOS = {
    ],
    "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "578": {
+   "nome": "Francisco Nogueira",
+   "notas": [
+    "Vivia em Vila Nova, em São Lourenço das Pias, Lousada. Morreu antes de outubro de 1728.",
+    "Muito provável: Senhorinha aparece como filha deles num batismo de 1722. O nome, a idade de solteira e o lugar batem certo."
+   ],
+   "fonte": "Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9c1888cb328642148d7eb450d72c89b6"
+  },
+  "579": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Vivia em Vila Nova, em São Lourenço das Pias, Lousada. Já era viúva em outubro de 1728, quando outra filha, Margarida, foi madrinha do neto.",
+    "Muito provável: Senhorinha aparece como filha deles num batismo de 1722. O nome, a idade de solteira e o lugar batem certo."
+   ],
+   "fonte": "Batismos de São Lourenço das Pias, 1722 e 8/09/1726, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9c1888cb328642148d7eb450d72c89b6"
   },
   "592": {
    "nome": "Manuel Moreira",
@@ -12235,8 +12257,8 @@ const DADOS = {
   {
    "titulo": "O abade das Pias",
    "grau": "Provado",
-   "texto": "Quando José Nogueira casou, em 1800, o padre escreveu quem eram os avós dele: o reverendo José de Andrade, que fora abade de São Lourenço das Pias, em Lousada, e Senhorinha Nogueira, solteira. O casamento do irmão António, em 1793, diz o mesmo. O filho do abade, Manuel, saiu de Lousada e casou em São Mamede de Infesta.",
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800 e 4/09/1793, Arquivo Distrital do Porto",
+   "texto": "Quando José Nogueira casou, em 1800, o padre escreveu quem eram os avós dele: o reverendo José de Andrade, que fora abade de São Lourenço das Pias, em Lousada, e Senhorinha Nogueira, solteira. O casamento do irmão António, em 1793, diz o mesmo. O filho do abade, Manuel, saiu de Lousada e casou em São Mamede de Infesta. O batismo é de 3/10/1728: foi o próprio abade quem batizou a criança e assinou o registo. Escreveu apenas «filho de Senhorinha, solteira», sem dizer quem era o pai.",
+   "fonte": "Batismos de São Lourenço das Pias, 3/10/1728; Casamentos de São Mamede de Infesta, 17/07/1800 e 4/09/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   {
