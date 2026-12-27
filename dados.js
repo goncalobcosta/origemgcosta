@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: o ramo dos Leite, de Fervença, chega a 1677, com os casamentos de Sebastião Álvares e de Gonçalo Leite.",
   "Avó Arminda: mais dois casamentos em Fervença, de 1717 e 1722, com oito antepassados novos. Os Leite vinham da Póvoa e de Dafões.",
   "Avó Arminda: encontrado o casamento de Manuel Coelho com Januária Leite, em Fervença, a 17 de junho de 1747. Entram os pais dos dois.",
   "Avó Arminda: encontrado o batismo de Rosa Leite, de 1785, com os nomes dos avós. São Manuel Coelho e Januária Leite, de Fundevila, e Custódia Leite, que era solteira.",
@@ -7808,17 +7809,19 @@ const DADOS = {
   "7474": {
    "nome": "Sebastião Álvares",
    "notas": [
+    "Casou a 25 de janeiro de 1677, em Fervença.",
     "Vivia no lugar de Fundevila, em Fervença, em 1717."
    ],
-   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 25/01/1677 (casamentos de 1676 a 1701, imagem 4), Arquivo Distrital de Braga; casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
   },
   "7475": {
-   "nome": "Francisca",
+   "nome": "Francisca de Medeiros",
    "notas": [
-    "Vivia em Fundevila, em Fervença, e já tinha morrido em novembro de 1717. O apelido lê-se mal: parece «de Melejos»."
+    "Era do lugar dos Cales e casou a 25 de janeiro de 1677. Um Domingos de Medeiros, talvez da família, foi testemunha.",
+    "Vivia em Fundevila, em Fervença, e já tinha morrido em novembro de 1717."
    ],
-   "fonte": "casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 25/01/1677 (casamentos de 1676 a 1701, imagem 4), Arquivo Distrital de Braga; casamento em Fervença, 26/11/1717 (casamentos de 1701 a 1727, imagem 29), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
   },
   "7476": {
@@ -7840,17 +7843,19 @@ const DADOS = {
   "7478": {
    "nome": "Gonçalo Leite",
    "notas": [
+    "Casou a 4 de outubro de 1691, em Fervença.",
     "Vivia no lugar de Dafões, em Fervença. Morreu antes de maio de 1722."
    ],
-   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 4/10/1691 (casamentos de 1676 a 1701, imagem 16), Arquivo Distrital de Braga; casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
   },
   "7479": {
    "nome": "Maria de Moura",
    "notas": [
+    "Era do lugar de Dafões e casou a 4 de outubro de 1691. Um João de Moura foi testemunha.",
     "Vivia no lugar de Dafões, em Fervença. Morreu antes de maio de 1722."
    ],
-   "fonte": "casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 4/10/1691 (casamentos de 1676 a 1701, imagem 16), Arquivo Distrital de Braga; casamento em Fervença, 30/05/1722 (casamentos de 1701 a 1727, imagem 38), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013291"
   },
   "7560": {
