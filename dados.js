@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: apareceu o batismo de Josefa Moreira, que nasceu a 12 de setembro de 1767 no Vilar, em Freixo de Baixo. Confirma os quatro avós dela e um tio padre.",
   "Avô António: o casamento de Manuel Nunes da Cruz e Josefa Pinta, em Castelões de Cepeda, Paredes, a 16 de janeiro de 1731, deu mais quatro antepassados.",
   "Avô António: o casamento de Luís Pacheco e Maria de Sousa, em Lodares, Lousada, a 13 de setembro de 1723, deu quatro antepassados novos.",
   "Avó Arminda: apareceu a morte do fidalgo Egas Moniz, em 1749, com uma doação fingida a um sobrinho. E a de cinco antepassados de Telões, entre 1736 e 1748.",
@@ -1810,9 +1811,10 @@ const DADOS = {
   "473": {
    "nome": "Josefa Moreira",
    "notas": [
+    "Nasceu a 12/09/1767, no Vilar, e foi batizada como Josefa Eugénia pelo padre Manuel Moreira, do mesmo lugar. O registo dá os quatro avós. Casou com 28 anos.",
     "Era do Vilar, em Freixo de Baixo, Amarante. Casou em Telões a 2/02/1796."
    ],
-   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "474": {
@@ -2629,18 +2631,20 @@ const DADOS = {
   "946": {
    "nome": "Francisco Moreira",
    "notas": [
+    "Teve pelo menos três filhas no Vilar: Joana Maria (12/01/1763), Rosa Maria (6/03/1765) e Josefa Eugénia (12/09/1767). O padre Manuel Moreira, que lá vivia, era irmão dele.",
     "Vivia no Vilar, em Freixo de Baixo, Amarante. Em 1844, a Casa do Vilar ainda era da família."
    ],
-   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "947": {
    "nome": "Joana de Macedo",
    "notas": [
+    "O batismo da filha Josefa, em 1767, confirma os pais dela: André de Macedo, do Vilar, e Clara Carvalha, do Combe.",
     "Deve ter nascido entre 1735 e 1736: a mãe casou em abril de 1735 e morreu em outubro de 1736. O batismo ainda não apareceu, nem em Telões nem em Freixo de Baixo.",
     "Vivia no Vilar, em Freixo de Baixo, Amarante, o lugar do pai."
    ],
-   "fonte": "óbito de Clara Carvalha, 6/10/1736, Telões, Amarante (óbitos 1729–1770, imagem 22), Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; óbito de Clara Carvalha, 6/10/1736, Telões, Amarante (óbitos 1729–1770, imagem 22), Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "948": {
@@ -3922,39 +3926,43 @@ const DADOS = {
   "1892": {
    "nome": "Francisco Ribeiro",
    "notas": [
+    "O batismo da neta Josefa, em 1767, confirma que era de Carneiro.",
     "Casou em Telões, Amarante, a 21 de dezembro de 1718.",
     "Natural de Carneiro."
    ],
-   "fonte": "casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1893": {
    "nome": "Ana Moreira",
    "notas": [
+    "Um filho, Manuel Moreira, foi padre e batizou duas das sobrinhas.",
     "Foi batizada a 4/02/1683, em Telões. O registo chama-lhe «filha do tenente António Moreira», do lugar de Rio Mau. Casou com 35 anos.",
     "Casou em Telões, Amarante, a 21 de dezembro de 1718.",
     "Era do lugar de Rio Mau, em Telões, Amarante. O apelido Moreira deste ramo vem dela."
    ],
-   "fonte": "Batismo de Ana, 4/02/1683, Telões, Amarante (batismos de 1680 a 1710, imagem 13), Arquivo Distrital do Porto; casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; Batismo de Ana, 4/02/1683, Telões, Amarante (batismos de 1680 a 1710, imagem 13), Arquivo Distrital do Porto; casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1894": {
    "nome": "André de Macedo",
    "notas": [
+    "O batismo da neta Josefa, em 1767, confirma o lugar do Vilar e o nome da mulher.",
     "Casou em Telões, Amarante, a 18 de abril de 1735.",
     "Natural de Freixo de Baixo, Amarante. Vivia no lugar do Vilar."
    ],
-   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1895": {
    "nome": "Clara Carvalho",
    "notas": [
+    "Era do lugar do Combe, segundo o batismo da neta Josefa, em 1767.",
     "Morreu a 6 de outubro de 1736, no Combe, só ano e meio depois de casar. O registo chama-lhe mulher de André de Macedo.",
     "Casou em Telões, Amarante, a 18 de abril de 1735.",
     "Natural de Telões, Amarante."
    ],
-   "fonte": "óbito de Clara Carvalha, 6/10/1736, Telões, Amarante (óbitos 1729–1770, imagem 22), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; óbito de Clara Carvalha, 6/10/1736, Telões, Amarante (óbitos 1729–1770, imagem 22), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1904": {
