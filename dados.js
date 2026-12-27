@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: João de Seabra e Leonarda de Sousa casaram em Leça do Balio a 20/06/1757. Eram parentes.",
   "Avó Maria: já se sabe quem eram os pais do capitão Manuel Pinheiro de Carvalho. Domingos Pinheiro e Maria Delgada casaram em Tabuado em 1643.",
   "Encontrado o batismo de Luís Pinheiro, em Tabuado, a 8 de outubro de 1672: nasceu antes de os pais casarem.",
   "Nova história: um criado, uma moça solteira e um casamento três anos depois, em Tabuado, no século XVII.",
@@ -2710,18 +2711,20 @@ const DADOS = {
   "692": {
    "nome": "João de Seabra",
    "notas": [
+    "Casou com a Leonarda em Leça do Balio, a 20/06/1757. Eram parentes e precisaram de uma dispensa da Igreja. Um ano antes, foi testemunha noutro casamento e assinou.",
     "Vivia em Requarém de Baixo, em Leça do Balio.",
     "Já tinha morrido em novembro de 1793."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1757, 20 de junho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "693": {
    "nome": "Leonarda de Sousa",
    "notas": [
+    "Era do lugar de Araújo quando casou, a 20/06/1757, com um parente.",
     "Vivia em Requarém de Baixo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1757, 20 de junho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "694": {
@@ -4190,10 +4193,11 @@ const DADOS = {
   "1384": {
    "nome": "Agostinho de Seabra",
    "notas": [
+    "Teve também uma filha, Catarina, que casou em 1765. Esse registo confirma os nomes dos pais dele.",
     "Casou com a Francisca em Custóias, a 25/01/1719. O padre Miguel de Sousa, irmão dele, esteve na cerimónia.",
     "Natural de Leça do Balio. Vivia em Requarém de Baixo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1765, 16 de janeiro, casamento da filha Catarina, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1385": {
@@ -6402,12 +6406,12 @@ const DADOS = {
   "2770": {
    "nome": "Manuel Domingues",
    "notas": [
+    "O casamento da neta Catarina, em 1765, confirma que ele e a Domingas eram os pais da Francisca.",
     "Nasceu a 18/02/1679, em Custóias. Casou aos 17 anos.",
     "Casou com a Domingas em Custóias, a 16/05/1696. O pai dele já tinha morrido.",
-    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719.",
     "Vivia no lugar de Custóias."
    ],
-   "fonte": "Batismos de Custóias, 1679, 18 de fevereiro, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1765, 16 de janeiro, casamento da neta Catarina, Arquivo Distrital do Porto; Batismos de Custóias, 1679, 18 de fevereiro, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2771": {
@@ -8481,8 +8485,7 @@ const DADOS = {
    "nome": "Domingos Martins",
    "notas": [
     "Casou com a Margarida André em Ramalde, a 21/09/1676.",
-    "Vivia em Custóias. Já tinha morrido em maio de 1696.",
-    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+    "Vivia em Custóias. Já tinha morrido em maio de 1696."
    ],
    "fonte": "Casamentos de Ramalde, 1676, 21 de setembro, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
@@ -8492,8 +8495,7 @@ const DADOS = {
    "notas": [
     "Batizada em Ramalde a 26/04/1654. A madrinha foi a tia, Ana Domingues.",
     "Casou em Ramalde, a 21/09/1676. Era da aldeia do Viso.",
-    "Vivia em Custóias.",
-    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+    "Vivia em Custóias."
    ],
    "fonte": "Batismos de Ramalde, 1654, 26 de abril, Arquivo Distrital do Porto; Casamentos de Ramalde, 1676, 21 de setembro, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
@@ -8501,8 +8503,7 @@ const DADOS = {
   "5542": {
    "nome": "Manuel António",
    "notas": [
-    "Vivia em Custóias.",
-    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+    "Vivia em Custóias."
    ],
    "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
@@ -8510,8 +8511,7 @@ const DADOS = {
   "5543": {
    "nome": "Margarida Francisca",
    "notas": [
-    "Vivia em Custóias.",
-    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+    "Vivia em Custóias."
    ],
    "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
@@ -11301,6 +11301,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Casar com um parente, com licença da Igreja",
+   "grau": "Provado",
+   "texto": "Em 1757, João de Seabra e Leonarda de Sousa, antepassados da avó Maria, casaram em Leça do Balio. Eram parentes, e a Igreja não o permitia sem licença: tiveram de mostrar ao padre a dispensa passada no Porto. O registo não diz qual era o parentesco.",
+   "fonte": "Casamentos de Leça do Balio, 1757, 20 de junho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03784a054d1a4823aae568510fc90177"
+  },
   {
    "titulo": "O capitão e as irmãs",
    "grau": "Muito provável",
