@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Aboim, Amarante: provado que Jacinto Lopes era filho de Domingos João, que morreu em 1690. Encontrada também a morte de Domingas Francisca (1707) e a história de um irmão que caiu de um castanheiro.",
   "Aboim, Amarante: Jacinto Lopes deve ter nascido em 1656, filho de Domingos João e Benta Lopes, um casal que já estava na árvore por outra filha. Nova também a mãe de Domingos, Maria João, que morreu em 1664.",
   "Nevogilde, Lousada: Gaspar João nasceu a 19/08/1654. Encontrados também os óbitos da mulher, Maria Pacheca (1706), da mãe, Isabel Antónia (1687), e muito provavelmente do pai (1665).",
   "Avó Arminda: oito antepassados novos em Aboim (Amarante) e Fervença, até 1673. O batismo de Ana Joaquina (1775) corrigiu o nome de uma avó: era Ana Gonçalves, e não Sebastiana Ribeiro.",
@@ -5473,30 +5474,32 @@ const DADOS = {
    "nome": "Jacinto Lopes",
    "datas": "bat. 8/10/1656",
    "notas": [
-    "Muito provável: foi batizado a 8 de outubro de 1656, em Aboim. O nome era raro, a mãe era Lopes e a idade bate, mas nenhum registo adulto diz o nome dos pais.",
+    "Foi batizado a 8 de outubro de 1656, em Aboim. Em 1690, no óbito do pai, aparece como filho, com a irmã Maria Lopes.",
     "Vivia no Outeiro do Moinho, em Aboim. O filho tinha o mesmo nome.",
     "Teve também Custódio (1683) e Isabel."
    ],
-   "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
   },
   "3801": {
    "nome": "Domingas Francisca",
-   "datas": "† antes de 02/1715",
+   "datas": "† 21/11/1707",
    "notas": [
+    "Morreu a 21 de novembro de 1707, no Outeiro do Moinho, de repente: o padre escreveu que lhe deu «um estupor», nome antigo de um ataque. Na véspera tinha ido confessar-se e comungar.",
     "Mãe de Jacinto. Já tinha morrido quando o filho casou, em 1715."
    ],
-   "fonte": "casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingas Francisca, 21/11/1707, Aboim, Amarante (óbitos 1657–1773, imagem 17), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
   },
   "3802": {
    "nome": "António Gonçalves",
    "datas": "† antes de 02/1715",
    "notas": [
+    "Talvez seja o António Gonçalves que morreu em Aboim a 18/08/1708, deixando mulher viva. O registo não diz o lugar, e o nome era comum.",
     "Do lugar da Aldeia, em Aboim. Casou a 26/07/1673.",
     "Muito provável que este casamento seja o dele: batem os nomes do casal e a terra, e os padrinhos da filha Ana, em 1689, vieram de Paradela, a terra da noiva."
    ],
-   "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "óbito de António Gonçalves, 18/08/1708, Aboim, Amarante (óbitos 1657–1773, imagem 17), Arquivo Distrital do Porto; casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto; casamento de Jacinto Lopes e Ana Gonçalves, 7/02/1715, Aboim, Amarante (casamentos 1700–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
   },
   "3803": {
@@ -6109,10 +6112,12 @@ const DADOS = {
   "7251": {
    "nome": "Maria Lopes",
    "notas": [
+    "Deve ser a Maria Lopes, viúva, do lugar da Aldeia, que morreu em Aboim a 3/10/1713.",
+    "Em 1690, no óbito do pai, aparece com o irmão Jacinto Lopes.",
     "Casou em Aboim a 12/07/1662.",
     "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
    ],
-   "fonte": "Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; óbito de Maria Lopes, 3/10/1713, Aboim, Amarante (óbitos 1657–1773, imagem 19), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
   },
   "7560": {
@@ -6208,12 +6213,13 @@ const DADOS = {
   },
   "7600": {
    "nome": "Domingos João",
+   "datas": "† 22/02/1690",
    "notas": [
+    "Morreu a 22 de fevereiro de 1690, em Aboim. Os filhos Jacinto Lopes e Maria Lopes ficaram obrigados às missas, por uma escritura que ele lhes tinha feito.",
     "Vivia em Aboim. Em 1664 ficou herdeiro e testamenteiro da mãe.",
-    "Muito provável: depende de Jacinto Lopes ser o menino batizado em 1656.",
     "Entra duas vezes na árvore: é também antepassado por outro filho do casal, Maria Lopes."
    ],
-   "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; batismo de Cecília, 12/02/1663, Aboim (batismos 1655–1713, imagem 7), Arquivo Distrital do Porto; óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; batismo de Cecília, 12/02/1663, Aboim (batismos 1655–1713, imagem 7), Arquivo Distrital do Porto; óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/76ea142c24334596b9871fdff550f446"
   },
   "7601": {
@@ -6221,7 +6227,6 @@ const DADOS = {
    "datas": "† 8/08/1669",
    "notas": [
     "Morreu em Aboim, com testamento. O apelido do filho, Lopes, vem dela.",
-    "Muito provável: depende de Jacinto Lopes ser o menino batizado em 1656.",
     "Entra duas vezes na árvore: é também antepassada por outro filho do casal, Maria Lopes."
    ],
    "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; óbito de Benta Lopes, 8/08/1669, Aboim, Amarante (óbitos 1657–1773, imagem 7), Arquivo Distrital do Porto",
@@ -6899,12 +6904,14 @@ const DADOS = {
   },
   "14502": {
    "nome": "Domingos João",
+   "datas": "† 22/02/1690",
    "notas": [
+    "Morreu a 22 de fevereiro de 1690, em Aboim. Os filhos Jacinto Lopes e Maria Lopes ficaram obrigados às missas, por uma escritura que ele lhes tinha feito.",
     "Entra duas vezes na árvore: é também antepassado por outro filho do casal, Jacinto Lopes.",
     "Vivia em Aboim. Teve pelo menos quatro filhos: Maria, Ângela, Jacinto (1656) e Cecília (1663). Em 1664 ficou herdeiro da mãe.",
     "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
    ],
-   "fonte": "batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; batismo de Cecília, 12/02/1663, Aboim (batismos 1655–1713, imagem 7), Arquivo Distrital do Porto; óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos João, 22/02/1690, Aboim, Amarante (óbitos 1657–1773, imagem 12), Arquivo Distrital do Porto; batismo de Jacinto, 8/10/1656, Aboim, Amarante (batismos 1655–1713, imagem 5), Arquivo Distrital do Porto; batismo de Cecília, 12/02/1663, Aboim (batismos 1655–1713, imagem 7), Arquivo Distrital do Porto; óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
   },
   "14503": {
@@ -7502,6 +7509,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A queda do castanheiro",
+   "grau": "Muito provável",
+   "texto": "A 3 de novembro de 1693, em Aboim, Domingos Lopes, solteiro, morreu ao cair de um castanheiro. O padre só teve tempo de o confessar. O irmão, Jacinto Lopes, ficou encarregado das missas. O nome Jacinto era raro na aldeia, por isso deve ser o antepassado da avó Arminda.",
+   "fonte": "óbito de Domingos Lopes, 3/11/1693, Aboim, Amarante (óbitos 1657–1773, imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2b4f40b4c3d746ba97da434d88735a17"
+  },
   {
    "titulo": "O irmão que morreu no Rio de Janeiro",
    "grau": "Muito provável",
