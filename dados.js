@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: Luís Pacheco foi batizado a 28 de outubro de 1685, em Nevogilde, Lousada, e o padrinho foi o abade. Era um de pelo menos cinco irmãos, do lugar de Lagoas.",
   "Avó Arminda: Josefa Moreira, do Vilar, morreu a 12 de abril de 1817, na Covilhã (Telões, Amarante), com 49 anos.",
   "Avô António: mais uma geração em Lodares, Lousada. Santos Nunes e Maria Gonçalves, de Melote, casaram a 27 de janeiro de 1613. São, muito provavelmente, os pais de Anastácia Nunes, batizada em 1616.",
   "Avó Arminda: Manuel José Teixeira, do Assento (Telões, Amarante), morreu a 27 de dezembro de 1836. E uma história nova: a passagem dos franceses por Telões, em 1809.",
@@ -2454,11 +2455,13 @@ const DADOS = {
   },
   "874": {
    "nome": "Luís Pacheco",
+   "datas": "bat. 28/10/1685",
    "notas": [
+    "Foi batizado a 28 de outubro de 1685, em Nevogilde. O padrinho foi o abade da freguesia, Luís Freire, e deve vir daí o nome. Casou aos 37 anos.",
     "Casou a 13/09/1723, em Lodares. Os pais já tinham morrido.",
     "De Nevogilde, Lousada."
    ],
-   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "batismo de Luís, 28/10/1685, Nevogilde, Lousada (batismos 1598–1720, imagem 107), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "875": {
@@ -3662,9 +3665,10 @@ const DADOS = {
   "1748": {
    "nome": "Gaspar João",
    "notas": [
-    "Morador em Nevogilde, Lousada, num lugar que parece ser Lagoas. Já tinha morrido em 1723."
+    "Teve pelo menos cinco filhos em Nevogilde: Constantino (1683), Luís (1685), Jerónima (1688), Rosa (1689) e António (1692).",
+    "Morador em Nevogilde, Lousada, no lugar de Lagoas. Já tinha morrido em 1723."
    ],
-   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "batismos dos filhos, 1683–1692, Nevogilde (batismos 1598–1720, imagens 105, 107, 111, 113 e 119), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1749": {
@@ -3672,7 +3676,7 @@ const DADOS = {
    "notas": [
     "Moradora em Nevogilde, Lousada. Já tinha morrido em 1723. O apelido do filho, Pacheco, vem dela."
    ],
-   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "batismo de Luís, 28/10/1685, Nevogilde, Lousada (batismos 1598–1720, imagem 107), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1750": {
