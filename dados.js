@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Manuel da Silva e Domingas Francisca, de Custóias, casaram a 29/01/1709. O registo dá mais quatro antepassados.",
   "Avó Maria: o casamento de Manuel Ferreira e Águeda da Silva, em São João de Ver, a 5/11/1719, deu mais quatro antepassados.",
   "Avó Maria: António Pinto e Josefa da Cruz casaram em São João de Ver, a 7/05/1712. O registo dá os pais dos dois: mais quatro antepassados.",
   "Avó Maria: os batismos mais antigos de Lourosa levam este ramo a março de 1620. Entram Gaspar André e Margarida Fernandes, de Vila Verde.",
@@ -5786,17 +5787,20 @@ const DADOS = {
   "2772": {
    "nome": "Manuel da Silva",
    "notas": [
+    "Casou com a Domingas a 29/01/1709. Foi em Leça do Balio, porque Custóias estava a fazer a igreja nova.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento do filho, em 1732.",
     "Era de Custóias."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2773": {
    "nome": "Domingas Francisca",
    "notas": [
+    "Casou com o Manuel a 29/01/1709. A mãe dela já tinha morrido.",
     "Era de Custóias."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2774": {
@@ -7681,6 +7685,43 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
+  },
+  "5544": {
+   "nome": "Mateus da Silva",
+   "notas": [
+    "Vivia em Custóias. Já tinha morrido em janeiro de 1709.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento do filho, em 1732."
+   ],
+   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "5545": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Vivia em Custóias.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento do filho, em 1732."
+   ],
+   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "5546": {
+   "nome": "Francisco André",
+   "notas": [
+    "Vivia no lugar de Gondivinho, em Custóias.",
+    "Outro filho, o Domingos, casou em 1697 e, já viúvo, outra vez em 1708.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento do filho, em 1732."
+   ],
+   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "5547": {
+   "nome": "Domingas Francisca",
+   "notas": [
+    "Vivia no lugar de Gondivinho, em Custóias. Morreu entre abril de 1697 e outubro de 1708.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento do filho, em 1732."
+   ],
+   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "6408": {
    "nome": "Pedro Freire",
@@ -10123,6 +10164,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A freguesia que ficou sem igreja",
+   "grau": "Documentado",
+   "texto": "Em 1709, Custóias estava a construir a igreja nova. Enquanto a obra durou, a gente da terra ia à missa, casava e recebia os sacramentos em Leça do Balio, com licença do vigário da Ordem de Malta. Foi lá que casaram, a 29 de janeiro, Manuel da Silva e Domingas Francisca, antepassados da avó Maria.",
+   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
   {
    "titulo": "Quando a igreja de Lourosa esteve fechada",
    "grau": "Documentado",
