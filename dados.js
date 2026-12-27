@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: mais dois casamentos em São Mamede de Infesta, em 1775 e 1776.",
   "Bisavó Adelina: quatro casamentos em São Mamede de Infesta, de 1751 a 1762, confirmam os nomes que só vinham dos netos.",
   "Bisavó Adelina: apareceu o batismo do filho do abade das Pias, em 1728. Foi o próprio pai quem o batizou, sem o dizer no registo.",
   "Ramo da bisavó Adelina: encontrado em Custóias o casamento de Manuel Moreira de Paiva e Quitéria Maria, de 1 de março de 1772. Entraram mais 12 antepassados.",
@@ -1393,19 +1394,21 @@ const DADOS = {
   "146": {
    "nome": "António José dos Santos",
    "notas": [
+    "Casou a 22/12/1776, em São Mamede de Infesta.",
     "Do lugar da Aldeia. Os casamentos de três netas chamam-lhe António José dos Santos; o do neto José, em 1850, só José dos Santos.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "147": {
    "nome": "Ana Maria",
    "notas": [
+    "Casou a 22/12/1776, em São Mamede de Infesta.",
     "Do lugar da Lagoa, em São Mamede de Infesta.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "148": {
@@ -2020,9 +2023,10 @@ const DADOS = {
   "292": {
    "nome": "Manuel dos Santos",
    "notas": [
+    "Morreu antes de outubro de 1766, quando casou a filha Maria.",
     "Natural do lugar do Eirado, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 12/10/1766, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "293": {
@@ -2071,19 +2075,21 @@ const DADOS = {
   "298": {
    "nome": "Manuel Lopes",
    "notas": [
+    "Casou a 26/02/1775, em São Mamede de Infesta.",
     "Também chamado Manuel da Silva Lopes, natural do lugar da Ermida.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 26/02/1775, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "299": {
    "nome": "Ana dos Reis",
    "notas": [
+    "Casou a 26/02/1775. Aqui o padre diz que a mãe se chamava Maria Duarte; os casamentos dos filhos, em 1790 e 1798, dizem Maria da Conceição.",
     "Também chamada Ana Maria dos Reis, natural do lugar da Devesa.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 26/02/1775, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "300": {
@@ -3051,17 +3057,19 @@ const DADOS = {
   "598": {
    "nome": "António dos Reis",
    "notas": [
+    "Casou duas vezes. O casamento do filho José, em 1774, chama a Maria da Conceição a primeira mulher.",
     "Natural do lugar do Eirado, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 10/08/1774, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "599": {
    "nome": "Maria da Conceição",
    "notas": [
+    "Muito provável: dois registos dão-na como mãe de Ana, mas o casamento da Ana, em 1775, diz Maria Duarte. Pode ser confusão com a madrasta.",
     "Natural do lugar da Lagoa, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 10/08/1774 e 26/02/1775, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "600": {
@@ -12266,6 +12274,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Irmãos que casaram com irmãs",
+   "grau": "Provado",
+   "texto": "Em 1751, José da Silva Lopes, de Moalde, casou com Maria da Silva, da Bouça. Onze anos depois, a 2/10/1762, um irmão dele, André, casou com uma irmã dela, Custódia. As duas famílias eram de São Mamede de Infesta.",
+   "fonte": "Casamentos de São Mamede de Infesta, 5/09/1751 e 2/10/1762, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/51cf735463de4539a2d13c094bfe5668"
+  },
   {
    "titulo": "Os enjeitados que casaram em São Mamede",
    "grau": "Provado",
