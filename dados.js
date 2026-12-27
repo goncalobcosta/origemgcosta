@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: encontrado o casamento de Manuel Coelho com Januária Leite, em Fervença, a 17 de junho de 1747. Entram os pais dos dois.",
   "Avó Arminda: encontrado o batismo de Rosa Leite, de 1785, com os nomes dos avós. São Manuel Coelho e Januária Leite, de Fundevila, e Custódia Leite, que era solteira.",
   "Avô António: mais duas gerações em Idães, Felgueiras. João Soares Pereira e Maria Mendes casaram em 1700, na capela do Bom Jesus de Barrosas (muito provável).",
   "Avô António: encontrados os quatro avós do capitão da Barrada, no casamento dos pais dele, em Sousela, em 1732.",
@@ -4950,17 +4951,19 @@ const DADOS = {
   "1868": {
    "nome": "Manuel Coelho",
    "notas": [
+    "Casou a 17 de junho de 1747, em Fervença. Assinou com uma cruz e quatro bolinhas, uma em cada canto.",
     "Vivia no lugar de Fundevila, em Fervença. Aparece como avô nos batismos de Rosa, em 1785, e de Manuel, em 1788."
    ],
-   "fonte": "batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga; batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013273"
   },
   "1869": {
    "nome": "Januária Leite",
    "notas": [
+    "Era do lugar de Dafões, em Fervença, e casou a 17 de junho de 1747. O pai foi testemunha.",
     "Vivia no lugar de Fundevila, em Fervença, com o marido, Manuel Coelho."
    ],
-   "fonte": "batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga",
+   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga; batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013273"
   },
   "1871": {
@@ -6669,6 +6672,38 @@ const DADOS = {
    ],
    "fonte": "óbito de Domingas, solteira, 29/04/1744, Aboim, Amarante (óbitos 1701–1765, imagem 18), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2a0d8d328b5141eead44e1a68ad7f987"
+  },
+  "3736": {
+   "nome": "Domingos Coelho",
+   "notas": [
+    "Vivia no lugar de Fundevila, em Fervença. Já era viúvo quando o filho Manuel casou, em 1747."
+   ],
+   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
+  },
+  "3737": {
+   "nome": "Maria Álvares",
+   "notas": [
+    "Vivia em Fundevila, em Fervença. Morreu antes de junho de 1747."
+   ],
+   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
+  },
+  "3738": {
+   "nome": "José Leite",
+   "notas": [
+    "Vivia no lugar de Dafões, em Fervença. Foi testemunha no casamento da filha Januária, em 1747."
+   ],
+   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
+  },
+  "3739": {
+   "nome": "Luísa Leite",
+   "notas": [
+    "Vivia no lugar de Dafões, em Fervença, com o marido, José Leite."
+   ],
+   "fonte": "casamento em Fervença, 17/06/1747 (casamentos de 1727 a 1765, imagem 51), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013292"
   },
   "3776": {
    "nome": "Rodrigues (nome próprio ilegível)",
