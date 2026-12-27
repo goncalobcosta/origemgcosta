@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Mais quatro antepassados da avó Arminda em Telões, Amarante: os pais de um casal que casou a 19 de agosto de 1657. O apelido Fonseca recua mais uma geração.",
   "Mais 44 antepassados do avô António em Novelas, Penafiel: oito casamentos, de 1627 a 1778.",
   "Encontrado o batismo de António Teixeira de Araújo, do lado da avó Arminda: nasceu no Rego, Celorico de Basto, a 11 de março de 1720. O registo confirma os pais, João Teixeira e Mariana de Araújo.",
   "Mais oito antepassados em Santiago, Penafiel: dois casamentos, de 1723 e 1736. A família já era de Novelhe em 1736.",
@@ -5614,17 +5615,19 @@ const DADOS = {
   "7566": {
    "nome": "Manuel Fernandes",
    "notas": [
+    "Casou a 19/08/1657. Muito provável: a folha está rasgada no nome próprio, mas batem o apelido, o nome da noiva e o lugar de Covelas.",
     "Vivia em Covelas de Cima, Telões, Amarante."
    ],
-   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
+   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto; casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
    "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
   },
   "7567": {
    "nome": "Isabel de Afonseca",
    "notas": [
+    "Casou a 19/08/1657. Antes de casar vivia no lugar da Grã, em Telões. O apelido já vinha da mãe.",
     "Vivia em Covelas de Cima, Telões, Amarante. É dela que vem o apelido Fonseca."
    ],
-   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
+   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto; casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
    "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
   },
   "7574": {
@@ -6238,6 +6241,42 @@ const DADOS = {
     "O nome vem abreviado, «C.na». A neta teve o mesmo nome."
    ],
    "fonte": "casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15132": {
+   "nome": "Manuel Fernandes",
+   "notas": [
+    "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
+    "De Covelas, em Telões, Amarante."
+   ],
+   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15133": {
+   "nome": "Ana ou Antónia (nome cortado)",
+   "notas": [
+    "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
+    "A folha está rasgada: do nome só se lê «An»."
+   ],
+   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15134": {
+   "nome": "André Fernandes",
+   "notas": [
+    "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
+    "Do lugar da Grã, em Telões, Amarante."
+   ],
+   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15135": {
+   "nome": "Paula da Fonseca",
+   "notas": [
+    "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
+    "Do lugar da Grã, em Telões, Amarante. O apelido está cortado no fim da linha, mas a filha chamava-se Fonseca."
+   ],
+   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15148": {
