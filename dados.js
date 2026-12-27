@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "António Teixeira de Araújo e Jerónima Alves casaram no Rego a 17/04/1757. Eram parentes, e o registo confirma uma ligação que era só muito provável.",
   "Mais 16 antepassados à volta de Penafiel: dois casamentos em Santiago, de 1804 e 1807, dão outra geração inteira.",
   "António Coelho de Oliveira nasceu a 13/01/1851, em Novelhe, Penafiel.",
   "Doze antepassados novos em Santiago, Penafiel: o casamento de António de Oliveira e Maria Coelho, de 1845, dá os pais e os avós dos dois.",
@@ -1817,7 +1818,7 @@ const DADOS = {
   "477": {
    "nome": "Ana Maria Alves",
    "notas": [
-    "Nasceu a 15/08/1768 em Alijó, Rego. O batismo dá os quatro avós. A mãe vem como Jerónima Gonçalves e não Alves, mas batem o pai, o lugar e o apelido Magalhães da família dela: é muito provável ser a mesma.",
+    "Nasceu a 15/08/1768 em Alijó, Rego. O batismo dá os quatro avós. A mãe vem como Jerónima Gonçalves, mas o casamento dos pais, em 1757, confirma que é Jerónima Alves: batem o marido e os pais dos dois.",
     "Vivia no lugar da Barrega, em Borba da Montanha, em 1797.",
     "A família dela era de São Bartolomeu do Rego, também em Celorico de Basto."
    ],
@@ -2648,19 +2649,21 @@ const DADOS = {
   "954": {
    "nome": "António Teixeira",
    "notas": [
+    "Casou no Rego a 17/04/1757 com Jerónima Alves. Eram parentes em quarto grau e precisaram de dispensa.",
     "O nome completo era António Teixeira de Araújo. Vivia em Alijó, no Rego.",
     "De São Bartolomeu do Rego, Celorico de Basto."
    ],
-   "fonte": "Rego (São Bartolomeu), Celorico de Basto, casamentos 1768–1824, imagens 50–51; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "fonte": "casamento de António Teixeira de Araújo e Jerónima Alves, 17/04/1757, Rego (São Bartolomeu), Celorico de Basto (casamentos 1723–1768, imagem 78), Arquivo Distrital de Braga; Rego (São Bartolomeu), Celorico de Basto, casamentos 1768–1824, imagens 50–51; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
   },
   "955": {
    "nome": "Jerónima Alves",
    "notas": [
+    "Casou a 17/04/1757. O registo confirma o nome Jerónima Alves e os pais, António Lopes de Magalhães e Luísa Alves, de Alijó.",
     "No casamento do filho Domingos, em 1796, chamam-lhe Jerónima Alves de Magalhães; no batismo da filha Ana, Jerónima Gonçalves.",
     "De São Bartolomeu do Rego, Celorico de Basto."
    ],
-   "fonte": "Rego (São Bartolomeu), Celorico de Basto, casamentos 1768–1824, imagens 50–51; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "fonte": "casamento de António Teixeira de Araújo e Jerónima Alves, 17/04/1757, Rego (São Bartolomeu), Celorico de Basto (casamentos 1723–1768, imagem 78), Arquivo Distrital de Braga; Rego (São Bartolomeu), Celorico de Basto, casamentos 1768–1824, imagens 50–51; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
   },
   "1024": {
@@ -3737,17 +3740,19 @@ const DADOS = {
   "1908": {
    "nome": "João Teixeira",
    "notas": [
+    "Vivia no lugar do Rego. Já tinha morrido em abril de 1757, quando o filho António casou.",
     "Do Rego, Celorico de Basto. Já tinha morrido em 1768."
    ],
-   "fonte": "Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
+   "fonte": "casamento de António Teixeira de Araújo e Jerónima Alves, 17/04/1757, Rego (São Bartolomeu), Celorico de Basto (casamentos 1723–1768, imagem 78), Arquivo Distrital de Braga; Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013536"
   },
   "1909": {
    "nome": "Mariana de Araújo",
    "notas": [
+    "Já tinha morrido em abril de 1757.",
     "Do Rego. Dela vem o apelido Araújo do filho. Já tinha morrido em 1768."
    ],
-   "fonte": "Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
+   "fonte": "casamento de António Teixeira de Araújo e Jerónima Alves, 17/04/1757, Rego (São Bartolomeu), Celorico de Basto (casamentos 1723–1768, imagem 78), Arquivo Distrital de Braga; Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013536"
   },
   "1910": {
