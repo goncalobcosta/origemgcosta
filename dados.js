@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: apareceu o batismo de André de Macedo, a 19 de dezembro de 1683, em Freixo de Baixo, Amarante. Confirma os pais dele, que muito provavelmente casaram a 12 de agosto de 1670.",
   "Avô António: apareceu o casamento de Manuel de Sousa e Maria Nunes, em Lodares, Lousada, a 25 de agosto de 1687. Dá mais dois antepassados e liga, muito provavelmente, à família Sousa, de Carrazedo, que já estava na árvore.",
   "Avó Arminda: apareceu o batismo de Josefa Moreira, que nasceu a 12 de setembro de 1767 no Vilar, em Freixo de Baixo. Confirma os quatro avós dela e um tio padre.",
   "Avô António: o casamento de Manuel Nunes da Cruz e Josefa Pinta, em Castelões de Cepeda, Paredes, a 16 de janeiro de 1731, deu mais quatro antepassados.",
@@ -3954,12 +3955,14 @@ const DADOS = {
   },
   "1894": {
    "nome": "André de Macedo",
+   "datas": "bat. 19/12/1683",
    "notas": [
+    "Foi batizado a 19 de dezembro de 1683, em Freixo de Baixo. O registo confirma os pais, Manuel Mendes e Maria de Macedo, e o lugar do Vilar. Casou já com 51 anos e ficou viúvo ano e meio depois.",
     "O batismo da neta Josefa, em 1767, confirma o lugar do Vilar e o nome da mulher.",
     "Casou em Telões, Amarante, a 18 de abril de 1735.",
     "Natural de Freixo de Baixo, Amarante. Vivia no lugar do Vilar."
    ],
-   "fonte": "batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "batismo de André, 19/12/1683, Freixo de Baixo, Amarante (batismos 1660–1693, imagem 32), Arquivo Distrital do Porto; batismo de Josefa Eugénia, setembro de 1767, Freixo de Baixo, Amarante (batismos 1761–1802, imagem 39), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1895": {
@@ -5185,17 +5188,21 @@ const DADOS = {
   "3788": {
    "nome": "Manuel Mendes",
    "notas": [
+    "Muito provável: casaram em Freixo de Baixo a 12 de agosto de 1670. Batem os dois nomes, a freguesia e a época, mas o registo não diz quem eram os pais dos noivos.",
+    "O batismo do filho André, em 1683, confirma o nome da mulher e o lugar do Vilar.",
     "Vivia no Vilar, em Freixo de Baixo, Amarante."
    ],
-   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "fonte": "casamento de Manuel Mendes e Maria de Macedo, 12/08/1670, Freixo de Baixo, Amarante (casamentos 1663–1695, imagem 5), Arquivo Distrital do Porto; batismo de André, 19/12/1683, Freixo de Baixo, Amarante (batismos 1660–1693, imagem 32), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3789": {
    "nome": "Maria de Macedo",
    "notas": [
+    "Muito provável: casaram em Freixo de Baixo a 12 de agosto de 1670. Batem os dois nomes, a freguesia e a época, mas o registo não diz quem eram os pais dos noivos.",
+    "O batismo do filho André, em 1683, confirma o nome do marido e o lugar do Vilar.",
     "Vivia no Vilar, em Freixo de Baixo, Amarante. É dela que vem o apelido Macedo."
    ],
-   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "fonte": "casamento de Manuel Mendes e Maria de Macedo, 12/08/1670, Freixo de Baixo, Amarante (casamentos 1663–1695, imagem 5), Arquivo Distrital do Porto; batismo de André, 19/12/1683, Freixo de Baixo, Amarante (batismos 1660–1693, imagem 32), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3790": {
