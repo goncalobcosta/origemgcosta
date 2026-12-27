@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o Jacob, carpinteiro, foi deixado em bebé na Roda da Feira. Casou em Leça da Palmeira em 1878. A família da mulher vinha de Custóias, de Leça do Balio e de Válega, em Ovar.",
   "Avó Maria: encontrados os pais do bisavô Pedro. O Francisco nasceu em Gouveia, Amarante, em 1886, e a Francelina em Leça da Palmeira, em 1885. Entram dez antepassados novos. As pistas anteriores ficaram excluídas.",
   "Avó Arminda: o ramo dos Leite, de Fervença, chega a 1677, com os casamentos de Sebastião Álvares e de Gonçalo Leite.",
   "Avó Arminda: mais dois casamentos em Fervença, de 1717 e 1722, com oito antepassados novos. Os Leite vinham da Póvoa e de Dafões.",
@@ -679,20 +680,23 @@ const DADOS = {
   },
   "42": {
    "nome": "Jacob Dias da Rocha",
+   "datas": "cerca de 1853",
    "notas": [
-    "Carpinteiro, natural de Fornos, no concelho da Feira. Casou em Leça da Palmeira.",
-    "O batismo da filha diz que os pais dele eram desconhecidos."
+    "Foi deixado em bebé na Roda da Vila da Feira. Quando casou, a 16/06/1878, aparece só como «Jacob, exposto»; o apelido Dias da Rocha surge depois.",
+    "Era carpinteiro, como o sogro, e vivia na Rua da Amorosa, em Leça da Palmeira. Não sabia escrever.",
+    "O batismo da filha diz que nasceu em Fornos, no concelho da Feira."
    ],
-   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
+   "fonte": "Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismo da filha Francelina, 1885, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2a384a016a794b10b8725b36d61e7617"
   },
   "43": {
    "nome": "Ana Maria da Silva",
+   "datas": "10/10/1856 – setembro de 1926",
    "notas": [
-    "Natural de Leça da Palmeira. Vivia na Rua da Amorosa em 1885."
+    "Nasceu e morreu em Leça da Palmeira. Casou a 16/06/1878, com 21 anos. Era lavradeira."
    ],
-   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
+   "fonte": "Batismos de Leça da Palmeira, 1856, 11 de outubro; Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
   },
   "48": {
    "nome": "João Coelho da Silva",
@@ -894,18 +898,18 @@ const DADOS = {
   "86": {
    "nome": "José dos Santos Milhara",
    "notas": [
-    "O último apelido lê-se mal no registo."
+    "Carpinteiro, natural de Custóias, Matosinhos. O apelido «Milhara» só aparece no batismo da neta e lê-se mal."
    ],
-   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
+   "fonte": "Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2a384a016a794b10b8725b36d61e7617"
   },
   "87": {
    "nome": "Rosa Maria da Silva",
    "notas": [
-    "Avó materna da Francelina."
+    "Natural de Válega, Ovar. Tinha o mesmo nome da mãe."
    ],
-   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
+   "fonte": "Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2a384a016a794b10b8725b36d61e7617"
   },
   "96": {
    "nome": "Manuel de Meireles Coelho da Silva",
@@ -1195,6 +1199,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "172": {
+   "nome": "Joaquim dos Santos",
+   "notas": [
+    "Natural de Custóias, Matosinhos."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
+  },
+  "173": {
+   "nome": "Joaquina de Sousa",
+   "notas": [
+    "Natural de Leça do Balio, Matosinhos."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
+  },
+  "174": {
+   "nome": "António de Pinho",
+   "notas": [
+    "Natural de Válega, Ovar. Foi testemunha no batismo da neta, em 1856, e assinou com uma cruz."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
+  },
+  "175": {
+   "nome": "Rosa Maria da Silva",
+   "notas": [
+    "Natural de Válega, Ovar."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
   },
   "192": {
    "nome": "José Coelho da Silva",
@@ -9412,6 +9448,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O carpinteiro que não tinha apelido",
+   "grau": "Documentado",
+   "texto": "Jacob nasceu por volta de 1853 e foi deixado na Roda da Vila da Feira, onde se entregavam bebés sem dizer de quem eram. Fez-se carpinteiro e foi viver para a Rua da Amorosa, em Leça da Palmeira. Em 1878 casou com Ana Maria, filha de outro carpinteiro da mesma rua. No registo é só «Jacob, exposto». Sete anos depois, no batismo da filha Francelina, já tinha apelido: Dias da Rocha. A testemunha do casamento, António da Silva Camões, foi o padrinho da menina.",
+   "fonte": "Casamentos de Leça da Palmeira, 1878, 16 de junho, assento n.º 9; Batismos, 1885, assento n.º 9, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2a384a016a794b10b8725b36d61e7617"
+  },
   {
    "titulo": "Os gémeos Sampaio",
    "grau": "Muito provável",
