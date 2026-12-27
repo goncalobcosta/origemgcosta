@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o casamento do capitão Gaspar Pinheiro com Maria Coelho, em Várzea da Ovelha, por volta de 1656.",
   "Avó Maria: Vicente Monteiro, abandonado em bebé na Santa Casa do Porto, casou a 27 de abril de 1808 em Soalhães. O registo dá também os avós da noiva.",
   "Avó Maria: um antepassado padre, João de Araújo, de Amarante, pai de Francisco, que casou na Folhada em 1697 (muito provável). E o casamento de Manuel de Araújo e Maria de Queirós, em 1723.",
   "Avó Maria: quatro casamentos de Várzea da Ovelha, entre 1703 e 1736, e um capitão com quinta própria, Gaspar Pinheiro de Carvalho.",
@@ -6082,19 +6083,21 @@ const DADOS = {
   "2588": {
    "nome": "Gaspar Pinheiro de Carvalho",
    "notas": [
+    "Um Gaspar Pinheiro e uma Maria Coelho casaram em Várzea da Ovelha a 25 de fevereiro, por volta de 1656 (o ano lê-se mal). Devem ser eles.",
     "Era capitão e vivia na sua Quinta do Pinheiro, em Várzea da Ovelha.",
     "Muito provável: o nome vem do casamento do filho, António Coelho de Carvalho, em 1715, e o nome, o lugar e a época coincidem."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, cerca de 1656, 25 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2589": {
    "nome": "Maria Coelho",
    "notas": [
+    "Um Gaspar Pinheiro e uma Maria Coelho casaram em Várzea da Ovelha a 25 de fevereiro, por volta de 1656 (o ano lê-se mal). Devem ser eles.",
     "Vivia na Quinta do Pinheiro, em Várzea da Ovelha. Já tinha morrido em novembro de 1715.",
     "Muito provável, pela mesma razão do marido."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, cerca de 1656, 25 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2756": {
