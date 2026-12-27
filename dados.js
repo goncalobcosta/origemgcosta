@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: em São João de Ver, na Feira, mais oito antepassados. Manuel Mendes casou aos 19 anos, em 1699, e os avós da mulher dele já lá viviam antes de 1677.",
   "Avó Maria: Agostinho Fernandes e Domingas Antónia casaram em São Mamede de Infesta a 23/09/1693.",
   "Avó Maria: casamento de 22/10/1727 em Leça do Balio, com mais quatro antepassados, dois deles de São Mamede de Infesta.",
   "Avó Maria: casamento de 1631 em Avioso, na Maia, com mais quatro antepassados, e um tremor de terra apontado pelo padre.",
@@ -5714,17 +5715,19 @@ const DADOS = {
   "2762": {
    "nome": "Manuel Mendes",
    "notas": [
+    "Nasceu a 10/11/1679, em Albarrada. Casou aos 19 anos, a 11/01/1699, quando já não tinha pai nem mãe. Ficou com o apelido da mãe.",
     "Vivia em Albarrada, São João de Ver. Já tinha morrido quando a filha casou, em 1719."
    ],
-   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de São João de Ver, 1699, 11 de janeiro, Arquivo Distrital de Aveiro; Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
   },
   "2763": {
    "nome": "Maria André",
    "notas": [
+    "Nasceu a 7/09/1678, na Fonte Seca. Casou aos 20 anos, a 11/01/1699.",
     "Vivia em Albarrada, São João de Ver."
    ],
-   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de São João de Ver, 1699, 11 de janeiro, Arquivo Distrital de Aveiro; Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
   },
   "2764": {
@@ -7707,12 +7710,47 @@ const DADOS = {
    "fonte": "Casamentos de Ramalde, 1694, 28 de abril, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
+  "5524": {
+   "nome": "Domingos Fernandes",
+   "notas": [
+    "Vivia em Albarrada, São João de Ver. Já tinha morrido em janeiro de 1699."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1699, 11 de janeiro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "5525": {
+   "nome": "Mariana Mendes",
+   "notas": [
+    "Vivia em Albarrada, São João de Ver. Já tinha morrido em janeiro de 1699.",
+    "Há um casamento dela a 29/08/1675, mas o padre escreveu que o noivo se chamava Manuel. Seis meses depois já aparece como mulher do Domingos, por isso deve ter sido engano."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1699, 11 de janeiro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "5526": {
+   "nome": "André Fernandes",
+   "notas": [
+    "Era do lugar de Souto Redondo, em São João de Ver. Casou a 3/05/1677, à hora da missa, quando já não tinha pai nem mãe. Depois viveu na Fonte Seca.",
+    "O primeiro filho, o Manuel, nasceu duas semanas depois do casamento."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f3395570f644372960091327c715b01"
+  },
+  "5527": {
+   "nome": "Domingas Fernandes",
+   "notas": [
+    "Era do lugar de Gueifar, em São João de Ver. Casou a 3/05/1677, à hora da missa."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f3395570f644372960091327c715b01"
+  },
   "5528": {
    "nome": "Aires Fernandes",
    "notas": [
+    "Já tinha morrido em junho de 1688, quando casou outra filha, a Catarina Pinta.",
     "Vivia em São João de Ver, na Feira."
    ],
-   "fonte": "Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de São João de Ver, 1688, 17 de junho, Arquivo Distrital de Aveiro; Casamentos de São João de Ver, 1712, 7 de maio, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
   },
   "5529": {
@@ -8948,6 +8986,38 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "11052": {
+   "nome": "António Fernandes",
+   "notas": [
+    "Vivia em Souto Redondo, São João de Ver. Já tinha morrido em maio de 1677."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f3395570f644372960091327c715b01"
+  },
+  "11053": {
+   "nome": "Madalena Pinheira",
+   "notas": [
+    "Vivia em Souto Redondo, São João de Ver. Já tinha morrido em maio de 1677."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f3395570f644372960091327c715b01"
+  },
+  "11054": {
+   "nome": "Simão Fernandes",
+   "notas": [
+    "Vivia em Gueifar, São João de Ver. Já tinha morrido em maio de 1677."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f3395570f644372960091327c715b01"
+  },
+  "11055": {
+   "nome": "Antónia Fernandes",
+   "notas": [
+    "Vivia em Gueifar, São João de Ver. Era viúva em maio de 1677."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f3395570f644372960091327c715b01"
   },
   "11064": {
    "nome": "Frutuoso Gonçalves",
