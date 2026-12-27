@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Rosa de Oliveira nasceu a 31 de março de 1691, no lugar do Brunhedo, em Várzea da Ovelha.",
   "O ramo Queirós, da avó Maria, recuou até 1672: veio de São Simão de Gouveia, em Amarante.",
   "Avó Maria: Luís de Sousa, de Leça do Balio, ficou viúvo da Ana da Silva e voltou a casar a 10/10/1736 com uma vizinha dela, de Requarém de Cima.",
   "Avó Maria: Manuel António e Margarida Francisca, de Custóias, já estavam casados em janeiro de 1663, quando nasceu a filha Maria.",
@@ -2585,12 +2586,14 @@ const DADOS = {
   },
   "641": {
    "nome": "Rosa de Oliveira",
+   "datas": "31/03/1691 – ?",
    "notas": [
+    "Nasceu a 31 de março de 1691, no lugar do Brunhedo, e foi batizada a 4 de abril. Casou aos 30 anos.",
     "Casou com Luís Pinheiro a 21 de julho de 1721.",
     "Em 1753 vivia no lugar do Brunhedo.",
     "Vivia no lugar da Longra, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1691, 4 de abril, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "642": {
@@ -3963,18 +3966,20 @@ const DADOS = {
   "1282": {
    "nome": "João de Oliveira",
    "notas": [
+    "Já era casado com Isabel Francisca em junho de 1678. Teve pelo menos seis filhos batizados entre 1678 e 1694. Tinha uma irmã, Maria de Oliveira.",
     "Foi testemunha do casamento da filha, em 1721, um João de Oliveira do Brunhedo que assinou com uma cruz; pode ser ele.",
     "Vivia no lugar do Brunhedo, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1678, 2 de junho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1721, 21 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1283": {
    "nome": "Isabel Francisca",
    "notas": [
+    "Teve pelo menos seis filhos batizados entre 1678 e 1694: Manuel, João, Miguel, André, Rosa e António.",
     "Vivia no lugar do Brunhedo, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1678, 2 de junho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1284": {
@@ -6133,17 +6138,19 @@ const DADOS = {
   "2570": {
    "nome": "Belchior Nogueira",
    "notas": [
+    "Já era casado com Maria Dias em fevereiro de 1679, quando batizaram o filho António.",
     "Vivia no lugar do Souto, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1679, 9 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2571": {
    "nome": "Maria Dias",
    "notas": [
+    "Já era casada com Belchior Nogueira em fevereiro de 1679, quando batizaram o filho António.",
     "Vivia no lugar do Souto, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1679, 9 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2576": {
