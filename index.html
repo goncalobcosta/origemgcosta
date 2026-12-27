@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Árvore da família Bessa Costa"><meta property="og:description" content="Os nossos antepassados, desde o século XVI.">
+<title>Árvore da família Bessa Costa</title>
+<link rel="stylesheet" href="estilo.css?v=175">
+</head>
+<body>
+<header>
+  <h1>Árvore da família Bessa Costa</h1>
+  <p id="resumo"></p>
+  <div id="direto"><p><strong>Últimas descobertas</strong></p><ul id="novidades"></ul></div>
+  <nav id="menu" aria-label="Secções"></nav>
+</header>
+<main>
+  <section id="arvore"><h2>Árvore</h2>
+    <div class="topo"><p class="nota">Arrasta para andar. Belisca ou usa + e − para aproximar. O botão no cimo de cada pessoa abre os antepassados. Com a árvore toda à vista, toca num ramo para o ver de perto.</p><div id="saltos" role="group" aria-label="Ir para um ramo"></div></div>
+    <div id="mapa"><canvas id="tela" aria-hidden="true"></canvas><div id="camada"></div>
+      <div class="barra" role="toolbar" aria-label="Controlos da árvore"><button id="menos" type="button" aria-label="Afastar">−</button><output id="zoom">100%</output><button id="mais" type="button" aria-label="Aproximar">+</button><button id="tudo" type="button">Ver tudo</button><button id="expandir" type="button">Abrir tudo</button><button id="inteiro" type="button">Ecrã inteiro</button></div>
+    </div>
+  </section>
+  <section id="historias"><h2>Histórias</h2><div id="listaHistorias"></div></section>
+  <section id="numeros"><h2>Números</h2><dl id="listaNumeros"></dl></section>
+  <section id="factos"><h2>Factos</h2><ul id="listaFactos"></ul></section>
+  <section id="documentos"><h2>Documentos da família</h2><form id="passe"><label>Áudios da família, só com palavra-passe<input id="palavra" type="password" autocomplete="off" required></label><button type="submit">Ouvir</button><p id="aviso" role="status"></p></form><div id="audios"></div><div id="listaDocumentos"></div></section>
+  <section id="pistas"><h2>Pistas</h2>
+    <p class="nota">Documentos reais de pessoas com os mesmos apelidos. Ainda <strong>não está provado</strong> que sejam da família.</p>
+    <div id="listaPistas"></div>
+    <details><summary>Pista afastada: passaportes «Cardoso Bessa»</summary><p class="nota" id="afastada"></p>
+    <input id="filtro" type="search" placeholder="Procurar nome, freguesia, destino" aria-label="Procurar nos passaportes">
+    <div class="rolar"><table><thead><tr><th>Data</th><th>Nome</th><th>O que diz o registo</th></tr></thead><tbody id="passaportes"></tbody></table></div></details>
+  </section>
+  <section id="fontes"><h2>Onde procurar</h2><ul id="listaFontes"></ul></section>
+</main>
+<dialog id="ficha" aria-label="Ficha da pessoa"><button id="fechar" type="button">Fechar</button><div id="fichaCorpo"></div></dialog>
+<script src="dados.js?v=175"></script>
+<script src="passaportes.js?v=175"></script>
+<script src="app.js?v=175"></script>
+<script src="familia.js?v=175"></script>
+</body>
+</html>

@@ -1,0 +1,6163 @@
+const DADOS = {
+ "atualizado": "27/12/2026",
+ "novidades": [
+  "Macieira, Lousada, 1692: o batismo de Mariana Fernandes prova que era filha de Domingos Peixoto e de Catarina Fernandes.",
+  "Arnoia, 1788: o batismo de uma filha, Maria, prova quem eram os pais de João Gonçalves e de Josefa Maria.",
+  "Macieira, Lousada, 1653: encontrado o batismo muito provável de Catarina Fernandes, com os pais que o casamento dela já dizia.",
+  "Silvares, Fafe, 1717: o batismo muito provável de José Coelho mostra duas gerações seguidas de mães solteiras, Maria e Domingas.",
+  "Arnoia, 1757: o batismo de Josefa Maria confirma quatro gerações e revela um avô que era desconhecido, Egas Coelho, de Santo Estêvão.",
+  "Rande, 1640 a 1661: António Peixoto e Maria Sodré batizaram dez filhos em 21 anos. Em 1658 casaram a filha Catarina e, meses depois, batizaram outra Catarina.",
+  "Arnoia, 1686: o batismo de uma filha, Ana, confirma o nome de Ângela Domingues, que estava borrado.",
+  "Sernande, 1584 a 1608: Pero Martins e Catarina Peixota tiveram pelo menos sete filhos. O primeiro que se conhece, Gonçalo, foi batizado a 6/06/1584.",
+  "Arnoia, 1697: apareceu o batismo de Isabel Gonçalves, de Chelo, mãe da Rosa, e os de duas irmãs, Maria (1689) e Jerónima (1693).",
+  "Sernande, Felgueiras, 1606: apareceu o batismo de António Peixoto e os de duas irmãs, Senhorinha (1603) e Antónia (1608). A família vivia no lugar da Igreja.",
+  "Arnoia, 1719: apareceu o batismo de Rosa Gonçalves, de Chelo, e com ele, muito provavelmente, os avós dela: Francisco João e Isabel Gonçalves.",
+  "Rande, 1617: casamento de João Álvares e Clara Antónia, com os pais dos dois. O apelido Sodré vem da mãe dela, Madalena Sodré.",
+  "Avô António, em Rande, Felgueiras: António Peixoto e Maria Sodré casaram a 13/11/1638. Ele era filho de Pero Martins e Catarina Peixota, de Sernande; ela, de João Álvares e Clara Antónia, de Cima de Vila.",
+  "Avô António, em Macieira, Lousada: Domingos Peixoto, viúvo, casou com Catarina Fernandes a 23/12/1688. O registo dá os pais dos dois: António Peixoto e Maria Sodré, de Santiago de Rande, e André Vaz e Catarina Fernandes.",
+  "Avô António, no Porto: Manuel Ferreira de Andrade e Senhorinha Maria do Vale casaram na Sé a 18/08/1726. Ele era da Calçada da Relação Velha e ela da Rua Escura.",
+  "Avô António: apareceu em Penafiel o casamento de António José Garcia e Clara Maria dos Anjos, de 23 de outubro de 1754. Dá os quatro avós de cada noivo, com um ramo da Sé do Porto.",
+  "Avô António: Ana Maria Grácia nasceu a 11 de outubro de 1764 e era neta de um padre, Manuel Garcia. Os outros avós viviam na cidade do Porto.",
+  "Avô António: apareceu em Meinedo o casamento de Manuel Aires Pimenta e Rosa Maria Duarte, de 13 de agosto de 1758. Dá os pais e os avós dos dois noivos: doze antepassados novos.",
+  "Avô António: apareceram os quatro avós de Maria Rosa e de Ana Maria, as irmãs da Infesta, em Aveleda. São Manuel Aires, Rosa Maria, António José Grácia e Clara Maria dos Anjos. Três batismos dizem o mesmo.",
+  "Avó Arminda: Maria Gonçalves, de Arnoia, foi batizada a 19/04/1713 e casou com 17 anos. Os pais dela casaram a 19/01/1711.",
+  "Avô António: Maria Pires, de Croca, Penafiel. Em 1620 o padre deixou o nome dela em branco; apareceu no casamento de uma filha, em 1607.",
+  "Avó Arminda: quatro antepassados novos em Arnoia, Celorico de Basto, vindos de um casamento de 4/05/1730. O noivo usou primeiro o apelido da mãe e depois o do pai.",
+  "Avô António: em 1603 o bispo do Porto crismou Ana Soares, com 9 anos. Há também uma história nova sobre o casamento de um escravo, em 1592.",
+  "Avó Arminda: três antepassados novos em Arnoia, Celorico de Basto. São os avós de João Gonçalves, da Portelinha, e vieram do batismo do irmão José, em 1763.",
+  "Avô António: Francisco Fernandes, de Vila Boa de Quires, morreu a 21 de abril de 1593. A menina fidalga que foi madrinha da neta dele, D. Inês, tinha uns 12 anos.",
+  "Avô António: Ana Soares nasceu a 3/10/1593, em Vila Boa de Quires. Entram os avós dela, Francisco Fernandes e outra Ana Soares.",
+  "Avô António: Fernão António, do lugar do Ribeiro, já batizava filhos em Croca, Penafiel, em 1588.",
+  "Avô António: encontrado o casamento de Domingos Ribeiro e Ana Soares, a 12 de janeiro de 1620, em Vila Boa de Quires. Dá quatro antepassados novos, muito prováveis: Domingos, o pai dele, Fernão António, e os pais dela, António Soares e Catarina da Costa.",
+  "Avó Arminda: encontrado o batismo de Ana Moreira, a filha do tenente, a 4 de fevereiro de 1683, em Telões. O tenente e Inácia tiveram pelo menos seis filhos.",
+  "Avô António: encontrado o casamento de Gaspar Fernandes e Maria Soares, a 4 de fevereiro de 1644, em Vila Boa de Quires. Dá três antepassados novos: João Fernandes, Maria Francisca e Ana Soares.",
+  "Avô António: encontrado o batismo de Filipe Soares, nascido a 1 de maio de 1650. O padrinho era um senhor de morgado, Duarte Carneiro Rangel. Há uma história nova sobre isto.",
+  "Gonçalo João, de Rio Mau, morreu a 3 de março de 1641, de «parelezia». O padre escreveu que ele já não se conseguiu confessar.",
+  "Avó Arminda: descoberto Gonçalo João, de Rio Mau, muito provavelmente pai de António João. Já tinha morrido em 1642. Apareceu também mais uma filha do António, Sebastiana, batizada em 1646.",
+  "Pista nova: a família Soares pode ter vindo de Andrães, em Santo Isidoro.",
+  "Brás Moreira vivia nos moinhos da Ponte do Espinheiro, em Constance, e morreu a 21/11/1652.",
+  "Manuel Gonçalves, de Constance, morreu viúvo a 8/11/1660.",
+  "Encontrados os batismos de duas antepassadas de Constance: Isabel de Sousa (1649) e Maria Soares (1650).",
+  "História nova: Maria Soares, viúva aos dois anos de casada, com um filho que já nasceu sem pai.",
+  "Filipe de Sousa, de Constance, teve outra filha fora do casamento, Catarina, com uma Maria João, que talvez seja também a tua antepassada.",
+  "Maria Soares, de Constance, casou a primeira vez a 2/07/1640, com Bernardo da Costa.",
+  "Gracia Francisca e António João, de Rio Mau, já estavam casados em março de 1646, quando ela foi madrinha de uns gémeos.",
+  "Avó Arminda: Gracia Francisca, de Rio Mau, em Telões, é muito provavelmente a mãe de Inácia Francisca. Em 1649 batizou lá um filho com António João.",
+  "Avó Arminda: descoberto o pai de Inácia Francisca, António João, de Rio Mau, e a história dela com o tenente António Moreira, em 1678.",
+  "Avó Arminda: António Moreira, de Rio Mau, já era tenente em julho de 1669. Há também duas pistas novas em Telões.",
+  "Avó Arminda: Gonçalo Francisco e Maria Carvalha, do Combe, casaram em Telões a 17/06/1691. O nome dele estava mal lido e foi corrigido.",
+  "Avô António: Sebastião Fernandes e Paula Vicente viviam na aldeia de Vilar, em Recesinhos, Penafiel, em 1612.",
+  "Avó Arminda: Domingos Vaz, batizado em 1609 em Codeçoso, e os pais dele, Domingos Vaz e Isabel Gonçalves.",
+  "Constance, Marco de Canaveses: dois casamentos, de 1641 e 1645, dão oito antepassados novos do avô António.",
+  "Codessos, Paços de Ferreira: dois antepassados novos do avô António, Gonçalo João e a mulher, Catarina, pais de Catarina João.",
+  "Codeçoso, Celorico de Basto: batismo de Álvaro Coelho, a 16/11/1642. Já se sabe o nome da mãe, Domingas João.",
+  "Aboim, Amarante: mais duas gerações da avó Arminda, com sete antepassados novos. Jerónima Coelha terá casado com 12 anos, em 1684.",
+  "Aboim, Amarante: Jacinto Coelho nasceu a 19/08/1709. Quatro antepassados novos: os pais dele, José António e Jerónima Coelha, e os da mulher, Bartolomeu Francisco e Maria Álvares.",
+  "Codessos, Paços de Ferreira: Domingos João foi batizado a 11/10/1647. Os pais eram Adriano Gonçalves e Catarina João.",
+  "Aboim, Amarante: o registo de 1736 está manchado, mas o arquivo tem os nomes transcritos. Três antepassados novos: Isabel Moreira, mãe solteira, Domingos de Moura e Maria Carvalha.",
+  "Raimonda, Paços de Ferreira: Catarina Duarte nasceu em 1646 e casou em 1677 com o viúvo Domingos João. Três antepassados novos, entre eles Matias Duarte, que pagava meia rasa das colheitas à igreja.",
+  "Avô António: Ana Duarte foi batizada em Codessos, Paços de Ferreira, a 23/07/1679. O pai, Domingos João, tinha enviuvado três anos antes e voltou a casar.",
+  "Avó Arminda: Maria Carvalha, de Aboim, deve ter nascido a 10/03/1749. Casou com 20 anos.",
+  "Avó Arminda: José Coelho e Maria Carvalha casaram em Aboim, Amarante, a 25/01/1770. Ele deve ter nascido lá em 1741 e foi batizado em casa, à pressa, no próprio dia.",
+  "Avó Arminda: quatro antepassados novos, à volta de 1740. Jacinto Coelho e Maria Álvares eram de Leiramaior, em Moreira do Castelo; Manuel Carvalho de Moura e Maria Carvalha eram de Aboim, em Amarante.",
+  "Nova pista na Chapa (Amarante): Pedro Teixeira e Benta Ribeira podem ser os pais de Luís Teixeira, do ramo da avó Arminda. Ainda por provar.",
+  "José Neto, antepassado do avô António, terá nascido em março de 1619 em Nevogilde (Lousada). Apareceram também três irmãos: Pedro, Joana e Ana.",
+  "Maria Gaspar, da Vinca, em Casais (Lousada), terá morrido a 9 de outubro de 1673. E há uma pista para os pais do marido, Gonçalo Vaz.",
+  "Joana Teixeira, antepassada da avó Arminda, nasceu a 9 de abril de 1711 na Póvoa, Chapa (Amarante). A irmã Maria nasceu no mesmo dia, três anos depois.",
+  "Avô António: Gonçalo Vaz e Maria Gaspar casaram em Nevogilde, Lousada, a 15 de fevereiro de 1626. A filha Maria nasceu em 1632.",
+  "Avô António: 6 antepassados novos em Casais e Nevogilde, Lousada. José Neto casou em 1653, e Águeda Coelha foi batizada em 1664.",
+  "José Rodrigues, filho do padre de Amarante: nasceu a 18/03/1707 e casou a 2/12/1730. O casamento confirma o pai e dá o nome completo da mãe, Rosária Francisca.",
+  "Mais quatro antepassados em Lousada: os pais de João Nunes e de Águeda Coelha, que casaram em Casais a 29/08/1686.",
+  "Quatro antepassados novos em Lousada: os avós de Ana Maria Nunes, que casou a 5/06/1757 com Manuel de Beça Nunes. O mesmo registo confirma duas gerações dos Beça.",
+  "Nova pista sobre o padre Manuel Rodrigues, de Amarante: uma licença de 1691 em nome de Manuel Rodrigues Pereira. Por provar.",
+  "Do lado da avó Arminda apareceu outro padre na linha direta: Manuel Rodrigues, de Amarante, avô de Manuel José Rodrigues (nascido em 1751).",
+  "Avô António: Manuel Coelho de Carvalho e Teresa Álvares Barbosa viviam em Pardelhas, Figueiró, em 1732.",
+  "Avó Arminda: Gonçalo de Sousa veio de Ermelo, na comarca de Vila Real, casar a Arnoia a 19/02/1716. Mais quatro antepassados (muito provável).",
+  "Avó Arminda: mais três antepassados, pelo casamento de José Coelho e Maria de Sousa, a 2/09/1744, em Arnoia (muito provável).",
+  "Avó Arminda: mais quatro antepassados em Arnoia, Celorico de Basto, dos lugares da Portelinha e do Castelo, pelo casamento de 26/06/1786 (muito provável).",
+  "Avó Arminda: oito antepassados novos em Moreira do Castelo e Pedraça. Jerónimo da Costa e Maria da Silva casaram a 30/12/1759.",
+  "Mais um século: Pero Freire, de Alvarenga, morreu em 1628 com mais de noventa anos. Terá nascido antes de 1538. A ligação é muito provável.",
+  "A família Freire, de Alvarenga, Lousada: Pedro Freire casou a 23/06/1658 com Maria Nunes, filha natural de Manuel de Sousa. São quatro antepassados novos.",
+  "Mais quatro antepassados em Figueiras e Alvarenga, Lousada: Pedro Freire e Catarina Nunes casaram em setembro de 1684.",
+  "Quatro antepassados novos na família Bessa, em Figueiras, Lousada. Manuel de Bessa e Maria Nunes casaram a 31/05/1717 e eram parentes.",
+  "Mais vinte e quatro antepassados em Raimonda, Paços de Ferreira, por seis casamentos entre 1684 e 1772.",
+  "Os pais e os avós do capitão Custódio Coelho Torres e do alferes: mais oito antepassados, por um casamento de 1778 em Penamaior.",
+  "Mais oito antepassados da família Bessa, por um casamento de 1800 em Penamaior. Um deles era capitão e o genro dele alferes.",
+  "Mais oito antepassados da família Bessa, por um batismo de 1815 em Figueiras e um casamento de 1797 em Raimonda.",
+  "Mais dez antepassados das famílias Bessa e Sampaio, em Lousada e Paços de Ferreira, por dois batismos e um casamento de 1841.",
+  "O bisavô Domingos Coelho Sampaio nasceu na Bouça de Cima, na Ordem, Lousada, a 11 de março de 1883. O registo dá os pais e os quatro avós dele.",
+  "Descoberta a origem do apelido Bessa do avô António: a bisavó Blandina nasceu na Quintã, em Figueiras, Lousada, a 12 de agosto de 1887. O registo dá os pais e os quatro avós dela.",
+  "Assinaturas do padre Alexandre da Cunha, antepassado direto, em dois casamentos de Meinedo: 1693 e 1699.",
+  "Quatro antepassados muito prováveis em Airães, Felgueiras, pelo casamento de José Pinto de Magalhães com Maria Josefa, a 23 de maio de 1768.",
+  "Encontrado o casamento de Manuel Jorge com Custódia Camela, em Lodares, a 11 de agosto de 1704. Confirma os pais dos dois.",
+  "Avô António: um só casamento, em Meinedo, a 8/10/1753, deu 12 antepassados novos, de Boim, Lodares, Meinedo e Nogueira.",
+  "Avó Arminda: mais quatro antepassados muito prováveis em Borba da Montanha, os avós de José Teixeira, da Quintela.",
+  "Avó Arminda: Domingos Lopes, de Bolada, casou com Mariana Pimenta em Borba da Montanha a 16/06/1700. O registo dá os pais dos dois.",
+  "Avó Arminda: António Lopes de Magalhães casou com Luísa Alves no Rego a 29/11/1728. O registo dá os pais dos dois.",
+  "Avó Arminda: quatro antepassados novos no Rego, Celorico de Basto. Ana Maria Alves nasceu em Alijó a 15/08/1768 e casou em 1790 com um viúvo da Barrega.",
+  "Mais seis antepassados da avó Arminda, em Borba da Montanha e no Rego, Celorico de Basto.",
+  "O padre Alexandre da Cunha teve pelo menos duas filhas, de mulheres diferentes.",
+  "Há um padre entre os teus antepassados: o reverendo Alexandre da Cunha, reitor de Meinedo, pai da Ana da Cunha Moniz.",
+  "Três antepassados novos em Fervença: Rosa Leite, Domingos Alves e Maria Custódia. António Leite e Maria Alves casaram a 5/07/1868 e eram parentes.",
+  "Encontrado o batismo de Luísa Teixeira Leite: nasceu a 13/01/1845 na Barrega, em Borba da Montanha.",
+  "Pista nova: em Caíde havia uma família Cunha Moniz com vários padres. Falta provar se é a nossa.",
+  "História nova: «O passaporte do Inácio», de 1953.",
+  "Ricardo da Cunha Moniz casou com Mariana Teresa da Costa a 17/11/1746, em Macieira, Lousada. O apelido Moniz vem da mãe dele, Ana da Cunha Moniz.",
+  "História nova: «Amigos antes de serem família».",
+  "Oito antepassados novos em Lousada. Ficou provado que Ricardo da Cunha Moniz era filho de António Dias e de Ana da Cunha.",
+  "A pista da filha do padre Leão da Cunha caiu: os avós que vêm num batismo de 1751 são outros.",
+  "Manuel Teixeira Rebelo foi muito provavelmente batizado a 22/01/1706, em Vila Verde, Felgueiras.",
+  "Manuel da Cunha Moniz casou a 28/04/1783, em Alentém, Lousada: os pais já usavam o apelido Moniz. Do lado da mulher, quatro antepassados novos, de Felgueiras.",
+  "Duas pistas novas em Caíde de Rei: uma possível filha de um padre e os pais de Ricardo da Cunha.",
+  "Avô António: mais oito antepassados em Caíde de Rei, Alentém e Meinedo, por batismos de 1782 a 1786. António da Cunha nasceu a 8/05/1784.",
+  "Avô António: ficou provado que Manuel Aires Cardoso e Inácia da Cunha, que casaram em 1855, eram primos direitos. As mães eram irmãs. Há também dois antepassados novos, de Caíde de Rei.",
+  "Avô António: quatro antepassados novos em Airães e Borba de Godim, e a ligação aos Sousa de Magalhães ficou provada pelo batismo de António, de 16/08/1797.",
+  "Avó Arminda: o batismo de Custódia, em Telões, a 23/07/1810, deu quatro antepassados novos.",
+  "Avô António: 16 antepassados novos em Constance, Marco de Canaveses. O ramo de Mateus de Sousa e Mariana Cerqueira recua de 1746 a 1678.",
+  "Avó Arminda: Pascoal Rodrigues, que veio de Paredes de Coura, casou duas vezes em Fregim, Amarante, em 1723 e 1726. Os registos dão mais três antepassados.",
+  "Avô António: mais um século. A família recua a 1646, em Oliveira, Amarante, e muito provavelmente a 1626, com oito antepassados novos.",
+  "Avô António: o ramo Bessa recua a 1676, em Oliveira, Amarante, com mais oito antepassados e a data de nascimento de Ana Maria Leite, 4 de abril de 1717.",
+  "Avô António: apareceu um Vasconcelos. O ramo Bessa recua a 1739, em Oliveira, Amarante, com oito antepassados novos.",
+  "Avó Arminda: o ramo Carvalho recua a 1625, em Telões, Amarante. O casamento de Sebastião Carvalho dá mais quatro antepassados.",
+  "Avó Arminda: mais um século. O ramo Carvalho recua de 1741 a 1654, em Telões, Amarante, com 20 antepassados novos e um tenente, António Moreira.",
+  "Avô António: o ramo Sousa de Magalhães recua a 1716. Manuel de Sousa de Andrade e Mariana de Magalhães casaram em Lordelo, Felgueiras, e o registo dá os pais dos dois.",
+  "Avô António: a família Aires recua a 1706. Manuel Aires e Maria Barbosa casaram em Meinedo a 24 de janeiro desse ano, e o registo dá os pais dos dois. Já viviam em Pade.",
+  "Avô António: mais quatro antepassados num casamento de 26/09/1749, em Airães. A noiva, Mariana Nunes Vieira, vinha de Unhão, uma freguesia com livros desde 1577.",
+  "Avó Arminda: este ramo recua agora a 1741, com o casamento de Boaventura de Carvalho e Mariana da Fonseca, em Telões. Pelo menos cem anos no mesmo lugar, a Covilhã.",
+  "Avó Arminda: mais doze antepassados num só registo. O casamento de Manuel Carvalho e Josefa Moreira, em Telões, a 2/02/1796, dá os pais e os oito avós dos noivos. Um deles, Pascoal Rodrigues, era de Paredes de Coura.",
+  "Avó Arminda: há um padre na família. O batismo de 1844 de uma irmã de Manuel Moreira de Carvalho diz que o reitor de Telões, Manuel Carvalho Coutinho, era tio da criança. Traz mais quatro antepassados.",
+  "Avó Arminda: mais sete antepassados. O casamento de 1890, em Telões, levou aos batismos de António Leite (1869) e de Maria Moreira de Carvalho (1871). Um dos avós dele, Tibúrcio, foi um bebé abandonado.",
+  "Avó Arminda: apareceu o batismo da avó dela, Emília Leite, nascida em Fervença a 9/12/1895. A nota da viuvez confirma que é ela. Traz mais seis antepassados, de Fervença e de Telões, Amarante.",
+  "Avó Arminda: este ramo chega a 1784. O casamento de Manuel José Rodrigues e Maria Luísa, em Moreira do Castelo, dá mais quatro antepassados muito prováveis, entre eles Daniel Leite Pereira, «o Esquerdo».",
+  "Avó Arminda: há um soldado na família. José da Silva casou em Arnoia a 8/08/1818, e o registo dá mais quatro antepassados.",
+  "Avó Arminda: em Arnoia apareceram os pais de Justina da Silva, José da Silva e Maria Teresa Gonçalves. O marido dela, Francisco Pereira, era filho de pais desconhecidos.",
+  "Avó Arminda: mais três antepassados muito prováveis no Outeirinho, em Moreira do Castelo, pelo batismo de uma Maria em 1828. Falta explicar porque o pai aparece como Coelho e depois como Carvalho.",
+  "Avó Arminda: mais quatro antepassados. O batismo de Albina Carvalho, de 1853, e o casamento dos pais, de 1849, mostram a família já no Outeirinho, onde o bisavô Adriano nasceu em 1927.",
+  "Avó Arminda: encontrei também o casamento dos bisavós dela, Manuel Pereira da Silva e Albina Carvalho, a 6/08/1882. E uma história nova: a criada que casou com um capitalista do Rio de Janeiro.",
+  "Avó Arminda: este ramo abriu. O avô paterno dela, António Pereira da Silva, nasceu a 15/01/1893 no Outeirinho, e o batismo dá os pais e os quatro avós dele.",
+  "Avô António: encontrei o casamento de Filipe Cardoso, de 22/06/1757. Traz mais oito antepassados e mostra que o apelido Cardoso veio de uma mulher, Maria Cardosa.",
+  "Avô António: mais quatro antepassados em Meinedo. São os pais de Filipe Cardoso e de Ana Maria, que vêm no batismo de uma filha, em 1771.",
+  "Avô António: Filipe Cardoso vivia, muito provavelmente, em Pade de Cima, Meinedo. Uma filha casou com um capitão.",
+  "Avô António: apareceu o batismo de Manuel Aires Cardoso, de 1819, com os quatro avós. O apelido Aires veio do avô João Aires, que foi o padrinho.",
+  "Casamento de 1764, em Airães: mais quatro antepassados. A família vivia no lugar da Cancela há pelo menos cem anos.",
+  "Lado da mãe chega ao século XVIII: casamento de 1788, em Airães, Felgueiras, com mais quatro antepassados.",
+  "O casamento de António Pinto de Bessa e Maria José, em Airães, a 11/04/1861, trouxe mais oito antepassados.",
+  "A trisavó Joaquina nasceu em Caíde de Rei a 24/03/1862. O registo trouxe mais quatro antepassados, entre eles Violante Maria de Bessa.",
+  "António Cardoso da Cunha Moniz nasceu em Aveleda a 25/08/1856. O avô paterno veio de Meinedo.",
+  "Família Cardoso: o casamento de 1855, em Aveleda, trouxe mais quatro antepassados. Os noivos eram parentes.",
+  "Família Cardoso: o batismo do trisavô Joaquim, em Aveleda, Lousada, trouxe mais seis antepassados.",
+  "Ramos Bessa, Cardoso e Silva: oito antepassados novos, com base nos papéis da família.",
+  "Maria Antónia nasceu em Retorta a 21/09/1655, já sem pai. Descobertos também três irmãos.",
+  "Dois batismos de Beiriz, de 1613 e 1630, confirmam os casais mais antigos da linha Costa.",
+  "A linha Costa chegou a 1624, em Beiriz: mais 20 antepassados."
+ ],
+ "irmaos": {
+  "1": [
+   "Diogo Bessa Costa"
+  ],
+  "6": [
+   "Maria José (1950)",
+   "Maria da Assunção (1956)",
+   "Joaquim Luís (1962)"
+  ],
+  "7": [
+   "Maria Elisabete Pereira da Silva (1953)",
+   "Arnaldo Manuel Fernandes da Silva (10/07/1957 a setembro de 1957)"
+  ],
+  "8": [
+   "Manuel, o Júnior (14/07/1898), chofer do Governo Civil",
+   "Adelino (12/07/1902)",
+   "Marcelino",
+   "Domingos",
+   "Maria Adelaide",
+   "Elisa, mãe da prima Isabel"
+  ],
+  "9": [
+   "Domingos (15/04/1883)",
+   "José (02/12/1884)",
+   "Albertina (17/12/1887)",
+   "Olívia (05/07/1889)",
+   "Margarida (15/11/1890)",
+   "Joaquim (25/02/1892)",
+   "Leopoldina (06/05/1893)",
+   "António (01/09/1894)",
+   "Rosa (13/10/1895)",
+   "Isolina (01/07/1897)",
+   "Albertino (05/07/1898)",
+   "António (05/10/1899)",
+   "Arminda (20/09/1901), ligada à família do Miro"
+  ],
+  "12": [
+   "João",
+   "Joaquim",
+   "António",
+   "José",
+   "Agostinho",
+   "Casimiro",
+   "Amélia",
+   "Laura",
+   "Emília"
+  ],
+  "13": [
+   "Abílio",
+   "José (morreu a 25/12/1995)",
+   "António (05/08/1923 a 29/09/1992)",
+   "Joaquim (13/12/1924 a 06/08/1966)",
+   "Manuel, que viveu no Brasil",
+   "Maria de Fátima, freira (1929)",
+   "Abel (1931)"
+  ],
+  "26": [
+   "António",
+   "Emília",
+   "Henriqueta",
+   "Engrácia",
+   "Abel",
+   "José",
+   "Inácia, freira",
+   "Abílio, padre do Bonfim"
+  ]
+ },
+ "pessoas": {
+  "1": {
+   "nome": "Gonçalo Bessa Costa",
+   "fonte": "o próprio"
+  },
+  "2": {
+   "nome": "Pedro Manuel Moura da Silva Costa",
+   "fonte": "Gonçalo"
+  },
+  "3": {
+   "nome": "Marta Cristina da Silva Bessa Costa",
+   "fonte": "Gonçalo"
+  },
+  "4": {
+   "nome": "Manuel Silva Costa",
+   "datas": "1935",
+   "notas": [
+    "Nasceu às 11 horas em São Mamede de Infesta, Matosinhos.",
+    "Chegou a Angola a 2 de março de 1952, com 16 anos.",
+    "Casou com Maria da Conceição a 06/05/1961, na igreja de São Paulo, em Luanda.",
+    "Foi tratorista, motorista e mecânico. Em 1992 era chefe da oficina da Blackwood Hodge, em Luanda.",
+    "Em 1981 tirou em Lisboa a licença para trabalhar com explosivos.",
+    "Na tropa, em 1956, chegou a 1.º cabo de artilharia. Em 1972 recebeu em Luanda uma licença militar, sem prazo, para sair do país."
+   ],
+   "fonte": "documentos do próprio"
+  },
+  "5": {
+   "nome": "Maria da Conceição Moura Pinheiro da Silva Costa",
+   "datas": "1942",
+   "notas": [
+    "Nasceu às 7 horas numa casa da Rua Conde Alto Mearim, em Matosinhos.",
+    "Era costureira quando casou em Luanda, a 06/05/1961, com 18 anos.",
+    "A 7 de novembro de 1975 tinha o cartão do IARN, o apoio do Estado a quem regressava das colónias."
+   ],
+   "fonte": "registo de nascimento n.º 37, cédula e certidão de casamento"
+  },
+  "6": {
+   "nome": "António Cardoso Bessa",
+   "datas": "1953",
+   "notas": [
+    "Nasceu no Telheiro, em São Mamede de Infesta.",
+    "Cardoso vem da mãe e Bessa vem do pai."
+   ],
+   "fonte": "Gonçalo"
+  },
+  "7": {
+   "nome": "Maria Arminda Fernandes da Silva",
+   "datas": "1954",
+   "notas": [
+    "Nasceu em Moreira do Castelo, Celorico de Basto."
+   ],
+   "fonte": "Gonçalo e caderneta da família"
+  },
+  "8": {
+   "nome": "Joaquim Gonçalves da Costa",
+   "datas": "30/05/1905 a 15/10/1980",
+   "notas": [
+    "Nasceu no lugar da Bouça, em Paranhos, Porto, e morreu em Paranhos.",
+    "Era pedreiro, como o pai. Media 1,66 m e tinha olhos castanhos.",
+    "Casou com Adelina a 06/09/1930, em Paranhos. Enviuvou em 1965.",
+    "Casou de novo em Luanda, a 25/05/1967, com Elsa Soares Rebelo de Almeida."
+   ],
+   "fonte": "batismo n.º 374 de Paranhos, 1905, e bilhete de identidade",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6ea8949617a74731bd79b93dbf3775d0"
+  },
+  "9": {
+   "nome": "Adelina da Silva de Jesus",
+   "datas": "04/01/1903 a 18/05/1965",
+   "notas": [
+    "Nasceu no Telheiro, em São Mamede de Infesta. Teve pelo menos 13 irmãos.",
+    "O avô Manuel diz que a mais nova era a tia Arminda, mãe ou madrinha da mãe do Miro (Almiro), que também se chamava Arminda, «qualquer coisa Jesus». Os batismos encontrados dão Arminda em 1901 e Adelina em 1903.",
+    "Morreu em Luanda, na Boa Vista."
+   ],
+   "fonte": "batismo n.º 16 de São Mamede de Infesta, 1903",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79f01fb8a6be424897dc05546ac8fcd8"
+  },
+  "10": {
+   "nome": "Pedro Pinheiro da Silva",
+   "datas": "cerca de 1914",
+   "notas": [
+    "Serralheiro, natural de Leça da Palmeira. Tinha 28 anos quando registou a filha, em janeiro de 1943.",
+    "Morreu antes de outubro de 1974, quando a mulher aparece como viúva."
+   ],
+   "fonte": "registo de nascimento da filha, 1942"
+  },
+  "11": {
+   "nome": "Fernanda Martins Moura",
+   "datas": "15/11/1919",
+   "notas": [
+    "Nasceu em Matosinhos. Em 1943 era operária conserveira.",
+    "Em 1974 era viúva e vivia em Luanda.",
+    "Em 1982 já tinha as Finanças em Matosinhos.",
+    "Margarida Martins Moura Gonçalves, testemunha no casamento de 1961, deve ser irmã dela. Falta confirmar."
+   ],
+   "fonte": "bilhete de identidade"
+  },
+  "12": {
+   "nome": "Luís Coelho de Bessa",
+   "datas": "11/06/1909 a 10/01/1988",
+   "notas": [
+    "Casou com Emília a 9 de outubro de 1948, com 39 anos."
+   ],
+   "fonte": "árvore da família, escrita à mão"
+  },
+  "13": {
+   "nome": "Emília de Oliveira Cardoso",
+   "datas": "05/11/1916 a 02/08/2005",
+   "notas": [
+    "Casou a 9 de outubro de 1948. Tiveram quatro filhos: Maria José, António, Maria da Assunção e Joaquim Luís."
+   ],
+   "fonte": "árvore da família, escrita à mão"
+  },
+  "14": {
+   "nome": "Adriano Pereira da Silva",
+   "datas": "25/04/1927 a 31/05/2010",
+   "notas": [
+    "Nasceu em Moreira do Castelo, Celorico de Basto, e viveu lá no lugar do Outeirinho.",
+    "Em 1971 era cabo de polícia. Também foi vendedor de doces.",
+    "Voltou a casar, com Maria Isabel Jesus de Sousa. Tiveram três filhas: Deolinda, Alice e Maria Zélia."
+   ],
+   "fonte": "assento de óbito, 2010"
+  },
+  "15": {
+   "nome": "Maria Amélia Pereira Fernandes",
+   "datas": "07/06/1929 a julho de 1957",
+   "notas": [
+    "Nasceu em Louredo, Amarante. Morreu em Moreira, Celorico de Basto.",
+    "A morte está na folha dos filhos. Atribuo-a a ela porque o marido ainda aparece num boletim de 1969 ou posterior. O dia está tapado na foto."
+   ],
+   "fonte": "cédula pessoal",
+   "doc": [
+    "documentos/cedula-maria-amelia-1929.jpg"
+   ]
+  },
+  "16": {
+   "nome": "Manuel Gonçalves da Costa",
+   "datas": "8/02/1871 – fevereiro de 1958",
+   "notas": [
+    "Avô do avô Manuel. Nasceu no lugar de Paredes, em Beiriz, Póvoa de Varzim, e vivia no lugar da Bouça, em Paranhos. Era pedreiro, como o pai.",
+    "Casou em Paranhos a 23 de maio de 1896. Sabia assinar o nome.",
+    "Morreu em Paranhos, com 87 anos.",
+    "Com o neto Manuel, colocou lancis numa rua do Porto. Ver «Histórias»."
+   ],
+   "fonte": "batismo de Manuel, 1871, Beiriz (imagem 27)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9cbe6cc946054d809efd00f46f37db9f"
+  },
+  "17": {
+   "nome": "Apolónia (Polónia) Ferreira",
+   "datas": "n. cerca de 1874",
+   "notas": [
+    "Natural de Paranhos. Era jornaleira, de 22 anos, quando casou.",
+    "O registo do casamento chama-lhe «Polónia», tal como o avô Manuel."
+   ],
+   "fonte": "casamento de 1896, Paranhos (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
+  },
+  "18": {
+   "nome": "Domingos Nogueira da Silva",
+   "datas": "n. cerca de 1861",
+   "notas": [
+    "Pedreiro, do lugar da Aldeia, em São Mamede de Infesta. Depois viveu no Telheiro.",
+    "Casou a 5 de novembro de 1882, com 21 anos."
+   ],
+   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  "19": {
+   "nome": "Ana da Silva de Jesus",
+   "datas": "n. cerca de 1863",
+   "notas": [
+    "Lavadeira, do Telheiro, em São Mamede de Infesta. Casou aos 19 anos.",
+    "Teve pelo menos 14 filhos em 20 anos."
+   ],
+   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  "20": {
+   "nome": "Francisco Pinheiro",
+   "fonte": "registo de nascimento da neta Maria, 1942"
+  },
+  "21": {
+   "nome": "Francelina Rosa da Silva",
+   "fonte": "registo de nascimento da neta Maria, 1942"
+  },
+  "22": {
+   "nome": "Manuel António",
+   "notas": [
+    "Dois documentos dão só estes dois nomes, o de 1942 e o bilhete da filha."
+   ],
+   "fonte": "registo de nascimento da neta Maria, 1942"
+  },
+  "23": {
+   "nome": "Maria Rosa Martins dos Santos",
+   "notas": [
+    "O bilhete de identidade da filha chama-lhe Maria Rosa Martins Moura."
+   ],
+   "fonte": "registo de nascimento da neta Maria, 1942"
+  },
+  "24": {
+   "nome": "Domingos Coelho Sampaio",
+   "datas": "11/03/1883 a 07/02/1948",
+   "notas": [
+    "Nasceu às oito da manhã no lugar da Bouça de Cima, na Ordem, Lousada, e foi batizado no mesmo dia.",
+    "Morreu na freguesia da Ordem, em Lousada, a 7 de fevereiro de 1948. A data está na margem do batismo da mulher.",
+    "Casou com Blandina em outubro de 1904, em Figueiras, Lousada.",
+    "Teve pelo menos dez filhos."
+   ],
+   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  "25": {
+   "nome": "Blandina Bessa Pereira Costa",
+   "datas": "12/08/1887 a 26/03/1968",
+   "notas": [
+    "Nasceu no lugar da Quintã, em Figueiras, Lousada, e foi batizada no dia seguinte. É dela que vem o apelido Bessa.",
+    "Casou com 17 anos, em outubro de 1904, em Figueiras.",
+    "O padrinho foi o tio António de Beça Rodrigues Camelo. A madrinha foi a irmã Maria.",
+    "Morreu na Ordem, em Lousada."
+   ],
+   "fonte": "Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
+  "26": {
+   "nome": "Joaquim Cardoso Pinto da Cunha",
+   "datas": "15/06/1887 a outubro de 1974",
+   "notas": [
+    "Nasceu ao meio-dia no lugar da Infesta, em Aveleda, Lousada, e foi batizado no mesmo dia. A folha da família diz 1888, mas o batismo é de 1887.",
+    "Casou pelo civil em Penafiel, a 2 de fevereiro de 1915.",
+    "Um irmão era o padre do Bonfim, no Porto, e uma irmã era freira."
+   ],
+   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "27": {
+   "nome": "Cândida Pacheco de Oliveira",
+   "datas": "25/04/1891 a 21/09/1947",
+   "notas": [
+    "De Santiago, Penafiel. Casou com 24 anos.",
+    "O ano da morte é o da folha da família. Na nota do batismo do marido parece ler-se 1945.",
+    "Noutras folhas da família está como Cândida de Oliveira Pacheco."
+   ],
+   "fonte": "árvore da família Cardoso",
+   "doc": [
+    "documentos/padres-familia-oliveira.jpg"
+   ]
+  },
+  "28": {
+   "nome": "António Pereira da Silva",
+   "datas": "15/01/1893 a maio de 1954",
+   "notas": [
+    "Nasceu às três da manhã no Outeirinho, em Moreira do Castelo, o mesmo lugar onde viveu o filho Adriano.",
+    "Casou a 15 de novembro com Emília Leite, no posto do registo civil de Fervença. O ano lê-se mal: no batismo dele parece 1914, no dela 1924.",
+    "A nota da morte, à margem do batismo, é de 13/05/1954."
+   ],
+   "fonte": "batismo, 17/01/1893, Moreira do Castelo, Arquivo de Braga (imagem 87), e assento de óbito do filho",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013469"
+  },
+  "29": {
+   "nome": "Emília Leite",
+   "datas": "9/12/1895 a 27/12/1982",
+   "notas": [
+    "Nasceu em Fervença, Celorico de Basto, no lugar da Paradela. Era filha de caseiros, que trabalhavam terras de outros.",
+    "Casou no civil com António Pereira da Silva, em Fervença, a 15 de novembro; o ano parece 1924.",
+    "Ficou viúva em 1954. Morreu com 87 anos."
+   ],
+   "fonte": "batismo, 10/12/1895, Fervença, Arquivo de Braga (assento n.º 36, com notas à margem), e assento de óbito do filho",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013278"
+  },
+  "30": {
+   "nome": "Albino Fernandes",
+   "fonte": "cédula da filha, 1929",
+   "doc": [
+    "documentos/cedula-maria-amelia-1929.jpg"
+   ]
+  },
+  "31": {
+   "nome": "Amélia de Jesus Pereira",
+   "fonte": "cédula da filha, 1929",
+   "doc": [
+    "documentos/cedula-maria-amelia-1929.jpg"
+   ]
+  },
+  "32": {
+   "nome": "Custódio Gonçalves da Costa",
+   "datas": "n. 14/07/1844",
+   "notas": [
+    "Pedreiro, do lugar da Quintã, em Beiriz.",
+    "Casou a 4 de setembro de 1869, com 25 anos, e assinou o nome."
+   ],
+   "fonte": "batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "33": {
+   "nome": "Maria Teresa de Jesus",
+   "datas": "n. 20/01/1846",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz. A avó materna foi a madrinha."
+   ],
+   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "34": {
+   "nome": "João dos Santos",
+   "notas": [
+    "De Santo Ildefonso, no Porto."
+   ],
+   "fonte": "casamento de 1896, Paranhos (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
+  },
+  "35": {
+   "nome": "Ana Ferreira",
+   "notas": [
+    "De Fajões, Oliveira de Azeméis."
+   ],
+   "fonte": "casamento de 1896, Paranhos (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
+  },
+  "36": {
+   "nome": "José Nogueira",
+   "notas": [
+    "De São Mamede de Infesta."
+   ],
+   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  "37": {
+   "nome": "Felizarda de Jesus",
+   "notas": [
+    "De Custóias, Matosinhos."
+   ],
+   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  "38": {
+   "nome": "José Ferreira dos Santos",
+   "notas": [
+    "Pedreiro, de Paranhos. Em 1903 já era viúvo e foi padrinho da neta Adelina."
+   ],
+   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  "39": {
+   "nome": "Rosa da Silva de Jesus",
+   "notas": [
+    "De São Mamede de Infesta. Morreu antes de fevereiro de 1903."
+   ],
+   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  "48": {
+   "nome": "João Coelho da Silva",
+   "datas": "26/01/1835",
+   "notas": [
+    "Casou na Ordem a 26 de outubro de 1873, com 38 anos. Sabia assinar.",
+    "Era de Silvares, Lousada, e vivia na Bouça de Cima, na Ordem."
+   ],
+   "fonte": "Casamento na Ordem, Lousada, 26/10/1873 (casamentos de 1860 a 1881, imagem 15), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  "49": {
+   "nome": "Felicidade da Conceição Sampaio",
+   "datas": "23/02/1843",
+   "notas": [
+    "Casou com 30 anos.",
+    "Nasceu em Silvares, Lousada, e vivia na Ordem quando casou. O apelido Sampaio vem dela.",
+    "A irmã Justina Nunes de Sampaio foi madrinha do Domingos."
+   ],
+   "fonte": "Casamento na Ordem, Lousada, 26/10/1873 (casamentos de 1860 a 1881, imagem 15), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  "50": {
+   "nome": "Luís de Beça Rodrigues Camelo",
+   "datas": "28/10/1844",
+   "notas": [
+    "Casou em Lustosa a 12 de janeiro de 1871, com Emília, de 21 anos. Quem os casou foi o tio dele, o padre Paulino. Luís sabia assinar.",
+    "Era de Figueiras, Lousada, e vivia no lugar da Quintã. O registo de 1887 chama-lhe «proprietário».",
+    "O apelido Bessa do avô António vem dele. O padre escrevia «Beça»."
+   ],
+   "fonte": "Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
+  "51": {
+   "nome": "Emília Pereira de Castro",
+   "datas": "cerca de 1849",
+   "notas": [
+    "Vivia no lugar do Pinheiro, em Lustosa.",
+    "Era de Lustosa, Lousada, e foi lá que casou."
+   ],
+   "fonte": "Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
+  "52": {
+   "nome": "António Cardoso da Cunha Moniz",
+   "datas": "n. 25/08/1856",
+   "notas": [
+    "Foi batizado a 28 de agosto de 1856. A avó materna, Ana Maria, foi a madrinha (batismos de Aveleda, 1840 a 1859, imagem 75).",
+    "Lavrador, de Aveleda, Lousada. Vivia no lugar da Infesta e teve nove filhos.",
+    "Casou em Airães, Felgueiras."
+   ],
+   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845",
+   "doc": [
+    "documentos/cardoso-moniz-filhos.jpg"
+   ]
+  },
+  "53": {
+   "nome": "Joaquina de Jesus Sousa Bernardes",
+   "datas": "n. 24/03/1862",
+   "notas": [
+    "Lavradeira. Nasceu no lugar de Barreiros, em Caíde de Rei, Lousada. Foi a primeira filha.",
+    "O padrinho foi um primo, Baltasar José de Sousa, subdiácono de Airães."
+   ],
+   "fonte": "batismo de Joaquina, 1862, Caíde de Rei (imagem 8)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/536a7a9d4be141cf94da238390a7fb68",
+   "doc": [
+    "documentos/cardoso-moniz-filhos.jpg"
+   ]
+  },
+  "54": {
+   "nome": "António Coelho de Oliveira",
+   "notas": [
+    "O nome vem da nota de casamento da filha Cândida."
+   ],
+   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "55": {
+   "nome": "Emília Gomes Pacheco",
+   "notas": [
+    "O nome vem da nota de casamento da filha Cândida."
+   ],
+   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "56": {
+   "nome": "Manuel Pereira da Silva",
+   "notas": [
+    "Nasceu em Arnoia, Celorico de Basto, por volta de 1858.",
+    "Casou a 6/08/1882 com Albina Carvalho, em Moreira do Castelo. Nesse dia era jornaleiro; em 1893 já era carpinteiro e vivia no Outeirinho.",
+    "O casamento está no livro de 1845 a 1895, imagem 70."
+   ],
+   "fonte": "batismo de António, 17/01/1893, Moreira do Castelo, Arquivo de Braga (imagem 87)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013469"
+  },
+  "57": {
+   "nome": "Albina Carvalho",
+   "datas": "nasceu a 29/08/1853",
+   "notas": [
+    "Nasceu no lugar do Outeirinho, em Moreira do Castelo, e foi batizada no dia seguinte.",
+    "Casou lá a 6/08/1882, com 28 anos. Era jornaleira. Antes de casar, ela e o Manuel viviam ambos no lugar dos Combros.",
+    "O padrinho foi o padre António da Fonseca Silveira, do lugar da Torre."
+   ],
+   "fonte": "batismo de Albina, 30/08/1853, Moreira do Castelo, Arquivo de Braga (imagens 29 e 30)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013467"
+  },
+  "58": {
+   "nome": "António Leite",
+   "datas": "nasceu a 4/05/1869",
+   "notas": [
+    "Nasceu no lugar do Outeirinho, em Fervença, Celorico de Basto, filho de jornaleiros.",
+    "Casou em Telões, Amarante, a 2/11/1890, com 21 anos. Era caseiro e vivia na Paradela, em Fervença.",
+    "Não sabia escrever."
+   ],
+   "fonte": "batismo de António, 6/05/1869, Fervença, Arquivo de Braga (assento n.º 11); casamento, 2/11/1890, Telões, Amarante (assento n.º 13)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  "59": {
+   "nome": "Maria Moreira de Carvalho",
+   "datas": "nasceu a 18/10/1871",
+   "notas": [
+    "Nasceu no lugar de Paredes, em Telões, Amarante. O padrinho foi o próprio reitor e a madrinha a avó Rosa Leite, ou alguém com o mesmo nome e da mesma terra.",
+    "Casou aos 19 anos, com autorização do pai. Era caseira."
+   ],
+   "fonte": "batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38); casamento, 2/11/1890, Telões, Amarante (assento n.º 13)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/914c2730d0d844b48ec3e6ccfc3abf42"
+  },
+  "64": {
+   "nome": "António Gonçalves da Costa",
+   "datas": "n. 7/11/1815",
+   "notas": [
+    "Do lugar da Quintã, em Beiriz. Casou a 21 de maio de 1836, com 20 anos.",
+    "Em 1869 o padre chama-lhe «proprietário»."
+   ],
+   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "65": {
+   "nome": "Ana Luísa",
+   "notas": [
+    "De Touguinhó, Vila do Conde."
+   ],
+   "fonte": "casamento de 1836, Beiriz (imagens 72 e 73)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "66": {
+   "nome": "João Lopes",
+   "notas": [
+    "Lavrador, de Terroso, Póvoa de Varzim."
+   ],
+   "fonte": "casamento da filha, 1869, Beiriz (imagem 15)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
+  },
+  "67": {
+   "nome": "Maria Teresa",
+   "notas": [
+    "Lavradora, de Beiriz."
+   ],
+   "fonte": "casamento da filha, 1869, Beiriz (imagem 15)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
+  },
+  "96": {
+   "nome": "Manuel de Meireles Coelho da Silva",
+   "notas": [],
+   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  "97": {
+   "nome": "Ana Floriana Rosa",
+   "notas": [
+    "Os pais são desconhecidos: no batismo do filho João, o padre escreveu «avós incógnitos»."
+   ],
+   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  "98": {
+   "nome": "Domingos José de Sampaio",
+   "notas": [
+    "O neto Domingos tem o nome dele."
+   ],
+   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  "99": {
+   "nome": "Ana Joaquina Nunes",
+   "notas": [],
+   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  "100": {
+   "nome": "João de Beça Nunes Coelho Torres",
+   "notas": [
+    "Era de Figueiras, Lousada. Casou em Raimonda, Paços de Ferreira, a 11 de outubro de 1841."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
+  "101": {
+   "nome": "Francisca Rodrigues Camelo",
+   "notas": [
+    "Era do lugar de Rosende, em Raimonda. Quem a casou foi o irmão, o padre Paulino José Álvares Pinheiro."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
+  "102": {
+   "nome": "José Pereira de Castro",
+   "notas": [
+    "Lavrador, de Lustosa. O batismo da neta chama-lhe «José de Castro Pinheiro»."
+   ],
+   "fonte": "Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
+  "103": {
+   "nome": "Maria Joaquina Camelo",
+   "notas": [
+    "Era de Lustosa."
+   ],
+   "fonte": "Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
+  "104": {
+   "nome": "Manuel Aires Cardoso",
+   "datas": "n. 18/08/1819",
+   "notas": [
+    "De Aveleda, Lousada. Foi batizado a 19 de agosto de 1819 (batismos de Aveleda, 1795 a 1839, imagens 96 e 97).",
+    "O apelido Aires vem do avô materno, João Aires, que foi o padrinho.",
+    "Casou a 29 de janeiro de 1855, com 35 anos.",
+    "Os noivos eram parentes: precisaram de dispensa da Igreja, por consanguinidade em segundo grau."
+   ],
+   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "105": {
+   "nome": "Inácia Maria da Cunha",
+   "notas": [
+    "De Caíde de Rei, Lousada. Casou em Aveleda a 29 de janeiro de 1855."
+   ],
+   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "106": {
+   "nome": "António Joaquim Pinto de Beça",
+   "datas": "n. 18/05/1821",
+   "notas": [
+    "Casou a 11 de abril de 1861, às seis da manhã, com 39 anos. Assinou o nome (casamentos de Airães, imagem 4).",
+    "Lavrador, do lugar de Barreiros, em Caíde de Rei. O registo de 1862 escreve o apelido «Bessa»."
+   ],
+   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "107": {
+   "nome": "Maria José de Sousa Bernardes",
+   "datas": "n. 28/03/1837",
+   "notas": [
+    "O batismo confirma os quatro avós e diz que eram todos de Airães.",
+    "Lavradeira. Nasceu no lugar da Cancela, em Airães, Felgueiras, e casou lá aos 24 anos."
+   ],
+   "fonte": "batismo de Maria José, 28/03/1837, Airães (batismos de 1836 a 1859, imagem 6); batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "112": {
+   "nome": "Francisco Pereira",
+   "notas": [
+    "Era filho de pais desconhecidos: o batismo do filho José, de 1857, diz «avós incógnitos». Este ramo pode acabar aqui.",
+    "Vivia no lugar do Castelo, em Arnoia.",
+    "O filho nasceu em Arnoia, Celorico de Basto."
+   ],
+   "fonte": "batismo de António, 17/01/1893, Moreira do Castelo, Arquivo de Braga (imagem 87)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013469"
+  },
+  "113": {
+   "nome": "Justina da Silva",
+   "notas": [
+    "Vivia no lugar do Castelo, em Arnoia, tal como os pais.",
+    "Além do Manuel, teve o José, nascido a 23/11/1857.",
+    "O filho nasceu em Arnoia, Celorico de Basto."
+   ],
+   "fonte": "batismo de António, 17/01/1893, Moreira do Castelo, Arquivo de Braga (imagem 87)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013469"
+  },
+  "114": {
+   "nome": "António Carvalho",
+   "notas": [
+    "Era de Arnoia, Celorico de Basto.",
+    "Casou a 13/08/1849 com Maria Rodrigues, em Moreira do Castelo. Não assinou: outro homem assinou por ele.",
+    "Depois de casar ficou a viver no Outeirinho, a terra da mulher."
+   ],
+   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
+  },
+  "115": {
+   "nome": "Maria Rodrigues (ou Maria Carvalho)",
+   "notas": [
+    "Muito provável: nasceu a 29/01/1828 no Outeirinho. Nesse batismo o pai chama-se João Coelho, e não João Carvalho; a mãe, o lugar e o apelido Rodrigues batem certo.",
+    "Era do lugar do Outeirinho, em Moreira do Castelo.",
+    "No casamento é Maria Rodrigues; nos batismos da filha e do neto é Maria Carvalho. É a mesma pessoa: os pais, o marido e o lugar são os mesmos.",
+    "Não sabia escrever."
+   ],
+   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
+  },
+  "116": {
+   "nome": "António Leite",
+   "notas": [
+    "Ele e a mulher eram parentes em 4.º grau e precisaram de licença da Igreja para casar.",
+    "Nasceu a 19/12/1842 no lugar da Póvoa, em Fervença. Casou a 5/07/1868, com 25 anos. Era criado de servir.",
+    "Era conhecido por «Tibúrcio», o nome do pai.",
+    "Jornaleiro em 1869 e caseiro em 1890, natural de Fervença. Casou lá."
+   ],
+   "fonte": "casamento, 5/07/1868, Fervença, Arquivo de Braga (assento n.º 2); casamento, 5/07/1868, Fervença, Arquivo de Braga (assento n.º 2); batismo de António, 6/05/1869, Fervença, Arquivo de Braga (assento n.º 11); casamento, 2/11/1890, Telões, Amarante (assento n.º 13)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  "117": {
+   "nome": "Maria Alves de Magalhães",
+   "notas": [
+    "Nasceu a 3/03/1848 no Outeirinho e foi batizada no mesmo dia. Casou aos 20 anos, com o consentimento da mãe.",
+    "Natural de Fervença. Jornaleira em 1869 e caseira em 1890.",
+    "Vivia no Outeirinho, o mesmo lugar da mãe, que era solteira."
+   ],
+   "fonte": "casamento, 5/07/1868, Fervença, Arquivo de Braga (assento n.º 2); batismo de António, 6/05/1869, Fervença, Arquivo de Braga (assento n.º 11); casamento, 2/11/1890, Telões, Amarante (assento n.º 13)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  "118": {
+   "nome": "Manuel Moreira de Carvalho",
+   "notas": [
+    "Natural de Telões, Amarante. Era caseiro no lugar de Paredes.",
+    "Casou em Borba da Montanha, a terra da mulher, a 28/12/1870, com 26 anos."
+   ],
+   "fonte": "casamento, 28/12/1870, Borba da Montanha, Arquivo de Braga (assento n.º 11); batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38); casamento, 2/11/1890, Telões, Amarante (assento n.º 13)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/914c2730d0d844b48ec3e6ccfc3abf42"
+  },
+  "119": {
+   "nome": "Luísa Teixeira Leite",
+   "notas": [
+    "Nasceu a 13/01/1845 no lugar da Barrega, em Borba da Montanha, Celorico de Basto. Os padrinhos foram dois irmãos do mesmo lugar, António e Maria da Cunha.",
+    "Era de Borba da Montanha, Celorico de Basto, e casou lá a 28/12/1870, com 25 anos.",
+    "Os registos chamam-lhe ora Teixeira, como o pai, ora Leite, como a mãe."
+   ],
+   "fonte": "Batismos de Borba da Montanha, 1844–1863, imagem 6 (Arquivo Distrital de Braga); casamento, 28/12/1870, Borba da Montanha, Arquivo de Braga (assento n.º 11); batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38); casamento, 2/11/1890, Telões, Amarante (assento n.º 13)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/914c2730d0d844b48ec3e6ccfc3abf42"
+  },
+  "128": {
+   "nome": "Manuel Gonçalves da Costa",
+   "datas": "n. 31/07/1782",
+   "notas": [
+    "Do lugar da Quintã, em Beiriz."
+   ],
+   "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "129": {
+   "nome": "Maria Teresa",
+   "notas": [
+    "De Amorim, Póvoa de Varzim."
+   ],
+   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "130": {
+   "nome": "José António Luís",
+   "notas": [
+    "De Touguinhó. O apelido «Luís» só aparece num dos registos."
+   ],
+   "fonte": "batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "131": {
+   "nome": "Maria Luísa",
+   "notas": [
+    "De Touguinhó."
+   ],
+   "fonte": "batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "132": {
+   "nome": "Manuel Alves",
+   "notas": [
+    "De Terroso."
+   ],
+   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "133": {
+   "nome": "Maria Lopes",
+   "notas": [
+    "De Terroso."
+   ],
+   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "134": {
+   "nome": "José Luís",
+   "notas": [
+    "De Beiriz."
+   ],
+   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "135": {
+   "nome": "Maria Teresa",
+   "notas": [
+    "De Beiriz. Foi madrinha da neta em 1846."
+   ],
+   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "192": {
+   "nome": "José Coelho da Silva",
+   "notas": [
+    "Era da Ordem, Lousada."
+   ],
+   "fonte": "Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
+  },
+  "193": {
+   "nome": "Maria de Meireles",
+   "notas": [
+    "Era da Ordem, Lousada."
+   ],
+   "fonte": "Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
+  },
+  "196": {
+   "nome": "António José de Sampaio",
+   "notas": [
+    "Vivia em Silvares, Lousada."
+   ],
+   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
+  },
+  "197": {
+   "nome": "Josefa Maria",
+   "notas": [
+    "Vivia em Silvares, Lousada."
+   ],
+   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
+  },
+  "198": {
+   "nome": "José Nunes Gonçalves",
+   "notas": [
+    "Era da Ordem, Lousada."
+   ],
+   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
+  },
+  "199": {
+   "nome": "Custódia Maria Nogueira",
+   "notas": [
+    "Era da Ordem, Lousada. O último apelido lê-se mal."
+   ],
+   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
+  },
+  "200": {
+   "nome": "João de Beça Nunes",
+   "notas": [
+    "Casou em Penamaior, Paços de Ferreira, na tarde de 22 de novembro de 1800.",
+    "Vivia no lugar da Quintã, em Figueiras, como o pai.",
+    "Era de Figueiras, Lousada."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
+  },
+  "201": {
+   "nome": "Maria Josefa Coelho Torres",
+   "notas": [
+    "Era filha de um alferes e neta de um capitão. O apelido Torres vem da mãe.",
+    "Era de Penamaior, Paços de Ferreira. Já tinha morrido em 1841."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
+  },
+  "202": {
+   "nome": "Anacleto José Álvares Pinheiro",
+   "notas": [
+    "Casou em Raimonda a 1 de fevereiro de 1797. Os pais dos dois noivos foram testemunhas e assinaram.",
+    "Vivia no lugar de Rosende, em Raimonda, Paços de Ferreira.",
+    "Foi padrinho do neto Luís, em 1844, com a mulher como madrinha.",
+    "Um filho era o padre Paulino."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
+  },
+  "203": {
+   "nome": "Custódia Maria Rodrigues Camelo",
+   "notas": [
+    "No casamento chamam-lhe Custódia Álvares Coelho.",
+    "Era de Raimonda. O apelido Camelo vem dela."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
+  },
+  "208": {
+   "nome": "António Cardoso",
+   "notas": [
+    "Em julho de 1820 já vivia com a mulher no lugar da Infesta, em Aveleda, onde nasceu o bisneto Joaquim em 1887.",
+    "Natural de Meinedo, Lousada, segundo o batismo do neto António, em 1856.",
+    "Já tinha morrido quando o filho João casou, por volta de 1850."
+   ],
+   "fonte": "casamento de Manuel, 1855, Aveleda (imagem 46)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66bc47ddf0a64909a3ceb3d686514fd5"
+  },
+  "209": {
+   "nome": "Maria Rosa",
+   "notas": [
+    "Era irmã de Ana Maria, a mãe da nora.",
+    "De Aveleda, Lousada."
+   ],
+   "fonte": "batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7); casamento de Manuel, 1855, Aveleda (imagem 46)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66bc47ddf0a64909a3ceb3d686514fd5"
+  },
+  "210": {
+   "nome": "António da Cunha",
+   "datas": "n. 8/05/1784",
+   "notas": [
+    "Nasceu no lugar de Barreiros. Os padrinhos foram os tios António da Cunha e Ana, solteira.",
+    "Vivia no lugar de Barreiros, em Caíde de Rei.",
+    "De Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismo de António, 8/05/1784, Caíde de Rei (imagem 37), e do irmão Manuel, 1786 (imagem 64); batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7); casamento de Manuel, 1855, Aveleda (imagem 46)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66bc47ddf0a64909a3ceb3d686514fd5"
+  },
+  "211": {
+   "nome": "Ana Maria",
+   "notas": [
+    "Natural de Aveleda, Lousada. Foi madrinha do neto António, em 1856.",
+    "Era irmã de Maria Rosa, a outra avó: as duas eram filhas de João Aires e de Ana Maria, da Infesta. Por isso os filhos delas, que casaram um com o outro em 1855, eram primos direitos."
+   ],
+   "fonte": "casamento de Manuel, 1855, Aveleda (imagem 46)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66bc47ddf0a64909a3ceb3d686514fd5"
+  },
+  "212": {
+   "nome": "José Pinto",
+   "notas": [
+    "Casou a 12 de outubro de 1818, em Oliveira (São Paio), Amarante.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "casamento de José Pinto e Violante Rosa de Bessa, 12/10/1818, Oliveira, Amarante (imagem 87); batismo de Joaquina, 1862, Caíde de Rei (imagem 8)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/536a7a9d4be141cf94da238390a7fb68"
+  },
+  "213": {
+   "nome": "Violante Maria de Bessa",
+   "datas": "n. setembro de 1790",
+   "notas": [
+    "Nasceu em setembro de 1790, no lugar do Cabo, em Oliveira (São Paio), Amarante, e foi batizada no dia 19. Casou lá a 12 de outubro de 1818.",
+    "No casamento do filho, em 1861, aparece como Violante Rosa de Bessa. Os pais eram de Oliveira (São Paio).",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada.",
+    "O apelido Bessa também aparece aqui, do lado Cardoso do avô António."
+   ],
+   "fonte": "batismo de Violante, 19/09/1790, Oliveira, Amarante (imagem 27); casamento de José Pinto e Violante Rosa de Bessa, 12/10/1818, Oliveira, Amarante (imagem 87); batismo de Joaquina, 1862, Caíde de Rei (imagem 8)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/536a7a9d4be141cf94da238390a7fb68"
+  },
+  "214": {
+   "nome": "António de Sousa",
+   "datas": "n. 16/08/1797",
+   "notas": [
+    "Nasceu no lugar da Cancela. Os padrinhos foram dois tios solteiros, Francisco e Maria Bernardes.",
+    "Do lugar da Cancela, em Airães, Felgueiras. Sabia assinar."
+   ],
+   "fonte": "batismo de António, 16/08/1797, Airães (batismos de 1783 a 1836, imagem 87); batismo de Joaquina, 1862, Caíde de Rei (imagem 8)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/536a7a9d4be141cf94da238390a7fb68"
+  },
+  "215": {
+   "nome": "Maria Joaquina",
+   "notas": [
+    "É muito provavelmente a Maria que nasceu a 9/05/1798, no lugar do Mosteiro.",
+    "De Airães, Felgueiras."
+   ],
+   "fonte": "batismo de Maria, 9/05/1798, Airães (imagem 93); batismo de Joaquina, 1862, Caíde de Rei (imagem 8)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/536a7a9d4be141cf94da238390a7fb68"
+  },
+  "226": {
+   "nome": "José da Silva",
+   "notas": [
+    "Era soldado quando casou, a 8/08/1818, com Maria Teresa: o padre escreveu «soldado pago», ou seja, do exército regular.",
+    "Vinha de Leiramaior, em Moreira do Castelo, e ficou a viver no Castelo, em Arnoia, a terra da mulher."
+   ],
+   "fonte": "casamento, 8/08/1818, Arnoia, Arquivo de Braga (imagem 131)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "227": {
+   "nome": "Maria Teresa Gonçalves",
+   "notas": [
+    "Deve ser a Maria que nasceu a 24/02/1788 na Portelinha, em Arnoia, e foi batizada a 2 de março como Maria de Sousa. Nesse caso casou aos 30 anos. Muito provável: batem os nomes dos pais, mas o batismo não traz «Teresa».",
+    "Era do lugar do Castelo, em Arnoia. Casou a 8/08/1818.",
+    "O apelido Gonçalves, que aparece no batismo do neto José em 1857, vem do pai."
+   ],
+   "fonte": "Batismo de Maria, 2/03/1788, Arnoia, Celorico de Basto (batismos de 1783 a 1794, imagem 70), Arquivo Distrital de Braga; casamento, 8/08/1818, Arnoia, Arquivo de Braga (imagem 131)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "228": {
+   "nome": "Manuel Carvalho",
+   "notas": [
+    "Vivia em Arnoia, Celorico de Basto. O lugar é São Jorge num registo e Torre no outro."
+   ],
+   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
+  },
+  "229": {
+   "nome": "Luísa Teresa Vieira",
+   "notas": [
+    "Vivia em Arnoia, Celorico de Basto."
+   ],
+   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
+  },
+  "230": {
+   "nome": "João Carvalho (ou João Coelho)",
+   "notas": [
+    "Muito provável: é o João Coelho que teve filhos com Tomásia Maria no Outeirinho entre 1825 e 1837. Não encontrei lá outro casal João e Tomásia nesses anos.",
+    "Vivia no Outeirinho, em Moreira do Castelo."
+   ],
+   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
+  },
+  "231": {
+   "nome": "Tomásia Maria Rodrigues",
+   "notas": [
+    "Vivia no Outeirinho, em Moreira do Castelo.",
+    "Aparece como Tomásia Maria em 1849 e Tomásia Rodrigues em 1853."
+   ],
+   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
+  },
+  "232": {
+   "nome": "Tibúrcio José",
+   "notas": [
+    "Era jornaleiro. O batismo do filho António, em 1842, diz que os avós paternos eram desconhecidos.",
+    "O registo chama-lhe «Tibúrcio exposto»: foi um bebé abandonado pelos pais.",
+    "Vivia em Santa Marinha, em Fervença. O nome passou a alcunha do filho."
+   ],
+   "fonte": "casamento, 5/07/1868, Fervença, Arquivo de Braga (assento n.º 2); batismo de António, 6/05/1869, Fervença, Arquivo de Braga (assento n.º 11)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  "233": {
+   "nome": "Ana Leite",
+   "notas": [
+    "Em 1842 vivia no lugar da Póvoa. Era jornaleira.",
+    "Vivia em Santa Marinha, em Fervença. O apelido Leite da família vem dela."
+   ],
+   "fonte": "batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga); batismo de António, 6/05/1869, Fervença, Arquivo de Braga (assento n.º 11)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  "235": {
+   "nome": "Justina Alves de Magalhães",
+   "notas": [
+    "Era solteira e vivia no Outeirinho, em Fervença. O registo não diz quem era o pai da filha."
+   ],
+   "fonte": "batismo de António, 6/05/1869, Fervença, Arquivo de Braga (assento n.º 11)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  "236": {
+   "nome": "António Moreira de Carvalho",
+   "notas": [
+    "Vivia no lugar de Paredes, em Telões, Amarante.",
+    "Dois padrinhos de uma filha, em 1844, eram tios da criança: o reitor Manuel Carvalho Coutinho e Ana Moreira Carvalho Coutinho, da Casa do Vilar, em Freixo de Baixo. Pelos apelidos, devem ser irmãos dele."
+   ],
+   "fonte": "batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante; batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/914c2730d0d844b48ec3e6ccfc3abf42"
+  },
+  "237": {
+   "nome": "Custódia Maria Mendes",
+   "notas": [
+    "Nasceu a 23/07/1810, no lugar do Alento, em Telões. O registo de batismo dá os quatro avós.",
+    "Vivia no lugar de Paredes, em Telões, Amarante."
+   ],
+   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante; batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/914c2730d0d844b48ec3e6ccfc3abf42"
+  },
+  "238": {
+   "nome": "Francisco Teixeira",
+   "notas": [
+    "Nasceu a 1/05/1797 no lugar da Barrega, onde viveu sempre. Era lavrador. Morreu a 24/05/1861, com 64 anos, e deixou nove filhos.",
+    "Vivia no lugar da Barrega, em Borba da Montanha, Celorico de Basto."
+   ],
+   "fonte": "batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga; casamento, 28/12/1870, Borba da Montanha, Arquivo de Braga (assento n.º 11); batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/914c2730d0d844b48ec3e6ccfc3abf42"
+  },
+  "239": {
+   "nome": "Rosa Maria Leite",
+   "notas": [
+    "No batismo da filha Luísa, em 1845, o padre chamou-lhe Rosa Maria Leite «da Costinha» (ou «da Cortinha»; a letra deixa dúvidas).",
+    "Vivia no lugar da Barrega, em Borba da Montanha, Celorico de Basto.",
+    "Uma Rosa Leite, viúva e proprietária, da mesma freguesia, foi madrinha da neta Maria em 1871. Talvez seja ela."
+   ],
+   "fonte": "Batismos de Borba da Montanha, 1844–1863, imagem 6 (Arquivo Distrital de Braga); casamento, 28/12/1870, Borba da Montanha, Arquivo de Braga (assento n.º 11); batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/914c2730d0d844b48ec3e6ccfc3abf42"
+  },
+  "256": {
+   "nome": "Domingos Gonçalves da Costa",
+   "datas": "n. 7/01/1757",
+   "notas": [
+    "Do lugar da Quintã, em Beiriz. Batizado a 9 de janeiro.",
+    "É o primeiro da linha com o apelido Costa. O pai aparece só como Gonçalves.",
+    "Em 1788 aparece com a mulher na lista dos crismados."
+   ],
+   "fonte": "batismo de Domingos, 1757, Beiriz (imagem 25)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "257": {
+   "nome": "Maria Gomes",
+   "notas": [
+    "Filha de mãe solteira, de Macieira."
+   ],
+   "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "258": {
+   "nome": "Manuel Gonçalves Agra",
+   "notas": [
+    "De Amorim, Póvoa de Varzim."
+   ],
+   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "259": {
+   "nome": "Mariana Martins",
+   "notas": [
+    "De Amorim, Póvoa de Varzim."
+   ],
+   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "400": {
+   "nome": "Manuel de Beça Nunes",
+   "notas": [
+    "Casou em Casais a 5 de junho de 1757 com Ana Maria Nunes. O irmão, o padre Matias Nunes, foi testemunha, com o abade de Figueiras.",
+    "Vivia no lugar da Quintã, em Figueiras, Lousada."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
+  },
+  "401": {
+   "nome": "Ana Maria Nunes",
+   "notas": [
+    "Nasceu a 1 de maio de 1736, na aldeia do Cárcere, em Casais. Casou com 21 anos.",
+    "Casou a 5 de junho de 1757 com Manuel de Beça Nunes. Era do lugar do Cárcere, em Casais.",
+    "Era de Casais, Lousada."
+   ],
+   "fonte": "Batismo em Casais, Lousada, 6/05/1736 (batismos de 1731 a 1748, imagem 8), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
+  },
+  "402": {
+   "nome": "Manuel Coelho Sobrão",
+   "notas": [
+    "Casou em Penamaior a 4 de maio de 1778. O registo chama-lhe filho natural, ou seja, os pais não eram casados.",
+    "Era alferes. «Sobrão» é também o nome do lugar de Meixomil de onde vinha. Vivia em Formentãos, em Penamaior.",
+    "Era de Meixomil, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
+  },
+  "403": {
+   "nome": "Maria Coelho Torres",
+   "notas": [
+    "Era filha natural: a mãe era solteira. O registo diz, mesmo assim, quem eram os pais e os quatro avós.",
+    "Era filha do capitão Custódio Coelho Torres.",
+    "Era de Penamaior, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
+  },
+  "404": {
+   "nome": "José Álvares Pinheiro",
+   "notas": [
+    "Casou em Raimonda a 4 de maio de 1762. Era de Carvalhosa, Paços de Ferreira.",
+    "Vivia no lugar de Parada. Sabia assinar."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "405": {
+   "nome": "Maria Martins",
+   "notas": [
+    "O registo de casamento chama-lhe Maria Martins de Leão.",
+    "Vivia no lugar de Parada."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "406": {
+   "nome": "José Álvares Coelho",
+   "notas": [
+    "Casou em Raimonda a 30 de agosto de 1772. Era de Figueiró, Paços de Ferreira.",
+    "Vivia no lugar de Rosende, em Raimonda. Sabia assinar."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "407": {
+   "nome": "Eugénia Rosa Rodrigues Camelo",
+   "notas": [
+    "Em 1798, um padre foi marcar à margem dos livros antigos os casamentos dos pais e dos avós dela.",
+    "Vivia em Rosende, em Raimonda. Um registo chama-lhe Eugénia Rosa e o do casamento de outra filha, Eugénia Rodrigues Camelo."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "416": {
+   "nome": "Filipe Cardoso",
+   "notas": [
+    "De Meinedo, Lousada.",
+    "Muito provável: é o Filipe Cardoso que vivia em Pade de Cima, casado com Ana Maria da Silva. Em maio de 1795 foi padrinho de um neto, filho do capitão Manuel Teixeira. Batem os nomes do casal, a freguesia e a época.",
+    "Casou a 22/06/1757, em Meinedo, com Ana Maria da Silva. Ele era de Pade de Baixo e ela de Pade de Cima.",
+    "Sabia assinar. Teve pelo menos três filhos além de António: Filipe, Ana e Maria, que nasceu a 27/05/1771.",
+    "O filho Filipe tinha o mesmo nome. Se o pai de António fosse ele, esta linha ganhava mais uma geração, mas os antepassados eram os mesmos."
+   ],
+   "fonte": "batismo do neto Manuel, 1819, Aveleda (imagens 96 e 97)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e205507f95c419dbc18835d21476d6b"
+  },
+  "417": {
+   "nome": "Ana Maria da Silva",
+   "notas": [
+    "De Meinedo, Lousada. Muito provavelmente do lugar de Pade de Cima.",
+    "Casou a 22/06/1757 com Filipe Cardoso."
+   ],
+   "fonte": "batismo do neto Manuel, 1819, Aveleda (imagens 96 e 97)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e205507f95c419dbc18835d21476d6b"
+  },
+  "418": {
+   "nome": "João Aires",
+   "notas": [
+    "O nome completo era João Aires Pimenta. Teve também Gertrudes, nascida a 6 de agosto de 1789, e José, nascido a 4 de abril de 1794. Marcelina nasceu a 20 de julho de 1792.",
+    "Vivia no lugar da Infesta, em Aveleda. Teve pelo menos três filhas: Maria Rosa, Ana Maria e Marcelina Rosa, que casou em Caíde de Rei.",
+    "Natural de Meinedo, Lousada. Foi padrinho do neto Manuel, em agosto de 1819, e deu-lhe o apelido."
+   ],
+   "fonte": "Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto; batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7); batismo do neto Manuel, 1819, Aveleda (imagens 96 e 97)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e205507f95c419dbc18835d21476d6b"
+  },
+  "419": {
+   "nome": "Ana Maria Grácia",
+   "notas": [
+    "Nasceu a 11 de outubro de 1764, no lugar da Infesta, e foi batizada no dia seguinte. O registo chama-lhe só Ana.",
+    "O apelido Grácia vem do pai, António José Grácia.",
+    "De Aveleda, Lousada."
+   ],
+   "fonte": "Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto; batismo do neto Manuel, 1819, Aveleda (imagens 96 e 97)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e205507f95c419dbc18835d21476d6b"
+  },
+  "420": {
+   "nome": "Manuel da Cunha Moniz",
+   "notas": [
+    "Casou a 28/04/1783, em Alentém. O apelido Moniz ainda aparece no trineto António Cardoso da Cunha Moniz.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "casamento de Manuel da Cunha Moniz e Rosa Maria de Sousa, 28/04/1783, Alentém (imagem 12); batismo de António, 8/05/1784, Caíde de Rei (imagem 37), e do irmão Manuel, 1786 (imagem 64); batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40a1b45991d743c9b94ea365fe33977b"
+  },
+  "421": {
+   "nome": "Rosa Maria de Sousa",
+   "notas": [
+    "Casou a 28/04/1783, em Alentém.",
+    "A família dela era do lugar de Soutelo, em Alentém.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "casamento de Manuel da Cunha Moniz e Rosa Maria de Sousa, 28/04/1783, Alentém (imagem 12); batismo de António, 8/05/1784, Caíde de Rei (imagem 37), e do irmão Manuel, 1786 (imagem 64); batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40a1b45991d743c9b94ea365fe33977b"
+  },
+  "422": {
+   "nome": "João Aires",
+   "notas": [
+    "O nome completo era João Aires Pimenta.",
+    "É a mesma pessoa que aparece no ramo de Maria Rosa: dois netos dele casaram um com o outro, por isso entra duas vezes na árvore.",
+    "Do lugar da Infesta, em Aveleda, Lousada."
+   ],
+   "fonte": "Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto; batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40a1b45991d743c9b94ea365fe33977b"
+  },
+  "423": {
+   "nome": "Ana Maria Grácia",
+   "notas": [
+    "Nasceu a 11 de outubro de 1764, no lugar da Infesta, e foi batizada no dia seguinte. O registo chama-lhe só Ana.",
+    "O apelido Grácia vem do pai, António José Grácia.",
+    "É a mesma pessoa que aparece no ramo de Maria Rosa, por isso entra duas vezes na árvore.",
+    "Do lugar da Infesta, em Aveleda, Lousada. Este registo chama-lhe só Ana Maria."
+   ],
+   "fonte": "Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto; batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40a1b45991d743c9b94ea365fe33977b"
+  },
+  "424": {
+   "nome": "José Pinto",
+   "notas": [
+    "Vivia no lugar de Barreiros.",
+    "De Caíde de Rei, Lousada. Tinha o mesmo nome do filho."
+   ],
+   "fonte": "casamento de José Pinto e Violante Rosa de Bessa, 12/10/1818, Oliveira, Amarante (imagem 87); casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "425": {
+   "nome": "Custódia Maria",
+   "notas": [
+    "Era de Meinedo, Lousada.",
+    "Vivia no lugar de Barreiros.",
+    "De Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismos de dois filhos de José Pinto e Custódia Maria, 22/10/1782 e 6/11/1785, Caíde de Rei (imagens 22 e 55); casamento de José Pinto e Violante Rosa de Bessa, 12/10/1818, Oliveira, Amarante (imagem 87); casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "426": {
+   "nome": "António Luís de Bessa",
+   "notas": [
+    "Do lugar do Cabo, em Oliveira (São Paio), Amarante. Tinha o mesmo nome do pai e assinava."
+   ],
+   "fonte": "batismo de Violante, 19/09/1790, Oliveira, Amarante (imagem 27); casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "427": {
+   "nome": "Ana Maria Cerqueira",
+   "notas": [
+    "Vivia no lugar do Cabo, em Oliveira (São Paio), Amarante. Os pais eram de Constance, no Marco de Canaveses."
+   ],
+   "fonte": "batismo de Violante, 19/09/1790, Oliveira, Amarante (imagem 27); casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "428": {
+   "nome": "Manuel José de Sousa",
+   "notas": [
+    "Casou a 30 de janeiro de 1788, em Airães (casamentos de 1729 a 1818, imagem 118). A ligação está provada pelo batismo do filho António, em 1797, que diz os nomes dos avós.",
+    "Vivia no lugar da Cancela. Teve também os filhos Manuel e Águeda, que casaram em 1821 e 1820.",
+    "De Airães, Felgueiras."
+   ],
+   "fonte": "casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "429": {
+   "nome": "Águeda Maria Teixeira",
+   "notas": [
+    "Era do lugar de Covide quando casou, em 1788.",
+    "De Airães, Felgueiras."
+   ],
+   "fonte": "casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "430": {
+   "nome": "João Teixeira",
+   "notas": [
+    "A família vinha do lugar de Vilar, em Borba de Godim.",
+    "Do lugar do Mosteiro, em Airães, Felgueiras."
+   ],
+   "fonte": "batismo de Maria, 9/05/1798, Airães (imagem 93); casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "431": {
+   "nome": "Maria Pinto",
+   "notas": [
+    "No batismo da filha, em 1798, chamam-lhe Maria Joaquina, filha de José Pinto. É muito provável que seja a mesma pessoa: batem o marido, o lugar e o apelido Pinto.",
+    "Do lugar do Mosteiro, em Airães, Felgueiras."
+   ],
+   "fonte": "batismo de Maria, 9/05/1798, Airães (imagem 93); casamento de 1861, Airães (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "452": {
+   "nome": "Domingos da Silva",
+   "notas": [
+    "Teve pelo menos três filhos em Leiramaior: Luísa (1792), Maria (1794) e Jacinto (1797). Os pais dele vêm nesses três batismos.",
+    "Vivia em Leiramaior, Moreira do Castelo."
+   ],
+   "fonte": "Batismos de Moreira do Castelo, 1766–1792, imagem 100, e 1792–1846, imagens 14 e 30 (Arquivo Distrital de Braga); casamento, 8/08/1818, Arnoia, Arquivo de Braga (imagem 131)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "453": {
+   "nome": "Maria Carvalha",
+   "notas": [
+    "Nos batismos dos filhos chama-se Maria Teresa; em 1818 chamaram-lhe Maria Carvalha, o apelido da mãe. É muito provável que seja a mesma mulher: batem o marido e o lugar.",
+    "Vivia em Leiramaior, Moreira do Castelo."
+   ],
+   "fonte": "Batismos de Moreira do Castelo, 1766–1792, imagem 100, e 1792–1846, imagens 14 e 30 (Arquivo Distrital de Braga); casamento, 8/08/1818, Arnoia, Arquivo de Braga (imagem 131)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "454": {
+   "nome": "João Gonçalves",
+   "notas": [
+    "Casou a 26/06/1786 em Arnoia. O padre chamou-lhe aí João Luís; nos batismos das filhas, em 1790 e 1794, é João Gonçalves, da Portelinha. Muito provável que seja o pai de Maria Teresa: batem os nomes e o lugar do Castelo, e teve uma filha Maria em 1788.",
+    "Vivia no lugar do Castelo, em Arnoia."
+   ],
+   "fonte": "Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7); casamento, 8/08/1818, Arnoia, Arquivo de Braga (imagem 131)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "455": {
+   "nome": "Josefa Maria",
+   "notas": [
+    "Nasceu a 26/01/1757 no Castelo e foi batizada a 30/01/1757. Casou aos 29 anos.",
+    "Era do lugar do Castelo, em Arnoia, e casou a 26/06/1786. Muito provável que seja a mãe de Maria Teresa: batem os nomes e o lugar do Castelo, e teve uma filha Maria em 1788.",
+    "Vivia no lugar do Castelo, em Arnoia."
+   ],
+   "fonte": "Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga; Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7); casamento, 8/08/1818, Arnoia, Arquivo de Braga (imagem 131)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "461": {
+   "nome": "Maria Rosa",
+   "notas": [
+    "Muito provável, pela mesma ligação do filho João.",
+    "Em 1825 estava casada com António de Macedo (leitura do apelido por confirmar), do lugar de Leiramaior. O registo não diz quem era o pai do João."
+   ],
+   "fonte": "batismo de Maria, 2/02/1828, Moreira do Castelo, Arquivo de Braga (imagem 139)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013466"
+  },
+  "462": {
+   "nome": "Manuel José Rodrigues",
+   "notas": [
+    "Nasceu a 1 de agosto de 1751 no lugar dos Vales, em Aboim, e foi batizado no dia 6.",
+    "Casou a 12/12/1784 com Maria Luísa, em Moreira do Castelo. Veio do lugar dos Vales, em Aboim.",
+    "Ele e a Maria Luísa já viviam no Outeirinho em 1796, quando batizaram o filho Manuel José. Os avós desse batismo batem certo com o casamento.",
+    "Muito provável: o apelido Rodrigues passou para a filha Tomásia e para a neta Maria.",
+    "Vivia no Outeirinho, em Moreira do Castelo."
+   ],
+   "fonte": "Batismo de Manuel, 6/08/1751, Aboim, Amarante, Arquivo Distrital do Porto (imagem 21); batismo de Maria, 2/02/1828, Moreira do Castelo, Arquivo de Braga (imagem 139)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013466"
+  },
+  "463": {
+   "nome": "Maria Luísa",
+   "notas": [
+    "Nasceu fora do casamento: a mãe era solteira, mas o registo dá o nome do pai.",
+    "Casou a 12/12/1784. Não assinou: pediu a uma testemunha que o fizesse por ela.",
+    "Muito provável, pela mesma ligação da filha Tomásia.",
+    "Vivia no Outeirinho, em Moreira do Castelo."
+   ],
+   "fonte": "batismo de Maria, 2/02/1828, Moreira do Castelo, Arquivo de Braga (imagem 139)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013466"
+  },
+  "467": {
+   "nome": "Rosa Leite",
+   "notas": [
+    "Vivia no lugar do Eirô, em Fervença. Foi madrinha do neto António, em 1842.",
+    "O registo só dá o nome dela e não diz quem era o avô. A filha Ana talvez tenha nascido fora do casamento."
+   ],
+   "fonte": "batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013275"
+  },
+  "470": {
+   "nome": "Domingos Alves",
+   "notas": [
+    "Vivia no Outeirinho, em Fervença."
+   ],
+   "fonte": "batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013275"
+  },
+  "471": {
+   "nome": "Maria Custódia",
+   "notas": [
+    "Vivia no Outeirinho, em Fervença, o mesmo lugar da filha e da neta."
+   ],
+   "fonte": "batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013275"
+  },
+  "472": {
+   "nome": "Manuel Carvalho Coutinho",
+   "notas": [
+    "Casou em Telões, Amarante, a 2/02/1796. Os pais eram de Fregim. Foi viver para a Covilhã, o lugar dos avós maternos, em Telões.",
+    "Um filho com o mesmo nome candidatou-se a padre em 1811. Deve ser o reitor de Telões, tio da neta Ana."
+   ],
+   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "473": {
+   "nome": "Josefa Moreira",
+   "notas": [
+    "Era do Vilar, em Freixo de Baixo, Amarante. Casou em Telões a 2/02/1796."
+   ],
+   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "474": {
+   "nome": "Manuel José Teixeira",
+   "notas": [
+    "A mãe era solteira, mas o padre escreveu o nome do pai no batismo da neta Custódia.",
+    "Vivia no lugar do Mosteiro, em Telões, Amarante."
+   ],
+   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
+  },
+  "475": {
+   "nome": "Ana Mendes",
+   "notas": [
+    "Em 1810 vivia no lugar do Alento, em Telões.",
+    "Vivia no lugar do Mosteiro, em Telões, Amarante."
+   ],
+   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
+  },
+  "476": {
+   "nome": "José Teixeira",
+   "notas": [
+    "Era viúvo de Maria Marinha quando casou no Rego com Ana, a 21/06/1790. Vivia na Barrega.",
+    "Vivia no lugar da Barrega, em Borba da Montanha, em 1797."
+   ],
+   "fonte": "Rego (São Bartolomeu), Celorico de Basto, casamentos 1768–1824, imagens 50–51; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
+  },
+  "477": {
+   "nome": "Ana Maria Alves",
+   "notas": [
+    "Nasceu a 15/08/1768 em Alijó, Rego. O batismo dá os quatro avós. A mãe vem como Jerónima Gonçalves e não Alves, mas batem o pai, o lugar e o apelido Magalhães da família dela: é muito provável ser a mesma.",
+    "Vivia no lugar da Barrega, em Borba da Montanha, em 1797.",
+    "A família dela era de São Bartolomeu do Rego, também em Celorico de Basto."
+   ],
+   "fonte": "Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
+  },
+  "512": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Do lugar da Quintã, em Beiriz. Além de Domingos, teve Manuel (1749) e José (2/12/1751)."
+   ],
+   "fonte": "batismo de Domingos, 1757, Beiriz (imagem 25)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "513": {
+   "nome": "Maria Gomes",
+   "notas": [
+    "Do lugar da Quintã, em Beiriz."
+   ],
+   "fonte": "batismo de Domingos, 1757, Beiriz (imagem 25)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "515": {
+   "nome": "Leogarda",
+   "notas": [
+    "De Santo Adrião de Macieira, no antigo termo de Barcelos. O registo diz que era solteira e não dá o nome do pai da criança."
+   ],
+   "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "800": {
+   "nome": "Manuel de Beça Nunes",
+   "notas": [
+    "Tinha outro filho, Matias Nunes, que era padre em 1757.",
+    "Casou a 31/05/1717 com Maria Nunes. Eram parentes em terceiro grau e precisaram de dispensa, dada em Braga. Vivia no lugar da Quintã. O casamento do filho, em 1757, confirma os nomes e os quatro avós.",
+    "Era de Figueiras, Lousada. O filho tinha o mesmo nome."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "801": {
+   "nome": "Maria Nunes",
+   "notas": [
+    "Casou a 31/05/1717 com Manuel de Bessa, seu parente. Os pais já tinham morrido. Uma filha, também Maria, casou a 26/11/1754.",
+    "Era de Figueiras, Lousada."
+   ],
+   "fonte": "Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "802": {
+   "nome": "João Nunes Neto",
+   "notas": [
+    "Chamava-se João Nunes Neto e vivia na aldeia do Cárcere. O batismo e o casamento da filha chamam-lhe João; só o casamento de um neto, em 1800, lhe chama Manuel.",
+    "Era de Casais, Lousada."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "803": {
+   "nome": "Mariana Nunes",
+   "notas": [
+    "O casamento da filha diz que nasceu no lugar de Carrazedo, na Ordem, Lousada.",
+    "Era de Casais, Lousada."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "804": {
+   "nome": "Manuel Alves Ferreira",
+   "notas": [
+    "Vivia no lugar de Sobrão, em Meixomil, Paços de Ferreira. O apelido Alves está abreviado no registo."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "805": {
+   "nome": "Maria Ferreira Coelho",
+   "notas": [
+    "Vivia no lugar de Sobrão, em Meixomil, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "806": {
+   "nome": "Custódio Coelho Torres",
+   "notas": [
+    "Não era casado com a Maria, mãe da filha.",
+    "Era capitão. Vivia no lugar de Formentãos, em Penamaior, Paços de Ferreira. O apelido Torres vem dele."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "807": {
+   "nome": "Maria",
+   "notas": [
+    "Era solteira. Os pais eram da Reguenga, em Santo Tirso.",
+    "Vivia no lugar de Formentãos, em Penamaior. O segundo nome não se lê com certeza."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  "808": {
+   "nome": "João Pinheiro Barbosa",
+   "notas": [
+    "Vivia em Carvalhosa, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "809": {
+   "nome": "Maria Pinheiro de Sousa",
+   "notas": [
+    "Vivia em Carvalhosa, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "810": {
+   "nome": "Gualter Martins Leão",
+   "notas": [
+    "Casou em Raimonda a 14 de novembro de 1743. Era viúvo de Joana Neta, de Figueiró.",
+    "Vivia no lugar de Parada.",
+    "Ele e a noiva eram parentes afastados e precisaram de dispensa da Igreja."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 14/11/1743 (casamentos de 1734 a 1827, imagens 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "811": {
+   "nome": "Joana Maria Josefa",
+   "notas": [
+    "Foi a segunda mulher do Gualter. Ela também era viúva, de Serafim Ferreira de Sousa."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 14/11/1743 (casamentos de 1734 a 1827, imagens 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "812": {
+   "nome": "Manuel Coelho de Carvalho",
+   "notas": [
+    "Vivia no lugar de Pardelhas, em Figueiró, em 1732, quando batizou o filho Custódio.",
+    "Vivia em Figueiró, Paços de Ferreira."
+   ],
+   "fonte": "Batismo do filho Custódio, 15/04/1732, Figueiró, Paços de Ferreira, Arquivo Distrital do Porto (imagem 69); Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "813": {
+   "nome": "Teresa Álvares Barbosa",
+   "notas": [
+    "Vivia no lugar de Pardelhas, em Figueiró, em 1732, quando batizou o filho Custódio.",
+    "Vivia em Figueiró, Paços de Ferreira."
+   ],
+   "fonte": "Batismo do filho Custódio, 15/04/1732, Figueiró, Paços de Ferreira, Arquivo Distrital do Porto (imagem 69); Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
+  },
+  "814": {
+   "nome": "Domingos Dinis Henriques",
+   "notas": [
+    "Casou em Raimonda a 3 de março de 1715. Veio de Bucos, em Cabeceiras de Basto."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 3/03/1715 (casamentos de 1651 a 1733, imagem 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "815": {
+   "nome": "Maria Rodrigues Camelo",
+   "notas": [
+    "Era do lugar de Rosende. No casamento aparece só como Maria Rodrigues."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 3/03/1715 (casamentos de 1651 a 1733, imagem 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "832": {
+   "nome": "Francisco Cardoso",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada.",
+    "Muito provável: a ligação depende de Filipe Cardoso, de Pade, ser o pai de António."
+   ],
+   "fonte": "batismo de Maria, filha de Filipe, 1771, Meinedo (imagem 248)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/09f1aabf5bd748b4bdd43185bafa4c7f"
+  },
+  "833": {
+   "nome": "Mariana Teixeira",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada."
+   ],
+   "fonte": "batismo de Maria, filha de Filipe, 1771, Meinedo (imagem 248)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/09f1aabf5bd748b4bdd43185bafa4c7f"
+  },
+  "834": {
+   "nome": "Manuel Aires",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada.",
+    "O apelido Aires já existia deste lado da família, e não só no de João Aires."
+   ],
+   "fonte": "batismo de Maria, filha de Filipe, 1771, Meinedo (imagem 248)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/09f1aabf5bd748b4bdd43185bafa4c7f"
+  },
+  "835": {
+   "nome": "Catarina da Silva",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada."
+   ],
+   "fonte": "batismo de Maria, filha de Filipe, 1771, Meinedo (imagem 248)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/09f1aabf5bd748b4bdd43185bafa4c7f"
+  },
+  "836": {
+   "nome": "Manuel Aires",
+   "notas": [
+    "Manuel Aires Pimenta, do lugar de Pade. Casou a 13 de agosto de 1758, em Meinedo, já sem pai nem mãe.",
+    "Primeiro marido de Rosa Maria. Já tinha morrido em julho de 1792.",
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "837": {
+   "nome": "Rosa Maria",
+   "notas": [
+    "Rosa Maria Duarte, do lugar de Estremadouro. Casou a 13 de agosto de 1758, em Meinedo.",
+    "Ficou viúva e voltou a casar, com Bernardo da Silva. Os dois foram padrinhos dos netos Marcelina, em 1792, e José, em 1794.",
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "838": {
+   "nome": "António José Grácia",
+   "notas": [
+    "Casou a 23 de outubro de 1754, em Penafiel. O registo diz que era filho natural, ou seja, de pais não casados.",
+    "Filho do padre Manuel Garcia e de Guiomar de Sousa, de Penafiel. Sabia assinar. Assinava Garcia, e os registos escrevem ora Garcia, ora Grácia. Teve pelo menos oito filhos entre 1755 e 1767.",
+    "Do lugar da Infesta, em Aveleda, Lousada. O apelido passou à filha.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "839": {
+   "nome": "Clara Maria dos Anjos",
+   "notas": [
+    "Era natural da freguesia da Sé, no Porto. A avó materna, também Clara dos Anjos, era de Aveleda.",
+    "Os pais viviam na cidade do Porto.",
+    "Do lugar da Infesta, em Aveleda, Lousada.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "840": {
+   "nome": "Ricardo da Cunha Moniz",
+   "notas": [
+    "Casou a 17/11/1746, em São João de Macieira, Lousada.",
+    "Filho de António Dias. Em 1741 assinava «Ricardo Dias da Cunha».",
+    "Já usava o apelido Moniz.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "casamento de Ricardo da Cunha Moniz e Mariana Teresa da Costa, 17/11/1746, Macieira (imagem 14); batismo da neta Ana, 1/04/1753, Caíde de Rei (imagem 139); casamento de Manuel da Cunha Moniz e Rosa Maria de Sousa, 28/04/1783, Alentém (imagem 12); batismo de António, 8/05/1784, Caíde de Rei (imagem 37), e do irmão Manuel, 1786 (imagem 64)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "841": {
+   "nome": "Mariana Teresa da Costa",
+   "notas": [
+    "Casou a 17/11/1746, em São João de Macieira, Lousada.",
+    "A família dela era do lugar do Campo, em São Miguel de Lousada.",
+    "O apelido Costa vem no casamento do filho.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "casamento de Ricardo da Cunha Moniz e Mariana Teresa da Costa, 17/11/1746, Macieira (imagem 14); batismo da neta Ana, 1/04/1753, Caíde de Rei (imagem 139); casamento de Manuel da Cunha Moniz e Rosa Maria de Sousa, 28/04/1783, Alentém (imagem 12); batismo de António, 8/05/1784, Caíde de Rei (imagem 37), e do irmão Manuel, 1786 (imagem 64)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "842": {
+   "nome": "Manuel Teixeira Rebelo",
+   "notas": [
+    "Muito provavelmente batizado a 22/01/1706, em Vila Verde, Felgueiras: os nomes dos pais e a freguesia batem certo.",
+    "Sabia assinar. Em 1756 vivia no lugar dos Pereiros, em Alentém.",
+    "Do lugar de Soutelo, em São Mamede de Alentém, Lousada."
+   ],
+   "fonte": "batismo de Manuel, 22/01/1706, Vila Verde, Felgueiras (imagem 11); casamento de Manuel da Cunha Moniz e Rosa Maria de Sousa, 28/04/1783, Alentém (imagem 12); batismo de António, 8/05/1784, Caíde de Rei (imagem 37), e do irmão Manuel, 1786 (imagem 64)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "843": {
+   "nome": "Maria Josefa de Sousa",
+   "notas": [
+    "Em 1756 vivia no lugar dos Pereiros, em Alentém.",
+    "Do lugar de Soutelo, em São Mamede de Alentém, Lousada."
+   ],
+   "fonte": "casamento de Manuel da Cunha Moniz e Rosa Maria de Sousa, 28/04/1783, Alentém (imagem 12); batismo de António, 8/05/1784, Caíde de Rei (imagem 37), e do irmão Manuel, 1786 (imagem 64)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "844": {
+   "nome": "Manuel Aires",
+   "notas": [
+    "Manuel Aires Pimenta, do lugar de Pade. Casou a 13 de agosto de 1758, em Meinedo, já sem pai nem mãe.",
+    "Primeiro marido de Rosa Maria. Já tinha morrido em julho de 1792.",
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "845": {
+   "nome": "Rosa Maria",
+   "notas": [
+    "Rosa Maria Duarte, do lugar de Estremadouro. Casou a 13 de agosto de 1758, em Meinedo.",
+    "Ficou viúva e voltou a casar, com Bernardo da Silva. Os dois foram padrinhos dos netos Marcelina, em 1792, e José, em 1794.",
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "846": {
+   "nome": "António José Grácia",
+   "notas": [
+    "Casou a 23 de outubro de 1754, em Penafiel. O registo diz que era filho natural, ou seja, de pais não casados.",
+    "Filho do padre Manuel Garcia e de Guiomar de Sousa, de Penafiel. Sabia assinar. Assinava Garcia, e os registos escrevem ora Garcia, ora Grácia. Teve pelo menos oito filhos entre 1755 e 1767.",
+    "Do lugar da Infesta, em Aveleda, Lousada. O apelido passou à filha.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "847": {
+   "nome": "Clara Maria dos Anjos",
+   "notas": [
+    "Era natural da freguesia da Sé, no Porto. A avó materna, também Clara dos Anjos, era de Aveleda.",
+    "Os pais viviam na cidade do Porto.",
+    "Do lugar da Infesta, em Aveleda, Lousada.",
+    "Entra duas vezes na árvore, porque dois bisnetos casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto; Batismos de Gertrudes (1789), Marcelina (1792) e José (1794), Aveleda, Lousada (batismos de 1748 a 1795, imagens 181, 190 e 196), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "848": {
+   "nome": "Manuel Pinto",
+   "notas": [
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismos de dois filhos de José Pinto e Custódia Maria, 22/10/1782 e 6/11/1785, Caíde de Rei (imagens 22 e 55)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "849": {
+   "nome": "Maria Josefa",
+   "notas": [
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismos de dois filhos de José Pinto e Custódia Maria, 22/10/1782 e 6/11/1785, Caíde de Rei (imagens 22 e 55)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "850": {
+   "nome": "Manuel Jorge Camelo",
+   "notas": [
+    "Casou em Meinedo a 8/10/1753 com Maria Josefa Ribeiro Barbosa. Era do lugar de Sá, em São Vicente de Boim.",
+    "De Meinedo, Lousada. Em 1782 foi padrinho da neta Maria."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto; batismos de dois filhos de José Pinto e Custódia Maria, 22/10/1782 e 6/11/1785, Caíde de Rei (imagens 22 e 55)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "851": {
+   "nome": "Maria Josefa",
+   "notas": [
+    "No casamento, em 1753, chama-se Maria Josefa Ribeiro Barbosa.",
+    "De Meinedo, Lousada. Em 1782 foi madrinha da neta Maria."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto; batismos de dois filhos de José Pinto e Custódia Maria, 22/10/1782 e 6/11/1785, Caíde de Rei (imagens 22 e 55)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3b7da2f797bb4a0db70dc73b124f4478"
+  },
+  "852": {
+   "nome": "António Luís de Bessa",
+   "notas": [
+    "Casou em Oliveira (São Paio), Amarante, a 3 de maio de 1739, onde aparece só como António Luís. O apelido Bessa vem da mãe.",
+    "Já tinha morrido em 1790."
+   ],
+   "fonte": "batismo de Violante, 19/09/1790, Oliveira, Amarante (imagem 27); casamento de António Luís e Ana Maria Leite, 3/05/1739, Oliveira, Amarante (imagem 16)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1c256bb8b87d43289b4a486e02c18850"
+  },
+  "853": {
+   "nome": "Ana Maria Leite",
+   "datas": "n. 4/04/1717",
+   "notas": [
+    "Nasceu a 4 de abril de 1717 e foi batizada no dia 7, em Oliveira (São Paio). O batismo só traz o nome da mãe; o do pai aparece 22 anos depois, no casamento.",
+    "Do lugar da Oliveirinha, em Oliveira (São Paio), Amarante. Era filha de mãe solteira, mas o registo diz quem era o pai: Carlos Manuel de Vasconcelos.",
+    "O padrinho de casamento foi um padre Vasconcelos, com a mãe, que também se chamava Ana Maria Leite.",
+    "Já tinha morrido em 1790."
+   ],
+   "fonte": "batismo de Ana Maria, 7/04/1717, Oliveira, Amarante (livro de 1712–1785, imagem 23); batismo de Violante, 19/09/1790, Oliveira, Amarante (imagem 27); casamento de António Luís e Ana Maria Leite, 3/05/1739, Oliveira, Amarante (imagem 16)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1c256bb8b87d43289b4a486e02c18850"
+  },
+  "854": {
+   "nome": "Mateus de Sousa",
+   "notas": [
+    "Casou a 20/04/1746, de manhã, em Constance. Os pais eram de Vila Boa de Quires.",
+    "De Santa Eulália de Constance, no Marco de Canaveses."
+   ],
+   "fonte": "casamento de Mateus de Sousa e Mariana Cerqueira, 20/04/1746, Constance, Marco de Canaveses (imagem 33); batismo de Violante, 19/09/1790, Oliveira, Amarante (imagem 27)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3ac93b2b4f464f1da80c588df75cbfaa"
+  },
+  "855": {
+   "nome": "Mariana Cerqueira",
+   "notas": [
+    "Casou a 20/04/1746, em Constance.",
+    "De Santa Eulália de Constance, no Marco de Canaveses. O apelido Cerqueira passou dela para a filha."
+   ],
+   "fonte": "casamento de Mateus de Sousa e Mariana Cerqueira, 20/04/1746, Constance, Marco de Canaveses (imagem 33); batismo de Violante, 19/09/1790, Oliveira, Amarante (imagem 27)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3ac93b2b4f464f1da80c588df75cbfaa"
+  },
+  "856": {
+   "nome": "Francisco de Sousa de Magalhães",
+   "notas": [
+    "Já tinha morrido em agosto de 1797, tal como a mulher.",
+    "Era de Lordelo (São Cristóvão). Casou em Airães a 24 de junho de 1764 (casamentos de 1729 a 1818, imagem 70). Três padres foram testemunhas.",
+    "Do lugar de Covide, em Airães, Felgueiras."
+   ],
+   "fonte": "batismo de António, 16/08/1797, Airães (batismos de 1783 a 1836, imagem 87); casamento de 1788, Airães (imagem 118)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "857": {
+   "nome": "Águeda Rosa Bernardes",
+   "notas": [
+    "Era do lugar da Cancela, em Airães, onde a família ainda vivia em 1861.",
+    "Do lugar de Covide, em Airães, Felgueiras.",
+    "O apelido Bernardes vem dela e ainda aparece em 1887, na trineta Joaquina."
+   ],
+   "fonte": "casamento de 1788, Airães (imagem 118)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "858": {
+   "nome": "Manuel Ribeiro Pereira",
+   "notas": [
+    "Casou a 26 de setembro de 1749, em Airães. O pai já tinha morrido.",
+    "Do lugar de Covide, em Airães, Felgueiras."
+   ],
+   "fonte": "casamento de 1788, Airães (imagem 118)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "859": {
+   "nome": "Mariana Nunes Vieira",
+   "notas": [
+    "Nasceu numa família de Unhão, Felgueiras, e casou em Airães a 26 de setembro de 1749.",
+    "Do lugar de Covide, em Airães, Felgueiras."
+   ],
+   "fonte": "casamento de 1788, Airães (imagem 118)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "860": {
+   "nome": "Manuel Teixeira",
+   "notas": [
+    "Do lugar de Vilar, em Borba de Godim.",
+    "Ligação muito provável, pelo batismo da neta Maria, em 1798."
+   ],
+   "fonte": "batismo de Maria, 9/05/1798, Airães (imagem 93)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4ed1ae4bd7d74bbca8cb762678ab6812"
+  },
+  "861": {
+   "nome": "Maria Josefa",
+   "notas": [
+    "Do lugar de Vilar, em Borba de Godim.",
+    "Ligação muito provável, pelo batismo da neta Maria, em 1798."
+   ],
+   "fonte": "batismo de Maria, 9/05/1798, Airães (imagem 93)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4ed1ae4bd7d74bbca8cb762678ab6812"
+  },
+  "862": {
+   "nome": "José Pinto",
+   "notas": [
+    "Deve ser o José Pinto de Magalhães que casou em Airães a 23 de maio de 1768. Ligação muito provável, não provada: batem o nome José Pinto, o apelido Pinta da família dela e o lugar do Mosteiro.",
+    "Do lugar do Mosteiro, em Airães, Felgueiras.",
+    "Ligação muito provável, pelo batismo da neta Maria, em 1798."
+   ],
+   "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto; batismo de Maria, 9/05/1798, Airães (imagem 93)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4ed1ae4bd7d74bbca8cb762678ab6812"
+  },
+  "863": {
+   "nome": "Maria Pinta",
+   "notas": [
+    "Deve ser a Maria Josefa que casou com José Pinto de Magalhães a 23 de maio de 1768. Ligação muito provável, não provada: batem o nome José Pinto, o apelido Pinta da família dela e o lugar do Mosteiro.",
+    "Do lugar do Mosteiro, em Airães, Felgueiras.",
+    "Ligação muito provável, pelo batismo da neta Maria, em 1798."
+   ],
+   "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto; batismo de Maria, 9/05/1798, Airães (imagem 93)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4ed1ae4bd7d74bbca8cb762678ab6812"
+  },
+  "904": {
+   "nome": "Jerónimo da Costa",
+   "notas": [
+    "Casou a 30/12/1759 em Moreira do Castelo. Veio de Pedraça, em Cabeceiras de Basto. Os pais não eram casados. Já tinha morrido em 1794.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jerónimo da Costa e Maria da Silva, 30/12/1759, Moreira do Castelo, Arquivo Distrital de Braga (imagem 20)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013478"
+  },
+  "905": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "Natural de Moreira do Castelo. Casou a 30/12/1759 e vivia em Leiramaior. O apelido Silva do filho vem dela.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jerónimo da Costa e Maria da Silva, 30/12/1759, Moreira do Castelo, Arquivo Distrital de Braga (imagem 20)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013478"
+  },
+  "906": {
+   "nome": "José Coelho",
+   "notas": [
+    "Nasceu semanas antes de os pais casarem, em 1741.",
+    "Muito provavelmente nasceu a 21/05/1741 na Portela, em Aboim. O padre batizou-o em casa no mesmo dia, «por necessidade», sinal de que corria perigo.",
+    "Casou em Aboim a 25/01/1770 com Maria Carvalha. O registo dá os pais dos dois.",
+    "Teve pelo menos mais duas filhas em Leiramaior: Luísa Teresa (28/09/1775) e Rosa Maria (5/01/1778). Os quatro avós vêm nesses batismos.",
+    "Vivia em Leiramaior, Moreira do Castelo. Casou mais do que uma vez.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de José, 21/05/1741, Aboim, Amarante (batismos de 1713 a 1744, imagem 47), Arquivo Distrital do Porto; Casamento, 25/01/1770, Aboim, Amarante (casamentos de 1765 a 1872, imagem 4), Arquivo Distrital do Porto; Batismos de Luísa Teresa, 2/10/1775, e de Rosa Maria, 8/01/1778, Moreira do Castelo (batismos de 1766 a 1792, imagens 30, 40 e 41), Arquivo Distrital de Braga; Batismos de Moreira do Castelo, 1766–1792, imagem 100, e 1792–1846, imagens 14 e 30 (Arquivo Distrital de Braga)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013466"
+  },
+  "907": {
+   "nome": "Maria Carvalha",
+   "notas": [
+    "Muito provavelmente é a Maria Josefa que nasceu em Aboim a 10/03/1749: batem os pais e o lugar. Casou com 20 anos.",
+    "Casou em Aboim a 25/01/1770.",
+    "Era de Aboim, em Amarante, a freguesia ao lado.",
+    "Foi a primeira mulher de José Coelho. Já tinha morrido em março de 1792.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de Maria Josefa, nascida a 10/03/1749, Aboim, Amarante (batismos de 1744 a 1807, imagem 15), Arquivo Distrital do Porto; Casamento, 25/01/1770, Aboim, Amarante (casamentos de 1765 a 1872, imagem 4), Arquivo Distrital do Porto; Batismos de Luísa Teresa, 2/10/1775, e de Rosa Maria, 8/01/1778, Moreira do Castelo (batismos de 1766 a 1792, imagens 30, 40 e 41), Arquivo Distrital de Braga; Batismos de Moreira do Castelo, 1766–1792, imagem 100, e 1792–1846, imagens 14 e 30 (Arquivo Distrital de Braga)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013466"
+  },
+  "908": {
+   "nome": "João Gonçalves",
+   "notas": [
+    "Era natural de Santo Tirso, um lugar de Arnoia (não a cidade).",
+    "Vivia no lugar da Portelinha, em Arnoia, Celorico de Basto.",
+    "O batismo da neta Maria, em 1788, confirma esta família: dá o nome dos quatro avós."
+   ],
+   "fonte": "Batismo de José, irmão de João, 22/06/1763, Arnoia, Celorico de Basto (batismos de 1754 a 1771, imagem 106), Arquivo Distrital de Braga; Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "909": {
+   "nome": "Rosa Gonçalves",
+   "notas": [
+    "Nasceu a 14/09/1719 e foi batizada três dias depois.",
+    "Nasceu no lugar de Chelo, em Arnoia, filha de mãe solteira.",
+    "Do lugar da Portelinha, em Arnoia.",
+    "O batismo da neta Maria, em 1788, confirma esta família: dá o nome dos quatro avós."
+   ],
+   "fonte": "Batismo de Rosa, 17/09/1719, Arnoia, Celorico de Basto (batismos de 1715 a 1731, imagem 52), Arquivo Distrital de Braga; Batismo de José, irmão de João, 22/06/1763, Arnoia, Celorico de Basto (batismos de 1754 a 1771, imagem 106), Arquivo Distrital de Braga; Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "910": {
+   "nome": "José Coelho",
+   "notas": [
+    "Nasceu a 24/03/1717 em Hortezedo, Silvares, e foi batizado no dia seguinte como José Francisco. Tinha 27 anos quando casou. Muito provável: batem o nome de José, a mãe Domingas, solteira, e o lugar, mas este registo não dá apelido à mãe.",
+    "O batismo da filha Josefa, em 1757, dá os nomes dos avós e confirma esta família. Teve também um filho, Manuel, nascido a 25/06/1749.",
+    "Casou a 2/09/1744 em Arnoia. Era de São Martinho de Silvares e filho de mãe solteira; o registo do casamento não diz quem era o pai, mas o batismo da filha Josefa, em 1757, diz: Egas Coelho.",
+    "Vivia no lugar do Castelo, em Arnoia, Celorico de Basto.",
+    "O batismo da neta Maria, em 1788, confirma esta família: dá o nome dos quatro avós."
+   ],
+   "fonte": "Batismo de José, 25/03/1717, São Martinho de Silvares, Fafe (batismos de 1712 a 1807, imagem 35), Arquivo Distrital de Braga; Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga; Casamento de José Coelho e Maria de Sousa, 2/09/1744, Arnoia, Arquivo Distrital de Braga (imagem 28); Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "911": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "No batismo da filha Josefa, em 1757, o padre chamou-lhe Maria Dias, com o apelido da mãe; no do filho Manuel, em 1749, é Maria de Sousa.",
+    "Casou a 2/09/1744 em Arnoia, a freguesia dela.",
+    "Do lugar do Castelo, em Arnoia.",
+    "O batismo da neta Maria, em 1788, confirma esta família: dá o nome dos quatro avós."
+   ],
+   "fonte": "Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga; Casamento de José Coelho e Maria de Sousa, 2/09/1744, Arnoia, Arquivo Distrital de Braga (imagem 28); Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "924": {
+   "nome": "José Rodrigues",
+   "notas": [
+    "Nasceu a 18 de março de 1707, no lugar dos Vales. No batismo, o padre escreveu só «filho de Rosária, dos Vales» e não disse quem era o pai.",
+    "Casou na Chapa a 2 de dezembro de 1730 com Joana Teixeira. O registo diz que era filho natural do padre Manuel Rodrigues.",
+    "Era filho de um padre, Manuel Rodrigues, de Amarante. Vem escrito no batismo do filho João, em 1755.",
+    "Muito provável, pela ligação da neta Tomásia.",
+    "Vivia no lugar dos Vales, em São Pedro de Aboim."
+   ],
+   "fonte": "Batismo em Aboim, Amarante, 20/03/1707 (batismos de 1655 a 1713, imagem 37), Arquivo Distrital do Porto; Casamento na Chapa, Amarante, 2/12/1730 (casamentos de 1690 a 1777, imagem 13), Arquivo Distrital do Porto; Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30); casamento, 12/12/1784, Moreira do Castelo, Arquivo de Braga (imagem 4)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013479"
+  },
+  "925": {
+   "nome": "Joana Teixeira",
+   "notas": [
+    "Nasceu a 9 de abril de 1711, no lugar da Póvoa, na Chapa. Casou com 19 anos.",
+    "Casou na Chapa a 2 de dezembro de 1730 com José Rodrigues.",
+    "Teve pelo menos quatro filhos: Maria, Josefa Maria (1749), Manuel (1751) e João (1754). Em agosto de 1754 já era avó, quatro meses antes de o João nascer.",
+    "No casamento do filho, em 1784, chama-se Joana; no batismo do neto, em 1796, chama-se Ana.",
+    "Muito provável, pela ligação da neta Tomásia.",
+    "Vivia no lugar dos Vales, em São Pedro de Aboim."
+   ],
+   "fonte": "Batismo na Chapa, Amarante, 15/04/1711 (batismos de 1690 a 1761, imagem 19), Arquivo Distrital do Porto; Casamento na Chapa, Amarante, 2/12/1730 (casamentos de 1690 a 1777, imagem 13), Arquivo Distrital do Porto; Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30); casamento, 12/12/1784, Moreira do Castelo, Arquivo de Braga (imagem 4)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013479"
+  },
+  "926": {
+   "nome": "Daniel Leite Pereira, «o Esquerdo»",
+   "notas": [
+    "Muito provável, pela ligação da neta Tomásia.",
+    "Vivia em Sequeiros, Moreira do Castelo. O padre escreveu «esquerdo» a seguir ao nome; deve ser alcunha, talvez por ser canhoto.",
+    "Era casado com Maria Teixeira, com quem teve pelo menos duas filhas: Custódia, que casou em 1785, e Tomásia, que casou em 1794."
+   ],
+   "fonte": "casamento, 12/12/1784, Moreira do Castelo, Arquivo de Braga (imagem 4)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013479"
+  },
+  "927": {
+   "nome": "Mariana Fernandes",
+   "notas": [
+    "Muito provável, pela ligação da neta Tomásia.",
+    "Era solteira. Em 1784 vivia no Carvalhal e em 1796 na Aldeia, ambos em Moreira do Castelo."
+   ],
+   "fonte": "casamento, 12/12/1784, Moreira do Castelo, Arquivo de Braga (imagem 4)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013479"
+  },
+  "944": {
+   "nome": "Manuel Cerqueira",
+   "notas": [
+    "Vivia em Fregim, Amarante."
+   ],
+   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "945": {
+   "nome": "Maria Carvalho",
+   "notas": [
+    "Vivia em Fregim, Amarante. Os pais eram da Covilhã, em Telões."
+   ],
+   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "946": {
+   "nome": "Francisco Moreira",
+   "notas": [
+    "Vivia no Vilar, em Freixo de Baixo, Amarante. Em 1844, a Casa do Vilar ainda era da família."
+   ],
+   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "947": {
+   "nome": "Joana de Macedo",
+   "notas": [
+    "Vivia no Vilar, em Freixo de Baixo, Amarante, o lugar do pai."
+   ],
+   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "948": {
+   "nome": "Custódio Teixeira",
+   "notas": [
+    "Natural de Britelo, segundo o batismo da neta Custódia, em 1810."
+   ],
+   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
+  },
+  "949": {
+   "nome": "Sebastiana Gonçalves",
+   "notas": [
+    "Solteira, natural de Santo André de Codeçoso."
+   ],
+   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
+  },
+  "950": {
+   "nome": "João Lopes (?)",
+   "notas": [
+    "Natural de São Pedro de Aboim. O apelido está borrado no registo: por confirmar."
+   ],
+   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
+  },
+  "951": {
+   "nome": "Maria Mendes",
+   "notas": [
+    "Natural de Telões. Vivia no lugar do Alento."
+   ],
+   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
+   "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
+  },
+  "952": {
+   "nome": "João Teixeira",
+   "notas": [
+    "Casou com Ana em Borba da Montanha, em 1744. Eram parentes em quarto grau e precisaram de dispensa.",
+    "No casamento do filho João, em 1788, chama-se João Teixeira Alves.",
+    "Do lugar da Quintela, em Borba da Montanha."
+   ],
+   "fonte": "Arquivo Distrital de Braga, Borba da Montanha, batismos 1747–1772 (João, 28/03/1756, e Ana, 2/06/1760) e casamentos 1764–1804 (16/04/1788); batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
+  },
+  "953": {
+   "nome": "Ana Alves",
+   "notas": [
+    "Aparece como Ana Alves nuns registos e Ana Gonçalves noutros. É muito provável que seja a mesma pessoa: batem o marido, o lugar e o apelido Alves da família.",
+    "Do lugar da Quintela, em Borba da Montanha."
+   ],
+   "fonte": "Arquivo Distrital de Braga, Borba da Montanha, batismos 1747–1772 (João, 28/03/1756, e Ana, 2/06/1760) e casamentos 1764–1804 (16/04/1788); batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
+  },
+  "954": {
+   "nome": "António Teixeira",
+   "notas": [
+    "O nome completo era António Teixeira de Araújo. Vivia em Alijó, no Rego.",
+    "De São Bartolomeu do Rego, Celorico de Basto."
+   ],
+   "fonte": "Rego (São Bartolomeu), Celorico de Basto, casamentos 1768–1824, imagens 50–51; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
+  },
+  "955": {
+   "nome": "Jerónima Alves",
+   "notas": [
+    "No casamento do filho Domingos, em 1796, chamam-lhe Jerónima Alves de Magalhães; no batismo da filha Ana, Jerónima Gonçalves.",
+    "De São Bartolomeu do Rego, Celorico de Basto."
+   ],
+   "fonte": "Rego (São Bartolomeu), Celorico de Basto, casamentos 1768–1824, imagens 50–51; batismo de Francisco, 3/05/1797, Borba da Montanha (batismos de 1796 a 1810, imagem 10), e óbito, 24/05/1861 (óbitos de 1793 a 1872, imagem 187), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012951"
+  },
+  "1024": {
+   "nome": "António Gonçalves",
+   "datas": "n. 7/11/1683",
+   "notas": [
+    "Pedreiro, da aldeia de Beiriz. É o pedreiro mais antigo da linha.",
+    "Casou aos 20 anos, a 29 de março de 1704. Já tinha morrido em dezembro de 1751."
+   ],
+   "fonte": "batismo de António, 1683, Beiriz (imagem 41)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6ddd2ff89cfe40359f0929a7181ddd2c"
+  },
+  "1025": {
+   "nome": "Domingas Francisca",
+   "notas": [
+    "Do lugar de Fraião, em Beiriz. Era viúva em 1751."
+   ],
+   "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "1026": {
+   "nome": "Bento Martins",
+   "notas": [
+    "Do lugar da Quintã, em Beiriz. Já tinha morrido em 1751."
+   ],
+   "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1027": {
+   "nome": "Maria Gomes",
+   "notas": [
+    "Do lugar da Quintã, em Beiriz. Já tinha morrido em 1751."
+   ],
+   "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1600": {
+   "nome": "Manuel de Bessa",
+   "notas": [
+    "Vivia no lugar da Quintã, em Figueiras. Já tinha morrido em 1717."
+   ],
+   "fonte": "Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/68aed3fcdfd3452d830c82d592709b3d"
+  },
+  "1601": {
+   "nome": "Catarina Nunes",
+   "notas": [
+    "De Figueiras. Já tinha morrido em 1717."
+   ],
+   "fonte": "Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/68aed3fcdfd3452d830c82d592709b3d"
+  },
+  "1602": {
+   "nome": "Pedro Freire",
+   "notas": [
+    "Casou em setembro de 1684 com Catarina Nunes. Este registo confirma o apelido Freire e que veio de Alvarenga.",
+    "Vivia no lugar do Moinho, em Figueiras, e já tinha morrido em 1717. O casamento de uma neta, em 1754, chama-lhe Pedro Fernandes e diz que era de Alvarenga."
+   ],
+   "fonte": "Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/68aed3fcdfd3452d830c82d592709b3d"
+  },
+  "1603": {
+   "nome": "Catarina Nunes",
+   "notas": [
+    "Casou em setembro de 1684 com Pedro Freire. A irmã Isabel casou a 24/05/1688 com João de Magalhães, de Nevogilde.",
+    "Natural de Figueiras. Vivia no lugar do Moinho e já tinha morrido em 1717. Tem o mesmo nome da mãe do genro, mas é outra pessoa."
+   ],
+   "fonte": "Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/68aed3fcdfd3452d830c82d592709b3d"
+  },
+  "1604": {
+   "nome": "João Nunes",
+   "notas": [
+    "Casou em Casais a 29 de agosto de 1686 com Águeda Coelha. O apelido Neto, que o filho usou, vem do pai dele.",
+    "Era de Nevogilde, Lousada."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 29/08/1686 (casamentos de 1587 a 1729, imagem 38), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7bcc8c17b4264ad49c9f99464778fd29"
+  },
+  "1605": {
+   "nome": "Águeda Coelha",
+   "notas": [
+    "Foi batizada em Casais em novembro de 1664. Casou com 21 anos.",
+    "Casou a 29 de agosto de 1686 com João Nunes. Os pais viviam no lugar do Paço, em Casais.",
+    "O casamento de uma neta, em 1757, diz que era de Cristelos, mas foi batizada em Casais."
+   ],
+   "fonte": "Batismo em Casais, Lousada, novembro de 1664 (batismos de 1587 a 1729, imagem 63), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 29/08/1686 (casamentos de 1587 a 1729, imagem 38), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7bcc8c17b4264ad49c9f99464778fd29"
+  },
+  "1606": {
+   "nome": "Domingos Nunes",
+   "notas": [
+    "Era da Ordem, Lousada. A freguesia pertencia à Ordem de Malta."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7bcc8c17b4264ad49c9f99464778fd29"
+  },
+  "1607": {
+   "nome": "Isabel Nunes",
+   "notas": [
+    "Era da Ordem, Lousada."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7bcc8c17b4264ad49c9f99464778fd29"
+  },
+  "1608": {
+   "nome": "Manuel Alves",
+   "notas": [
+    "Era de Santa Eulália de Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1609": {
+   "nome": "Maria Ferreira",
+   "notas": [
+    "Era de Santa Eulália de Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1610": {
+   "nome": "Agostinho Coelho",
+   "notas": [
+    "Vivia no lugar de Sobrão, em Meixomil, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1611": {
+   "nome": "Maria Ferreira",
+   "notas": [
+    "Vivia no lugar de Sobrão, em Meixomil, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1612": {
+   "nome": "Manuel Coelho Torres",
+   "notas": [
+    "Vivia no lugar de Formentãos, em Penamaior. É o Torres mais antigo que se conhece na família."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1613": {
+   "nome": "Maria Luís de Oliveira",
+   "notas": [
+    "Vivia no lugar de Formentãos, em Penamaior."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1614": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Era da Reguenga, Santo Tirso."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1615": {
+   "nome": "Maria Dias",
+   "notas": [
+    "Era da Reguenga, Santo Tirso."
+   ],
+   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1620": {
+   "nome": "Manuel Martins",
+   "notas": [
+    "Casou em Raimonda a 22 de agosto de 1697. Era do lugar de Parada."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1621": {
+   "nome": "Sebastiana Ferreira Leão",
+   "notas": [
+    "Era do lugar de Rosende. O apelido Leão vem da mãe."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1622": {
+   "nome": "Manuel Machado",
+   "notas": [
+    "Casou em Raimonda a 13 de dezembro de 1705. O padre escreveu que viveu na freguesia desde «menino de leite»."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1623": {
+   "nome": "Ana Duarte",
+   "notas": [
+    "Foi batizada em Codessos a 23/07/1679. Casou com 26 anos.",
+    "Vivia no lugar de Rosende. Os pais eram de São João dos Codeços."
+   ],
+   "fonte": "Batismos de Codessos, Paços de Ferreira, 1644–1702, imagens 16 a 19 (Ana: 23/07/1679), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1628": {
+   "nome": "António Dinis",
+   "notas": [
+    "Era de Bucos, Cabeceiras de Basto."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 3/03/1715 (casamentos de 1651 a 1733, imagem 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1629": {
+   "nome": "Senhorinha Henriques",
+   "notas": [
+    "Era de Bucos, Cabeceiras de Basto."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 3/03/1715 (casamentos de 1651 a 1733, imagem 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1630": {
+   "nome": "Francisco Rodrigues",
+   "notas": [
+    "Casou em Raimonda no início de 1684. Vivia no lugar de Rosende."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 1684 (casamentos de 1651 a 1733, imagem 23), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1631": {
+   "nome": "Maria António",
+   "notas": [
+    "Uma nota de 1798 à margem do casamento confirma que era avó da Eugénia Camelo."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 1684 (casamentos de 1651 a 1733, imagem 23), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "1664": {
+   "nome": "Domingos António",
+   "notas": [
+    "De Meinedo, Lousada. O lugar parece ser «das Cales»."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1665": {
+   "nome": "Maria Cardosa",
+   "notas": [
+    "É dela que vem o apelido Cardoso: o marido não o usava e o filho Francisco ficou com o da mãe."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1666": {
+   "nome": "António Teixeira",
+   "notas": [
+    "De Meinedo, Lousada. O nome do lugar lê-se mal."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1667": {
+   "nome": "Domingas Vieira",
+   "notas": [
+    "O nome próprio está partido entre duas linhas e lê-se com alguma dúvida."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1668": {
+   "nome": "Manuel Aires",
+   "notas": [
+    "Casou a 24 de janeiro de 1706, em Meinedo, onde aparece como Manuel Aires Ribeiro. Os pais já tinham morrido.",
+    "De Meinedo, Lousada. O filho e o pai têm o mesmo nome."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1669": {
+   "nome": "Maria Barbosa",
+   "notas": [
+    "No casamento, em 1706, chamam-lhe Maria Barbosa Gaspar. A família vivia em Pade."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1670": {
+   "nome": "Tomé da Silva",
+   "notas": [
+    "De outra freguesia do bispado do Porto, cujo nome ainda não consegui ler."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1671": {
+   "nome": "Maria Rodrigues",
+   "notas": [
+    "O apelido está numa mancha do papel e lê-se com alguma dúvida."
+   ],
+   "fonte": "casamento de Filipe Cardoso e Ana Maria da Silva, 22/06/1757, Meinedo (imagem 38)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1672": {
+   "nome": "Pascoal Álvares",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada. Já tinha morrido em agosto de 1758.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1673": {
+   "nome": "Maria Aires",
+   "notas": [
+    "Vivia em Pade, em Meinedo, Lousada. Os pais eram de Aveleda. Já tinha morrido em agosto de 1758.",
+    "O apelido Aires, que chegou ao trineto nascido em 1819, vem dela.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1674": {
+   "nome": "João Duarte",
+   "notas": [
+    "Do lugar de Estremadouro, em Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1675": {
+   "nome": "Mariana Fernandes",
+   "notas": [
+    "Foi batizada a 21 de setembro de 1692, em Macieira, filha de Domingos Peixoto e de Catarina Fernandes, do lugar de Talhos de Cima.",
+    "Do lugar de Estremadouro, em Meinedo, Lousada. Os pais eram de Macieira.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1676": {
+   "nome": "Padre Manuel Garcia",
+   "notas": [
+    "Os pais eram do lugar de Casal Garcia, em Penafiel. O registo de casamento do filho não diz que era padre; dizem-no três batismos de netos.",
+    "Era padre. Três batismos de netos, em 1755, 1757 e 1758, dizem «o Padre Manuel Garcia». A partir de 1760, os registos deixam de o nomear.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1677": {
+   "nome": "Guiomar de Sousa",
+   "notas": [
+    "Do lugar do Beco, em São Martinho de Arrifana de Sousa, a atual cidade de Penafiel.",
+    "Até 1758 os registos chamam-lhe viúva; a partir de 1760, solteira. Em 1755 um deles diz que foi mulher de Manuel de Oliveira, já falecido.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1678": {
+   "nome": "Manuel Ferreira de Andrade",
+   "notas": [
+    "Casou com Senhorinha Maria do Vale a 18/08/1726, na Sé do Porto. A família vivia na Calçada da Relação Velha, no Porto.",
+    "Vivia na cidade do Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1679": {
+   "nome": "Senhorinha Maria do Vale",
+   "notas": [
+    "Casou com Manuel Ferreira de Andrade a 18/08/1726, na Sé do Porto. Os pais dela já tinham morrido.",
+    "Vivia na cidade do Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1680": {
+   "nome": "António Dias",
+   "notas": [
+    "Casou a 17/01/1694, em Caíde de Rei. O pai já tinha morrido.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "casamento de António Dias e Ana da Cunha, 17/01/1694, Caíde de Rei (casamentos de 1673 a 1719, imagem 11); casamento de Ricardo da Cunha Moniz e Mariana Teresa da Costa, 17/11/1746, Macieira (imagem 14); batismo da neta Ana, 1/04/1753, Caíde de Rei (imagem 139)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1681": {
+   "nome": "Ana da Cunha Moniz",
+   "notas": [
+    "Casou a 17/01/1694. O pai era padre: o reverendo Alexandre da Cunha, reitor de Meinedo.",
+    "É dela que vem o apelido Cunha Moniz, que durou pelo menos seis gerações. O marido era Dias.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "casamento de António Dias e Ana da Cunha, 17/01/1694, Caíde de Rei (casamentos de 1673 a 1719, imagem 11); casamento de Ricardo da Cunha Moniz e Mariana Teresa da Costa, 17/11/1746, Macieira (imagem 14); batismo da neta Ana, 1/04/1753, Caíde de Rei (imagem 139)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1682": {
+   "nome": "Manuel Mendes da Costa",
+   "notas": [
+    "Já tinha morrido em maio de 1745. O registo de 1746 põe o lugar do Campo em São João de Macieira; o de 1753 diz São Miguel de Lousada.",
+    "Do lugar do Campo, em São Miguel de Lousada."
+   ],
+   "fonte": "casamento de Ricardo da Cunha Moniz e Mariana Teresa da Costa, 17/11/1746, Macieira (imagem 14); batismo da neta Ana, 1/04/1753, Caíde de Rei (imagem 139)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1683": {
+   "nome": "Antónia Maria de Campos",
+   "notas": [
+    "O registo de 1746 põe o lugar do Campo em São João de Macieira; o de 1753 diz São Miguel de Lousada.",
+    "Do lugar do Campo, em São Miguel de Lousada."
+   ],
+   "fonte": "casamento de Ricardo da Cunha Moniz e Mariana Teresa da Costa, 17/11/1746, Macieira (imagem 14); batismo da neta Ana, 1/04/1753, Caíde de Rei (imagem 139)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1684": {
+   "nome": "Lourenço Teixeira",
+   "notas": [
+    "Batizaram filhos em Vila Verde em 1706 e 1709.",
+    "Do lugar do Santo, em São Mamede de Vila Verde, Felgueiras."
+   ],
+   "fonte": "batismos de dois filhos, Manuel (22/01/1706) e Garcia (20/03/1709), Vila Verde, Felgueiras (imagens 11 e 14); batismo do neto Francisco José, 11/10/1756, Alentém (imagem 68)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/23d101c451c84cd8960475e819d6a572"
+  },
+  "1685": {
+   "nome": "Maria Ribeira",
+   "notas": [
+    "Batizaram filhos em Vila Verde em 1706 e 1709.",
+    "Do lugar do Santo, em São Mamede de Vila Verde, Felgueiras."
+   ],
+   "fonte": "batismos de dois filhos, Manuel (22/01/1706) e Garcia (20/03/1709), Vila Verde, Felgueiras (imagens 11 e 14); batismo do neto Francisco José, 11/10/1756, Alentém (imagem 68)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/23d101c451c84cd8960475e819d6a572"
+  },
+  "1686": {
+   "nome": "António de Sousa",
+   "notas": [
+    "Do lugar de Brolhães, em São João de Aião, Felgueiras."
+   ],
+   "fonte": "batismo do neto Francisco José, 11/10/1756, Alentém (imagem 68)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/23d101c451c84cd8960475e819d6a572"
+  },
+  "1687": {
+   "nome": "Catarina Ferreira",
+   "notas": [
+    "Do lugar de Brolhães, em São João de Aião, Felgueiras."
+   ],
+   "fonte": "batismo do neto Francisco José, 11/10/1756, Alentém (imagem 68)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/23d101c451c84cd8960475e819d6a572"
+  },
+  "1688": {
+   "nome": "Pascoal Álvares",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada. Já tinha morrido em agosto de 1758.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1689": {
+   "nome": "Maria Aires",
+   "notas": [
+    "Vivia em Pade, em Meinedo, Lousada. Os pais eram de Aveleda. Já tinha morrido em agosto de 1758.",
+    "O apelido Aires, que chegou ao trineto nascido em 1819, vem dela.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1690": {
+   "nome": "João Duarte",
+   "notas": [
+    "Do lugar de Estremadouro, em Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1691": {
+   "nome": "Mariana Fernandes",
+   "notas": [
+    "Foi batizada a 21 de setembro de 1692, em Macieira, filha de Domingos Peixoto e de Catarina Fernandes, do lugar de Talhos de Cima.",
+    "Do lugar de Estremadouro, em Meinedo, Lousada. Os pais eram de Macieira.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1692": {
+   "nome": "Padre Manuel Garcia",
+   "notas": [
+    "Os pais eram do lugar de Casal Garcia, em Penafiel. O registo de casamento do filho não diz que era padre; dizem-no três batismos de netos.",
+    "Era padre. Três batismos de netos, em 1755, 1757 e 1758, dizem «o Padre Manuel Garcia». A partir de 1760, os registos deixam de o nomear.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1693": {
+   "nome": "Guiomar de Sousa",
+   "notas": [
+    "Do lugar do Beco, em São Martinho de Arrifana de Sousa, a atual cidade de Penafiel.",
+    "Até 1758 os registos chamam-lhe viúva; a partir de 1760, solteira. Em 1755 um deles diz que foi mulher de Manuel de Oliveira, já falecido.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1694": {
+   "nome": "Manuel Ferreira de Andrade",
+   "notas": [
+    "Casou com Senhorinha Maria do Vale a 18/08/1726, na Sé do Porto. A família vivia na Calçada da Relação Velha, no Porto.",
+    "Vivia na cidade do Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1695": {
+   "nome": "Senhorinha Maria do Vale",
+   "notas": [
+    "Casou com Manuel Ferreira de Andrade a 18/08/1726, na Sé do Porto. Os pais dela já tinham morrido.",
+    "Vivia na cidade do Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  "1696": {
+   "nome": "Manuel Nunes",
+   "notas": [
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismo do neto Manuel, 6/10/1751, Caíde de Rei (imagem 123)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1697": {
+   "nome": "Maria Pinta",
+   "notas": [
+    "A outra avó da família também se chamava Maria Pinta e vivia no mesmo lugar.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismo do neto Manuel, 6/10/1751, Caíde de Rei (imagem 123)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1698": {
+   "nome": "Manuel Fernandes",
+   "notas": [
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismo do neto Manuel, 6/10/1751, Caíde de Rei (imagem 123)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1699": {
+   "nome": "Maria Pinta",
+   "notas": [
+    "A outra avó da família também se chamava Maria Pinta e vivia no mesmo lugar.",
+    "Do lugar de Barreiros, em Caíde de Rei, Lousada."
+   ],
+   "fonte": "batismo do neto Manuel, 6/10/1751, Caíde de Rei (imagem 123)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/988bd3961fe74cddb6cf2e469f8b5a38"
+  },
+  "1700": {
+   "nome": "Manuel Jorge",
+   "notas": [
+    "Casou em Lodares, de manhã, a 11 de agosto de 1704, com Custódia Camela.",
+    "Do lugar de Sá, em São Vicente de Boim, Lousada. Já tinha morrido em outubro de 1753."
+   ],
+   "fonte": "Casamento em Lodares, Lousada, 11/08/1704 (casamentos de 1679 a 1719, imagem 13), Arquivo Distrital do Porto; Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1701": {
+   "nome": "Custódia Camela",
+   "notas": [
+    "Casou em Lodares a 11 de agosto de 1704. Era do lugar da Lama, nessa freguesia.",
+    "Do lugar de Sá, em São Vicente de Boim, Lousada. O apelido Camelo do filho vem dela, e a neta Custódia ficou com o nome da avó."
+   ],
+   "fonte": "Casamento em Lodares, Lousada, 11/08/1704 (casamentos de 1679 a 1719, imagem 13), Arquivo Distrital do Porto; Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1702": {
+   "nome": "João Ribeiro",
+   "notas": [
+    "De Meinedo, Lousada."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1703": {
+   "nome": "Domingas Barbosa",
+   "notas": [
+    "De Meinedo, Lousada. Já tinha morrido em outubro de 1753."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "1704": {
+   "nome": "José Ribeiro",
+   "notas": [
+    "Casou a 27 de fevereiro de 1713. Antes disso tinha andado ausente por Vila Nova de Cerveira, no Alto Minho, e precisou de licença para casar.",
+    "Vivia em Oliveira (São Paio), Amarante, num lugar que se lê «do Pó»."
+   ],
+   "fonte": "casamento de José Ribeiro e Maria de Bessa, 27/02/1713, Oliveira, Amarante (imagem 33); casamento de António Luís e Ana Maria Leite, 3/05/1739, Oliveira, Amarante (imagem 16)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1c256bb8b87d43289b4a486e02c18850"
+  },
+  "1705": {
+   "nome": "Maria de Bessa",
+   "notas": [
+    "Casou a 27 de fevereiro de 1713. O apelido Bessa vem da mãe, que tinha o mesmo nome.",
+    "Vivia em Oliveira (São Paio), Amarante."
+   ],
+   "fonte": "casamento de José Ribeiro e Maria de Bessa, 27/02/1713, Oliveira, Amarante (imagem 33); casamento de António Luís e Ana Maria Leite, 3/05/1739, Oliveira, Amarante (imagem 16)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1c256bb8b87d43289b4a486e02c18850"
+  },
+  "1706": {
+   "nome": "Carlos Manuel de Vasconcelos",
+   "notas": [
+    "Da freguesia de São Miguel de Refojos de Basto. Não era casado com a mãe da Ana Maria Leite.",
+    "Vasconcelos é apelido de uma linhagem nobre antiga, mas o registo não lhe dá nenhum título. A família dele está por provar."
+   ],
+   "fonte": "casamento de António Luís e Ana Maria Leite, 3/05/1739, Oliveira, Amarante (imagem 16)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1c256bb8b87d43289b4a486e02c18850"
+  },
+  "1707": {
+   "nome": "Joana Baptista",
+   "notas": [
+    "Em 1717, quando a filha nasceu, vivia no lugar do Cabo, também em Oliveira.",
+    "Solteira, do lugar da Oliveirinha, em Oliveira (São Paio), Amarante."
+   ],
+   "fonte": "batismo de Ana Maria, 7/04/1717, Oliveira, Amarante (livro de 1712–1785, imagem 23); casamento de António Luís e Ana Maria Leite, 3/05/1739, Oliveira, Amarante (imagem 16)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1c256bb8b87d43289b4a486e02c18850"
+  },
+  "1708": {
+   "nome": "Manuel Soares",
+   "notas": [
+    "Era de Vila Boa de Quires, Marco de Canaveses. Casou a 25/11/1713, em Constance.",
+    "A ligação entre os registos de 1713 e 1746 é muito provável: batem os dois nomes e a freguesia."
+   ],
+   "fonte": "casamento de Manuel Soares e Helena de Sousa, 25/11/1713, Constance, Marco de Canaveses (imagem 12); casamento de Mateus de Sousa e Mariana Cerqueira, 20/04/1746, Constance, Marco de Canaveses (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/36fa539b2bf94c1eb1c1dddefb80e70c"
+  },
+  "1709": {
+   "nome": "Helena de Sousa",
+   "notas": [
+    "Era de Constance, Marco de Canaveses. Casou a 25/11/1713."
+   ],
+   "fonte": "casamento de Manuel Soares e Helena de Sousa, 25/11/1713, Constance, Marco de Canaveses (imagem 12); casamento de Mateus de Sousa e Mariana Cerqueira, 20/04/1746, Constance, Marco de Canaveses (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/36fa539b2bf94c1eb1c1dddefb80e70c"
+  },
+  "1710": {
+   "nome": "Manuel Siqueira Ferraz",
+   "notas": [
+    "Era de Constance, Marco de Canaveses. O apelido Siqueira está um pouco difícil de ler."
+   ],
+   "fonte": "casamento de Mateus de Sousa e Mariana Cerqueira, 20/04/1746, Constance, Marco de Canaveses (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/36fa539b2bf94c1eb1c1dddefb80e70c"
+  },
+  "1711": {
+   "nome": "Luísa Cerqueira",
+   "notas": [
+    "Era de Constance, Marco de Canaveses. O apelido Cerqueira vem dela."
+   ],
+   "fonte": "casamento de Mateus de Sousa e Mariana Cerqueira, 20/04/1746, Constance, Marco de Canaveses (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/36fa539b2bf94c1eb1c1dddefb80e70c"
+  },
+  "1712": {
+   "nome": "Manuel de Sousa de Andrade",
+   "notas": [
+    "Casou a 26 de janeiro de 1716, em Lordelo. Vivia no lugar do Pato e os pais já tinham morrido.",
+    "A ligação é muito provável: batem os nomes do casal e a freguesia. O nome completo vem também no batismo de uma neta, Ana Maria, em 1751.",
+    "De Lordelo (São Cristóvão). Já tinha morrido em junho de 1764."
+   ],
+   "fonte": "casamento de 1764, Airães (imagem 70)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1713": {
+   "nome": "Mariana de Magalhães",
+   "notas": [
+    "Era do lugar do Eido, em Lordelo. No casamento, em 1716, chamam-lhe Mariana de Magalhães Francisca.",
+    "De Lordelo (São Cristóvão)."
+   ],
+   "fonte": "casamento de 1764, Airães (imagem 70)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1714": {
+   "nome": "António da Silva",
+   "notas": [
+    "Do lugar da Cancela, em Airães, Felgueiras. Já tinha morrido em junho de 1764."
+   ],
+   "fonte": "casamento de 1764, Airães (imagem 70)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1715": {
+   "nome": "Maria Bernardes",
+   "notas": [
+    "Do lugar da Cancela, em Airães, Felgueiras. Já tinha morrido em junho de 1764."
+   ],
+   "fonte": "casamento de 1764, Airães (imagem 70)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1716": {
+   "nome": "Manuel Ribeiro",
+   "notas": [
+    "Do lugar de Covide, em Airães, Felgueiras. Já tinha morrido em setembro de 1749."
+   ],
+   "fonte": "casamento de 26/09/1749, Airães (imagem 41)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1717": {
+   "nome": "Luísa Pereira",
+   "notas": [
+    "Do lugar de Covide, em Airães, Felgueiras."
+   ],
+   "fonte": "casamento de 26/09/1749, Airães (imagem 41)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1718": {
+   "nome": "António Vieira",
+   "notas": [
+    "De Unhão, Felgueiras, do lugar de Moinhos."
+   ],
+   "fonte": "casamento de 26/09/1749, Airães (imagem 41)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1719": {
+   "nome": "Engrácia Nunes",
+   "notas": [
+    "De Unhão, Felgueiras. O apelido Nunes passou dela para a filha."
+   ],
+   "fonte": "casamento de 26/09/1749, Airães (imagem 41)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1724": {
+   "nome": "Henrique Pinto de Magalhães",
+   "notas": [
+    "Do lugar da Serra, em Airães, Felgueiras.",
+    "Ligação muito provável, não provada: batem o nome José Pinto, o apelido Pinta da família dela e o lugar do Mosteiro."
+   ],
+   "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1725": {
+   "nome": "Caetana Maria",
+   "notas": [
+    "Do lugar da Serra, em Airães, Felgueiras.",
+    "Ligação muito provável, não provada: batem o nome José Pinto, o apelido Pinta da família dela e o lugar do Mosteiro."
+   ],
+   "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1726": {
+   "nome": "João de Freitas",
+   "notas": [
+    "Era viúvo e não casou com Serafina Pinta, a mãe da filha.",
+    "Ligação muito provável, não provada: batem o nome José Pinto, o apelido Pinta da família dela e o lugar do Mosteiro."
+   ],
+   "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1727": {
+   "nome": "Serafina Pinta",
+   "notas": [
+    "Era solteira. O padre escreveu na mesma o nome do pai da filha.",
+    "Ligação muito provável, não provada: batem o nome José Pinto, o apelido Pinta da família dela e o lugar do Mosteiro."
+   ],
+   "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1808": {
+   "nome": "João da Costa",
+   "notas": [
+    "De Santa Marinha de Pedraça, Cabeceiras de Basto. Não era casado com a mãe do Jerónimo.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jerónimo da Costa e Maria da Silva, 30/12/1759, Moreira do Castelo, Arquivo Distrital de Braga (imagem 20)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013478"
+  },
+  "1809": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "De Santa Marinha de Pedraça, Cabeceiras de Basto. Tinha o mesmo nome da nora.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jerónimo da Costa e Maria da Silva, 30/12/1759, Moreira do Castelo, Arquivo Distrital de Braga (imagem 20)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013478"
+  },
+  "1810": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "De Moreira do Castelo, Celorico de Basto.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jerónimo da Costa e Maria da Silva, 30/12/1759, Moreira do Castelo, Arquivo Distrital de Braga (imagem 20)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013478"
+  },
+  "1811": {
+   "nome": "Paula da Silva",
+   "notas": [
+    "De Moreira do Castelo. O apelido Silva passou dela à filha e ao neto.",
+    "Muito provável: vem da ligação do neto José da Silva a este casal, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jerónimo da Costa e Maria da Silva, 30/12/1759, Moreira do Castelo, Arquivo Distrital de Braga (imagem 20)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013478"
+  },
+  "1812": {
+   "nome": "Jacinto Coelho",
+   "notas": [
+    "Casou em Aboim em junho ou julho de 1741 (o mês lê-se mal), já com 31 anos.",
+    "Nasceu a 19/08/1709 no lugar da Aldeia, em Aboim, e foi batizado no dia 24. O padrinho, Jacinto Lopes, tinha o mesmo nome.",
+    "Um registo de Aboim, de 1781, confirma-o: dá Jacinto Coelho e Maria Alves, de Leiramaior, como avós de uma menina nascida em Aboim.",
+    "Em 1741 e 1742 um casal com estes nomes vivia na Portela, em Aboim: deve ser o mesmo, antes de se mudar para Leiramaior.",
+    "Vivia em Leiramaior, Moreira do Castelo. O nome passou a um bisneto, Jacinto, nascido em 1797.",
+    "Muito provável: depende da ligação do bisneto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Batismo, 24/08/1709, Aboim, Amarante (batismos de 1655 a 1713, imagem 39), Arquivo Distrital do Porto; Batismo da neta, 2/02/1781, Aboim, Amarante (transcrição do Arquivo Distrital do Porto); Batismos de José, 21/05/1741, e de Manuel Luís, nascido a 31/12/1742, Aboim, Amarante (batismos de 1713 a 1744, imagens 47 e 49), Arquivo Distrital do Porto; Batismos de Luísa Teresa, 2/10/1775, e de Rosa Maria, 8/01/1778, Moreira do Castelo (batismos de 1766 a 1792, imagens 30, 40 e 41), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013465"
+  },
+  "1813": {
+   "nome": "Maria Álvares",
+   "notas": [
+    "Casou em Aboim em junho ou julho de 1741 (o mês lê-se mal). Era do lugar da Portela.",
+    "Também aparece como Maria Alves, por exemplo no batismo de uma neta em Aboim, em 1781.",
+    "Em 1741 e 1742 um casal com estes nomes vivia na Portela, em Aboim: deve ser o mesmo, antes de se mudar para Leiramaior.",
+    "Vivia em Leiramaior, Moreira do Castelo.",
+    "Muito provável: depende da ligação do bisneto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Batismo da neta, 2/02/1781, Aboim, Amarante (transcrição do Arquivo Distrital do Porto); Batismos de José, 21/05/1741, e de Manuel Luís, nascido a 31/12/1742, Aboim, Amarante (batismos de 1713 a 1744, imagens 47 e 49), Arquivo Distrital do Porto; Batismos de Luísa Teresa, 2/10/1775, e de Rosa Maria, 8/01/1778, Moreira do Castelo (batismos de 1766 a 1792, imagens 30, 40 e 41), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013465"
+  },
+  "1814": {
+   "nome": "Manuel Carvalho de Moura",
+   "notas": [
+    "Morreu em Aboim a 19/09/1756.",
+    "Muito provavelmente casaram em Aboim a 4/09/1736. A água manchou o registo, mas o arquivo transcreveu os nomes dos pais.",
+    "Do lugar de Aboim, em São Pedro de Aboim, Amarante.",
+    "Muito provável: depende da ligação do bisneto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Óbito, 19/09/1756, Aboim, Amarante (óbitos de 1701 a 1765, imagem 27), Arquivo Distrital do Porto; Casamento, 4/09/1736, Aboim, Amarante (casamentos de 1715 a 1765, imagem 13), Arquivo Distrital do Porto; Batismos de Luísa Teresa, 2/10/1775, e de Rosa Maria, 8/01/1778, Moreira do Castelo (batismos de 1766 a 1792, imagens 30, 40 e 41), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013465"
+  },
+  "1815": {
+   "nome": "Maria Carvalha",
+   "notas": [
+    "Muito provavelmente é a viúva com este nome que morreu no lugar de Aboim a 19/05/1763.",
+    "Muito provavelmente casaram em Aboim a 4/09/1736. A água manchou o registo, mas o arquivo transcreveu os nomes dos pais.",
+    "Do lugar de Aboim, em São Pedro de Aboim, Amarante. Tinha o mesmo nome da filha e da neta.",
+    "Muito provável: depende da ligação do bisneto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Óbito, 19/05/1763, Aboim, Amarante (óbitos de 1701 a 1765, imagens 32 e 33), Arquivo Distrital do Porto; Casamento, 4/09/1736, Aboim, Amarante (casamentos de 1715 a 1765, imagem 13), Arquivo Distrital do Porto; Batismos de Luísa Teresa, 2/10/1775, e de Rosa Maria, 8/01/1778, Moreira do Castelo (batismos de 1766 a 1792, imagens 30, 40 e 41), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013465"
+  },
+  "1816": {
+   "nome": "Domingos Martins",
+   "notas": [
+    "Casou a 4/05/1730. No casamento e nos batismos de dois filhos, em 1733 e 1735, chamam-lhe Domingos Ribeiro, o apelido da mãe; em 1763 já é Domingos Martins, o do pai. Muito provável que seja o mesmo homem.",
+    "Do lugar de Santo Tirso, em Arnoia, Celorico de Basto.",
+    "Ligação à tua linha muito provável: batem os nomes dos pais e o lugar da Portelinha."
+   ],
+   "fonte": "Casamento de Domingos Ribeiro e Maria Gonçalves, 4/05/1730, Arnoia, Celorico de Basto (casamentos de 1721 a 1738, imagem 36), Arquivo Distrital de Braga; Batismo de José, irmão de João, 22/06/1763, Arnoia, Celorico de Basto (batismos de 1754 a 1771, imagem 106), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004906"
+  },
+  "1817": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Foi batizada a 19/04/1713, por isso casou com 17 anos. O padrinho foi Domingos Martins, de Santo Tirso, e a madrinha Jerónima Gonçalves, de Codeçoso.",
+    "Casou a 4/05/1730 com Domingos, que veio do lugar do Castelo.",
+    "Do lugar de Santo Tirso, em Arnoia, tal como o marido.",
+    "Ligação à tua linha muito provável: batem os nomes dos pais e o lugar da Portelinha."
+   ],
+   "fonte": "Batismo de Maria, 19/04/1713, Arnoia, Celorico de Basto (batismos de 1687 a 1715, imagem 133), Arquivo Distrital de Braga; Casamento de Domingos Ribeiro e Maria Gonçalves, 4/05/1730, Arnoia, Celorico de Basto (casamentos de 1721 a 1738, imagem 36), Arquivo Distrital de Braga; Batismo de José, irmão de João, 22/06/1763, Arnoia, Celorico de Basto (batismos de 1754 a 1771, imagem 106), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004906"
+  },
+  "1819": {
+   "nome": "Isabel Gonçalves",
+   "notas": [
+    "Foi batizada em Arnoia a 27 de maio de 1697, filha de Francisco João e Isabel Gonçalves, de Chelo. Tinha 22 anos quando nasceu a Rosa.",
+    "Teve pelo menos três filhos, sempre solteira: a Rosa em 1719, o Manuel em 1721 e o João em 1725. O João nasceu em perigo e foi batizado em casa.",
+    "Do lugar de Chelo, em Arnoia. O registo do neto José, de 1763, diz que era solteira e não dá o nome do pai da filha.",
+    "Ligação à tua linha muito provável: batem os nomes dos pais e o lugar da Portelinha."
+   ],
+   "fonte": "Batismos de Maria, 18/09/1689, Jerónima, 1693, e Isabel, 27/05/1697, Arnoia, Celorico de Basto (batismos de 1687 a 1715, imagens 16, 35 e 52), Arquivo Distrital de Braga; Batismo de Rosa, 17/09/1719, Arnoia, Celorico de Basto (batismos de 1715 a 1731, imagem 52), Arquivo Distrital de Braga; Batismo de José, irmão de João, 22/06/1763, Arnoia, Celorico de Basto (batismos de 1754 a 1771, imagem 106), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004906"
+  },
+  "1820": {
+   "nome": "Egas Coelho",
+   "notas": [
+    "Era de Santo Estêvão. Não era casado com Domingas Ferreira, que o registo diz ser solteira.",
+    "Só se soube quem era 13 anos depois do casamento do filho, José Coelho, quando o padre escreveu o nome dele no batismo da neta Josefa, em 1757. Está escrito «Eges», que deve ser Egas."
+   ],
+   "fonte": "Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004906"
+  },
+  "1821": {
+   "nome": "Domingas Ferreira",
+   "notas": [
+    "Também ela era filha de mãe solteira, Maria. No batismo do filho, em 1717, o padre não escreveu quem era o pai. Muito provável: batem o nome de José, a mãe Domingas, solteira, e o lugar, mas este registo não dá apelido à mãe.",
+    "Solteira, do lugar de Cortezedo, em São Martinho de Silvares, que hoje pertence a Fafe."
+   ],
+   "fonte": "Batismo de José, 25/03/1717, São Martinho de Silvares, Fafe (batismos de 1712 a 1807, imagem 35), Arquivo Distrital de Braga; Casamento de José Coelho e Maria de Sousa, 2/09/1744, Arnoia, Arquivo Distrital de Braga (imagem 28)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
+  "1822": {
+   "nome": "Gonçalo de Sousa",
+   "notas": [
+    "Casou a 19/02/1716 em Arnoia. Veio de São Vicente de Ermelo, na comarca de Vila Real.",
+    "Vivia no lugar do Castelo, em Arnoia, Celorico de Basto."
+   ],
+   "fonte": "Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42); Casamento de José Coelho e Maria de Sousa, 2/09/1744, Arnoia, Arquivo Distrital de Braga (imagem 28)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
+  "1823": {
+   "nome": "Sebastiana Dias",
+   "notas": [
+    "Teve uma irmã, Ana, batizada em junho de 1686.",
+    "Casou a 19/02/1716 em Arnoia, a freguesia dela.",
+    "Do lugar do Castelo, em Arnoia."
+   ],
+   "fonte": "Batismo de Ana, junho de 1686, Arnoia, Celorico de Basto (batismos de 1660 a 1687, imagem 120), Arquivo Distrital de Braga; Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42); Casamento de José Coelho e Maria de Sousa, 2/09/1744, Arnoia, Arquivo Distrital de Braga (imagem 28)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
+  "1848": {
+   "nome": "Padre Manuel Rodrigues",
+   "notas": [
+    "O casamento do filho, em 1730, também lhe chama padre e diz que o José era seu filho natural.",
+    "Era padre e natural da vila de Amarante. O batismo do neto João, em 1755, dá-lhe o título de padre e diz que era o avô paterno."
+   ],
+   "fonte": "Casamento na Chapa, Amarante, 2/12/1730 (casamentos de 1690 a 1777, imagem 13), Arquivo Distrital do Porto; Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6b69e374cc344d288757e1e8b61b3bd0"
+  },
+  "1849": {
+   "nome": "Rosária Francisca",
+   "notas": [
+    "O casamento do filho, em 1730, dá-lhe o nome completo e diz que era do lugar dos Vales, em Aboim.",
+    "Era do lugar de Paredes, em São João de Gatão, Amarante. Não era casada com o padre."
+   ],
+   "fonte": "Casamento na Chapa, Amarante, 2/12/1730 (casamentos de 1690 a 1777, imagem 13), Arquivo Distrital do Porto; Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6b69e374cc344d288757e1e8b61b3bd0"
+  },
+  "1850": {
+   "nome": "Luís Teixeira",
+   "notas": [
+    "Tiveram pelo menos três filhos na Chapa: João (1705), Joana (1711) e Maria (1714). Viviam no lugar da Póvoa.",
+    "O casamento da filha, em 1730, confirma-o como pai da Joana.",
+    "Era do lugar da Chapa, em São Cipriano da Chapa, Amarante."
+   ],
+   "fonte": "Batismo na Chapa, Amarante, 15/04/1711 (batismos de 1690 a 1761, imagem 19), Arquivo Distrital do Porto; Casamento na Chapa, Amarante, 2/12/1730 (casamentos de 1690 a 1777, imagem 13), Arquivo Distrital do Porto; Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6b69e374cc344d288757e1e8b61b3bd0"
+  },
+  "1851": {
+   "nome": "Maria Vieira",
+   "notas": [
+    "Tiveram pelo menos três filhos na Chapa: João (1705), Joana (1711) e Maria (1714). Viviam no lugar da Póvoa.",
+    "Era do lugar da Póvoa, em São Cipriano da Chapa, Amarante. O casamento da filha, em 1730, confirma o apelido Vieira."
+   ],
+   "fonte": "Batismo na Chapa, Amarante, 15/04/1711 (batismos de 1690 a 1761, imagem 19), Arquivo Distrital do Porto; Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6b69e374cc344d288757e1e8b61b3bd0"
+  },
+  "1888": {
+   "nome": "Pascoal Rodrigues",
+   "notas": [
+    "Casou duas vezes em Fregim, Amarante: em 1723 com Clara de Sousa e, já viúvo, a 27/11/1726 com Maria Cerqueira.",
+    "Era do lugar de Sequeiro, em Paredes de Coura, no Alto Minho.",
+    "É o antepassado conhecido que veio de mais a norte."
+   ],
+   "fonte": "casamento de Pascoal Rodrigues e Clara de Sousa, 1723, Fregim, Amarante (imagem 19); casamento de Pascoal Rodrigues e Maria Cerqueira, 27/11/1726, Fregim, Amarante (imagem 22); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1889": {
+   "nome": "Maria Cerqueira",
+   "notas": [
+    "Casou a 27/11/1726, em Fregim, Amarante. Foi a segunda mulher de Pascoal.",
+    "Natural de Fregim, Amarante. O neto era Manuel Carvalho."
+   ],
+   "fonte": "casamento de Pascoal Rodrigues e Maria Cerqueira, 27/11/1726, Fregim, Amarante (imagem 22); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1890": {
+   "nome": "Boaventura de Carvalho",
+   "notas": [
+    "Casou em Telões, Amarante, a 3/09/1741.",
+    "Natural de Telões, Amarante. Vivia no lugar da Covilhã.",
+    "Teve um filho padre, Manuel Carvalho Coutinho, com processo de 1778."
+   ],
+   "fonte": "casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; processo de padre do filho Manuel Carvalho Coutinho, 11/05/1778, Arquivo de Braga",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "1891": {
+   "nome": "Mariana da Fonseca",
+   "notas": [
+    "Casou em Telões, Amarante, a 3/09/1741.",
+    "Natural de Telões, Amarante. Vivia no lugar da Covilhã.",
+    "O processo de padre do filho chama-lhe Mariana Afonseca."
+   ],
+   "fonte": "casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; processo de padre do filho Manuel Carvalho Coutinho, 11/05/1778, Arquivo de Braga",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "1892": {
+   "nome": "Francisco Ribeiro",
+   "notas": [
+    "Casou em Telões, Amarante, a 21 de dezembro de 1718.",
+    "Natural de Carneiro."
+   ],
+   "fonte": "casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1893": {
+   "nome": "Ana Moreira",
+   "notas": [
+    "Foi batizada a 4/02/1683, em Telões. O registo chama-lhe «filha do tenente António Moreira», do lugar de Rio Mau. Casou com 35 anos.",
+    "Casou em Telões, Amarante, a 21 de dezembro de 1718.",
+    "Era do lugar de Rio Mau, em Telões, Amarante. O apelido Moreira deste ramo vem dela."
+   ],
+   "fonte": "Batismo de Ana, 4/02/1683, Telões, Amarante (batismos de 1680 a 1710, imagem 13), Arquivo Distrital do Porto; casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1894": {
+   "nome": "André de Macedo",
+   "notas": [
+    "Casou em Telões, Amarante, a 18 de abril de 1735.",
+    "Natural de Freixo de Baixo, Amarante. Vivia no lugar do Vilar."
+   ],
+   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1895": {
+   "nome": "Clara Carvalho",
+   "notas": [
+    "Casou em Telões, Amarante, a 18 de abril de 1735.",
+    "Natural de Telões, Amarante."
+   ],
+   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
+  },
+  "1904": {
+   "nome": "Domingos Teixeira",
+   "notas": [
+    "Da Quintela, Borba da Montanha.",
+    "Muito provável, não provado: vem do casamento e dos batismos de três filhos de João Teixeira e Ana Gonçalves, da Quintela. Falta o batismo do próprio José Teixeira."
+   ],
+   "fonte": "Arquivo Distrital de Braga, Borba da Montanha, batismos 1747–1772 (João, 28/03/1756, e Ana, 2/06/1760) e casamentos 1764–1804 (16/04/1788)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012949"
+  },
+  "1905": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Da Quintela, Borba da Montanha.",
+    "Muito provável, não provado: vem do casamento e dos batismos de três filhos de João Teixeira e Ana Gonçalves, da Quintela. Falta o batismo do próprio José Teixeira."
+   ],
+   "fonte": "Arquivo Distrital de Braga, Borba da Montanha, batismos 1747–1772 (João, 28/03/1756, e Ana, 2/06/1760) e casamentos 1764–1804 (16/04/1788)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012949"
+  },
+  "1906": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Da Carvalhinha, Borba da Montanha. Não era casado com a mãe da Ana.",
+    "Muito provável, não provado: vem do casamento e dos batismos de três filhos de João Teixeira e Ana Gonçalves, da Quintela. Falta o batismo do próprio José Teixeira."
+   ],
+   "fonte": "Arquivo Distrital de Braga, Borba da Montanha, batismos 1747–1772 (João, 28/03/1756, e Ana, 2/06/1760) e casamentos 1764–1804 (16/04/1788)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012949"
+  },
+  "1907": {
+   "nome": "Jerónima Pires",
+   "notas": [
+    "De São Miguel de Carvalho. Teve a Ana sem ser casada com o pai dela.",
+    "É o nome que vem no casamento da filha (1744) e no batismo do neto António (1746). Nos batismos de 1756 e 1760 a avó aparece como Maria Gonçalves, solteira, da Retorta: um dos nomes está enganado.",
+    "Muito provável, não provado: falta o batismo do próprio José Teixeira."
+   ],
+   "fonte": "Arquivo Distrital de Braga, Borba da Montanha, casamentos 1720–1764 (imagem 48) e batismos 1728–1747 (imagem 142)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012976"
+  },
+  "1908": {
+   "nome": "João Teixeira",
+   "notas": [
+    "Do Rego, Celorico de Basto. Já tinha morrido em 1768."
+   ],
+   "fonte": "Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013536"
+  },
+  "1909": {
+   "nome": "Mariana de Araújo",
+   "notas": [
+    "Do Rego. Dela vem o apelido Araújo do filho. Já tinha morrido em 1768."
+   ],
+   "fonte": "Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013536"
+  },
+  "1910": {
+   "nome": "António Lopes de Magalhães",
+   "notas": [
+    "Casou no Rego com Luísa Alves a 29/11/1728. Ele era de Borba da Montanha e ela de Alijó.",
+    "Natural de Borba da Montanha. Já tinha morrido em 1768."
+   ],
+   "fonte": "casamento de 29/11/1728, Rego (São Bartolomeu), Celorico de Basto, casamentos 1723–1768, imagem 14; Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013536"
+  },
+  "1911": {
+   "nome": "Luísa Alves",
+   "notas": [
+    "Casou no Rego a 29/11/1728.",
+    "De Alijó, no Rego."
+   ],
+   "fonte": "casamento de 29/11/1728, Rego (São Bartolomeu), Celorico de Basto, casamentos 1723–1768, imagem 14; Rego (São Bartolomeu), Celorico de Basto, batismos 1759–1781, imagem 62",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013536"
+  },
+  "2048": {
+   "nome": "Francisco Gonçalves",
+   "notas": [
+    "Da aldeia de Beiriz. Casou a 9 de abril de 1679."
+   ],
+   "fonte": "casamento de Francisco, 1679, Beiriz (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2049": {
+   "nome": "Maria Antónia",
+   "datas": "21/09/1655",
+   "notas": [
+    "Nasceu no Souto de Baixo, em Retorta (Vila do Conde), já depois da morte do pai. Foi batizada três dias depois.",
+    "Casou a 9 de abril de 1679, com 23 anos."
+   ],
+   "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
+  },
+  "2050": {
+   "nome": "Agostinho Francisco",
+   "notas": [
+    "Do lugar de Fraião, em Beiriz. Já tinha morrido em 1703."
+   ],
+   "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2051": {
+   "nome": "Isabel Fernandes",
+   "notas": [
+    "Do lugar de Fraião, em Beiriz."
+   ],
+   "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "3204": {
+   "nome": "Pedro Freire",
+   "notas": [
+    "Casou a 23/06/1658 com Maria Nunes. Dois capitães foram testemunhas. Os pais dos dois já tinham morrido.",
+    "De Alvarenga, hoje em Lousada. No casamento do filho, em 1684, uma mancha de tinta tapa o nome próprio."
+   ],
+   "fonte": "Casamento em Alvarenga, Lousada, 23/06/1658 (casamentos de 1618 a 1681, imagens 8 e 9), Arquivo Distrital do Porto; Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
+  },
+  "3205": {
+   "nome": "Maria Nunes",
+   "notas": [
+    "Casou a 23/06/1658 com Pedro Freire. O registo chama-lhe filha natural: os pais não eram casados.",
+    "De Alvarenga, hoje em Lousada."
+   ],
+   "fonte": "Casamento em Alvarenga, Lousada, 23/06/1658 (casamentos de 1618 a 1681, imagens 8 e 9), Arquivo Distrital do Porto; Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
+  },
+  "3206": {
+   "nome": "Matias António",
+   "notas": [
+    "Vivia no lugar do Moinho, em Figueiras. Já tinha morrido em 1684."
+   ],
+   "fonte": "Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
+  },
+  "3207": {
+   "nome": "Isabel Nunes",
+   "notas": [
+    "Vivia no lugar do Moinho, em Figueiras."
+   ],
+   "fonte": "Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
+  },
+  "3208": {
+   "nome": "José Neto",
+   "notas": [
+    "Nasceu, muito provavelmente, em março de 1619, em Nevogilde, e casou com 34 anos. O registo só dá o nome do pai, Pedro Neto, mas batem os nomes e a freguesia.",
+    "Casou em Casais em abril de 1653 com Maria Gaspar. O pai já tinha morrido.",
+    "Era de Nevogilde, Lousada. O apelido Neto da família vem dele."
+   ],
+   "fonte": "Batismo em Nevogilde, Lousada, março de 1619 (batismos de 1598 a 1720, imagem 31), Arquivo Distrital do Porto; Casamento em Casais, Lousada, abril de 1653 (casamentos de 1587 a 1729, imagem 26), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 29/08/1686 (casamentos de 1587 a 1729, imagem 38), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "3209": {
+   "nome": "Maria Gaspar",
+   "notas": [
+    "Nasceu a 29 de agosto de 1632, em Casais. Casou com 20 anos.",
+    "Casou em abril de 1653 com José Neto. O pai já tinha morrido.",
+    "Era de Casais, Lousada, e foi viver para Nevogilde, a terra do marido."
+   ],
+   "fonte": "Batismo em Casais, Lousada, 1632 (batismos de 1587 a 1729, imagem 44), Arquivo Distrital do Porto; Casamento em Casais, Lousada, abril de 1653 (casamentos de 1587 a 1729, imagem 26), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 29/08/1686 (casamentos de 1587 a 1729, imagem 38), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "3210": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Muito provável: casou em Casais em 1642 e foi viver para o Paço, a terra da mulher.",
+    "O filho Domingos Coelho casou em 1672 com uma parente e precisou de dispensa da Igreja.",
+    "Vivia no lugar do Paço, em Casais. Em fevereiro de 1669 batizou ele próprio, em casa, a filha Marta."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 1642 (casamentos de 1587 a 1729, imagem 25), Arquivo Distrital do Porto; Batismo da filha Marta em Casais, Lousada, 1669 (batismos de 1587 a 1729, imagem 68), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 29/08/1686 (casamentos de 1587 a 1729, imagem 38), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "3211": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Muito provável: casou em Casais em 1642. O pai já vivia no Paço.",
+    "Vivia no lugar do Paço, em Casais."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 1642 (casamentos de 1587 a 1729, imagem 25), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 29/08/1686 (casamentos de 1587 a 1729, imagem 38), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "3240": {
+   "nome": "João Martins",
+   "notas": [
+    "Vivia no lugar de Parada, em Raimonda."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3241": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Vivia no lugar de Parada, em Raimonda."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3242": {
+   "nome": "Gualter Ferreira",
+   "notas": [
+    "Vivia no lugar de Rosende, em Raimonda. O neto Gualter ficou com o nome dele."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3243": {
+   "nome": "Maria de Leão",
+   "notas": [
+    "Já tinha morrido em 1697. É a Leão mais antiga que se conhece na família."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3244": {
+   "nome": "António Machado",
+   "notas": [
+    "Era de Figueiró, Paços de Ferreira."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3245": {
+   "nome": "Maria Santos",
+   "notas": [
+    "Já tinha morrido em 1705. O apelido lê-se com dificuldade."
+   ],
+   "fonte": "Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3246": {
+   "nome": "Domingos João",
+   "notas": [
+    "Foi batizado em Codessos a 11/10/1647. Casou pela primeira vez aos 25 anos.",
+    "Casou duas vezes em Raimonda: a 16/04/1673 com Ângela João e, já viúvo, em fevereiro de 1677 com Catarina Duarte.",
+    "Vivia em Godim, em Codessos. Teve filhos de uma primeira mulher, Ângela João, em 1674 e 1675; em maio de 1676 já era viúvo. Casou com Catarina entre 1676 e 1678.",
+    "Era de São João dos Codeços, Paços de Ferreira."
+   ],
+   "fonte": "Batismos em Codessos, Paços de Ferreira: Maria, 16/10/1644, e Domingos, 11/10/1647 (batismos de 1644 a 1702, imagens 3 e 5), Arquivo Distrital do Porto; Casamentos em Raimonda, 16/04/1673 e fevereiro de 1677 (casamentos de 1651 a 1733, imagens 19 e 21), Arquivo Distrital do Porto; Batismos de Codessos, Paços de Ferreira, 1644–1702, imagens 16 a 19 (Ana: 23/07/1679), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3247": {
+   "nome": "Catarina Duarte",
+   "notas": [
+    "Nasceu em Raimonda e foi batizada a 23/09/1646. Casou aos 30 anos, em fevereiro de 1677, com um viúvo de Codessos.",
+    "Foi a segunda mulher de Domingos João. Tinha uma irmã chamada Maria Duarte, madrinha de uma filha dela em 1678.",
+    "Era de São João dos Codeços, Paços de Ferreira."
+   ],
+   "fonte": "Batismo em Raimonda, 23/09/1646 (batismos de 1605 a 1647, imagem 36), Arquivo Distrital do Porto; Batismos de Codessos, Paços de Ferreira, 1644–1702, imagens 16 a 19 (Ana: 23/07/1679), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "3336": {
+   "nome": "Manuel Aires",
+   "notas": [
+    "De Meinedo, Lousada. Já tinha morrido em janeiro de 1706.",
+    "Muito provável: em junho de 1695, já viúvo de Maria Ribeira, voltou a casar com Antónia de Bessa (imagem 41 do mesmo livro)."
+   ],
+   "fonte": "casamento de 24/01/1706, Meinedo (imagem 54)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/678f146029834b288b98fd77b8a1422d"
+  },
+  "3337": {
+   "nome": "Maria Ribeira",
+   "notas": [
+    "De Meinedo, Lousada. Terá morrido antes de junho de 1695, quando o marido voltou a casar."
+   ],
+   "fonte": "casamento de 24/01/1706, Meinedo (imagem 54)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/678f146029834b288b98fd77b8a1422d"
+  },
+  "3338": {
+   "nome": "Manuel Barbosa",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada."
+   ],
+   "fonte": "casamento de 24/01/1706, Meinedo (imagem 54)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/678f146029834b288b98fd77b8a1422d"
+  },
+  "3339": {
+   "nome": "Ana Gaspar",
+   "notas": [
+    "Do lugar de Pade, em Meinedo, Lousada."
+   ],
+   "fonte": "casamento de 24/01/1706, Meinedo (imagem 54)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/678f146029834b288b98fd77b8a1422d"
+  },
+  "3344": {
+   "nome": "Francisco Lourenço",
+   "notas": [
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3345": {
+   "nome": "Isabel Álvares",
+   "notas": [
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3346": {
+   "nome": "Manuel Vaz",
+   "notas": [
+    "De Aveleda, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3347": {
+   "nome": "Catarina Aires",
+   "notas": [
+    "De Aveleda, Lousada. O padre começou por escrever «Catarina Álvares» e corrigiu para Aires.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3348": {
+   "nome": "Domingos Duarte",
+   "notas": [
+    "O registo diz de que lugar era, mas não consegui ler o nome com certeza.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3349": {
+   "nome": "Francisca Cordeira",
+   "notas": [
+    "Leitura provável do apelido.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3350": {
+   "nome": "Domingos Peixoto",
+   "notas": [
+    "Casou duas vezes em Macieira: a 4 de fevereiro de 1675 com Maria da Costa e, já viúvo, a 23 de dezembro de 1688 com Catarina Fernandes. Vivia no lugar de Talhos de Cima. O batismo da filha Mariana, em 1692, confirma-o: batem os nomes do casal e o lugar.",
+    "Viveu em São João de Macieira, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3351": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Se é a que nasceu em 1653, tinha 39 anos quando nasceu a filha Mariana.",
+    "Foi batizada a 19 de janeiro de 1653, em Macieira. O padrinho foi André Fernandes, também de Macieira. Se for ela, e é muito provável porque batem os nomes dos pais, a freguesia e o lugar, casou aos 35 anos.",
+    "Casou com Domingos Peixoto, viúvo, a 23 de dezembro de 1688, em Macieira.",
+    "Viveu em São João de Macieira, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Batismos de Domingos (1650) e de Catarina, 19/01/1653, São João de Macieira, Lousada (batismos de 1608 a 1654, imagens 42 e 43), Arquivo Distrital do Porto; Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3352": {
+   "nome": "António Garcia",
+   "notas": [
+    "Do lugar de Casal Garcia, em Penafiel. Já tinha morrido em outubro de 1754.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3353": {
+   "nome": "Ana de Couto",
+   "notas": [
+    "Do lugar de Casal Garcia, em Penafiel. Já tinha morrido em outubro de 1754.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3354": {
+   "nome": "Manuel de Sousa",
+   "notas": [
+    "Do lugar do Beco, em Penafiel.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3355": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "Do lugar do Beco, em Penafiel.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3356": {
+   "nome": "José Ferreira de Andrade",
+   "notas": [
+    "Em 1726, quando o filho Manuel casou, a família era da Calçada da Relação Velha, no Porto.",
+    "Natural da freguesia da Sé, no Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3357": {
+   "nome": "Isabel Baptista",
+   "notas": [
+    "Em 1726, quando o filho Manuel casou, a família era da Calçada da Relação Velha, no Porto.",
+    "Natural da freguesia da Sé, no Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3358": {
+   "nome": "Francisco Vieira Aranha",
+   "notas": [
+    "Morreu antes de 18/08/1726, dia em que a filha Senhorinha casou. A família era da Rua Escura, no Porto.",
+    "Natural de uma freguesia de Paredes, na comarca de Sobre-Tâmega.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3359": {
+   "nome": "Clara dos Anjos",
+   "notas": [
+    "Morreu antes de 18/08/1726, dia em que a filha Senhorinha casou. A família era da Rua Escura, no Porto.",
+    "Natural de Aveleda, Lousada. A neta com o mesmo nome nasceu no Porto e foi viver para Aveleda.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3360": {
+   "nome": "Manuel André",
+   "notas": [
+    "Já tinha morrido em janeiro de 1694, quando o filho casou.",
+    "Do lugar de Barreiros, em Caíde de Rei."
+   ],
+   "fonte": "casamento de António Dias e Ana da Cunha, 17/01/1694, Caíde de Rei (casamentos de 1673 a 1719, imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ad5ff17491af4f3a81b1d24c8352e2ed"
+  },
+  "3361": {
+   "nome": "Antónia Brás",
+   "notas": [
+    "Do lugar de Barreiros, em Caíde de Rei."
+   ],
+   "fonte": "casamento de António Dias e Ana da Cunha, 17/01/1694, Caíde de Rei (casamentos de 1673 a 1719, imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ad5ff17491af4f3a81b1d24c8352e2ed"
+  },
+  "3362": {
+   "nome": "Reverendo Alexandre da Cunha",
+   "notas": [
+    "Veem-se assinaturas dele nos casamentos de Meinedo: assina como pároco a 18 de maio de 1693 e ainda assinava a 3 de março de 1699.",
+    "Padre, reitor de Meinedo. O registo de casamento da filha diz abertamente que era o pai.",
+    "Deve ser o Alexandre da Cunha de Caíde de Rei que em 1657 pediu dispensa por ser, também ele, filho de um padre e de mãe solteira. Muito provável: batem o nome, a freguesia e o ofício."
+   ],
+   "fonte": "Casamentos em Meinedo, Lousada, 18/05/1693 e 3/03/1699 (casamentos de 1642 a 1715, imagens 38 e 40), Arquivo Distrital do Porto; casamento de António Dias e Ana da Cunha, 17/01/1694, Caíde de Rei (casamentos de 1673 a 1719, imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ad5ff17491af4f3a81b1d24c8352e2ed"
+  },
+  "3363": {
+   "nome": "Maria Morais",
+   "notas": [
+    "Solteira, de Caíde de Rei. Teve uma filha do padre Alexandre da Cunha."
+   ],
+   "fonte": "casamento de António Dias e Ana da Cunha, 17/01/1694, Caíde de Rei (casamentos de 1673 a 1719, imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ad5ff17491af4f3a81b1d24c8352e2ed"
+  },
+  "3376": {
+   "nome": "Francisco Lourenço",
+   "notas": [
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3377": {
+   "nome": "Isabel Álvares",
+   "notas": [
+    "De Meinedo, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3378": {
+   "nome": "Manuel Vaz",
+   "notas": [
+    "De Aveleda, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3379": {
+   "nome": "Catarina Aires",
+   "notas": [
+    "De Aveleda, Lousada. O padre começou por escrever «Catarina Álvares» e corrigiu para Aires.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3380": {
+   "nome": "Domingos Duarte",
+   "notas": [
+    "O registo diz de que lugar era, mas não consegui ler o nome com certeza.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3381": {
+   "nome": "Francisca Cordeira",
+   "notas": [
+    "Leitura provável do apelido.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3382": {
+   "nome": "Domingos Peixoto",
+   "notas": [
+    "Casou duas vezes em Macieira: a 4 de fevereiro de 1675 com Maria da Costa e, já viúvo, a 23 de dezembro de 1688 com Catarina Fernandes. Vivia no lugar de Talhos de Cima. O batismo da filha Mariana, em 1692, confirma-o: batem os nomes do casal e o lugar.",
+    "Viveu em São João de Macieira, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3383": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Se é a que nasceu em 1653, tinha 39 anos quando nasceu a filha Mariana.",
+    "Foi batizada a 19 de janeiro de 1653, em Macieira. O padrinho foi André Fernandes, também de Macieira. Se for ela, e é muito provável porque batem os nomes dos pais, a freguesia e o lugar, casou aos 35 anos.",
+    "Casou com Domingos Peixoto, viúvo, a 23 de dezembro de 1688, em Macieira.",
+    "Viveu em São João de Macieira, Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Mariana, 21/09/1692, São João de Macieira, Lousada (batismos de 1690 a 1712, imagem 8), Arquivo Distrital do Porto; Batismos de Domingos (1650) e de Catarina, 19/01/1653, São João de Macieira, Lousada (batismos de 1608 a 1654, imagens 42 e 43), Arquivo Distrital do Porto; Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3384": {
+   "nome": "António Garcia",
+   "notas": [
+    "Do lugar de Casal Garcia, em Penafiel. Já tinha morrido em outubro de 1754.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3385": {
+   "nome": "Ana de Couto",
+   "notas": [
+    "Do lugar de Casal Garcia, em Penafiel. Já tinha morrido em outubro de 1754.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3386": {
+   "nome": "Manuel de Sousa",
+   "notas": [
+    "Do lugar do Beco, em Penafiel.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3387": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "Do lugar do Beco, em Penafiel.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3388": {
+   "nome": "José Ferreira de Andrade",
+   "notas": [
+    "Em 1726, quando o filho Manuel casou, a família era da Calçada da Relação Velha, no Porto.",
+    "Natural da freguesia da Sé, no Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3389": {
+   "nome": "Isabel Baptista",
+   "notas": [
+    "Em 1726, quando o filho Manuel casou, a família era da Calçada da Relação Velha, no Porto.",
+    "Natural da freguesia da Sé, no Porto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3390": {
+   "nome": "Francisco Vieira Aranha",
+   "notas": [
+    "Morreu antes de 18/08/1726, dia em que a filha Senhorinha casou. A família era da Rua Escura, no Porto.",
+    "Natural de uma freguesia de Paredes, na comarca de Sobre-Tâmega.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3391": {
+   "nome": "Clara dos Anjos",
+   "notas": [
+    "Morreu antes de 18/08/1726, dia em que a filha Senhorinha casou. A família era da Rua Escura, no Porto.",
+    "Natural de Aveleda, Lousada. A neta com o mesmo nome nasceu no Porto e foi viver para Aveleda.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de Manuel Ferreira de Andrade e Senhorinha Maria do Vale, 18/08/1726, Sé do Porto (casamentos de 1726 a 1734, imagem 26), Arquivo Distrital do Porto; Casamento de António José Garcia e Clara Maria dos Anjos, 23/10/1754, São Martinho de Arrifana de Sousa, Penafiel (casamentos de 1749 a 1755, imagens 48 e 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d7f0980982284de7aebd2fc533b4adfc"
+  },
+  "3400": {
+   "nome": "Luís Gonçalves",
+   "notas": [
+    "Já tinha morrido em agosto de 1704, quando o filho Manuel casou.",
+    "De São Vicente de Boim, Lousada."
+   ],
+   "fonte": "Casamento em Lodares, Lousada, 11/08/1704 (casamentos de 1679 a 1719, imagem 13), Arquivo Distrital do Porto; Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3401": {
+   "nome": "Maria Jorge",
+   "notas": [
+    "De São Vicente de Boim, Lousada. O filho ficou com o apelido dela."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3402": {
+   "nome": "Francisco Camelo",
+   "notas": [
+    "Vivia no lugar da Lama, em Lodares, em 1704.",
+    "De Santa Marinha de Lodares, Lousada."
+   ],
+   "fonte": "Casamento em Lodares, Lousada, 11/08/1704 (casamentos de 1679 a 1719, imagem 13), Arquivo Distrital do Porto; Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3403": {
+   "nome": "Catarina Coelho",
+   "notas": [
+    "De Santa Marinha de Lodares, Lousada."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3404": {
+   "nome": "Domingos Ribeiro",
+   "notas": [
+    "De Santa Cristina de Nogueira, no arcebispado de Braga."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3405": {
+   "nome": "Joana Ribeiro",
+   "notas": [
+    "De Santa Cristina de Nogueira, no arcebispado de Braga."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3406": {
+   "nome": "Manuel Barbosa",
+   "notas": [
+    "Do lugar das Cales, em Meinedo, Lousada. Já tinha morrido em outubro de 1753."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3407": {
+   "nome": "Maria Duarte",
+   "notas": [
+    "Do lugar das Cales, em Meinedo, Lousada. Já tinha morrido em outubro de 1753."
+   ],
+   "fonte": "Casamento em Meinedo, Lousada, 8/10/1753 (casamentos de 1743 a 1758, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
+  },
+  "3408": {
+   "nome": "António Luís",
+   "notas": [
+    "Vivia no lugar do Ribeiro de Cima, em Oliveira (São Paio), Amarante. Casou em julho de 1676.",
+    "Duas semanas depois, a irmã Catarina casou com um irmão da mulher dele."
+   ],
+   "fonte": "casamento de António Luís e Maria Ribeira, julho de 1676, Oliveira, Amarante (imagem 11); casamento de José Ribeiro e Maria de Bessa, 27/02/1713, Oliveira, Amarante (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "3409": {
+   "nome": "Maria Ribeira",
+   "datas": "n. outubro de 1646",
+   "notas": [
+    "Foi batizada em outubro de 1646, em Oliveira (São Paio), nove meses depois do casamento dos pais.",
+    "Do lugar do Ribeiro de Cima, em Oliveira (São Paio), Amarante. Casou em julho de 1676. O apelido Ribeiro passou dela para o filho."
+   ],
+   "fonte": "batismo de Maria, outubro de 1646, Oliveira, Amarante (livro de 1571–1661, imagem 33); casamento de António Luís e Maria Ribeira, julho de 1676, Oliveira, Amarante (imagem 11); casamento de José Ribeiro e Maria de Bessa, 27/02/1713, Oliveira, Amarante (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "3410": {
+   "nome": "Domingos Rebelo",
+   "notas": [
+    "Do lugar do Além, em Oliveira (São Paio), Amarante. Em 1713 foi padrinho do casamento da filha."
+   ],
+   "fonte": "casamento de José Ribeiro e Maria de Bessa, 27/02/1713, Oliveira, Amarante (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "3411": {
+   "nome": "Maria de Bessa",
+   "notas": [
+    "Do lugar do Além, em Oliveira (São Paio), Amarante. É a antepassada Bessa mais antiga encontrada até agora."
+   ],
+   "fonte": "casamento de José Ribeiro e Maria de Bessa, 27/02/1713, Oliveira, Amarante (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "3416": {
+   "nome": "Filipe Soares",
+   "notas": [
+    "Nasceu a 1/05/1650, em Vila Boa de Quires, e foi batizado a 3/05/1650. O padrinho foi Duarte Carneiro Rangel e a madrinha a filha dele, D. Jerónima Teles.",
+    "Era de Vila Boa de Quires, Marco de Canaveses. Casou a 30/04/1685, em Constance."
+   ],
+   "fonte": "Batismo de Filipe, 3/05/1650, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 15), Arquivo Distrital do Porto; casamento de Filipe Soares e Maria Soares, 30/04/1685, Constance, Marco de Canaveses (imagem 23); casamento de Manuel Soares e Helena de Sousa, 25/11/1713, Constance, Marco de Canaveses (imagem 12)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "3417": {
+   "nome": "Maria Soares",
+   "notas": [
+    "Nasceu a 5/01/1650, em Constance, e foi batizada a 9/01/1650. Casou com 35 anos.",
+    "Era de Constance, Marco de Canaveses. Casou a 30/04/1685. A mãe e a sogra também se chamavam Maria Soares."
+   ],
+   "fonte": "Batismo de Maria, 9/01/1650, Constance, Marco de Canaveses (batismos de 1590 a 1699, imagem 60), Arquivo Distrital do Porto; casamento de Filipe Soares e Maria Soares, 30/04/1685, Constance, Marco de Canaveses (imagem 23); casamento de Manuel Soares e Helena de Sousa, 25/11/1713, Constance, Marco de Canaveses (imagem 12)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "3418": {
+   "nome": "Manuel Mendes",
+   "notas": [
+    "Era do lugar de Constance, no Marco de Canaveses. Casou a 19/06/1678, um domingo, à hora da missa."
+   ],
+   "fonte": "casamento de Manuel Mendes e Isabel de Sousa, 19/06/1678, Constance, Marco de Canaveses (imagem 20); casamento de Manuel Soares e Helena de Sousa, 25/11/1713, Constance, Marco de Canaveses (imagem 12)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "3419": {
+   "nome": "Isabel de Sousa",
+   "notas": [
+    "Nasceu a 22/02/1649 e foi batizada a 28/02/1649. Os pais viviam então na Ponte do Espinheiro, em Constance. Casou com 29 anos.",
+    "Era do lugar de Fontelas, em Constance, Marco de Canaveses. Casou a 19/06/1678."
+   ],
+   "fonte": "Batismo de Isabel, 28/02/1649, Constance, Marco de Canaveses (batismos de 1590 a 1699, imagem 60), Arquivo Distrital do Porto; casamento de Manuel Mendes e Isabel de Sousa, 19/06/1678, Constance, Marco de Canaveses (imagem 20); casamento de Manuel Soares e Helena de Sousa, 25/11/1713, Constance, Marco de Canaveses (imagem 12)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "3424": {
+   "nome": "Manuel de Sousa",
+   "notas": [
+    "Do lugar do Pato, em Lordelo, Felgueiras. Já tinha morrido em janeiro de 1716.",
+    "A seguir ao apelido vem outra palavra, talvez «Rangeiro», que se lê com dúvida."
+   ],
+   "fonte": "casamento de 26/01/1716, Lordelo (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/105e3a65f52249ca8b57922dc959b842"
+  },
+  "3425": {
+   "nome": "Maria Moreira",
+   "notas": [
+    "Do lugar do Pato, em Lordelo, Felgueiras. Já tinha morrido em janeiro de 1716."
+   ],
+   "fonte": "casamento de 26/01/1716, Lordelo (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/105e3a65f52249ca8b57922dc959b842"
+  },
+  "3426": {
+   "nome": "Francisco de Magalhães",
+   "notas": [
+    "Do lugar do Eido, em Lordelo, Felgueiras. É dele que vem o apelido Magalhães."
+   ],
+   "fonte": "casamento de 26/01/1716, Lordelo (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/105e3a65f52249ca8b57922dc959b842"
+  },
+  "3427": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Do lugar do Eido, em Lordelo, Felgueiras."
+   ],
+   "fonte": "casamento de 26/01/1716, Lordelo (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/105e3a65f52249ca8b57922dc959b842"
+  },
+  "3624": {
+   "nome": "José António",
+   "notas": [
+    "Muito provavelmente é o José batizado a 31/08/1659, filho de José Pereira e Cecília Antónia: teria 24 anos no casamento e o apelido viria da mãe.",
+    "Vivia no lugar da Aldeia, em Aboim. Já tinha morrido quando o filho Jacinto casou, em 1741.",
+    "Muito provavelmente casou em Aboim a 15/04/1684 e morreu a 18/10/1725. O registo de casamento não diz quem eram os pais.",
+    "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de José, 31/08/1659, Aboim, Amarante (batismos de 1655 a 1713, imagem 6), Arquivo Distrital do Porto; Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Casamento, 15/04/1684, Aboim (casamentos de 1658 a 1706, imagem 8); Óbito, 18/10/1725, Aboim (transcrição do Arquivo Distrital do Porto)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
+  },
+  "3625": {
+   "nome": "Jerónima Coelha",
+   "notas": [
+    "Muito provavelmente é a Jerónima batizada a 16/04/1672, filha de Álvaro Coelho e Maria Lopes. Se for, casou com 12 anos, a idade mínima da Igreja, e o primeiro filho conhecido só nasceu em 1693.",
+    "O filho Jacinto ficou com o apelido dela, e não com o do pai.",
+    "Muito provavelmente casou em Aboim a 15/04/1684 e morreu a 22/12/1742.",
+    "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto; Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Casamento, 15/04/1684, Aboim (casamentos de 1658 a 1706, imagem 8); Óbito, 22/12/1742, Aboim (transcrição do Arquivo Distrital do Porto)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
+  },
+  "3626": {
+   "nome": "Bartolomeu Francisco",
+   "notas": [
+    "Vivia no lugar da Portela, em Aboim.",
+    "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
+  },
+  "3627": {
+   "nome": "Maria Álvares",
+   "notas": [
+    "Já tinha morrido quando a filha casou, em 1741.",
+    "Deve ser a mulher de Bartolomeu Francisco, da Portela, que morreu a 23/06/1740, embora esse registo lhe dê outro apelido, difícil de ler.",
+    "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Jacinto Coelho e Maria Álvares, 1741, Aboim, Amarante (casamentos de 1715 a 1765, imagens 15 e 16), Arquivo Distrital do Porto; Óbito, 23/06/1740, Aboim (óbitos de 1701 a 1765, imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/106d39289e4346e6adb0e5ecc45693c1"
+  },
+  "3629": {
+   "nome": "Isabel Moreira",
+   "notas": [
+    "Era solteira. O registo de casamento do filho, em 1736, não diz quem era o pai.",
+    "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento do filho ou da filha, 4/09/1736, Aboim, Amarante (transcrição do Arquivo Distrital do Porto)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7ec797ae281d4c4b99b3b84637e15cd0"
+  },
+  "3630": {
+   "nome": "Domingos de Moura",
+   "notas": [
+    "Pai de Maria Carvalha, segundo o registo de casamento dela, em 1736.",
+    "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento do filho ou da filha, 4/09/1736, Aboim, Amarante (transcrição do Arquivo Distrital do Porto)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7ec797ae281d4c4b99b3b84637e15cd0"
+  },
+  "3631": {
+   "nome": "Maria Carvalha",
+   "notas": [
+    "Mãe de outra Maria Carvalha: o nome repetiu-se em mãe, filha e neta.",
+    "Muito provável: depende da ligação do trineto José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento do filho ou da filha, 4/09/1736, Aboim, Amarante (transcrição do Arquivo Distrital do Porto)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7ec797ae281d4c4b99b3b84637e15cd0"
+  },
+  "3632": {
+   "nome": "Domingos Martins",
+   "notas": [
+    "Do lugar do Castelo, em Arnoia. Já tinha morrido quando o filho casou, em 1730.",
+    "Muito provável: o noivo de 1730 aparece como Domingos Ribeiro e, em 1763, como Domingos Martins. Batem os nomes do casal e o lugar de Santo Tirso, mas falta o batismo do neto João."
+   ],
+   "fonte": "Casamento de Domingos Ribeiro e Maria Gonçalves, 4/05/1730, Arnoia, Celorico de Basto (casamentos de 1721 a 1738, imagem 36), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004934"
+  },
+  "3633": {
+   "nome": "Ângela Ribeira",
+   "notas": [
+    "Do lugar do Castelo, em Arnoia. Já tinha morrido em 1730. O filho usou primeiro o apelido dela.",
+    "Muito provável: o noivo de 1730 aparece como Domingos Ribeiro e, em 1763, como Domingos Martins. Batem os nomes do casal e o lugar de Santo Tirso, mas falta o batismo do neto João."
+   ],
+   "fonte": "Casamento de Domingos Ribeiro e Maria Gonçalves, 4/05/1730, Arnoia, Celorico de Basto (casamentos de 1721 a 1738, imagem 36), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004934"
+  },
+  "3634": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Casou a 19/01/1711 em Arnoia. O registo não diz quem eram os pais dos noivos.",
+    "Do lugar de Santo Tirso, em Arnoia.",
+    "Muito provável: o noivo de 1730 aparece como Domingos Ribeiro e, em 1763, como Domingos Martins. Batem os nomes do casal e o lugar de Santo Tirso, mas falta o batismo do neto João."
+   ],
+   "fonte": "Casamento de António Gonçalves e Maria Martins, 19/01/1711, Arnoia, Celorico de Basto (casamentos de 1693 a 1721, imagem 26), Arquivo Distrital de Braga; Casamento de Domingos Ribeiro e Maria Gonçalves, 4/05/1730, Arnoia, Celorico de Basto (casamentos de 1721 a 1738, imagem 36), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004934"
+  },
+  "3635": {
+   "nome": "Maria Martins",
+   "notas": [
+    "Casou a 19/01/1711. Ela e o marido já eram os dois de Santo Tirso.",
+    "Do lugar de Santo Tirso, em Arnoia.",
+    "Muito provável: o noivo de 1730 aparece como Domingos Ribeiro e, em 1763, como Domingos Martins. Batem os nomes do casal e o lugar de Santo Tirso, mas falta o batismo do neto João."
+   ],
+   "fonte": "Casamento de António Gonçalves e Maria Martins, 19/01/1711, Arnoia, Celorico de Basto (casamentos de 1693 a 1721, imagem 26), Arquivo Distrital de Braga; Casamento de Domingos Ribeiro e Maria Gonçalves, 4/05/1730, Arnoia, Celorico de Basto (casamentos de 1721 a 1738, imagem 36), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004934"
+  },
+  "3638": {
+   "nome": "Francisco João",
+   "notas": [
+    "Batizaram pelo menos três filhas em Arnoia: Maria (1689), Jerónima (1693) e Isabel (1697).",
+    "Do lugar de Chelo, em Arnoia, Celorico de Basto.",
+    "Muito provável: os registos de 1721 e 1725 dizem que a Isabel, solteira, de Chelo, era filha deles; o da Rosa, de 1719, só diz o nome da mãe."
+   ],
+   "fonte": "Batismos de Maria, 18/09/1689, Jerónima, 1693, e Isabel, 27/05/1697, Arnoia, Celorico de Basto (batismos de 1687 a 1715, imagens 16, 35 e 52), Arquivo Distrital de Braga; Batismos de Manuel, 30/08/1721, e de João, 1725, filhos de Isabel, Arnoia, Celorico de Basto (batismos de 1715 a 1731, imagem 91 e 144), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004904"
+  },
+  "3639": {
+   "nome": "Isabel Gonçalves",
+   "notas": [
+    "Batizaram pelo menos três filhas em Arnoia: Maria (1689), Jerónima (1693) e Isabel (1697).",
+    "Do lugar de Chelo, em Arnoia. Teve pelo menos duas filhas que foram mães solteiras: a Isabel e a Jerónima.",
+    "Muito provável: os registos de 1721 e 1725 dizem que a Isabel, solteira, de Chelo, era filha deles; o da Rosa, de 1719, só diz o nome da mãe."
+   ],
+   "fonte": "Batismos de Maria, 18/09/1689, Jerónima, 1693, e Isabel, 27/05/1697, Arnoia, Celorico de Basto (batismos de 1687 a 1715, imagens 16, 35 e 52), Arquivo Distrital de Braga; Batismos de Manuel, 30/08/1721, e de João, 1725, filhos de Isabel, Arnoia, Celorico de Basto (batismos de 1715 a 1731, imagem 91 e 144), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004904"
+  },
+  "3643": {
+   "nome": "Maria (sem apelido no registo)",
+   "notas": [
+    "Solteira, da freguesia de São Martinho de Silvares, em Fafe. Já tinha morrido em março de 1717, quando nasceu o neto José.",
+    "Muito provável: batem o nome de José, a mãe Domingas, solteira, e o lugar, mas este registo não dá apelido à mãe."
+   ],
+   "fonte": "Batismo de José, 25/03/1717, São Martinho de Silvares, Fafe (batismos de 1712 a 1807, imagem 35), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1011729"
+  },
+  "3644": {
+   "nome": "Domingos de Sousa",
+   "notas": [
+    "De São Vicente de Ermelo, na comarca de Vila Real.",
+    "O registo é claro, mas a ligação à família é muito provável, não provada."
+   ],
+   "fonte": "Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004933"
+  },
+  "3645": {
+   "nome": "Maria da Cunha",
+   "notas": [
+    "De São Vicente de Ermelo, na comarca de Vila Real.",
+    "O registo é claro, mas a ligação à família é muito provável, não provada."
+   ],
+   "fonte": "Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004933"
+  },
+  "3646": {
+   "nome": "Sebastião Jorge",
+   "notas": [
+    "Ele e Ângela já eram casados e viviam no Castelo em junho de 1686, quando batizaram a filha Ana.",
+    "Vivia no lugar do Castelo, em Arnoia, Celorico de Basto.",
+    "O registo é claro, mas a ligação à família é muito provável, não provada."
+   ],
+   "fonte": "Batismo de Ana, junho de 1686, Arnoia, Celorico de Basto (batismos de 1660 a 1687, imagem 120), Arquivo Distrital de Braga; Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004933"
+  },
+  "3647": {
+   "nome": "Ângela Domingues",
+   "notas": [
+    "Do lugar do Castelo, em Arnoia. O nome próprio estava borrado no casamento da filha, mas lê-se bem no batismo de outra filha, Ana, em 1686.",
+    "O registo é claro, mas a ligação à família é muito provável, não provada."
+   ],
+   "fonte": "Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004933"
+  },
+  "3776": {
+   "nome": "Rodrigues (nome próprio ilegível)",
+   "notas": [
+    "Era do lugar de Sequeiro, em Paredes de Coura. Já tinha morrido em 1723.",
+    "O nome próprio está numa dobra do livro e não se consegue ler."
+   ],
+   "fonte": "casamento de Pascoal Rodrigues e Clara de Sousa, 1723, Fregim, Amarante (imagem 19)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f02f2821a5874704b4d2515c30e9ecff"
+  },
+  "3777": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Era do lugar de Sequeiro, em Paredes de Coura."
+   ],
+   "fonte": "casamento de Pascoal Rodrigues e Clara de Sousa, 1723, Fregim, Amarante (imagem 19)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f02f2821a5874704b4d2515c30e9ecff"
+  },
+  "3778": {
+   "nome": "Domingos de Abreu",
+   "notas": [
+    "Pai de Maria Cerqueira. O nome Domingos lê-se bem; o apelido Abreu está por confirmar, porque a tinta está muito sumida.",
+    "O nome da mãe não se consegue ler."
+   ],
+   "fonte": "casamento de Pascoal Rodrigues e Maria Cerqueira, 27/11/1726, Fregim, Amarante (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f02f2821a5874704b4d2515c30e9ecff"
+  },
+  "3780": {
+   "nome": "Boaventura Carvalho",
+   "notas": [
+    "Casou em Telões, a 30 de setembro de 1700. O registo chama ao noivo Ventura Carvalho.",
+    "Os noivos eram parentes em 2.º grau, ou seja, primos direitos, e precisaram de dispensa da Igreja.",
+    "Era do lugar da Covilhã, em Telões, Amarante. Tinha o mesmo nome do filho.",
+    "Já tinha morrido em setembro de 1741."
+   ],
+   "fonte": "casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3781": {
+   "nome": "Catarina Coelho",
+   "notas": [
+    "Casou em Telões, a 30 de setembro de 1700. O registo chama ao noivo Ventura Carvalho.",
+    "Os noivos eram parentes em 2.º grau, ou seja, primos direitos, e precisaram de dispensa da Igreja.",
+    "Era do lugar da Covilhã, em Telões, Amarante. Já tinha morrido em setembro de 1741."
+   ],
+   "fonte": "casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3782": {
+   "nome": "Domingos Fernandes",
+   "notas": [
+    "Casou em Telões, a 29 de julho de 1697. A ligação é muito provável: batem os nomes do casal e a freguesia.",
+    "Vivia no Arieiro, no lugar do Combe, em Telões, Amarante."
+   ],
+   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3783": {
+   "nome": "Domingas da Fonseca",
+   "notas": [
+    "Casou em Telões, a 29 de julho de 1697. A ligação é muito provável: batem os nomes do casal e a freguesia.",
+    "Vivia no Arieiro, no lugar do Combe, em Telões, Amarante."
+   ],
+   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3784": {
+   "nome": "Francisco Ribeiro",
+   "notas": [
+    "Vivia em Carneiro, Amarante. Tinha o mesmo nome do filho."
+   ],
+   "fonte": "casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "3785": {
+   "nome": "Domingas João",
+   "notas": [
+    "Vivia em Carneiro, Amarante."
+   ],
+   "fonte": "casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "3786": {
+   "nome": "António Moreira",
+   "notas": [
+    "O padrinho da filha Clara, no fim de 1679, foi João, irmão da mulher.",
+    "Teve pelo menos seis filhos em Rio Mau: Manuel (1678), Clara (1679), Inácia (1681), Ana (1683), Maria (1684) e Francisco (1685).",
+    "Em 1678 teve um filho, Manuel, com Inácia, ainda solteira. Em julho de 1685, já casado, batizou outro filho, Francisco.",
+    "Já era tenente a 15/07/1669, quando foi padrinho de uma vizinha de Rio Mau, Hierónima. A guerra da Restauração, com Espanha, tinha acabado no ano anterior; não sei se combateu nela.",
+    "Era tenente. Vivia em Rio Mau, Telões, e já tinha morrido em dezembro de 1718.",
+    "É o primeiro antepassado conhecido com posto militar."
+   ],
+   "fonte": "Batismo de Clara, fim de 1679, Telões, Amarante (batismos de 1652 a 1679, imagem 136), Arquivo Distrital do Porto; Batismo de Inácia, 20/10/1681, Telões, Amarante (batismos de 1680 a 1710, imagem 8), Arquivo Distrital do Porto; Batismo de Ana, 4/02/1683, Telões, Amarante (batismos de 1680 a 1710, imagem 13), Arquivo Distrital do Porto; Batismo de Maria, 5/05/1684, Telões, Amarante (batismos de 1680 a 1710, imagem 19), Arquivo Distrital do Porto; Batismo de Manuel, 17/04/1678, Telões, Amarante (batismos de 1652 a 1679, imagem 129), Arquivo Distrital do Porto; Batismo de Hierónima, 15/07/1669, Telões, Amarante (batismos de 1652 a 1679, imagem 83), Arquivo Distrital do Porto; casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "3787": {
+   "nome": "Inácia Francisca",
+   "notas": [
+    "Já era casada com o tenente no fim de 1679, quando batizaram a filha Clara. Casaram, por isso, entre abril de 1678 e essa data. O padrinho da Clara foi João, solteiro, cunhado do tenente.",
+    "Era filha de António João, de Rio Mau. Em abril de 1678 ainda era solteira quando batizou o filho Manuel e declarou que o pai era o tenente António Moreira. Mais tarde casaram.",
+    "Vivia em Rio Mau, Telões, Amarante."
+   ],
+   "fonte": "Batismo de Inácia, 20/10/1681, Telões, Amarante (batismos de 1680 a 1710, imagem 8), Arquivo Distrital do Porto; Batismo de Ana, 4/02/1683, Telões, Amarante (batismos de 1680 a 1710, imagem 13), Arquivo Distrital do Porto; Batismo de Maria, 5/05/1684, Telões, Amarante (batismos de 1680 a 1710, imagem 19), Arquivo Distrital do Porto; Batismo de Manuel, 17/04/1678, Telões, Amarante (batismos de 1652 a 1679, imagem 129), Arquivo Distrital do Porto; casamento de Francisco Ribeiro e Ana Moreira, 21/12/1718, Telões, Amarante (imagem 60)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "3788": {
+   "nome": "Manuel Mendes",
+   "notas": [
+    "Vivia no Vilar, em Freixo de Baixo, Amarante."
+   ],
+   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3789": {
+   "nome": "Maria de Macedo",
+   "notas": [
+    "Vivia no Vilar, em Freixo de Baixo, Amarante. É dela que vem o apelido Macedo."
+   ],
+   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3790": {
+   "nome": "Gonçalo Francisco",
+   "notas": [
+    "Casou em Telões a 17/06/1691. No casamento da filha, em 1735, o nome está partido em duas linhas; relido, confirma-se Gonçalo Francisco.",
+    "Vivia no Combe, em Telões, Amarante."
+   ],
+   "fonte": "Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3791": {
+   "nome": "Maria Carvalha",
+   "notas": [
+    "Casou em Telões a 17/06/1691. Já era do Combe.",
+    "Vivia no Combe, em Telões, Amarante."
+   ],
+   "fonte": "Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
+  },
+  "3820": {
+   "nome": "Domingos Lopes",
+   "notas": [
+    "Nasceu em Bolada, no Rego, e casou em Borba da Montanha a 16/06/1700. Já era órfão de pai e mãe.",
+    "De Borba da Montanha, Celorico de Basto."
+   ],
+   "fonte": "casamento de 16/06/1700, Borba da Montanha, casamentos 1693–1719, imagem 7; casamento de 29/11/1728, Rego (São Bartolomeu), Celorico de Basto, casamentos 1723–1768, imagem 14",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013557"
+  },
+  "3821": {
+   "nome": "Mariana Pimenta",
+   "notas": [
+    "Casou a 16/06/1700. Nesse registo vem abreviada como «M.ª Pimenta» e em 1728 como Mariana. É muito provável ser a mesma, porque batem o marido e o lugar.",
+    "De Borba da Montanha."
+   ],
+   "fonte": "casamento de 16/06/1700, Borba da Montanha, casamentos 1693–1719, imagem 7; casamento de 29/11/1728, Rego (São Bartolomeu), Celorico de Basto, casamentos 1723–1768, imagem 14",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013557"
+  },
+  "3822": {
+   "nome": "Manuel Álvares",
+   "notas": [
+    "De Alijó, no Rego, Celorico de Basto. Álvares é a forma antiga de Alves."
+   ],
+   "fonte": "casamento de 29/11/1728, Rego (São Bartolomeu), Celorico de Basto, casamentos 1723–1768, imagem 14",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013557"
+  },
+  "3823": {
+   "nome": "Senhorinha da Silva",
+   "notas": [
+    "De Alijó, no Rego."
+   ],
+   "fonte": "casamento de 29/11/1728, Rego (São Bartolomeu), Celorico de Basto, casamentos 1723–1768, imagem 14",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013557"
+  },
+  "4096": {
+   "nome": "Brás Gonçalves",
+   "notas": [
+    "Era viúvo de Maria Rodrigues quando casou com Isabel, a 16 de junho de 1654.",
+    "A ligação ao filho Francisco assenta nos nomes, no lugar e nas datas: é muito provável."
+   ],
+   "fonte": "casamento de Brás, 1654, Beiriz (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "4097": {
+   "nome": "Isabel Gonçalves",
+   "notas": [
+    "Casou com Brás a 16 de junho de 1654."
+   ],
+   "fonte": "casamento de Brás, 1654, Beiriz (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "4098": {
+   "nome": "Manuel António",
+   "notas": [
+    "Vivia no Souto de Baixo, em Retorta. O padre junta-lhe ao nome uma palavra que parece ser «caseiro».",
+    "Morreu entre o fim de 1654 e setembro de 1655, antes de a filha Maria nascer.",
+    "Filhos mais velhos: Manuel (1650), António (20/04/1652) e Pedro (01/08/1654)."
+   ],
+   "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
+  },
+  "4099": {
+   "nome": "Catarina Pires",
+   "notas": [
+    "Vivia no Souto de Baixo, em Retorta. Ficou viúva em 1654 ou 1655, grávida da Maria e com filhos pequenos. Ainda era viúva em 1679."
+   ],
+   "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
+  },
+  "6408": {
+   "nome": "Pedro Freire",
+   "notas": [
+    "Morreu em janeiro de 1655 e deixou testamento.",
+    "Vivia no Casal de Além, em Alvarenga. Já tinha morrido em 1658."
+   ],
+   "fonte": "Óbito em Alvarenga, Lousada, janeiro de 1655 (óbitos de 1616 a 1690, imagem 18), Arquivo Distrital do Porto; Casamento em Alvarenga, Lousada, 23/06/1658 (casamentos de 1618 a 1681, imagens 8 e 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6220588c9f2349d1a3c9fe6ca567f223"
+  },
+  "6409": {
+   "nome": "Ana Dias",
+   "notas": [
+    "Vivia no Casal de Além, em Alvarenga. Casou três filhos entre 1644 e 1658. Já tinha morrido neste último ano."
+   ],
+   "fonte": "Casamento em Alvarenga, Lousada, 23/06/1658 (casamentos de 1618 a 1681, imagens 8 e 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6220588c9f2349d1a3c9fe6ca567f223"
+  },
+  "6410": {
+   "nome": "Manuel de Sousa",
+   "notas": [
+    "Das Quintãs, na freguesia de São Miguel. Já tinha morrido em 1658. Não era casado com Catarina Nunes."
+   ],
+   "fonte": "Casamento em Alvarenga, Lousada, 23/06/1658 (casamentos de 1618 a 1681, imagens 8 e 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6220588c9f2349d1a3c9fe6ca567f223"
+  },
+  "6411": {
+   "nome": "Catarina Nunes",
+   "notas": [
+    "Já tinha morrido em 1658. Teve a filha Maria sem ser casada com o pai dela."
+   ],
+   "fonte": "Casamento em Alvarenga, Lousada, 23/06/1658 (casamentos de 1618 a 1681, imagens 8 e 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6220588c9f2349d1a3c9fe6ca567f223"
+  },
+  "6416": {
+   "nome": "Pedro Neto",
+   "notas": [
+    "Teve pelo menos quatro filhos em Nevogilde: Pedro (1610), Joana (1613), Ana (1616) e José (1619).",
+    "Era de Nevogilde, Lousada. Morreu antes de abril de 1653."
+   ],
+   "fonte": "Batismos em Nevogilde, Lousada, 1610 a 1619 (batismos de 1598 a 1720, imagens 16, 21, 26 e 31), Arquivo Distrital do Porto; Casamento em Casais, Lousada, abril de 1653 (casamentos de 1587 a 1729, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "6417": {
+   "nome": "Isabel Nunes",
+   "notas": [
+    "Era de Nevogilde, Lousada."
+   ],
+   "fonte": "Casamento em Casais, Lousada, abril de 1653 (casamentos de 1587 a 1729, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "6418": {
+   "nome": "Gonçalo Vaz",
+   "notas": [
+    "Dois dos filhos tiveram padrinhos da família Vaz, também da Vinca: João Vaz e a irmã Catarina, e Gaspar, filho de António Vaz.",
+    "Casou em Nevogilde a 15 de fevereiro de 1626 com Maria Gaspar. Tiveram pelo menos cinco filhos entre 1629 e 1635.",
+    "Vivia no lugar da Vinca, em Casais, Lousada. Morreu antes de abril de 1653."
+   ],
+   "fonte": "Batismos em Casais, Lousada, 1629 e 1630 (batismos de 1587 a 1729, imagem 41), Arquivo Distrital do Porto; Casamento em Nevogilde, Lousada, 15/02/1626 (casamentos de 1543 a 1695, imagem 12), Arquivo Distrital do Porto; Casamento em Casais, Lousada, abril de 1653 (casamentos de 1587 a 1729, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "6419": {
+   "nome": "Maria Gaspar",
+   "notas": [
+    "Morreu, muito provavelmente, a 9 de outubro de 1673, ainda na Vinca, 47 anos depois de casar. O registo não diz o nome do marido, mas batem o nome e o lugar.",
+    "Casou em Nevogilde a 15 de fevereiro de 1626 com Gonçalo Vaz.",
+    "Vivia no lugar da Vinca, em Casais. A filha tinha o mesmo nome.",
+    "Provavelmente era de Nevogilde, onde casou."
+   ],
+   "fonte": "Óbito em Casais, Lousada, 9/10/1673 (óbitos de 1587 a 1729, imagem 4), Arquivo Distrital do Porto; Casamento em Nevogilde, Lousada, 15/02/1626 (casamentos de 1543 a 1695, imagem 12), Arquivo Distrital do Porto; Casamento em Casais, Lousada, abril de 1653 (casamentos de 1587 a 1729, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "6420": {
+   "nome": "Gonçalo Gonçalves",
+   "notas": [
+    "Vivia na aldeia do Cárcere, em Casais, Lousada.",
+    "Muito provável: em 1642 um Domingos, filho de Gonçalo Gonçalves do Cárcere, casou com uma Maria, filha de Domingos André do Paço. Batem os nomes, o lugar e a data."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 1642 (casamentos de 1587 a 1729, imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "6422": {
+   "nome": "Domingos André",
+   "notas": [
+    "Vivia na aldeia do Paço, em Casais, Lousada.",
+    "Muito provável: em 1642 um Domingos, filho de Gonçalo Gonçalves do Cárcere, casou com uma Maria, filha de Domingos André do Paço. Batem os nomes, o lugar e a data."
+   ],
+   "fonte": "Casamento em Casais, Lousada, 1642 (casamentos de 1587 a 1729, imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "6492": {
+   "nome": "Adriano Gonçalves",
+   "notas": [
+    "Teve pelo menos três filhos em Codessos: Maria (1644), Domingos (1647) e Domingas (por volta de 1651).",
+    "Pai de Domingos João, segundo o registo do primeiro casamento do filho, em 1673. Era da freguesia de Codessos."
+   ],
+   "fonte": "Batismos em Codessos, Paços de Ferreira: Maria, 16/10/1644, e Domingos, 11/10/1647 (batismos de 1644 a 1702, imagens 3 e 5), Arquivo Distrital do Porto; Casamentos em Raimonda, 16/04/1673 e fevereiro de 1677 (casamentos de 1651 a 1733, imagens 19 e 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  "6493": {
+   "nome": "Catarina João",
+   "notas": [
+    "Muito provavelmente é a Catarina, filha de Gonçalo João, batizada em Codessos num mês de janeiro, ao que parece de 1615. Foi madrinha em 1637 e em 1642, ainda solteira, desta vez ao lado do irmão Domingos.",
+    "Mulher de Adriano Gonçalves. O filho Domingos ficou com o apelido dela, João, e não com o do pai."
+   ],
+   "fonte": "Batismos em Codessos, Paços de Ferreira: Catarina, janeiro de 1615 (ano por confirmar), Sebastiana, 1637, e Serafina, 1642 (batismos de 1573 a 1643, imagens 12, 16 e 17), Arquivo Distrital do Porto; Batismos em Codessos, Paços de Ferreira: Maria, 16/10/1644, e Domingos, 11/10/1647 (batismos de 1644 a 1702, imagens 3 e 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99c45e6f95db46c5b349a62eb169db89"
+  },
+  "6494": {
+   "nome": "Matias Duarte",
+   "notas": [
+    "Vivia em Raimonda. Teve pelo menos dois filhos: Catarina, em 1646, e Matias, em 1648.",
+    "Aparece numa lista do padre com os que «não têm casal» e pagavam primícias, a parte das colheitas devida à igreja. Pagava meia rasa."
+   ],
+   "fonte": "Batismo em Raimonda, 23/09/1646 (batismos de 1605 a 1647, imagem 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2921fdf3fac84de282e4b0d7918ab251"
+  },
+  "6495": {
+   "nome": "Ambrósia (apelido por confirmar)",
+   "notas": [
+    "Mulher de Matias Duarte e mãe de Catarina. O apelido aparece abreviado em 1646 e escrito de outra forma em 1648."
+   ],
+   "fonte": "Batismo em Raimonda, 23/09/1646 (batismos de 1605 a 1647, imagem 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2921fdf3fac84de282e4b0d7918ab251"
+  },
+  "6700": {
+   "nome": "António Peixoto",
+   "notas": [
+    "Em 1653 a madrinha do filho Manuel foi Domingas Peixota, de Sernande. Deve ser a irmã dele, batizada em 1594.",
+    "Foi batizado em Sernande a 24 de fevereiro de 1606, por isso casou aos 32 anos.",
+    "Era de São João de Sernande, Felgueiras. Casou com Maria Sodré a 13 de novembro de 1638, em Rande, já sem pai nem mãe, e foram viver para o lugar de Cima de Vila. Além de Domingos, batizaram dez filhos em Rande em 21 anos: Catarina (1640), João (1642), Antónia (1644), Francisco (1646), António (1649), outro António (1651), Manuel (1653), Maria (1656), outra Catarina (1658) e uma menina em 1660 ou 1661. Falta encontrar o batismo do próprio Domingos.",
+    "Da freguesia de Santiago de Rande.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos dos filhos de António Peixoto e Maria Sodré, 1640 a 1658, Santiago de Rande, Felgueiras (batismos de 1565 a 1658, imagens 42, 44, 46, 48, 49, 51, 53 e 55), e de uma menina, 15/05/1660 ou 1661 (batismos de 1658 a 1714, imagem 5), Arquivo Distrital do Porto; Batismos de António, 24/02/1606, Senhorinha, 4/05/1603, e Antónia, 7/12/1608, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 19, 3 e 25), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18); Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6701": {
+   "nome": "Maria Sodré",
+   "notas": [
+    "Foi mãe pelo menos onze vezes. A filha Catarina casou em janeiro de 1658, com 17 anos, e em julho Maria batizou outra menina com o mesmo nome.",
+    "Do lugar de Cima de Vila, em Rande, Felgueiras. Casou com António Peixoto a 13 de novembro de 1638.",
+    "Da freguesia de Santiago de Rande. Já tinha morrido em fevereiro de 1675, quando o filho Domingos casou pela primeira vez.",
+    "No registo de 1675 o padre escreveu «Xodré».",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos dos filhos de António Peixoto e Maria Sodré, 1640 a 1658, Santiago de Rande, Felgueiras (batismos de 1565 a 1658, imagens 42, 44, 46, 48, 49, 51, 53 e 55), e de uma menina, 15/05/1660 ou 1661 (batismos de 1658 a 1714, imagem 5), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18); Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6702": {
+   "nome": "André Vaz",
+   "notas": [
+    "Teve pelo menos mais dois filhos: Domingos, batizado em 1650, e Isabel, que foi madrinha em julho de 1668.",
+    "Do lugar de Macieira, na freguesia do mesmo nome, em Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Domingos (1650) e de Catarina, 19/01/1653, São João de Macieira, Lousada (batismos de 1608 a 1654, imagens 42 e 43), Arquivo Distrital do Porto; Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6703": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Do lugar de Macieira, em Lousada. A filha tinha o mesmo nome.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6764": {
+   "nome": "António Peixoto",
+   "notas": [
+    "Em 1653 a madrinha do filho Manuel foi Domingas Peixota, de Sernande. Deve ser a irmã dele, batizada em 1594.",
+    "Foi batizado em Sernande a 24 de fevereiro de 1606, por isso casou aos 32 anos.",
+    "Era de São João de Sernande, Felgueiras. Casou com Maria Sodré a 13 de novembro de 1638, em Rande, já sem pai nem mãe, e foram viver para o lugar de Cima de Vila. Além de Domingos, batizaram dez filhos em Rande em 21 anos: Catarina (1640), João (1642), Antónia (1644), Francisco (1646), António (1649), outro António (1651), Manuel (1653), Maria (1656), outra Catarina (1658) e uma menina em 1660 ou 1661. Falta encontrar o batismo do próprio Domingos.",
+    "Da freguesia de Santiago de Rande.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos dos filhos de António Peixoto e Maria Sodré, 1640 a 1658, Santiago de Rande, Felgueiras (batismos de 1565 a 1658, imagens 42, 44, 46, 48, 49, 51, 53 e 55), e de uma menina, 15/05/1660 ou 1661 (batismos de 1658 a 1714, imagem 5), Arquivo Distrital do Porto; Batismos de António, 24/02/1606, Senhorinha, 4/05/1603, e Antónia, 7/12/1608, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 19, 3 e 25), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18); Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6765": {
+   "nome": "Maria Sodré",
+   "notas": [
+    "Foi mãe pelo menos onze vezes. A filha Catarina casou em janeiro de 1658, com 17 anos, e em julho Maria batizou outra menina com o mesmo nome.",
+    "Do lugar de Cima de Vila, em Rande, Felgueiras. Casou com António Peixoto a 13 de novembro de 1638.",
+    "Da freguesia de Santiago de Rande. Já tinha morrido em fevereiro de 1675, quando o filho Domingos casou pela primeira vez.",
+    "No registo de 1675 o padre escreveu «Xodré».",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos dos filhos de António Peixoto e Maria Sodré, 1640 a 1658, Santiago de Rande, Felgueiras (batismos de 1565 a 1658, imagens 42, 44, 46, 48, 49, 51, 53 e 55), e de uma menina, 15/05/1660 ou 1661 (batismos de 1658 a 1714, imagem 5), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18); Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6766": {
+   "nome": "André Vaz",
+   "notas": [
+    "Teve pelo menos mais dois filhos: Domingos, batizado em 1650, e Isabel, que foi madrinha em julho de 1668.",
+    "Do lugar de Macieira, na freguesia do mesmo nome, em Lousada.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Domingos (1650) e de Catarina, 19/01/1653, São João de Macieira, Lousada (batismos de 1608 a 1654, imagens 42 e 43), Arquivo Distrital do Porto; Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6767": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Do lugar de Macieira, em Lousada. A filha tinha o mesmo nome.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamentos de Domingos Peixoto com Maria da Costa, 4/02/1675, e com Catarina Fernandes, 23/12/1688, São João de Macieira, Lousada (casamentos de 1675 a 1689, imagens 2, 9 e 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bb3523641c849fe96536331c33ba138"
+  },
+  "6816": {
+   "nome": "António Luís",
+   "notas": [
+    "Casou em maio de 1626. Batizou uma filha em 1642 e um filho em 1647. Ligação muito provável, não provada: batem os nomes, a freguesia e o lugar do Pó, mas falta o batismo do filho António, que casou em 1676.",
+    "De Oliveira (São Paio), Amarante. Já tinha morrido em 1676. Pai, filho e bisneto tiveram o mesmo nome."
+   ],
+   "fonte": "casamento de António Luís e Maria Francisca, maio de 1626, Oliveira, Amarante (imagem 5); batismos de Ana (1642) e João (1647), Oliveira, Amarante (livro de 1571–1661, imagens 29 e 34); casamento de António Luís e Maria Ribeira, julho de 1676, Oliveira, Amarante (imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "6817": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Casou em maio de 1626. Batizou uma filha em 1642 e um filho em 1647. Ligação muito provável, não provada: batem os nomes, a freguesia e o lugar do Pó, mas falta o batismo do filho António, que casou em 1676.",
+    "Em 1676 era viúva e viu casar dois filhos no espaço de duas semanas."
+   ],
+   "fonte": "casamento de António Luís e Maria Francisca, maio de 1626, Oliveira, Amarante (imagem 5); batismos de Ana (1642) e João (1647), Oliveira, Amarante (livro de 1571–1661, imagens 29 e 34); casamento de António Luís e Maria Ribeira, julho de 1676, Oliveira, Amarante (imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "6818": {
+   "nome": "Baltasar Gaspar",
+   "notas": [
+    "Casou a 28 de janeiro de 1646, em Oliveira (São Paio).",
+    "Do lugar do Ribeiro de Cima, em Oliveira (São Paio), Amarante. Foi testemunha dos casamentos de dois filhos em 1676."
+   ],
+   "fonte": "casamento de Baltasar Gaspar e Ana Ribeira, 28/01/1646, Oliveira, Amarante (imagem 10); casamento de António Luís e Maria Ribeira, julho de 1676, Oliveira, Amarante (imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "6819": {
+   "nome": "Ana Ribeira",
+   "notas": [
+    "Casou a 28 de janeiro de 1646, em Oliveira (São Paio).",
+    "Do lugar do Ribeiro de Cima, em Oliveira (São Paio), Amarante. No casamento do filho Domingos, em agosto de 1676, o padre chama-lhe Maria."
+   ],
+   "fonte": "casamento de Baltasar Gaspar e Ana Ribeira, 28/01/1646, Oliveira, Amarante (imagem 10); casamento de António Luís e Maria Ribeira, julho de 1676, Oliveira, Amarante (imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  "6832": {
+   "nome": "Gaspar Fernandes",
+   "notas": [
+    "Casou com Maria Soares a 4/02/1644, em Vila Boa de Quires. O registo dá os pais: João Fernandes e Maria Francisca.",
+    "Vivia no lugar de Vila Boa. Com Maria Soares batizou Manuel (1647), Filipe (1650) e Ana (1653). Nos três batismos os padrinhos eram da família ou da casa dos Carneiros.",
+    "Era de Vila Boa de Quires, Marco de Canaveses."
+   ],
+   "fonte": "Casamento de Gaspar Fernandes e Maria Soares, 4/02/1644, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 33), Arquivo Distrital do Porto; Batismo de Manuel, 27/08/1647, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 8), Arquivo Distrital do Porto; Batismo de Filipe, 3/05/1650, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 15), Arquivo Distrital do Porto; Batismo de Ana, 20/04/1653, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 22), Arquivo Distrital do Porto; casamento de Filipe Soares e Maria Soares, 30/04/1685, Constance, Marco de Canaveses (imagem 23)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "6833": {
+   "nome": "Maria Soares",
+   "notas": [
+    "Casou com Gaspar Fernandes a 4/02/1644. A mãe era Ana Soares. O nome do pai está borrado no registo, mas é muito provavelmente Domingos Ribeiro.",
+    "Já era casada com Gaspar Fernandes em agosto de 1647, quando batizaram o filho Manuel.",
+    "Era de Vila Boa de Quires, Marco de Canaveses. O apelido Soares passou dela para o filho."
+   ],
+   "fonte": "Casamento de Gaspar Fernandes e Maria Soares, 4/02/1644, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 33), Arquivo Distrital do Porto; Batismo de Manuel, 27/08/1647, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 8), Arquivo Distrital do Porto; Batismo de Filipe, 3/05/1650, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 15), Arquivo Distrital do Porto; Batismo de Ana, 20/04/1653, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 22), Arquivo Distrital do Porto; casamento de Filipe Soares e Maria Soares, 30/04/1685, Constance, Marco de Canaveses (imagem 23)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "6834": {
+   "nome": "João Fernandes",
+   "notas": [
+    "O primeiro filho com Maria Soares, João, nasceu a 11/10/1646. O padrinho foi Melchior Fernandes, de Recesinhos, provavelmente o irmão dele nascido em 1612.",
+    "Era de São Martinho de Recesinhos, Penafiel. Casou em Constance a 23/12/1645, antevéspera de Natal, com uma viúva.",
+    "Vivia em Constance, Marco de Canaveses, em 1685."
+   ],
+   "fonte": "Batismo de João, 14/10/1646, Constance, Marco de Canaveses (batismos de 1590 a 1699, imagem 57), Arquivo Distrital do Porto; Casamento de João Fernandes e Maria Soares, 23/12/1645, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 11), Arquivo Distrital do Porto; casamento de Filipe Soares e Maria Soares, 30/04/1685, Constance, Marco de Canaveses (imagem 23)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "6835": {
+   "nome": "Maria Soares",
+   "notas": [
+    "O primeiro marido morreu a 13/09/1642. O filho deles, António, foi batizado em casa, à pressa, em março de 1643: já nasceu sem pai.",
+    "Casou a primeira vez a 2/07/1640, com Bernardo da Costa, da Ribeira de Quires, em Vila Boa de Quires.",
+    "Era da Aldeia de Constance. Já era viúva de Bernardo, de Vila Boa de Quires, quando casou com João Fernandes, a 23/12/1645.",
+    "Vivia em Constance, Marco de Canaveses, em 1685."
+   ],
+   "fonte": "Batismo de António, 15/03/1643, Constance, Marco de Canaveses (batismos de 1590 a 1699, imagem 53), Arquivo Distrital do Porto; Casamento de Bernardo da Costa e Maria Soares, 2/07/1640, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto; Casamento de João Fernandes e Maria Soares, 23/12/1645, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 11), Arquivo Distrital do Porto; casamento de Filipe Soares e Maria Soares, 30/04/1685, Constance, Marco de Canaveses (imagem 23)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "6836": {
+   "nome": "Pedro Gonçalves",
+   "notas": [
+    "Era do lugar de Constance, no Marco de Canaveses."
+   ],
+   "fonte": "casamento de Manuel Mendes e Isabel de Sousa, 19/06/1678, Constance, Marco de Canaveses (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "6837": {
+   "nome": "Maria, «a Ruiva»",
+   "notas": [
+    "Era do lugar de Constance, no Marco de Canaveses. O padre escreveu a alcunha em vez do apelido."
+   ],
+   "fonte": "casamento de Manuel Mendes e Isabel de Sousa, 19/06/1678, Constance, Marco de Canaveses (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "6838": {
+   "nome": "Brás Moreira",
+   "notas": [
+    "Morreu a 21/11/1652. Vivia nos moinhos da Ponte do Espinheiro, em Constance, por isso talvez fosse moleiro. A filha Isabel tinha 3 anos.",
+    "Teve também um filho, João, nascido a 17/10/1646 e batizado no mesmo dia, por estar em perigo de vida.",
+    "Era de Santo Isidoro, Marco de Canaveses. Casou em Constance a 25/08/1641.",
+    "Era do lugar de Fontelas, em Constance. Já tinha morrido em junho de 1678."
+   ],
+   "fonte": "Óbito de Brás Moreira, 21/11/1652, Constance, Marco de Canaveses (óbitos de 1590 a 1699, imagem 23), Arquivo Distrital do Porto; Batismo de João, 17/10/1646, Constance, Marco de Canaveses (batismos de 1590 a 1699, imagem 57), Arquivo Distrital do Porto; Casamento de Brás Moreira e Maria de Sousa, 25/08/1641, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto; casamento de Manuel Mendes e Isabel de Sousa, 19/06/1678, Constance, Marco de Canaveses (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "6839": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "Casou a 25/08/1641. A mãe era solteira, mas o padre escreveu o nome do pai, e foi dele que veio o apelido Sousa.",
+    "Era do lugar de Fontelas, em Constance. O apelido Sousa passou dela para a filha, a neta e o bisneto."
+   ],
+   "fonte": "Casamento de Brás Moreira e Maria de Sousa, 25/08/1641, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto; casamento de Manuel Mendes e Isabel de Sousa, 19/06/1678, Constance, Marco de Canaveses (imagem 20)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "7248": {
+   "nome": "José Pereira",
+   "notas": [
+    "Teve pelo menos três filhos em Aboim, entre 1655 e 1667.",
+    "O filho Manuel casou em 1676 com Ângela, irmã de Maria Lopes, e precisou de dispensa por serem parentes. As duas famílias ligaram-se outra vez em 1684.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de José, 31/08/1659, Aboim, Amarante (batismos de 1655 a 1713, imagem 6), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/76ea142c24334596b9871fdff550f446"
+  },
+  "7249": {
+   "nome": "Cecília Antónia",
+   "notas": [
+    "Foi madrinha de várias crianças de Aboim. O filho José ficou com o apelido dela.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de José, 31/08/1659, Aboim, Amarante (batismos de 1655 a 1713, imagem 6), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/76ea142c24334596b9871fdff550f446"
+  },
+  "7250": {
+   "nome": "Álvaro Coelho",
+   "notas": [
+    "Foi batizado a 16/11/1642 em Santo André de Codeçoso, Celorico de Basto. Nenhum dos pais tinha o apelido Coelho, que já aparecia noutras famílias da freguesia.",
+    "Casou em Aboim a 12/07/1662, com 19 anos.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de Álvaro, 16/11/1642, Codeçoso, Celorico de Basto (batismos de 1609 a 1718, imagem 20), Arquivo Distrital de Braga; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
+  },
+  "7251": {
+   "nome": "Maria Lopes",
+   "notas": [
+    "Casou em Aboim a 12/07/1662.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Batismo de Jerónima, 16/04/1672, Aboim, Amarante (batismos de 1655 a 1713, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
+  },
+  "7560": {
+   "nome": "António Carvalho",
+   "notas": [
+    "Vivia em Mosqueiros, Telões, Amarante."
+   ],
+   "fonte": "casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "7561": {
+   "nome": "Catarina Francisca",
+   "notas": [
+    "Vivia em Mosqueiros, Telões, Amarante."
+   ],
+   "fonte": "casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "7562": {
+   "nome": "Domingos Carvalho",
+   "notas": [
+    "Vivia na Covilhã, em Telões, Amarante.",
+    "Casou em maio de 1654. A ligação é muito provável: em 1667 casou em Telões outro casal com os mesmos nomes, mas só a noiva de 1654 era da Covilhã, tal como a filha Catarina."
+   ],
+   "fonte": "casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "7563": {
+   "nome": "Maria Coelha",
+   "notas": [
+    "Era da Covilhã, em Telões, Amarante. Casou em maio de 1654.",
+    "A ligação é muito provável: ver a nota do marido."
+   ],
+   "fonte": "casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "7564": {
+   "nome": "Gonçalo Fernandes",
+   "notas": [
+    "Chamavam-lhe Gonçalo Fernandes «da Calçada». O filho Domingos nasceu fora do casamento."
+   ],
+   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "7565": {
+   "nome": "Ana Francisca",
+   "notas": [
+    "Era solteira e vivia no lugar do Campo, em Telões, Amarante."
+   ],
+   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "7566": {
+   "nome": "Manuel Fernandes",
+   "notas": [
+    "Vivia em Covelas de Cima, Telões, Amarante."
+   ],
+   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "7567": {
+   "nome": "Isabel de Afonseca",
+   "notas": [
+    "Vivia em Covelas de Cima, Telões, Amarante. É dela que vem o apelido Fonseca."
+   ],
+   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  "7574": {
+   "nome": "António João",
+   "notas": [
+    "Muito provável: era filho de Gonçalo João, de Rio Mau. A 18/09/1642 foi padrinho em Telões, ainda solteiro, e o pai já tinha morrido. Batem o nome, o lugar e as datas.",
+    "Em novembro de 1649, ele e a mulher, Gracia Francisca, batizaram um filho, João. Tinha uma irmã, Maria, que foi madrinha em 1650 e 1651.",
+    "Vivia em Rio Mau, Telões, Amarante. A filha Inácia já era madrinha em 1670."
+   ],
+   "fonte": "Batismo de João, 18/09/1642, Telões, Amarante (batismos de 1620 a 1653, imagem 93), Arquivo Distrital do Porto; Batismo de João, 4/11/1649, Telões, Amarante (batismos de 1620 a 1653, imagem 128), Arquivo Distrital do Porto; Batismo de Manuel, 17/04/1678, Telões, Amarante (batismos de 1652 a 1679, imagem 129), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1287fc9ff0494c7e85d52429e4f18006"
+  },
+  "7575": {
+   "nome": "Gracia Francisca",
+   "notas": [
+    "No fim de 1679, um João, irmão da Inácia, foi padrinho de uma filha dela. António João e Gracia tinham batizado um João em 1649, o que reforça que Inácia era filha dos dois.",
+    "A 24/01/1646 ela e António João batizaram uma filha, Sebastiana. O padrinho era da vila de Amarante.",
+    "A 10/03/1646 já era casada com António João, de Rio Mau: foi madrinha dos gémeos Jacinto e Maria, do lugar do Casal.",
+    "Vivia em Rio Mau, Telões, Amarante, com o marido, António João.",
+    "Muito provável: Inácia tem o apelido dela, e o pai e o lugar são os mesmos, mas falta o batismo da Inácia que o confirme."
+   ],
+   "fonte": "Batismo de Clara, fim de 1679, Telões, Amarante (batismos de 1652 a 1679, imagem 136), Arquivo Distrital do Porto; Batismo de Sebastiana, 24/01/1646, Telões, Amarante (batismos de 1620 a 1653, imagem 105), Arquivo Distrital do Porto; Batismo dos gémeos Jacinto e Maria, 10/03/1646, Telões, Amarante (batismos de 1620 a 1653, imagem 106), Arquivo Distrital do Porto; Batismo de João, 4/11/1649, Telões, Amarante (batismos de 1620 a 1653, imagem 128), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6597323ccaf9407b8f440311eeaca796"
+  },
+  "7640": {
+   "nome": "Domingos Lopes",
+   "notas": [
+    "De Bolada, no Rego, Celorico de Basto. O filho tem o mesmo nome. Já tinha morrido em 1700."
+   ],
+   "fonte": "casamento de 16/06/1700, Borba da Montanha, casamentos 1693–1719, imagem 7",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012975"
+  },
+  "7641": {
+   "nome": "Maria Ribeira",
+   "notas": [
+    "De Bolada, no Rego. Já tinha morrido em 1700."
+   ],
+   "fonte": "casamento de 16/06/1700, Borba da Montanha, casamentos 1693–1719, imagem 7",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012975"
+  },
+  "7642": {
+   "nome": "Manuel Pimenta",
+   "notas": [
+    "De Borba da Montanha, Celorico de Basto."
+   ],
+   "fonte": "casamento de 16/06/1700, Borba da Montanha, casamentos 1693–1719, imagem 7",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012975"
+  },
+  "7643": {
+   "nome": "Ana Marinha",
+   "notas": [
+    "De Borba da Montanha. O nome está abreviado no registo."
+   ],
+   "fonte": "casamento de 16/06/1700, Borba da Montanha, casamentos 1693–1719, imagem 7",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012975"
+  },
+  "8192": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Já tinha morrido em 1654."
+   ],
+   "fonte": "casamento de Brás, 1654, Beiriz (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8193": {
+   "nome": "Isabel Pires",
+   "notas": [],
+   "fonte": "casamento de Brás, 1654, Beiriz (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8194": {
+   "nome": "Manuel Gonçalves Cascão",
+   "notas": [
+    "Casou a 21 de julho de 1624. A alcunha «Cascão» aparece no casamento da filha.",
+    "A ligação entre os dois registos assenta nos nomes do casal e nas datas: é muito provável."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8195": {
+   "nome": "Isabel Luís",
+   "notas": [
+    "De Beiriz. Casou a 21 de julho de 1624.",
+    "A 17 de março de 1630 batizou um filho, Pedro, em Beiriz."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "12816": {
+   "nome": "Pero Freire",
+   "notas": [
+    "Morreu a 12/11/1628 no Casal de Além, com «mais de noventa anos» e em perfeito juízo. Terá nascido antes de 1538, se o padre acertou na idade.",
+    "Ligação muito provável: o mesmo nome, o mesmo Casal de Além e datas que encaixam. Falta o batismo do filho, porque a página está rasgada."
+   ],
+   "fonte": "Óbito em Alvarenga, Lousada, 12/11/1628 (óbitos de 1616 a 1690, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9fa8e50bd2584ca9b3c21c1aba7c30ac"
+  },
+  "12817": {
+   "nome": "Maria Simoa",
+   "notas": [
+    "Morreu de repente a 30/01/1611, depois de cear com a família. Está sepultada dentro da igreja de Alvarenga, junto à porta principal.",
+    "Ligação muito provável: o mesmo nome, o mesmo Casal de Além e datas que encaixam. Falta o batismo do filho, porque a página está rasgada."
+   ],
+   "fonte": "Óbito em Alvarenga, Lousada, 30/01/1611 (livro de 1537 a 1608, com óbitos até 1615, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/26350b10306b41289eee417262ce466d"
+  },
+  "12986": {
+   "nome": "Gonçalo João",
+   "notas": [
+    "Vivia em Codessos, Paços de Ferreira. Teve pelo menos dois filhos, Catarina e Domingos. O neto Domingos João ficou com o nome do tio.",
+    "Muito provável: a filha tem o nome, a freguesia e as datas certas, mas falta o registo de casamento dela, que o confirmaria."
+   ],
+   "fonte": "Batismos em Codessos, Paços de Ferreira: Catarina, janeiro de 1615 (ano por confirmar), Sebastiana, 1637, e Serafina, 1642 (batismos de 1573 a 1643, imagens 12, 16 e 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7314015db7104740b5f94194ec768bc8"
+  },
+  "12987": {
+   "nome": "Catarina (apelido por confirmar)",
+   "notas": [
+    "Mulher de Gonçalo João. Em 1637 o padre abreviou-lhe o apelido para «Fr.ª», que pode ser Francisca ou Ferreira.",
+    "Muito provável: a filha tem o nome, a freguesia e as datas certas, mas falta o registo de casamento dela, que o confirmaria."
+   ],
+   "fonte": "Batismos em Codessos, Paços de Ferreira: Catarina, janeiro de 1615 (ano por confirmar), Sebastiana, 1637, e Serafina, 1642 (batismos de 1573 a 1643, imagens 12, 16 e 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7314015db7104740b5f94194ec768bc8"
+  },
+  "13400": {
+   "nome": "Pero Martins",
+   "notas": [
+    "Já era casado em junho de 1584, por isso deve ter nascido antes de 1566.",
+    "Batizaram pelo menos sete filhos em Sernande, de 1584 a 1608, entre eles Gonçalo (1584), Domingas (1594), Senhorinha (1603), António (1606) e Antónia (1608). Viviam no lugar da Igreja.",
+    "De São João de Sernande, Felgueiras. Já tinha morrido em novembro de 1638.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Gonçalo, 6/06/1584, e Domingas, 23/01/1594, e de duas meninas, 1591 e 14/12/1598, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 7, 12, 9 e 14), Arquivo Distrital do Porto; Batismos de António, 24/02/1606, Senhorinha, 4/05/1603, e Antónia, 7/12/1608, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 19, 3 e 25), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13401": {
+   "nome": "Catarina Peixota",
+   "notas": [
+    "Teve filhos durante pelo menos 24 anos. Deve ter nascido na década de 1560, antes de começarem os livros de Sernande.",
+    "Batizaram pelo menos sete filhos em Sernande, de 1584 a 1608, entre eles Gonçalo (1584), Domingas (1594), Senhorinha (1603), António (1606) e Antónia (1608). Viviam no lugar da Igreja.",
+    "De São João de Sernande, Felgueiras. Já tinha morrido em novembro de 1638. Foi dela, e não do pai, que veio o apelido Peixoto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Gonçalo, 6/06/1584, e Domingas, 23/01/1594, e de duas meninas, 1591 e 14/12/1598, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 7, 12, 9 e 14), Arquivo Distrital do Porto; Batismos de António, 24/02/1606, Senhorinha, 4/05/1603, e Antónia, 7/12/1608, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 19, 3 e 25), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13402": {
+   "nome": "João Álvares",
+   "notas": [
+    "Tiveram outra filha, Catarina Sodré, que em 1656 foi madrinha de uma sobrinha. O registo chama-lhe irmã de Maria Sodré.",
+    "No início de 1618 batizaram um filho, Matias. O registo já os dá a viver em Cima de Vila.",
+    "Casou a 9/01/1617, em Rande. Era da freguesia de Santa Maria de Revinhade.",
+    "Do lugar de Cima de Vila, em Rande, Felgueiras. Foi testemunha no casamento da filha, em 1638.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Maria, 8/04/1656, Rande, Felgueiras (batismos de 1565 a 1658, imagem 53), Arquivo Distrital do Porto; Batismo do filho Matias, 1618, Rande (batismos de 1565 a 1658, imagem 25), Arquivo Distrital do Porto; Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13403": {
+   "nome": "Clara Antónia",
+   "notas": [
+    "Tiveram outra filha, Catarina Sodré, que em 1656 foi madrinha de uma sobrinha. O registo chama-lhe irmã de Maria Sodré.",
+    "No início de 1618 batizaram um filho, Matias. O registo já os dá a viver em Cima de Vila.",
+    "Casou a 9/01/1617, em Rande. O apelido Sodré saltou-a: passou da mãe dela para a filha.",
+    "Do lugar de Cima de Vila, em Rande, Felgueiras.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Maria, 8/04/1656, Rande, Felgueiras (batismos de 1565 a 1658, imagem 53), Arquivo Distrital do Porto; Batismo do filho Matias, 1618, Rande (batismos de 1565 a 1658, imagem 25), Arquivo Distrital do Porto; Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13528": {
+   "nome": "Pero Martins",
+   "notas": [
+    "Já era casado em junho de 1584, por isso deve ter nascido antes de 1566.",
+    "Batizaram pelo menos sete filhos em Sernande, de 1584 a 1608, entre eles Gonçalo (1584), Domingas (1594), Senhorinha (1603), António (1606) e Antónia (1608). Viviam no lugar da Igreja.",
+    "De São João de Sernande, Felgueiras. Já tinha morrido em novembro de 1638.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Gonçalo, 6/06/1584, e Domingas, 23/01/1594, e de duas meninas, 1591 e 14/12/1598, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 7, 12, 9 e 14), Arquivo Distrital do Porto; Batismos de António, 24/02/1606, Senhorinha, 4/05/1603, e Antónia, 7/12/1608, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 19, 3 e 25), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13529": {
+   "nome": "Catarina Peixota",
+   "notas": [
+    "Teve filhos durante pelo menos 24 anos. Deve ter nascido na década de 1560, antes de começarem os livros de Sernande.",
+    "Batizaram pelo menos sete filhos em Sernande, de 1584 a 1608, entre eles Gonçalo (1584), Domingas (1594), Senhorinha (1603), António (1606) e Antónia (1608). Viviam no lugar da Igreja.",
+    "De São João de Sernande, Felgueiras. Já tinha morrido em novembro de 1638. Foi dela, e não do pai, que veio o apelido Peixoto.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismos de Gonçalo, 6/06/1584, e Domingas, 23/01/1594, e de duas meninas, 1591 e 14/12/1598, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 7, 12, 9 e 14), Arquivo Distrital do Porto; Batismos de António, 24/02/1606, Senhorinha, 4/05/1603, e Antónia, 7/12/1608, São João de Sernande, Felgueiras (batismos de 1574 a 1647, imagens 19, 3 e 25), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13530": {
+   "nome": "João Álvares",
+   "notas": [
+    "Tiveram outra filha, Catarina Sodré, que em 1656 foi madrinha de uma sobrinha. O registo chama-lhe irmã de Maria Sodré.",
+    "No início de 1618 batizaram um filho, Matias. O registo já os dá a viver em Cima de Vila.",
+    "Casou a 9/01/1617, em Rande. Era da freguesia de Santa Maria de Revinhade.",
+    "Do lugar de Cima de Vila, em Rande, Felgueiras. Foi testemunha no casamento da filha, em 1638.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Maria, 8/04/1656, Rande, Felgueiras (batismos de 1565 a 1658, imagem 53), Arquivo Distrital do Porto; Batismo do filho Matias, 1618, Rande (batismos de 1565 a 1658, imagem 25), Arquivo Distrital do Porto; Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13531": {
+   "nome": "Clara Antónia",
+   "notas": [
+    "Tiveram outra filha, Catarina Sodré, que em 1656 foi madrinha de uma sobrinha. O registo chama-lhe irmã de Maria Sodré.",
+    "No início de 1618 batizaram um filho, Matias. O registo já os dá a viver em Cima de Vila.",
+    "Casou a 9/01/1617, em Rande. O apelido Sodré saltou-a: passou da mãe dela para a filha.",
+    "Do lugar de Cima de Vila, em Rande, Felgueiras.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Maria, 8/04/1656, Rande, Felgueiras (batismos de 1565 a 1658, imagem 53), Arquivo Distrital do Porto; Batismo do filho Matias, 1618, Rande (batismos de 1565 a 1658, imagem 25), Arquivo Distrital do Porto; Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto; Casamento de António Peixoto e Maria Sodré, 13/11/1638, Santiago de Rande, Felgueiras (casamentos de 1565 a 1658, imagem 12), Arquivo Distrital do Porto; batismos de Francisco (1646) e António (1649), Rande (batismos de 1565 a 1658, imagens 46 e 48); casamento da filha Catarina, 6/01/1658, Rande (imagem 18)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "13632": {
+   "nome": "Belchior Luís",
+   "notas": [
+    "Vivia no lugar de Cima de Vila, em Oliveira (São Paio), Amarante, em 1626.",
+    "Ligação muito provável, não provada: batem os nomes, a freguesia e o lugar do Pó, mas falta o batismo do filho António, que casou em 1676."
+   ],
+   "fonte": "casamento de António Luís e Maria Francisca, maio de 1626, Oliveira, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13633": {
+   "nome": "Isabel Fernandes",
+   "notas": [
+    "Vivia no lugar de Cima de Vila, em Oliveira (São Paio), Amarante, em 1626. O apelido vem abreviado.",
+    "Ligação muito provável, não provada: batem os nomes, a freguesia e o lugar do Pó, mas falta o batismo do filho António, que casou em 1676."
+   ],
+   "fonte": "casamento de António Luís e Maria Francisca, maio de 1626, Oliveira, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13634": {
+   "nome": "Amaro Francisco",
+   "notas": [
+    "Do lugar do Pó, em Oliveira (São Paio), Amarante. A filha usou o nome dele como apelido.",
+    "Ligação muito provável, não provada: batem os nomes, a freguesia e o lugar do Pó, mas falta o batismo do filho António, que casou em 1676."
+   ],
+   "fonte": "casamento de António Luís e Maria Francisca, maio de 1626, Oliveira, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13635": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Do lugar do Pó, em Oliveira (São Paio), Amarante. Mais de cem anos depois, em 1739, a família ainda lá vivia.",
+    "Ligação muito provável, não provada: batem os nomes, a freguesia e o lugar do Pó, mas falta o batismo do filho António, que casou em 1676."
+   ],
+   "fonte": "casamento de António Luís e Maria Francisca, maio de 1626, Oliveira, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13636": {
+   "nome": "Gonçalo Gaspar",
+   "notas": [
+    "De Oliveira (São Paio), Amarante. Foi testemunha do casamento do filho, em 1646. O nome próprio vem abreviado."
+   ],
+   "fonte": "casamento de Baltasar Gaspar e Ana Ribeira, 28/01/1646, Oliveira, Amarante (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13637": {
+   "nome": "Maria Gaspar",
+   "notas": [
+    "De Oliveira (São Paio), Amarante."
+   ],
+   "fonte": "casamento de Baltasar Gaspar e Ana Ribeira, 28/01/1646, Oliveira, Amarante (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13638": {
+   "nome": "António de Sá",
+   "notas": [
+    "De Oliveira (São Paio), Amarante."
+   ],
+   "fonte": "casamento de Baltasar Gaspar e Ana Ribeira, 28/01/1646, Oliveira, Amarante (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13639": {
+   "nome": "Gonçala Ribeira",
+   "notas": [
+    "De Oliveira (São Paio), Amarante. O apelido Ribeiro passou de mãe para filha durante três gerações."
+   ],
+   "fonte": "casamento de Baltasar Gaspar e Ana Ribeira, 28/01/1646, Oliveira, Amarante (imagem 10)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03e1159bc826402590ca78b865c5ab9e"
+  },
+  "13664": {
+   "nome": "João Fernandes",
+   "notas": [
+    "Pai de Gaspar Fernandes, que casou em 1644 em Vila Boa de Quires, Marco de Canaveses."
+   ],
+   "fonte": "Casamento de Gaspar Fernandes e Maria Soares, 4/02/1644, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "13665": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Mulher de João Fernandes e mãe de Gaspar Fernandes, que casou em 1644."
+   ],
+   "fonte": "Casamento de Gaspar Fernandes e Maria Soares, 4/02/1644, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "13666": {
+   "nome": "Domingos Ribeiro",
+   "notas": [
+    "Teve uma irmã, Catarina António, que casou em Croca em 1607. O filho dela também se chamou Domingos Ribeiro e era da aldeia do Ribeiro: o apelido vem mesmo do lugar.",
+    "O batismo dele não aparece em Croca. O livro salta de maio de 1597 para março de 1601, e ele pode ter nascido nesses anos.",
+    "Casou com Ana Soares a 12/01/1620, em Vila Boa de Quires. A família dele era do lugar do Ribeiro, em Croca, Penafiel, e o apelido deve vir daí.",
+    "Teve um filho, Francisco, nascido a 4/10/1620, dia de São Francisco, e outro, Manuel, em fevereiro de 1623. O padrinho do Manuel foi Duarte Carneiro Rangel.",
+    "Muito provável: no casamento da filha Maria, em 1644, o nome dele está borrado, mas as letras que se veem e o lugar batem certo."
+   ],
+   "fonte": "Casamento de Baltasar Vaz e Catarina António, 25/11/1607, Croca, Penafiel (casamentos de 1604 a 1649, imagem 16), Arquivo Distrital do Porto; Batismos de Croca, Penafiel, de 1587 a 1649 (imagens 2 a 11), Arquivo Distrital do Porto; Casamento de Domingos Ribeiro e Ana Soares, 12/01/1620, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 19), Arquivo Distrital do Porto; Batismos de Francisco, outubro de 1620, e de Manuel, fevereiro de 1623, Vila Boa de Quires (batismos de 1586 a 1646, imagens 77 e 81), Arquivo Distrital do Porto; Casamento de Gaspar Fernandes e Maria Soares, 4/02/1644, Vila Boa de Quires (casamentos de 1587 a 1645, imagem 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "13667": {
+   "nome": "Ana Soares",
+   "notas": [
+    "A 5/08/1603, com 9 anos, foi crismada em Constance pelo bispo do Porto, D. Frei Gonçalo de Morais, com a irmã Maria.",
+    "Muito provável: nasceu a 3/10/1593, em Vila Boa, e foi batizada a 7/10/1593. Os padrinhos foram o senhor da quinta, Mateus Mendes de Carvalho, e a filha dele, D. Inês. O registo diz o nome do pai, António Soares, mas não o da mãe.",
+    "Em outubro de 1627, ela e Domingos Ribeiro batizaram um filho, António, o nome do avô materno.",
+    "Casou com Domingos Ribeiro a 12/01/1620, em Vila Boa de Quires. Era filha de António Soares e de Catarina da Costa. Uma das testemunhas foi Duarte Carneiro Rangel.",
+    "Mãe de Maria Soares, que casou em 1644 em Vila Boa de Quires, Marco de Canaveses. O apelido Soares passou de mãe para filha e depois para o neto Filipe."
+   ],
+   "fonte": "Crismados de Vila Boa de Quires, 5/08/1603 (crismados de 1594 a 1625, imagens 6 e 7), Arquivo Distrital do Porto; Batismo de Ana, 7/10/1593, Vila Boa de Quires, Marco de Canaveses (batismos de 1586 a 1646, imagem 32), Arquivo Distrital do Porto; Batismo de António, outubro de 1627, Vila Boa de Quires, Marco de Canaveses (batismos de 1586 a 1646, imagem 95), Arquivo Distrital do Porto; Casamento de Domingos Ribeiro e Ana Soares, 12/01/1620, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 19), Arquivo Distrital do Porto; Casamento de Gaspar Fernandes e Maria Soares, 4/02/1644, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 33), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "13668": {
+   "nome": "Sebastião Fernandes",
+   "notas": [
+    "Vivia na aldeia de Vilar, em Recesinhos. O filho Melchior nasceu a 26/08/1612 e foi batizado a 1/09/1612.",
+    "Era de São Martinho de Recesinhos, Penafiel."
+   ],
+   "fonte": "Batismo do filho Melchior, 1/09/1612, São Martinho de Recesinhos, Penafiel (batismos de 1590 a 1630, imagem 26), Arquivo Distrital do Porto; Casamento de João Fernandes e Maria Soares, 23/12/1645, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "13669": {
+   "nome": "Paula Vicente",
+   "notas": [
+    "Vivia na aldeia de Vilar, em Recesinhos, em 1612. O casamento não aparece em Recesinhos entre 1601 e 1612: talvez tenha sido noutra freguesia.",
+    "Era de São Martinho de Recesinhos, Penafiel."
+   ],
+   "fonte": "Batismo do filho Melchior, 1/09/1612, São Martinho de Recesinhos, Penafiel (batismos de 1590 a 1630, imagem 26), Arquivo Distrital do Porto; Casamento de João Fernandes e Maria Soares, 23/12/1645, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "13670": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Morreu viúvo a 8/11/1660 e foi sepultado dentro da igreja de Constance. Foi o genro, João Fernandes, quem deu a oferta do enterro: 600 réis.",
+    "Teve também um filho, António, batizado em Constance em setembro de 1622.",
+    "Vivia na Aldeia de Constance, no Marco de Canaveses."
+   ],
+   "fonte": "Óbito de Manuel Gonçalves, 8/11/1660, Constance, Marco de Canaveses (óbitos de 1590 a 1699, imagem 27), Arquivo Distrital do Porto; Batismo de António, setembro de 1622, Constance, Marco de Canaveses (batismos de 1590 a 1699, imagem 30), Arquivo Distrital do Porto; Casamento de João Fernandes e Maria Soares, 23/12/1645, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "13671": {
+   "nome": "Antónia Soares",
+   "notas": [
+    "Muito provável: morreu a 11/04/1629. O registo diz só «Antónia Soares, de Constance», sem o nome do marido.",
+    "No primeiro casamento da filha, em 1640, o padre parece ter escrito «Maria Soares» como nome da mãe. O registo de 1645 e o batismo de 1622 dizem Antónia.",
+    "Teve também um filho, António, batizado em Constance em setembro de 1622.",
+    "Vivia na Aldeia de Constance. Já tinha morrido em 1645. O apelido Soares passou dela para a filha, a neta e o bisneto."
+   ],
+   "fonte": "Óbito de Antónia Soares, 11/04/1629, Constance, Marco de Canaveses (óbitos de 1590 a 1699, imagem 11), Arquivo Distrital do Porto; Casamento de Bernardo da Costa e Maria Soares, 2/07/1640, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto; Batismo de António, setembro de 1622, Constance, Marco de Canaveses (batismos de 1590 a 1699, imagem 30), Arquivo Distrital do Porto; Casamento de João Fernandes e Maria Soares, 23/12/1645, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "13676": {
+   "nome": "Isidoro Moreira",
+   "notas": [
+    "Era de Santo Isidoro, Marco de Canaveses: tinha o nome do santo da freguesia."
+   ],
+   "fonte": "Casamento de Brás Moreira e Maria de Sousa, 25/08/1641, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "13677": {
+   "nome": "Francisca Romã",
+   "notas": [
+    "Era de Santo Isidoro, Marco de Canaveses."
+   ],
+   "fonte": "Casamento de Brás Moreira e Maria de Sousa, 25/08/1641, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "13678": {
+   "nome": "Filipe de Sousa",
+   "notas": [
+    "Teve outra filha fora do casamento, Catarina de Sousa, que casou em Constance a 4/02/1646. A mãe dela era Maria João.",
+    "Não era casado com a mãe da filha, Maria. É o Sousa mais antigo deste ramo; o registo não lhe dá nenhum título."
+   ],
+   "fonte": "Casamento de Silvestre Francisco e Catarina de Sousa, 4/02/1646, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagens 11 e 12), Arquivo Distrital do Porto; Casamento de Brás Moreira e Maria de Sousa, 25/08/1641, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "13679": {
+   "nome": "Maria (sem apelido no registo)",
+   "notas": [
+    "Talvez se chamasse Maria João: era esse o nome da mãe de Catarina de Sousa, outra filha de Filipe de Sousa. Falta um registo que prove que era a mesma mulher.",
+    "Era solteira quando teve a filha, Maria de Sousa."
+   ],
+   "fonte": "Casamento de Silvestre Francisco e Catarina de Sousa, 4/02/1646, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagens 11 e 12), Arquivo Distrital do Porto; Casamento de Brás Moreira e Maria de Sousa, 25/08/1641, Constance, Marco de Canaveses (casamentos de 1591 a 1699, imagem 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  "14500": {
+   "nome": "Domingos Vaz",
+   "notas": [
+    "Muito provável: foi batizado a 6/12/1609, em Codeçoso. Batem o nome, a freguesia e a idade, e «o novo» devia distingui-lo do pai, que tinha o mesmo nome.",
+    "Teve pelo menos dois filhos: Domingas, batizada em 1637, e Álvaro, em 1642. A Domingas casou em 1652, com 15 anos.",
+    "Vivia no lugar de Abrecovo, em Codeçoso, Celorico de Basto. Chamavam-lhe «o novo», para o distinguir de outro Domingos Vaz.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de Domingos, 6/12/1609, Codeçoso, Celorico de Basto (batismos de 1609 a 1718, imagem 2), Arquivo Distrital de Braga; Batismo de Álvaro, 16/11/1642, Codeçoso, Celorico de Basto (batismos de 1609 a 1718, imagem 20), Arquivo Distrital de Braga; Casamento da filha Domingas, 30/11/1652, Codeçoso (casamentos de 1626 a 1721, imagem 28), Arquivo Distrital de Braga; Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
+  },
+  "14501": {
+   "nome": "Domingas João",
+   "notas": [
+    "Vivia no lugar de Abrecovo, em Codeçoso, Celorico de Basto.",
+    "O nome estava ilegível no casamento do filho, em 1662. O batismo dele, em 1642, resolveu a dúvida.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de Álvaro, 16/11/1642, Codeçoso, Celorico de Basto (batismos de 1609 a 1718, imagem 20), Arquivo Distrital de Braga; Casamento da filha Domingas, 30/11/1652, Codeçoso (casamentos de 1626 a 1721, imagem 28), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013185"
+  },
+  "14502": {
+   "nome": "Domingos João",
+   "notas": [
+    "Vivia em Aboim. Teve pelo menos três filhos: Maria, Ângela e mais um, batizado em 1663.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
+  },
+  "14503": {
+   "nome": "Benta Lopes",
+   "notas": [
+    "Já tinha morrido em 1676, quando a filha Ângela casou.",
+    "Deve ser a Benta Lopes que morreu em Aboim a 8/08/1669, segundo a transcrição do arquivo.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Casamento de Álvaro Coelho e Maria Lopes, 12/07/1662, Aboim, Amarante (casamentos de 1658 a 1706, imagem 5), Arquivo Distrital do Porto; Casamento de Manuel Pereira e Ângela Domingas, 27/05/1676, Aboim, Amarante (casamentos de 1658 a 1706, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/37a9f5da9c284a3c88b9dab815f34a8a"
+  },
+  "15124": {
+   "nome": "Sebastião Carvalho",
+   "notas": [
+    "Era do lugar da Longra, em Telões, Amarante. Casou a 25 de agosto de 1625; o registo chama-lhe «Bastião».",
+    "A irmã Helena casou em maio de 1626 e o irmão António em outubro de 1625."
+   ],
+   "fonte": "casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15125": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Casou em Telões, Amarante, a 25 de agosto de 1625. O lugar dela, que se lê «Catatém», é o mesmo onde o casal vivia em 1654."
+   ],
+   "fonte": "casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5); casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15126": {
+   "nome": "Manuel João",
+   "notas": [
+    "Vivia na Covilhã, em Telões, Amarante. Casou duas vezes."
+   ],
+   "fonte": "casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15127": {
+   "nome": "Catarina Coelha",
+   "notas": [
+    "Vivia na Covilhã, em Telões, Amarante. Foi a segunda mulher de Manuel João.",
+    "O nome vem abreviado, «C.na». A neta teve o mesmo nome."
+   ],
+   "fonte": "casamento de Domingos Carvalho e Maria Coelha, maio de 1654, Telões, Amarante (imagem 35)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15148": {
+   "nome": "Gonçalo João",
+   "notas": [
+    "Morreu a 3 de março de 1641, de «parelezia» (paralisia, talvez o que hoje chamamos AVC). Só recebeu a extrema-unção, porque já não se conseguiu confessar.",
+    "Vivia em Rio Mau, Telões, Amarante. Já tinha morrido em setembro de 1642: o filho António aparece como «filho que ficou» dele.",
+    "Muito provável: a ligação ao António João que casou com Gracia Francisca assenta no nome, no lugar e nas datas."
+   ],
+   "fonte": "Óbito de Gonçalo João, 3/03/1641, Telões, Amarante (óbitos de 1616 a 1658, imagem 37), Arquivo Distrital do Porto; Batismo de João, 18/09/1642, Telões, Amarante (batismos de 1620 a 1653, imagem 93), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6597323ccaf9407b8f440311eeaca796"
+  },
+  "16388": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "De Beiriz. Tinha um filho em idade de casar em 1624, por isso deve ter nascido no século XVI."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "16389": {
+   "nome": "Andresa Martins",
+   "notas": [
+    "De Beiriz."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "16390": {
+   "nome": "Amador Luís",
+   "notas": [
+    "De Beiriz. Tinha uma filha em idade de casar em 1624, por isso deve ter nascido no século XVI.",
+    "A 15 de julho de 1613 batizou outra filha, Maria."
+   ],
+   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
+  },
+  "16391": {
+   "nome": "Isabel Antónia",
+   "notas": [
+    "De Beiriz. Teve uma filha, Maria, em 1613."
+   ],
+   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
+  },
+  "26804": {
+   "nome": "Gonçalo Álvares",
+   "notas": [
+    "Da freguesia de Santa Maria de Revinhade, Felgueiras.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "26805": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Da freguesia de Santa Maria de Revinhade, Felgueiras.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "26806": {
+   "nome": "António Pires",
+   "notas": [
+    "Tinha também um filho, António, que foi padrinho em junho de 1599.",
+    "Vivia em Valdomar, Rande. Casou duas filhas na mesma igreja: a Madalena em 1614 e a Clara em 1617.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Brites, 27/06/1599, Rande, Felgueiras (batismos de 1565 a 1658, imagem 14), Arquivo Distrital do Porto; Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "26807": {
+   "nome": "Madalena Sodré",
+   "notas": [
+    "De Rande. É a Sodré mais antiga da árvore: uma filha e uma neta voltaram a usar o apelido.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "27060": {
+   "nome": "Gonçalo Álvares",
+   "notas": [
+    "Da freguesia de Santa Maria de Revinhade, Felgueiras.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "27061": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Da freguesia de Santa Maria de Revinhade, Felgueiras.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "27062": {
+   "nome": "António Pires",
+   "notas": [
+    "Tinha também um filho, António, que foi padrinho em junho de 1599.",
+    "Vivia em Valdomar, Rande. Casou duas filhas na mesma igreja: a Madalena em 1614 e a Clara em 1617.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Batismo de Brites, 27/06/1599, Rande, Felgueiras (batismos de 1565 a 1658, imagem 14), Arquivo Distrital do Porto; Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "27063": {
+   "nome": "Madalena Sodré",
+   "notas": [
+    "De Rande. É a Sodré mais antiga da árvore: uma filha e uma neta voltaram a usar o apelido.",
+    "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
+   ],
+   "fonte": "Casamento de João Álvares e Clara Antónia, 9/01/1617, Rande, Felgueiras (casamentos de 1565 a 1658, imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b2841bb37f7a49deb1c29507e5d1ae78"
+  },
+  "27332": {
+   "nome": "Fernão António",
+   "notas": [
+    "A mulher chamava-se Maria Pires: o nome vem no casamento da filha Catarina, a 25/11/1607.",
+    "Em Croca batizou o filho Gaspar, a 10/10/1588, e outra criança, a 25/05/1594. Os dois registos dizem que era do lugar do Ribeiro, mas nenhum dá o nome da mulher.",
+    "Vivia no lugar do Ribeiro, em Croca, Penafiel. No casamento do filho, em 1620, o padre deixou em branco o nome da mulher.",
+    "Muito provável: depende da ligação de Domingos Ribeiro à filha Maria Soares."
+   ],
+   "fonte": "Casamento de Baltasar Vaz e Catarina António, 25/11/1607, Croca, Penafiel (casamentos de 1604 a 1649, imagem 16), Arquivo Distrital do Porto; Batismos de Gaspar, 10/10/1588, e de outra criança, 25/05/1594, Croca, Penafiel (batismos de 1587 a 1649, imagens 3 e 8), Arquivo Distrital do Porto; Casamento de Domingos Ribeiro e Ana Soares, 12/01/1620, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "27333": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Mulher de Fernão António, do lugar do Ribeiro, em Croca, Penafiel.",
+    "Em 1620, no casamento do filho Domingos, o padre deixou o nome dela em branco. Aparece no casamento da filha Catarina, em 1607.",
+    "Muito provável: supõe que Domingos e Catarina eram filhos da mesma mãe."
+   ],
+   "fonte": "Casamento de Baltasar Vaz e Catarina António, 25/11/1607, Croca, Penafiel (casamentos de 1604 a 1649, imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4a9ae78ae0b948c0bfd4d3e477a85225"
+  },
+  "27334": {
+   "nome": "António Soares",
+   "notas": [
+    "Em 1603, o bispo do Porto crismou-lhe duas filhas, Ana e Maria. Nessa lista é o único António Soares de Vila Boa.",
+    "Um António Soares, de Vila Boa, morreu a 29 de julho de 1642. Pode ser ele, já com mais de 70 anos, mas o registo não diz a idade nem a família.",
+    "Muito provável: é o António Soares que casou a 17/08/1592, filho de Francisco Fernandes. A filha Ana nasceu catorze meses depois. Em 1607 foi testemunha no casamento do meio-irmão, Paulo Fernandes.",
+    "Vivia em Vila Boa de Quires, Marco de Canaveses, em 1620.",
+    "Muito provável: assenta em Ana Soares ser a mesma pessoa no casamento de 1620 e no da filha, em 1644."
+   ],
+   "fonte": "Crismados de Vila Boa de Quires, 5/08/1603 (crismados de 1594 a 1625, imagens 6 e 7), Arquivo Distrital do Porto; Óbito de António Soares, 29/07/1642, Vila Boa de Quires, Marco de Canaveses (óbitos de 1586 a 1646, imagem 12), Arquivo Distrital do Porto; Casamentos de António Soares, 17/08/1592, e de Paulo Fernandes, 12/11/1607, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagens 6 e 12), Arquivo Distrital do Porto; Casamento de Domingos Ribeiro e Ana Soares, 12/01/1620, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "27335": {
+   "nome": "Catarina da Costa",
+   "notas": [
+    "Mulher de António Soares. Vivia em Vila Boa de Quires, Marco de Canaveses, em 1620.",
+    "Muito provável: assenta em Ana Soares ser a mesma pessoa no casamento de 1620 e no da filha, em 1644."
+   ],
+   "fonte": "Casamento de Domingos Ribeiro e Ana Soares, 12/01/1620, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "29000": {
+   "nome": "Domingos Vaz",
+   "notas": [
+    "Pai e filho tinham o mesmo nome. Vivia em Codeçoso, Celorico de Basto.",
+    "Batizou pelo menos dois filhos: Domingas, a 19/11/1606, e Domingos, a 6/12/1609.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de Domingos, 6/12/1609, Codeçoso, Celorico de Basto (batismos de 1609 a 1718, imagem 2), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013185"
+  },
+  "29001": {
+   "nome": "Isabel Gonçalves",
+   "notas": [
+    "Vivia em Codeçoso, Celorico de Basto.",
+    "Muito provável: depende da ligação de José da Silva a esta família, porque falta o batismo dele."
+   ],
+   "fonte": "Batismo de Domingos, 6/12/1609, Codeçoso, Celorico de Basto (batismos de 1609 a 1718, imagem 2), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013185"
+  },
+  "30248": {
+   "nome": "Salvador Rodrigues",
+   "notas": [
+    "Casou duas vezes; Catarina foi a segunda mulher. Em 1611 já casava uma filha dos dois, Maria.",
+    "Era do lugar da Longra, em Telões, Amarante. Já tinha morrido em agosto de 1625.",
+    "Deve ter nascido ainda no século XVI, porque três filhos casaram em 1625 e 1626."
+   ],
+   "fonte": "casamento da filha Maria Carvalha, 11/04/1611, Telões, Amarante (livro de 1590 a 1623, imagem 11); casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30249": {
+   "nome": "Catarina Carvalha",
+   "notas": [
+    "Era a segunda mulher de Salvador, segundo o registo de casamento da filha Maria, em 1611.",
+    "Vivia na Longra, em Telões, Amarante, em 1625. O apelido Carvalho deste ramo vem dela, não do marido."
+   ],
+   "fonte": "casamento da filha Maria Carvalha, 11/04/1611, Telões, Amarante (livro de 1590 a 1623, imagem 11); casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30250": {
+   "nome": "Francisco Gonçalves",
+   "notas": [
+    "Vivia em Telões, Amarante. Já tinha morrido em agosto de 1625."
+   ],
+   "fonte": "casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30251": {
+   "nome": "Catarina Gonçalves",
+   "notas": [
+    "Vivia em Telões, Amarante, em 1625."
+   ],
+   "fonte": "casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "54668": {
+   "nome": "Francisco Fernandes",
+   "notas": [
+    "Morreu a 21 de abril de 1593, em Vila Boa. Uns dias antes pediu à mulher que fizesse pela alma dele o mesmo que ele fizera pela dela, e deixou-a a cuidar do testamento. A viúva, Margarida Dias, morreu a 11 de março de 1599.",
+    "Vivia em Vila Boa, em Vila Boa de Quires. Casou duas vezes: com Ana Soares e depois com Margarida Dias. Já tinha morrido em novembro de 1607.",
+    "Com Ana Soares teve pelo menos cinco filhos: Francisco, Gaspar, Baltasar, Jerónimo e António. Todos usaram o apelido da mãe.",
+    "Muito provável: depende de o António Soares que casou em 1592 ser o pai da nossa Ana Soares."
+   ],
+   "fonte": "Óbito de Francisco Fernandes, 21/04/1593, Vila Boa de Quires, Marco de Canaveses (óbitos de 1586 a 1646, imagem 21), Arquivo Distrital do Porto; Casamentos de Francisco Soares, 29/10/1589, António Soares, 17/08/1592, e Paulo Fernandes, 12/11/1607, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagens 4, 6 e 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "54669": {
+   "nome": "Ana Soares",
+   "notas": [
+    "Primeira mulher de Francisco Fernandes. Já tinha morrido em outubro de 1589, quando o filho Francisco casou. A neta Ana, nascida em 1593, ficou com o nome dela.",
+    "Muito provável: o registo de 1607 diz que António Soares era só meio-irmão do filho da segunda mulher."
+   ],
+   "fonte": "Casamentos de Francisco Soares, 29/10/1589, António Soares, 17/08/1592, e Paulo Fernandes, 12/11/1607, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagens 4, 6 e 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  }
+ },
+ "pistas": [
+  {
+   "titulo": "O casamento borrado de Chelo",
+   "grau": "Por provar",
+   "texto": "Um Francisco João, de Chelo, casou em Arnoia a um 27 de setembro, por volta de 1682. Deve ser o avô da Rosa, mas a tinta alastrou e não se lê o nome da noiva nem o dos pais.",
+   "fonte": "Casamento de Francisco João, Arnoia (casamentos de 1660 a 1693, imagem 31), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004932"
+  },
+  {
+   "titulo": "A família de Rio Mau, em 1595",
+   "grau": "Por provar",
+   "texto": "A 5/06/1595, em Telões, João Gonçalves, filho de outro João Gonçalves, de Rio Mau, casou com Filipa Carvalha, do lugar de Freitas. O nosso Gonçalo João também era de Rio Mau, e «João» pode ser o nome do pai usado como apelido, como era costume. Podia ser filho ou irmão do noivo, mas falta o batismo dele: o livro salta de janeiro de 1593 para março de 1596.",
+   "fonte": "Casamentos de 1590 a 1623 (imagem 32) e batismos de 1592 a 1619 (imagens 2 a 33), Telões, Amarante, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5ae0610f6e01425092633fe2f20a59dd"
+  },
+  {
+   "titulo": "Isabel ou Catarina da Costa?",
+   "grau": "Provável",
+   "texto": "António Soares, de Vila Boa, casou a 17/08/1592 com Isabel da Costa, de Rosém, filha de Pedro da Costa. Mas no casamento da filha Ana, em 1620, o padre chama à mãe Catarina da Costa. O batismo da Ana, em 1593, não diz o nome da mãe. Procurei a morte da Isabel de 1593 até ao casamento da Ana, em janeiro de 1620, e um segundo casamento dele entre 1599 e 1618, e não encontrei nenhum dos dois. Na lista de crismados de 1603 só há um António Soares em Vila Boa, com as filhas Ana e Maria. Tudo aponta para uma só mulher e um engano no nome, mas falta um registo que o diga. Por isso Pedro da Costa ainda não entra na árvore. Os livros de Rosém não ajudaram: não vi lá o nome dele nem o da Isabel.",
+   "fonte": "Casamentos de 17/08/1592 e 12/01/1620 (casamentos de 1587 a 1645, imagens 6 e 19) e batismo de 7/10/1593 (batismos de 1586 a 1646, imagem 32), Vila Boa de Quires, Marco de Canaveses, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  {
+   "titulo": "Os Soares, de Andrães",
+   "grau": "Por provar",
+   "texto": "Antónia Soares, de Constance, pode ter vindo de Andrães, uma aldeia da freguesia vizinha de Santo Isidoro. Era lá que vivia Baltasar Soares, tio da filha dela, e em junho de 1598 vivia lá também uma Maria Soares, casada com Domingos Delgado. Falta um registo que ligue a Antónia a esta família. O casamento dela pode nunca ter sido escrito: em outubro de 1612, o visitador da Igreja queixou-se de que há muitos anos não se registavam casamentos em Santo Isidoro.",
+   "fonte": "Batismos de 1592 a 1626 (imagem 16) e casamentos de 1594 a 1626 (imagem 2), Santo Isidoro, Marco de Canaveses; casamentos de 1591 a 1699 (imagem 11), Constance, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c0bedf75cb52433e8c51b1e38213ff87"
+  },
+  {
+   "titulo": "Os pais de Maria Carvalha, do Combe",
+   "grau": "Por provar",
+   "texto": "Há duas candidatas no mesmo lugar. Uma Maria, filha de Francisco Carvalho, foi madrinha em 1665. Outra Maria, filha de Pedro Francisco, foi batizada a 29/01/1668 e teria 23 anos no casamento de 1691. Os registos não chegam para escolher.",
+   "fonte": "Batismos de Telões, Amarante, de 1652 a 1679 (imagens 61 e 74), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1287fc9ff0494c7e85d52429e4f18006"
+  },
+  {
+   "titulo": "Os pais de Isidoro Moreira",
+   "grau": "Por provar",
+   "texto": "A 29/10/1611, em Santo Isidoro, Marco de Canaveses, foi padrinho um «Isidro do Bairro», filho de João Moreira e de Maria, solteira. Pode ser o Isidoro Moreira da árvore, pai de Brás. Falta prova: em 1624 vivia na mesma freguesia um Isidoro, ao que parece também Moreira, com outra mulher, de apelido Gonçalves.",
+   "fonte": "Batismos de Santo Isidoro, Marco de Canaveses, de 1592 a 1626 (imagens 21 e 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3c451d687cf84a5eb9df722d8807cb98"
+  },
+  {
+   "titulo": "Pedro Teixeira e Benta Ribeira, da Póvoa",
+   "grau": "Por provar",
+   "texto": "Podem ser os pais de Luís Teixeira (ramo da avó Arminda). Viviam no mesmo lugar, a Póvoa, na Chapa, e em 1668 batizaram lá um filho, Domingos. A filha Isabel Teixeira, viúva da Póvoa, pode ser a Isabel que foi madrinha de um filho do Luís em 1705. Falta o batismo do Luís.",
+   "fonte": "Batismo na Chapa, Amarante, 7/09/1668 (batismos de 1606 a 1690, imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03ecda2cfbd743188d5a671c47dd85de"
+  },
+  {
+   "titulo": "António Vaz e Lucrécia Fernandes, da Vinca",
+   "grau": "Provável",
+   "texto": "Podem ser os pais de Gonçalo Vaz (ramo do avô António). Viviam no mesmo lugar, a Vinca, em Casais, e batizaram filhos entre 1589 e 1608. Um João e uma Catarina, irmãos, foram padrinhos de um filho do Gonçalo, e este casal teve filhos com esses nomes. Falta o batismo do Gonçalo: o livro tem falhas nesses anos.",
+   "fonte": "Batismos em Casais, Lousada, 1589 a 1630 (imagens 4, 15, 19 e 41), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/403178e51eed47118ff890c4f566006f"
+  },
+  {
+   "titulo": "O padre Manuel Rodrigues seria «Pereira»?",
+   "grau": "Por provar",
+   "texto": "Em janeiro de 1691, o arquivo de Braga regista uma licença de dois anos a favor do padre Manuel Rodrigues Pereira, da vila de Amarante. O nome e a terra batem com os do avô de Manuel José Rodrigues, mas o nome é comum e falta um documento que os ligue.",
+   "fonte": "Demissória, 3/01/1691, Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1260795"
+  },
+  {
+   "titulo": "Os Teixeira da Quintela",
+   "grau": "Por provar",
+   "texto": "Em junho de 1712, Jacinto Teixeira, filho de João Teixeira e Ana Gonçalves, casou em Borba da Montanha com Juliana Gonçalves, da Quintela. O nosso Domingos Teixeira também vivia na Quintela, por isso podem ser irmãos. O João e a Ana já lá viviam em 1687, quando batizaram uma filha, Maria; o Jacinto foi batizado em março de 1693. O batismo do Domingos ainda não apareceu.",
+   "fonte": "Casamento em Borba da Montanha, junho de 1712 (casamentos de 1693 a 1719, imagem 21), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1012975"
+  },
+  {
+   "titulo": "Os Cunha Moniz de Caíde: uma família com padres",
+   "grau": "Por provar",
+   "texto": "A nossa Ana da Cunha Moniz vivia em Caíde de Rei na primeira metade do século XVIII. Na mesma freguesia havia uma família com os mesmos apelidos e vários candidatos a padre: Paulo da Cunha Moniz (1723), filho de Paulo da Cunha Macedo, e António Moniz Cerqueira (1673), filho de Lourenço da Cunha Abreu. Em 1729, António da Cunha Moniz de Macedo era abade de Toutosa. Já se sabe que a Ana era filha do reverendo Alexandre da Cunha, reitor de Meinedo. Em 1666, já vigário de Meinedo, ele batizou e apadrinhou em Caíde a Sebastiana, filha do Lourenço da Cunha de Abreu: eram famílias próximas. Falta provar o parentesco. Em 1632 os padres de Caíde chamavam-se Gaspar da Cunha de Carvalho e António Moniz Cerqueira; um deles pode ser o pai do Alexandre, mas ainda é só um palpite. No casamento do Lourenço, o pai dele chama-se António, mas o apelido está cortado pela margem rasgada. Como um filho do Lourenço se chamou António Moniz Cerqueira, talvez fosse o próprio reitor.",
+   "fonte": "processos de padre de 1673 e 1723 e provisão de 1729, Arquivo Distrital de Braga; batismos de Caíde de Rei de 1632 a 1673 (imagens 5 e 19 a 27)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1743052"
+  },
+  {
+   "titulo": "A casa com capela em Refojos de Basto",
+   "grau": "Por provar",
+   "texto": "Em 1707, António Leite Pereira e D. Maria Joana Osório de Vasconcelos, de Refojos de Basto, tinham um filho, Mateus Mendes de Vasconcelos Alvim, com processo para padre. Em 1728, ela já era viúva e tinha capela própria. A família juntava os apelidos Leite e Vasconcelos, os mesmos de Ana Maria Leite e do pai, Carlos Manuel de Vasconcelos, também de Refojos. Pode ser a mesma família, mas ainda não há registo que o prove.",
+   "fonte": "Processo de Mateus Mendes de Vasconcelos Alvim, 1707, Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1355333"
+  },
+  {
+   "titulo": "O dono de casas na Foz",
+   "grau": "Por provar",
+   "texto": "Um Manuel Gonçalves da Costa aparece como dono de casas em obras na Rua de São João da Foz (1936), na Travessa de Antero de Quental (1937) e na Rua do Montebelo, na Foz (1949). Podem ser pessoas diferentes com o mesmo nome.",
+   "fonte": "Licença de 1936, Rua de São João da Foz",
+   "url": "https://gisaweb.cm-porto.pt/units-of-description/documents/113722/"
+  },
+  {
+   "titulo": "O filho Júnior na Rua do Carriçal",
+   "grau": "Provável",
+   "texto": "Em 1933, Manuel Gonçalves da Costa Júnior pediu licença para reparar o prédio n.º 75 da Rua do Carriçal, no Porto. A obra foi do mestre Manuel Pereira de Sá. O avô Manuel conta que o avô dele morava nesta rua.",
+   "fonte": "Licença de obra 544/1933",
+   "url": "https://gisaweb.cm-porto.pt/units-of-description/documents/108463/"
+  },
+  {
+   "titulo": "Um Joaquim mais antigo na Foz",
+   "grau": "Por provar",
+   "texto": "Um Joaquim Gonçalves da Costa fez obras em muros na Foz do Douro entre 1878 e 1911. É cedo demais para ser o bisavô, mas pode ser um parente mais velho.",
+   "fonte": "Licença de 1911, Rua do Padre Luís Cabral",
+   "url": "https://gisaweb.cm-porto.pt/units-of-description/documents/109422/"
+  }
+ ],
+ "historias": [
+  {
+   "titulo": "O avô padre que desapareceu dos registos",
+   "grau": "Documentado",
+   "texto": "António José Garcia, da Infesta, em Aveleda, batizou pelo menos oito filhos. Nos três primeiros batismos, até 1758, o avô é «o Padre Manuel Garcia» e a avó, Guiomar de Sousa, é viúva. A partir de 1760 escreve outro pároco: o avô deixa de aparecer e a avó passa a «solteira». O apelido Garcia, esse, ficou na família.",
+   "fonte": "Batismos de Maria (1755), Custódio (1757), Caetano José (1758), Custódia (1760), Manuel (1761), José Caetano (1763), Ana (1764) e Maria (1767), Aveleda, Lousada (batismos de 1748 a 1795, imagens 44, 51, 60, 68, 73, 79, 82 e 89), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/99fca80370cb40abb8b30ff41f2dba7f"
+  },
+  {
+   "titulo": "O nome que o padre deixou em branco",
+   "grau": "Provável",
+   "texto": "Em 1620, no casamento de Domingos Ribeiro, o padre não escreveu o nome da mãe do noivo e deixou o espaço vazio. O nome estava noutra freguesia: em 1607, quando a filha Catarina casou em Croca, outro padre escreveu que a mulher de Fernão António era Maria Pires.",
+   "fonte": "Casamento de Baltasar Vaz e Catarina António, 25/11/1607, Croca, Penafiel (casamentos de 1604 a 1649, imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4a9ae78ae0b948c0bfd4d3e477a85225"
+  },
+  {
+   "titulo": "O dia em que o bispo crismou a Ana",
+   "grau": "Documentado",
+   "texto": "A 5 de agosto de 1603, o bispo do Porto, D. Frei Gonçalo de Morais, visitou a igreja de Constance e crismou dezenas de crianças da freguesia vizinha, Vila Boa de Quires. Entre elas iam Ana Soares, de 9 anos, e a irmã Maria. Ana é antepassada direta do avô António. Algumas crianças mudaram de nome nesse dia: o padre anotou como se chamavam antes.",
+   "fonte": "Crismados de Vila Boa de Quires, 5/08/1603 (crismados de 1594 a 1625, imagens 6 e 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/34ee7b15310a428fb1a3ccdb34b8f47c"
+  },
+  {
+   "titulo": "O casamento de um escravo",
+   "grau": "Documentado",
+   "texto": "A 11 de dezembro de 1592 casou em Vila Boa de Quires António Fernandes, escravo de Paulo Vieira, com Maria Fernandes, da mesma freguesia. Casaram sem os banhos lidos, diante do vigário-geral, que mandou escrever no livro que estavam legitimamente casados. O registo vem logo abaixo do casamento de António Soares, antepassado do avô António, na mesma página.",
+   "fonte": "Casamento, 11/12/1592, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  {
+   "titulo": "A madrinha de 12 anos",
+   "grau": "Documentado",
+   "texto": "D. Inês, filha do senhor da quinta de Vila Boa, foi madrinha de Ana Soares em outubro de 1593. Morreu a 16 de agosto de 1598, com 17 anos, e o pai, Mateus Mendes de Carvalho, já tinha morrido. Por isso, no batizado, teria uns 12 anos.",
+   "fonte": "Batismo de Ana, 7/10/1593 (batismos de 1586 a 1646, imagem 32), e óbito de D. Inês, 16/08/1598 (óbitos de 1586 a 1646, imagem 25), Vila Boa de Quires, Marco de Canaveses, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/88c25022f21746cfb1c075e22d389a98"
+  },
+  {
+   "titulo": "A casa dos Carneiros e os Soares",
+   "grau": "Documentado",
+   "texto": "Durante mais de 60 anos, a família da quinta de Vila Boa aparece nos registos dos Soares. A 29/10/1589, Francisco Soares casou com Francisca da Mota, que se dizia filha de um padre, e D. Maria Rangel foi testemunha. Em 1593, o marido dela, Mateus Mendes de Carvalho, foi padrinho de uma Ana, filha de António Soares. Em 1650, o filho deles, Duarte Carneiro Rangel, foi padrinho de Filipe Soares. Nessa casa havia também pessoas escravizadas: em novembro de 1593 foi batizada outra Ana, filha de Antónia, escrava de Mateus Mendes.",
+   "fonte": "Casamentos de 1587 a 1645 (imagem 4), batismos de 1586 a 1646 (imagem 32) e de 1646 a 1692 (imagem 15), Vila Boa de Quires, Marco de Canaveses, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/da3ad049228845cbaf239130ced3b600"
+  },
+  {
+   "titulo": "O padrinho era fidalgo",
+   "grau": "Provável",
+   "texto": "Filipe Soares, antepassado do avô António, nasceu em 1650 em Vila Boa de Quires. O padrinho foi Duarte Carneiro Rangel e a madrinha D. Jerónima Teles, filha dele. É muito provavelmente o homem a quem o rei entregou em 1643 a administração de um morgado, por morte do cunhado, Teles Machado. A família do Filipe era próxima dessa casa, mas ser afilhado não é ser parente: isto não prova sangue nobre.",
+   "fonte": "Batismo de Filipe, 3/05/1650, Vila Boa de Quires, Marco de Canaveses (batismos de 1646 a 1692, imagem 15), Arquivo Distrital do Porto; Alvará de 16/09/1643, Registo Geral de Mercês, Torre do Tombo",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ddca599da9c04c3a955a53019afa3fc0"
+  },
+  {
+   "titulo": "Viúva aos dois anos de casada",
+   "grau": "Documentado",
+   "texto": "Maria Soares, de Constance, casou em julho de 1640 com Bernardo da Costa. Ele morreu em setembro de 1642. Seis meses depois, o filho António foi batizado em casa, à pressa, já sem pai. No Natal de 1645 ela casou com João Fernandes, e é desse casamento que vens.",
+   "fonte": "Casamentos de 1591 a 1699 (imagens 10 e 11), batismos de 1590 a 1699 (imagem 53) e óbitos de 1590 a 1699 (imagem 17), Constance, Marco de Canaveses, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/19b5821b320d417f941357930b2ea228"
+  },
+  {
+   "titulo": "O tenente e a vizinha",
+   "grau": "Documentado",
+   "texto": "Em abril de 1678, Inácia, solteira, de Rio Mau, em Telões, batizou o filho Manuel e disse ao padre que o pai era o tenente António Moreira, do mesmo lugar. Ele já era tenente em 1669. Acabaram por casar, e a filha Ana Moreira é antepassada da avó Arminda.",
+   "fonte": "Batismo de Manuel, 17/04/1678, Telões, Amarante (batismos de 1652 a 1679, imagem 129), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1287fc9ff0494c7e85d52429e4f18006"
+  },
+  {
+   "titulo": "O neto do padre de Amarante",
+   "grau": "Documentado",
+   "texto": "Em janeiro de 1755, ao batizar um menino chamado João, o pároco de Aboim escreveu sem rodeios que o avô paterno era «o padre Manuel Rodrigues», da vila de Amarante, e a avó uma Rosária, de Gatão. O irmão do João, Manuel José, é antepassado direto da avó Arminda. No batismo do José, em 1707, o pai ficou por dizer: «filho de Rosária, dos Vales». Só no casamento dele, em 1730, é que o nome do padre aparece escrito.",
+   "fonte": "Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6b69e374cc344d288757e1e8b61b3bd0"
+  },
+  {
+   "titulo": "A última ceia de Maria Simoa",
+   "grau": "Documentado",
+   "texto": "Num domingo, 30 de janeiro de 1611, Maria Simoa ceou com a família no Casal de Além, em Alvarenga, e morreu de repente, duas horas depois de anoitecer. No dia seguinte, o marido, Pero Freire, chamou treze padres para o enterro e deu-lhes esmola e de beber. O padre apontou tudo, até o centeio com que Pero lhe pagou as rezas. Pero viveu até 1628, com mais de noventa anos. São, muito provavelmente, teus antepassados.",
+   "fonte": "Óbito em Alvarenga, 30/01/1611 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/26350b10306b41289eee417262ce466d"
+  },
+  {
+   "titulo": "O padre que já tinha feito esta árvore em 1798",
+   "grau": "Documentado",
+   "texto": "Em 1798, alguém pediu certidões sobre a família de Eugénia Rodrigues Camelo, de Raimonda. O padre foi aos livros antigos e escreveu o nome dela à margem dos casamentos certos: o dos pais, de 1715, e o dos avós, de 1684. Foram essas notas que confirmaram a ligação, mais de duzentos anos depois. Ainda não se sabe para que eram as certidões.",
+   "fonte": "notas à margem dos casamentos de 1684 e 1715, Raimonda (imagens 23 e 36)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
+  },
+  {
+   "titulo": "O capitão e o alferes",
+   "grau": "Documentado",
+   "texto": "Custódio Coelho Torres, de Formentãos, em Penamaior, era capitão. A filha Maria casou com Manuel Coelho Sobrão, que era alferes. Foi a filha deles, Maria Josefa, que em 1800 casou com João de Beça, de Figueiras. O registo não diz em que tropa serviram. Casaram em 1778, e os dois noivos eram filhos de pais que não eram casados. O nome do capitão está lá na mesma, ao lado do da mãe, solteira.",
+   "fonte": "casamento de 22/11/1800, Penamaior, Paços de Ferreira (imagem 15)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
+  },
+  {
+   "titulo": "O padrinho tenente-coronel",
+   "grau": "Documentado",
+   "texto": "Em 1815, João de Beça e Maria Josefa batizaram o filho Manuel Caetano. O padrinho foi Manuel Caetano Machado Pacheco da Silva Rocha, tenente-coronel do Regimento da Maia, e a madrinha a filha dele, Dona Leonor. O menino ficou com o nome do padrinho. Eram gente importante, mas nada diz que fossem parentes.",
+   "fonte": "batismo de 21/02/1815, Figueiras, Lousada (imagem 50)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
+  },
+  {
+   "titulo": "O tio padre que casou duas gerações",
+   "grau": "Documentado",
+   "texto": "Em 1841, o padre Paulino José Álvares Pinheiro casou a irmã Francisca com João de Beça, em Raimonda. Trinta anos depois, em Lustosa, casou o filho deles, Luís, com Emília. São os avós e os pais da bisavó Blandina.",
+   "fonte": "casamentos em Raimonda, 11/10/1841, e Lustosa, 12/01/1871",
+   "url": "https://digitarq.arquivos.pt/documentDetails/138295e71ec44ff4bdac8718aadd71f5"
+  },
+  {
+   "titulo": "O padre que era filho de um padre",
+   "grau": "Documentado",
+   "texto": "A 17/01/1694, em Caíde de Rei, a Ana da Cunha casou com António Dias. O padre escreveu sem rodeios quem era o pai dela: o reverendo Alexandre da Cunha, reitor de Meinedo. A mãe, Maria Morais, era solteira. Em 1657, um Alexandre da Cunha da mesma freguesia tinha pedido dispensa por ser filho de um padre e de mãe solteira. É muito provável que seja o mesmo homem. A Ana não foi a única: uma nota ao fundo de outra página regista mais uma filha dele, de outra mulher solteira. O padrinho foi o padre Leão da Cunha. O ano não está escrito.",
+   "fonte": "casamento de 17/01/1694, Caíde de Rei (imagem 11); dispensa de 6/05/1657, Arquivo Distrital de Braga (descrição 1250396); batismos de Caíde de Rei de 1632 a 1673 (imagem 17)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ad5ff17491af4f3a81b1d24c8352e2ed"
+  },
+  {
+   "titulo": "O passaporte do Inácio",
+   "grau": "Documentado",
+   "texto": "Em 1953, Inácio Cardoso Pinto da Cunha, natural de Aveleda, tratou de um passaporte em Braga. Era filho de António Cardoso da Cunha Moniz e de Joaquina de Jesus, logo irmão do nosso Joaquim Cardoso Pinto da Cunha. O resumo do arquivo não diz para onde ia.",
+   "fonte": "processo de passaporte, 1953, Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1240465"
+  },
+  {
+   "titulo": "Amigos antes de serem família",
+   "grau": "Provável",
+   "texto": "A 17/05/1745, em Aião, casou Manuel Mendes da Costa, irmão da nossa Mariana Teresa. Entre as testemunhas estavam António de Sousa, de Brolhães, e Manuel Teixeira Rebelo, de Alentém: os mesmos nomes e terras de dois antepassados nossos. Trinta e oito anos depois, em 1783, um filho da Mariana casou com uma filha de Manuel Teixeira Rebelo.",
+   "fonte": "casamentos de Aião, 1733 a 1859 (imagem 13); casamentos de Alentém, 1772 a 1831 (imagem 12)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/35fe7a9bdf364f7fbbfa56522159a382"
+  },
+  {
+   "titulo": "O casamento dos primos direitos",
+   "grau": "Documentado",
+   "texto": "Em 1855, Manuel Aires Cardoso e Inácia Maria da Cunha precisaram de dispensa da Igreja para casar. Um batismo de 1823 explica porquê: as mães, Maria Rosa e Ana Maria, eram irmãs, filhas de João Aires e de Ana Maria, do lugar da Infesta, em Aveleda. Este casal entra por isso duas vezes na árvore.",
+   "fonte": "batismo de Manuel, irmão de Inácia, 6/11/1823, Caíde de Rei (batismos de 1822 a 1859, imagem 7)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/40a1b45991d743c9b94ea365fe33977b"
+  },
+  {
+   "titulo": "A Ruiva e as três Marias Soares",
+   "grau": "Documentado",
+   "texto": "Em 1678, em Constance, o padre não escreveu o apelido da mãe do noivo: pôs «Maria a Ruiva». Sete anos depois, Filipe Soares casou na mesma igreja com Maria Soares, e tanto a mãe dele como a mãe dela se chamavam também Maria Soares. Um filho de Filipe casou em 1713 com uma neta da Ruiva.",
+   "fonte": "casamento de Manuel Mendes e Isabel de Sousa, 19/06/1678, Constance, Marco de Canaveses (imagem 20); casamento de Filipe Soares e Maria Soares, 30/04/1685, Constance, Marco de Canaveses (imagem 23)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1094064c655247b89ce41f4c0db59100"
+  },
+  {
+   "titulo": "Dois casamentos entre duas famílias",
+   "grau": "Documentado",
+   "texto": "No verão de 1676, em Oliveira, Amarante, António Luís casou com Maria Ribeira. Duas semanas depois, a irmã dele, Catarina, casou com o irmão dela, Domingos. As duas famílias trocaram filhos e a mãe do António, já viúva, viu casar dois no mesmo verão.",
+   "fonte": "casamento de António Luís e Maria Ribeira, julho de 1676, Oliveira, Amarante (imagem 11)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/70d814dd9d4a4c23ae8ac75d1c34791d"
+  },
+  {
+   "titulo": "A filha do Vasconcelos",
+   "grau": "Documentado",
+   "texto": "Em 1739, Ana Maria Leite casou em Oliveira, Amarante. A mãe, Joana Baptista, era solteira, mas o padre escreveu o nome do pai: Carlos Manuel de Vasconcelos, de Refojos de Basto. O padrinho foi o padre José Lourenço de Vasconcelos, com a mãe, que tinha o mesmo nome da noiva. Parece uma família que a reconhecia, mas falta provar o parentesco.",
+   "fonte": "casamento de António Luís e Ana Maria Leite, 3/05/1739, Oliveira, Amarante (imagem 16)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1c256bb8b87d43289b4a486e02c18850"
+  },
+  {
+   "titulo": "Os primos da Covilhã",
+   "grau": "Documentado",
+   "texto": "Ventura Carvalho e Catarina Coelha casaram em Telões, Amarante, em 1700. Eram primos direitos e só puderam casar com dispensa da Igreja. A Covilhã, neste caso, é um lugar da freguesia, não a cidade.",
+   "fonte": "casamento de 30/09/1700, Telões (imagem 22)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
+  },
+  {
+   "titulo": "O tio reitor de Telões",
+   "grau": "Documentado",
+   "texto": "A família teve padres com o mesmo nome em gerações seguidas. Um Manuel Carvalho Coutinho, filho de Boaventura de Carvalho, tem processo de padre de 1778. Um Manuel Carvalho, sobrinho-neto dele, tem outro de 1811. Em 1844, o reitor Manuel Carvalho Coutinho foi padrinho de Ana Moreira de Carvalho, e o registo diz que era tio dela. Em 1871, um reitor com o mesmo nome batizou Maria, sobrinha de Ana e bisavó da avó Arminda, e foi também o padrinho.",
+   "fonte": "batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante; batismo de Maria, outubro de 1871, Telões",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
+  },
+  {
+   "titulo": "Tibúrcio, o bebé abandonado",
+   "grau": "Documentado",
+   "texto": "Um batismo de 1869, em Fervença, chama «Tibúrcio exposto» ao avô da criança. «Exposto» era o nome dado aos bebés abandonados. Não tinha apelido para deixar: o filho ficou com o Leite da mãe, mas em 1890 ainda lhe chamavam «Tibúrcio». Por este lado a linha acaba aqui, porque os pais dele não são conhecidos.",
+   "fonte": "batismo de António, 6/05/1869, Fervença, Arquivo de Braga (assento n.º 11); casamento, 2/11/1890, Telões, Amarante (assento n.º 13)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  {
+   "titulo": "A filha de Daniel, «o Esquerdo»",
+   "grau": "Muito provável",
+   "texto": "Maria Luísa casou em Moreira do Castelo a 12/12/1784. A mãe, Mariana Fernandes, era solteira. O pai, Daniel Leite Pereira, era casado com outra mulher e vivia num lugar da mesma freguesia. Mesmo assim, o padre escreveu o nome dele no casamento, com a alcunha.",
+   "fonte": "casamentos de 1784, 1785 e 1794, Moreira do Castelo, Arquivo de Braga (imagens 4, 5 e 19)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013479"
+  },
+  {
+   "titulo": "A criada e o capitalista do Rio",
+   "grau": "Documentado; parentesco muito provável",
+   "texto": "Maria Pereira da Silva, de 21 anos, era criada de servir e filha de jornaleiros. A 14 de março de 1889 casou com António Alves Machado, capitalista de 22 anos nascido no Rio de Janeiro. Deve ser irmã do Manuel Pereira da Silva, carpinteiro: os pais têm os mesmos nomes. Em 1893, o casal foi padrinho do António, avô da avó Arminda, e a Maria já aparece como proprietária.",
+   "fonte": "Casamento, 14/03/1889, Moreira do Castelo, Arquivo de Braga (imagem 84)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
+  },
+  {
+   "titulo": "O capitão de Pade de Cima",
+   "grau": "Muito provável",
+   "texto": "Em 1795, Filipe Cardoso, de Pade de Cima, em Meinedo (Lousada), foi padrinho de um neto. O pai do bebé era o capitão Manuel Teixeira, casado com Ana Maria, filha de Filipe. É o primeiro militar com posto que aparece nesta árvore, mas entrou na família pelo casamento.",
+   "fonte": "Batismo de António, 1795, Meinedo (imagem 7)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bfc2e3226e1b44849c91e479293b1c49"
+  },
+  {
+   "titulo": "Um bispo do Porto na família",
+   "grau": "Contado nos papéis da família, parentesco por provar",
+   "texto": "A folha «Padres da família Oliveira» põe D. António Ferreira Gomes, bispo do Porto (1906 a 1989), na família da trisavó Cândida. A folha não diz qual era o parentesco.",
+   "fonte": "Ver a folha",
+   "url": "documentos/padres-familia-oliveira.jpg"
+  },
+  {
+   "titulo": "O padre do Bonfim e as três freiras",
+   "grau": "Papéis da família",
+   "texto": "Abílio Cardoso Pinto da Cunha, irmão do trisavô Joaquim, foi pároco do Bonfim, no Porto. Uma irmã, uma filha e uma sobrinha de Joaquim foram freiras do Sagrado Coração de Maria."
+  },
+  {
+   "titulo": "Há reis na família?",
+   "grau": "Até agora, não",
+   "texto": "A linha Costa já recua até 1624 e a família da mãe do avô António até 1764. Só aparecem pedreiros, lavradores, jornaleiras e lavadeiras. Nenhum registo lido tem título de nobreza. Para provar uma ligação a um rei seria preciso encontrar primeiro uma família nobre num destes ramos."
+  },
+  {
+   "titulo": "Mais de um século na Quintã",
+   "grau": "Documentado",
+   "texto": "A linha Costa viveu no mesmo lugar, a Quintã, em Beiriz, pelo menos de 1751 a 1869. Quem saiu foi o trisavô Manuel, que já casou no Porto em 1896.",
+   "fonte": "Batismo de Manuel, 1782",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  {
+   "titulo": "Brás, o viúvo que voltou a casar",
+   "grau": "Documentado, ligação muito provável",
+   "texto": "Brás Gonçalves era viúvo de Maria Rodrigues. A 16 de junho de 1654 casou em Beiriz com Isabel Gonçalves, filha de Manuel Gonçalves, o «Cascão». Desse casamento veio Francisco, e dele toda a linha Costa.",
+   "fonte": "Casamentos de Beiriz, 1592 a 1655 (imagem 4)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  {
+   "titulo": "Leogarda, mãe solteira",
+   "grau": "Documentado",
+   "texto": "Quando batizou Manuel, em 1782, o padre escreveu que a avó materna era «Leogarda, solteira», de Macieira. Não pôs o nome do avô. A filha dela, Maria Gomes, casou e viveu na Quintã.",
+   "fonte": "Batismo de Manuel, 1782",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  {
+   "titulo": "Pedreiros há mais de 200 anos",
+   "grau": "Documentado",
+   "texto": "António Gonçalves, nascido em Beiriz em 1683, já era pedreiro. No tempo mais próximo, cinco antepassados do avô Manuel também eram: o pai, Joaquim, o avô Manuel Gonçalves da Costa, o outro avô, Domingos Nogueira da Silva, e os bisavós Custódio Gonçalves da Costa e José Ferreira dos Santos. O outro avô era de São Mamede de Infesta. O avô Manuel lembra as pedreiras do Telheiro.",
+   "fonte": "Batismo de Adelina, 1903",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79f01fb8a6be424897dc05546ac8fcd8"
+  },
+  {
+   "titulo": "O leão da Boavista e a cobra de Lourenço Marques",
+   "grau": "Contado pelo avô Manuel, por provar",
+   "texto": "O avô conta que a família trabalhou a pedra do monumento da Boavista, o do leão (1909 a 1951), e de outra estátua «com uma cobra» para Lourenço Marques. Essa estátua existe: parece ser o Padrão de Guerra, de 1935, hoje em Maputo. Ainda não há documento que ligue a família às obras.",
+   "fonte": "Sobre a estátua de Maputo",
+   "url": "https://observador.pt/2014/07/27/quando-grande-guerra-passou-por-mocambique/"
+  },
+  {
+   "titulo": "Quarenta anos em Angola",
+   "grau": "Documentado",
+   "texto": "O avô Manuel chegou a Angola em 1952, com 16 anos. Lá fez a tropa, casou e trabalhou. Em novembro de 1975 a avó Maria já tinha o cartão dos regressados e em 1976 ele tirou papéis no Porto. Mas voltou a Luanda e ainda lá trabalhava em 1992, como chefe da oficina da Blackwood Hodge."
+  },
+  {
+   "titulo": "Batizado em outubro, casado em maio",
+   "grau": "Documentado",
+   "texto": "O avô Manuel só foi batizado aos 25 anos, em Luanda, a 29 de outubro de 1960. Casou na mesma igreja, a de São Paulo, a 6 de maio de 1961. Ele era motorista e a avó Maria, com 18 anos, costureira."
+  },
+  {
+   "titulo": "A Rodésia que ficou por fazer",
+   "grau": "Pedido documentado, resto por confirmar",
+   "texto": "A 28 de dezembro de 1965, os avós Manuel e Maria pediram em Luanda papéis para emigrar para a Rodésia do Sul, o atual Zimbabué. Em novembro de 1973 e 1974 viviam em Luanda. Falta saber se chegaram a ir."
+  },
+  {
+   "titulo": "Um terreno a 24 anos",
+   "grau": "Documentado",
+   "texto": "Em setembro de 1960, o avô Manuel e António Tavares da Costa, ambos tratoristas, prometeram comprar 1.468,75 m² no Cazenga, em Luanda, por 146.875 escudos. A 500 escudos por mês, acabariam de pagar por volta de 1984."
+  },
+  {
+   "titulo": "Os pais em Luanda",
+   "grau": "Documentado",
+   "texto": "A bisavó Adelina morreu em Luanda em 1965. O bisavô Joaquim voltou a casar lá em 1967, com Elsa, e morreu no Porto em 1980. A bisavó Fernanda também vivia em Luanda em 1974.",
+   "fonte": "Batismo de Joaquim, com notas à margem",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6ea8949617a74731bd79b93dbf3775d0"
+  },
+  {
+   "titulo": "Pouca compostura na formatura",
+   "grau": "Documentado na caderneta militar",
+   "texto": "Na tropa, o avô Manuel levou uma repreensão agravada por estar com «pouca compostura» à frente da formatura da 2.ª refeição."
+  },
+  {
+   "titulo": "O chofer que comprou um carro de praça",
+   "grau": "Contado pelo avô Manuel",
+   "texto": "Manuel Gonçalves da Costa Júnior, nascido em 1898, era o irmão mais velho do bisavô Joaquim. Foi chofer do Governo Civil do distrito do Porto e comprou um carro de praça, o táxi da época.",
+   "fonte": "Batismo de Manuel, 1898",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2c08e296512c4eaaa555b442aa167e5c"
+  },
+  {
+   "titulo": "As guias da curva do quartel",
+   "grau": "Contado pela família",
+   "texto": "As guias (lancis) da curva à entrada do quartel do Porto foram colocadas pelo avô Manuel e pelo avô dele. Como o avô Manuel nasceu em 1935, e o avô dele morreu em 1958, a obra deve ser dos anos 40 ou do início dos 50, antes de o avô Manuel ir para Angola. Falta saber que quartel é."
+  },
+  {
+   "titulo": "O verão de 1957",
+   "grau": "Documentado na caderneta da família",
+   "texto": "Arnaldo Manuel nasceu a 10 de julho de 1957. A mãe, Maria Amélia, morreu nesse mesmo mês, com 28 anos. O bebé morreu em setembro, em Telões, Amarante. A avó Maria Arminda tinha 3 anos e a irmã, Maria Elisabete, 4."
+  },
+  {
+   "titulo": "O bisavô que vendia doces",
+   "grau": "Documentado",
+   "texto": "O boletim de sanidade de Adriano Pereira da Silva diz que era vendedor de doces em Moreira, Celorico de Basto."
+  }
+ ],
+ "factos": [
+  "Custódio (1869) e o filho Manuel (1896) assinaram o nome no casamento. As noivas não.",
+  "O 4 de janeiro era o dia de anos da bisavó Adelina. O bisavô Joaquim nasceu a 30 de maio.",
+  "A linha Costa vem de Beiriz, na Póvoa de Varzim, onde está documentada desde 1624.",
+  "O avô António nasceu no Telheiro, o mesmo lugar onde a bisavó Adelina tinha nascido 50 anos antes.",
+  "O avô António junta os dois lados: Cardoso da mãe, Emília, e Bessa do pai, Luís.",
+  "O apelido Costa passa por oito gerações antes do Gonçalo: Pedro, Manuel, Joaquim, Manuel, Custódio, António, Manuel e Domingos (1757). Para trás, eram só Gonçalves.",
+  "A família materna liga Celorico de Basto a Amarante, dois concelhos vizinhos.",
+  "Registar um nascimento em Celorico de Basto custou 20$30 em 1953 e 18$30 em 1957."
+ ],
+ "afastada": "Os Cardoso Bessa de Arouca. O avô António é Cardoso pela mãe e Bessa pelo pai, por isso estes registos deixaram de apontar para ele. Ficam guardados caso apareça outra ligação.",
+ "perguntas": [],
+ "fontes": [
+  {
+   "nome": "Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/",
+   "texto": "livros de batismo, casamento e óbito de Celorico de Basto, a terra da avó Arminda."
+  },
+  {
+   "nome": "Digitarq",
+   "url": "https://digitarq.arquivos.pt/",
+   "texto": "catálogo oficial da Torre do Tombo e dos arquivos distritais. É a fonte principal."
+  },
+  {
+   "nome": "tombo.pt",
+   "url": "https://tombo.pt/",
+   "texto": "atalho para os livros paroquiais, por freguesia."
+  },
+  {
+   "nome": "Arquivo Municipal do Porto",
+   "url": "https://gisaweb.cm-porto.pt/",
+   "texto": "licenças de obra e plantas de ruas."
+  },
+  {
+   "nome": "FamilySearch",
+   "url": "https://www.familysearch.org/pt/",
+   "texto": "registos e árvores. Pede conta gratuita."
+  },
+  {
+   "nome": "MyHeritage",
+   "url": "https://www.myheritage.com.pt/",
+   "texto": "registos e árvores, com partes pagas."
+  },
+  {
+   "nome": "Não abrir pesquisa.adporto.pt",
+   "texto": "este endereço antigo mostrou um falso alerta de vírus a 26/12/2026. Usar o Digitarq."
+  }
+ ]
+};
