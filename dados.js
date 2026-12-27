@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: encontrado o batismo de Rosa Leite, de 1785, com os nomes dos avós. São Manuel Coelho e Januária Leite, de Fundevila, e Custódia Leite, que era solteira.",
   "Avô António: mais duas gerações em Idães, Felgueiras. João Soares Pereira e Maria Mendes casaram em 1700, na capela do Bom Jesus de Barrosas (muito provável).",
   "Avô António: encontrados os quatro avós do capitão da Barrada, no casamento dos pais dele, em Sousela, em 1732.",
   "Avó Arminda: encontrados os pais de Rosa Leite, do Eirô, em Fervença. Chamavam-se Manuel Luís e Maria Leite.",
@@ -2101,12 +2102,14 @@ const DADOS = {
   },
   "467": {
    "nome": "Rosa Leite",
+   "datas": "n. 12/09/1785",
    "notas": [
+    "Foi batizada como Rosa Maria, a 15 de setembro de 1785. Casou já com 36 anos.",
     "Casou a 1 de fevereiro de 1822, em Fervença, com Domingos de Sousa, de Ardegão. Vinte anos depois, os dois foram padrinhos do neto António.",
     "Vivia no lugar do Eirô, em Fervença. Foi madrinha do neto António, em 1842.",
     "O batismo do neto só chama avó a Rosa e não chama avô a Domingos. A filha Ana talvez tenha nascido antes deste casamento."
    ],
-   "fonte": "Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga; batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga)",
+   "fonte": "batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21), Arquivo Distrital de Braga; Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga; batismos de Fervença, 1823–1854, imagens 161 e 190 (Arquivo Distrital de Braga)",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013275"
   },
   "470": {
@@ -3239,18 +3242,20 @@ const DADOS = {
   "934": {
    "nome": "Manuel Luís",
    "notas": [
+    "Em 1803 e 1804 foi padrinho de dois netos, filhos da filha Maria, com a filha Rosa ao lado como madrinha.",
     "Vivia no lugar do Eirô, em Fervença, quando a filha Rosa casou, em 1822."
    ],
-   "fonte": "Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga",
+   "fonte": "batismos de Fervença, 12/05/1803 e 9/06/1804 (batismos de 1784 a 1804, imagens 189 e 200), Arquivo Distrital de Braga; Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013294"
   },
   "935": {
    "nome": "Maria Leite",
    "notas": [
+    "Era filha de mãe solteira, Custódia, do lugar de Crugeiras. Os registos não dizem quem era o pai.",
     "Vivia no Eirô, em Fervença. Já tinha morrido quando a filha Rosa casou, em 1822.",
     "O apelido Leite passou dela para a filha Rosa, para a neta Ana e para o bisneto António."
    ],
-   "fonte": "Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga",
+   "fonte": "batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga; Casamento em Fervença, 1/02/1822 (casamentos de 1812 a 1857, imagem 22), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013294"
   },
   "944": {
@@ -4941,6 +4946,30 @@ const DADOS = {
    ],
    "fonte": "Batismo na Chapa, Amarante, 15/04/1711 (batismos de 1690 a 1761, imagem 19), Arquivo Distrital do Porto; Batismo de João, irmão de Manuel José, 4/01/1755, Aboim, Amarante, Arquivo Distrital do Porto (imagem 30)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6b69e374cc344d288757e1e8b61b3bd0"
+  },
+  "1868": {
+   "nome": "Manuel Coelho",
+   "notas": [
+    "Vivia no lugar de Fundevila, em Fervença. Aparece como avô nos batismos de Rosa, em 1785, e de Manuel, em 1788."
+   ],
+   "fonte": "batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013273"
+  },
+  "1869": {
+   "nome": "Januária Leite",
+   "notas": [
+    "Vivia no lugar de Fundevila, em Fervença, com o marido, Manuel Coelho."
+   ],
+   "fonte": "batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013273"
+  },
+  "1871": {
+   "nome": "Custódia Leite",
+   "notas": [
+    "Era solteira e vivia no lugar de Crugeiras, em Fervença. Foi dela que a filha Maria recebeu o apelido Leite."
+   ],
+   "fonte": "batismo de Rosa, 15/09/1785, Fervença (batismos de 1784 a 1804, imagem 21); batismo de Manuel, 13/03/1788, Fervença (batismos de 1784 a 1804, imagem 48), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013273"
   },
   "1888": {
    "nome": "Pascoal Rodrigues",
