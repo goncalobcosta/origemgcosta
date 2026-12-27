@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: pista para os pais de Serafina da Costa, de Ferreira, Paços de Ferreira. Uma Apolónia da Costa, que pode ser irmã dela, casou um mês antes, com duas testemunhas em comum.",
   "Avó Arminda: mais três filhos de Gonçalo Francisco e Maria Carvalha, do Combe, entre 1694 e 1702. Os padrinhos dão uma pista: a família dele pode ter vindo de Sanguinhedo, em Felgueiras.",
   "Avô António: encontrados dois 10.os avós em Ferreira, Paços de Ferreira: António Freire e Manuel Velho, que casou em 1669.",
   "Avô António: apareceu o casamento de Manuel Rodrigues e Catarina da Costa, em Ferreira, Paços de Ferreira, a 17 de fevereiro de 1737. Com o dos pais dela, muito provavelmente de 1697, deu seis antepassados novos.",
@@ -4934,19 +4935,20 @@ const DADOS = {
   "3516": {
    "nome": "António Freire",
    "notas": [
-    "Muito provável. É o pai no batismo do filho Manuel, em 1672. O padrinho e a madrinha eram de Gilhe, o lugar da família.",
-    "Em 28 de dezembro de 1657 uma Maria Brás casou em Ferreira com um António, de Gondalães. Pode ser este casal, mas o apelido dele está abreviado e não o dou como certo."
+    "Em março de 1669 já tinha batizado uma filha, Maria. Havia então em Ferreira outro António Freire, casado com outra mulher.",
+    "Muito provável. É o pai no batismo do filho Manuel, em 1672. O padrinho e a madrinha eram de Gilhe, o lugar da família."
    ],
-   "fonte": "batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto",
+   "fonte": "batismo de Maria, março de 1669, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 39), Arquivo Distrital do Porto; batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/722d941044724c88b153e6d9b72b2d25"
   },
   "3517": {
    "nome": "Maria Brás",
    "notas": [
+    "Em março de 1669 já tinha batizado uma filha, Maria. A Maria Brás que casou em 1657 com um António, de Gondalães, deve ser outra: em 1662 ainda vivia em Gondalães, e o apelido do marido parece ser Fernandes.",
     "O batismo do filho, em 1672, já dá o nome do marido: António Freire.",
     "Muito provável. Vivia no lugar de Gilhe, em Ferreira, Paços de Ferreira. O registo de 1697 só dá o nome dela e não diz quem era o pai do noivo."
    ],
-   "fonte": "batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "fonte": "batismo de Maria, março de 1669, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 39), Arquivo Distrital do Porto; batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   "3518": {
@@ -7028,6 +7030,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Os pais de Serafina da Costa",
+   "grau": "Por provar",
+   "texto": "Serafina casou em Ferreira a 3 de março de 1669. Um mês antes, a 3 de fevereiro, casou Apolónia da Costa, filha de Gaspar Francisco e de Catarina da Costa, já falecidos. Dois homens, Gonçalo António e Domingos Gaspar, foram testemunhas dos dois casamentos. Podem ser irmãs, mas o registo de Serafina não diz quem eram os pais. Falta o batismo dela.",
+   "fonte": "casamentos de 3/02/1669 e 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
+  },
   {
    "titulo": "Gonçalo Francisco veio de Sanguinhedo?",
    "grau": "Por provar",
