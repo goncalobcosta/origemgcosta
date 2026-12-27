@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: apareceu o casamento de Manuel Rodrigues e Catarina da Costa, em Ferreira, Paços de Ferreira, a 17 de fevereiro de 1737. Com o dos pais dela, muito provavelmente de 1697, deu seis antepassados novos.",
   "Avó Arminda: apareceu o batismo de André de Macedo, a 19 de dezembro de 1683, em Freixo de Baixo, Amarante. Confirma os pais dele, que muito provavelmente casaram a 12 de agosto de 1670.",
   "Avô António: apareceu o casamento de Manuel de Sousa e Maria Nunes, em Lodares, Lousada, a 25 de agosto de 1687. Dá mais dois antepassados e liga, muito provavelmente, à família Sousa, de Carrazedo, que já estava na árvore.",
   "Avó Arminda: apareceu o batismo de Josefa Moreira, que nasceu a 12 de setembro de 1767 no Vilar, em Freixo de Baixo. Confirma os quatro avós dela e um tio padre.",
@@ -2472,17 +2473,19 @@ const DADOS = {
   "878": {
    "nome": "Manuel Rodrigues",
    "notas": [
+    "Casou a 17 de fevereiro de 1737, em Ferreira, com Catarina da Costa. Era do lugar das Lages, em Sobrosa.",
     "De Sobrosa, Paredes."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "879": {
    "nome": "Catarina da Costa",
    "notas": [
+    "Casou a 17 de fevereiro de 1737. Era do lugar de Gilhe, em Ferreira, Paços de Ferreira, e já não tinha mãe.",
     "Natural de Ferreira."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "904": {
@@ -3702,6 +3705,40 @@ const DADOS = {
    "fonte": "óbito de Maria Barbosa, 27/01/1723, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 6), Arquivo Distrital do Porto; casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6296e0db829479eb659c07c2fc9b416"
   },
+  "1756": {
+   "nome": "António João",
+   "notas": [
+    "Vivia no lugar das Lages, em Sobrosa, Paredes."
+   ],
+   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9105fb414456432aacd7d7e87c121b55"
+  },
+  "1757": {
+   "nome": "Maria Rodrigues",
+   "notas": [
+    "Vivia no lugar das Lages, em Sobrosa, Paredes. O apelido do filho, Rodrigues, vem dela."
+   ],
+   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9105fb414456432aacd7d7e87c121b55"
+  },
+  "1758": {
+   "nome": "Manuel António",
+   "notas": [
+    "Muito provável: casou a 24 de abril de 1697, em Ferreira. Batem os nomes dos dois e o lugar de Gilhe.",
+    "Vivia no lugar de Gilhe, em Ferreira, Paços de Ferreira."
+   ],
+   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
+  },
+  "1759": {
+   "nome": "Maria da Costa",
+   "notas": [
+    "Muito provável: casou a 24 de abril de 1697. Era do lugar de Ferreiró, em Ferreira.",
+    "Já tinha morrido em fevereiro de 1737, quando a filha Catarina casou."
+   ],
+   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
+  },
   "1808": {
    "nome": "João da Costa",
    "notas": [
@@ -4887,6 +4924,22 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; casamento de Pedro Álvares e Anastácia Nunes, 24/01/1655, Lodares (casamentos 1588–1679, imagens 14 e 15), Arquivo Distrital do Porto; óbito de Anastácia Nunes, 28/11/1689, Lodares (óbitos 1679–1719, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/00852ddc6d45481cbd91229684834f1e"
+  },
+  "3517": {
+   "nome": "Maria Brás",
+   "notas": [
+    "Muito provável. Vivia no lugar de Gilhe, em Ferreira, Paços de Ferreira. O registo de 1697 só dá o nome dela e não diz quem era o pai do noivo."
+   ],
+   "fonte": "casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
+  },
+  "3519": {
+   "nome": "Serafina da Costa",
+   "notas": [
+    "Muito provável. Em 1697 era viúva e vivia no lugar de Ferreiró, em Ferreira, Paços de Ferreira. O registo não dá o nome do marido. O apelido Costa passou dela para a filha e para a neta."
+   ],
+   "fonte": "casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   "3624": {
    "nome": "José António",
