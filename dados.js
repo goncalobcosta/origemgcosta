@@ -4,7 +4,7 @@ const DADOS = {
   "Avó Maria: já se sabe quem eram os pais do capitão Manuel Pinheiro de Carvalho. Domingos Pinheiro e Maria Delgada casaram em Tabuado em 1643.",
   "Encontrado o batismo de Luís Pinheiro, em Tabuado, a 8 de outubro de 1672: nasceu antes de os pais casarem.",
   "Nova história: um criado, uma moça solteira e um casamento três anos depois, em Tabuado, no século XVII.",
-  "Nova pista: Maria Pinheira, de Tabuado, pode ter sido uma gémea batizada em casa em 1647, filha de mãe solteira.",
+  "Pista melhorada: Maria Pinheira, de Tabuado, pode ser uma filha que Domingos Pinheiro teve em solteiro, em 1638.",
   "Avó Maria: o apelido Fonseca recua até 1602, em São João da Folhada. Pedro da Fonseca casou em 1655 e os pais dele a 22/09/1619. Sete antepassados novos.",
   "Avó Maria: António da Silveira e Maria Pinheira, do lugar de Santiago, em Tabuado, terão casado a 16/04/1673 (muito provável).",
   "Avó Maria: quatro casamentos novos em Soalhães, de 1677, 1688, 1699 e 1722. O de Luís Pinheiro com Joana Nogueira deu mais quatro antepassados, dois deles de Tabuado.",
@@ -11097,10 +11097,10 @@ const DADOS = {
  },
  "pistas": [
   {
-   "titulo": "Maria Pinheira pode ter sido uma gémea de pai incerto",
+   "titulo": "Maria Pinheira pode ser filha de Domingos Pinheiro",
    "grau": "Provável",
-   "texto": "A 13 de junho de 1647 foram batizados em casa, em Tabuado, os gémeos Manuel e Maria, filhos de uma Maria solteira do lugar de Santiago e de «pai incerto». Vários padrinhos eram Pinheiros. Em dezembro de 1660 foi madrinha uma Maria Pinheira, filha de Maria Gonçalves, de Santiago. Pode ser a que casou em 1673 com António da Silveira. Falta um registo que o confirme.",
-   "fonte": "Batismos de Tabuado, 1647, 13 de junho, e 1660, 10 de dezembro, Arquivo Distrital do Porto",
+   "texto": "A 7 de julho de 1638 foi batizada em Tabuado uma Maria, filha de uma Maria solteira, de Santiago, neta de Maria Gonçalves. A mãe «deu-lhe por pai» Domingos Pinheiro, solteiro, do mesmo lugar. Em 1660 foi madrinha uma Maria Pinheira, filha de Maria Gonçalves, de Santiago. Pode ser a que casou em 1673 com António da Silveira. Se este Domingos for o que casou em 1643 com Maria Delgada, a família descende dele por dois lados. Há outra candidata: uma gémea batizada em casa a 13 de junho de 1647, de «pai incerto».",
+   "fonte": "Batismos de Tabuado, 1638, 7 de julho; 1647, 13 de junho; 1660, 10 de dezembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b37c1c6ff03545d39c3d6ffe5df050aa"
   },
   {
