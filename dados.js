@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: descobri quando morreram três antepassados de Ferreira, Paços de Ferreira. António Freire em 1679, Manuel Velho em 1687 e Serafina da Costa em 1723, viúva há mais de 35 anos.",
   "Avô António: a pista dos pais de Serafina da Costa ficou mais forte. Gaspar Francisco e Catarina da Costa viviam em 1641 em Ferreiró, o mesmo lugar onde ela morou depois de casada.",
   "Avô António: pista para os pais de Serafina da Costa, de Ferreira, Paços de Ferreira. Uma Apolónia da Costa, que pode ser irmã dela, casou um mês antes, com duas testemunhas em comum.",
   "Avó Arminda: mais três filhos de Gonçalo Francisco e Maria Carvalha, do Combe, entre 1694 e 1702. Os padrinhos dão uma pista: a família dele pode ter vindo de Sanguinhedo, em Felgueiras.",
@@ -4935,38 +4936,45 @@ const DADOS = {
   },
   "3516": {
    "nome": "António Freire",
+   "datas": "m. 27/02/1679",
    "notas": [
+    "Morreu a 27 de fevereiro de 1679, em Gilhe. No dia seguinte morreu a irmã, Maria. O filho Manuel tinha 7 anos.",
     "Em março de 1669 já tinha batizado uma filha, Maria. Havia então em Ferreira outro António Freire, casado com outra mulher.",
     "Muito provável. É o pai no batismo do filho Manuel, em 1672. O padrinho e a madrinha eram de Gilhe, o lugar da família."
    ],
-   "fonte": "batismo de Maria, março de 1669, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 39), Arquivo Distrital do Porto; batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto",
+   "fonte": "óbitos de António Freire, 27/02/1679, e da irmã Maria, 28/02/1679, Ferreira, Paços de Ferreira (óbitos 1641–1728, imagem 32), Arquivo Distrital do Porto; batismo de Maria, março de 1669, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 39), Arquivo Distrital do Porto; batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/722d941044724c88b153e6d9b72b2d25"
   },
   "3517": {
    "nome": "Maria Brás",
    "notas": [
+    "Ficou viúva em 1679. Em janeiro de 1696 mandou fazer o ofício fúnebre da filha Maria, que morreu solteira em Gilhe.",
     "Em março de 1669 já tinha batizado uma filha, Maria. A Maria Brás que casou em 1657 com um António, de Gondalães, deve ser outra: em 1662 ainda vivia em Gondalães, e o apelido do marido parece ser Fernandes.",
     "O batismo do filho, em 1672, já dá o nome do marido: António Freire.",
     "Muito provável. Vivia no lugar de Gilhe, em Ferreira, Paços de Ferreira. O registo de 1697 só dá o nome dela e não diz quem era o pai do noivo."
    ],
-   "fonte": "batismo de Maria, março de 1669, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 39), Arquivo Distrital do Porto; batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "fonte": "óbito da filha Maria, 9/01/1696, Ferreira, Paços de Ferreira (óbitos 1641–1728, imagem 47), Arquivo Distrital do Porto; batismo de Maria, março de 1669, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 39), Arquivo Distrital do Porto; batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   "3518": {
    "nome": "Manuel Velho",
+   "datas": "m. 17/08/1687",
    "notas": [
-    "Muito provável. Casou a 3 de março de 1669, em Ferreira, com Serafina da Costa. Já tinha morrido em abril de 1697, quando a filha Maria casou."
+    "Morreu a 17 de agosto de 1687, em Ferreiró, sem testamento. No ano anterior tinha perdido a filha Ana.",
+    "Muito provável. Casou a 3 de março de 1669, em Ferreira, com Serafina da Costa."
    ],
-   "fonte": "casamento de Manuel Velho e Serafina da Costa, 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21), Arquivo Distrital do Porto; nascimento de Maria, 17/05/1670, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 42), Arquivo Distrital do Porto",
+   "fonte": "óbito de Manuel Velho, 17/08/1687, e da filha Ana, 19/04/1686, Ferreira, Paços de Ferreira (óbitos 1641–1728, imagem 41 e 40), Arquivo Distrital do Porto; casamento de Manuel Velho e Serafina da Costa, 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21), Arquivo Distrital do Porto; nascimento de Maria, 17/05/1670, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 42), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   "3519": {
    "nome": "Serafina da Costa",
+   "datas": "m. 26/03/1723",
    "notas": [
+    "Morreu a 26 de março de 1723, em Ferreiró, 54 anos depois de casar. Esteve viúva mais de 35 anos.",
     "Casou a 3 de março de 1669 com Manuel Velho. Em 1673 nasceu outra filha, Ana, já no lugar de Ferreiró.",
     "Muito provável. Em 1697 era viúva e vivia no lugar de Ferreiró, em Ferreira, Paços de Ferreira. O registo não dá o nome do marido. O apelido Costa passou dela para a filha e para a neta."
    ],
-   "fonte": "casamento de Manuel Velho e Serafina da Costa, 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "fonte": "óbito de Serafina da Costa, 26/03/1723, Ferreira, Paços de Ferreira (óbitos 1641–1728, imagem 81), Arquivo Distrital do Porto; casamento de Manuel Velho e Serafina da Costa, 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   "3624": {
@@ -7034,8 +7042,8 @@ const DADOS = {
   {
    "titulo": "Os pais de Serafina da Costa",
    "grau": "Por provar",
-   "texto": "Serafina casou em Ferreira a 3 de março de 1669. Um mês antes, a 3 de fevereiro, casou Apolónia da Costa, filha de Gaspar Francisco e de Catarina da Costa, já falecidos. Dois homens, Gonçalo António e Domingos Gaspar, foram testemunhas dos dois casamentos. Em 1641, Gaspar e Catarina viviam em Ferreiró, o mesmo lugar onde Serafina morou depois de casada, e batizaram lá uma filha, Ana. Em 1670 foi uma Ana da Costa quem batizou em casa a filha de Serafina: pode ser essa irmã. Tudo aponta para a mesma família, mas nenhum registo lido diz quem eram os pais de Serafina. O batismo dela não apareceu, e o livro avisa que há batismos por assentar por volta de 1652.",
-   "fonte": "casamentos de 3/02/1669 e 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21); batismo de Ana, 14/03/1641, Ferreira (batismos 1584–1641, imagem 53); batismos 1641–1728 (imagens 17 e 42), Arquivo Distrital do Porto",
+   "texto": "Serafina casou em Ferreira a 3 de março de 1669. Um mês antes, a 3 de fevereiro, casou Apolónia da Costa, filha de Gaspar Francisco e de Catarina da Costa, já falecidos. Dois homens, Gonçalo António e Domingos Gaspar, foram testemunhas dos dois casamentos. Em 1641, Gaspar e Catarina viviam em Ferreiró, o mesmo lugar onde Serafina morou depois de casada, e batizaram lá uma filha, Ana. Em 1670 foi uma Ana da Costa quem batizou em casa a filha de Serafina: pode ser essa irmã. Uma Catarina da Costa morreu em Ferreiró a 24 de novembro de 1664, e no casamento de Apolónia, em 1669, os pais já eram falecidos. Tudo aponta para a mesma família, mas nenhum registo lido diz quem eram os pais de Serafina. O batismo dela não apareceu, e o livro avisa que há batismos por assentar por volta de 1652.",
+   "fonte": "casamentos de 3/02/1669 e 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21); batismo de Ana, 14/03/1641, Ferreira (batismos 1584–1641, imagem 53); batismos 1641–1728 (imagens 17 e 42); óbito de Catarina da Costa, 24/11/1664 (óbitos 1641–1728, imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   {
