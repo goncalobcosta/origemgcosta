@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Doze antepassados novos em Santiago, Penafiel: o casamento de António de Oliveira e Maria Coelho, de 1845, dá os pais e os avós dos dois.",
   "Quatro antepassados novos do lado do avô António: os avós da trisavó Cândida, de Santiago (Penafiel) e de Beire (Paredes). O batismo também corrige as datas dela: 1890 a 1945.",
   "Avó Arminda: Egas Moniz Coelho teve um filho feito fidalgo cavaleiro em 1748. Deve ser o Egas da árvore.",
   "Avô António: Domingos Duarte, de Ronfe, teve pelo menos seis filhos entre 1668 e 1685. Um deles foi batizado sem o padre escrever o nome.",
@@ -841,17 +842,19 @@ const DADOS = {
   "108": {
    "nome": "António de Oliveira",
    "notas": [
+    "Casou a 17/11/1845 com Maria Coelho, na matriz de Penafiel. Os pais viviam em Novelhe, o lugar onde nasceu a neta Cândida.",
     "Avô paterno de Cândida. O filho António nasceu em Santiago, Penafiel."
    ],
-   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto; batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
   },
   "109": {
    "nome": "Maria Coelho",
    "notas": [
+    "Casou a 17/11/1845. Toda a família dela era de Santiago, Penafiel.",
     "Avó paterna de Cândida."
    ],
-   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto; batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
   },
   "110": {
@@ -1182,6 +1185,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 9/05/1798, Airães (imagem 93); batismo de Joaquina, 1862, Caíde de Rei (imagem 8)",
    "url": "https://digitarq.arquivos.pt/documentDetails/536a7a9d4be141cf94da238390a7fb68"
+  },
+  "216": {
+   "nome": "José António de Oliveira",
+   "notas": [
+    "Vivia no lugar de Novelhe, em Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "217": {
+   "nome": "Maria Caetana da Rocha",
+   "notas": [
+    "Natural de Novelas, Penafiel. Vivia em Novelhe."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "218": {
+   "nome": "Agostinho José Nunes",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "219": {
+   "nome": "Maria Coelho",
+   "notas": [
+    "De Santiago, Penafiel. A filha tinha o mesmo nome."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "226": {
    "nome": "José da Silva",
@@ -1562,6 +1597,70 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 9/05/1798, Airães (imagem 93); casamento de 1861, Airães (imagem 4)",
    "url": "https://digitarq.arquivos.pt/documentDetails/0f8ba9e84a474da6a6276813dd8c0d07"
+  },
+  "432": {
+   "nome": "Custódio de Oliveira",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "433": {
+   "nome": "Custódia Maria Barbosa",
+   "notas": [
+    "Natural de Meinedo, Lousada."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "434": {
+   "nome": "Manuel José da Rocha",
+   "notas": [
+    "De Novelas, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "435": {
+   "nome": "Ana Maria",
+   "notas": [
+    "De Novelas, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "436": {
+   "nome": "Custódio José Nunes",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "437": {
+   "nome": "Maria de Jesus",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "438": {
+   "nome": "Custódio Coelho",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
+  },
+  "439": {
+   "nome": "Clara Maria",
+   "notas": [
+    "De Santiago, Penafiel."
+   ],
+   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "452": {
    "nome": "Domingos da Silva",
