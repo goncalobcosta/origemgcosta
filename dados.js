@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: mais três filhos de Gonçalo Francisco e Maria Carvalha, do Combe, entre 1694 e 1702. Os padrinhos dão uma pista: a família dele pode ter vindo de Sanguinhedo, em Felgueiras.",
   "Avô António: encontrados dois 10.os avós em Ferreira, Paços de Ferreira: António Freire e Manuel Velho, que casou em 1669.",
   "Avô António: apareceu o casamento de Manuel Rodrigues e Catarina da Costa, em Ferreira, Paços de Ferreira, a 17 de fevereiro de 1737. Com o dos pais dela, muito provavelmente de 1697, deu seis antepassados novos.",
   "Avó Arminda: apareceu o batismo de André de Macedo, a 19 de dezembro de 1683, em Freixo de Baixo, Amarante. Confirma os pais dele, que muito provavelmente casaram a 12 de agosto de 1670.",
@@ -5285,20 +5286,22 @@ const DADOS = {
   "3790": {
    "nome": "Gonçalo Francisco",
    "notas": [
+    "Além da Clara, teve pelo menos mais três filhos no Combe: Manuel, em 1694, Ana, em 1700, e Rosa, em 1702.",
     "Morreu a 10 de outubro de 1747, viúvo, no Combe, 56 anos depois de casar.",
     "Casou em Telões a 17/06/1691. No casamento da filha, em 1735, o nome está partido em duas linhas; relido, confirma-se Gonçalo Francisco.",
     "Vivia no Combe, em Telões, Amarante."
    ],
-   "fonte": "óbito de Gonçalo Francisco, 10/10/1747, Telões, Amarante (óbitos 1729–1770, imagem 51), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "fonte": "batismos de Manuel, 11/09/1694, Ana, 28/10/1700, e Rosa, 18/06/1702, Telões, Amarante (batismos 1680–1710, imagens 61, 91 e 100), Arquivo Distrital do Porto; óbito de Gonçalo Francisco, 10/10/1747, Telões, Amarante (óbitos 1729–1770, imagem 51), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3791": {
    "nome": "Maria Carvalha",
    "notas": [
+    "Além da Clara, teve pelo menos mais três filhos no Combe: Manuel, em 1694, Ana, em 1700, e Rosa, em 1702.",
     "Casou em Telões a 17/06/1691. Já era do Combe.",
     "Vivia no Combe, em Telões, Amarante."
    ],
-   "fonte": "Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "fonte": "batismos de Manuel, 11/09/1694, Ana, 28/10/1700, e Rosa, 18/06/1702, Telões, Amarante (batismos 1680–1710, imagens 61, 91 e 100), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3820": {
@@ -7025,6 +7028,20 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Gonçalo Francisco veio de Sanguinhedo?",
+   "grau": "Por provar",
+   "texto": "Em 1694, o padrinho do filho Manuel foi outro Gonçalo Francisco, de Sanguinhedo, em Borba de Godim, Felgueiras. Em 1700, o da filha Ana foi António, filho solteiro desse homem. Pelo nome igual, pode ser o pai do nosso Gonçalo, e António o irmão. Mas os registos não dizem que eram parentes, e ainda não encontrei o batismo.",
+   "fonte": "batismos de Manuel, 11/09/1694, Ana, 28/10/1700, e Rosa, 18/06/1702, Telões, Amarante (batismos 1680–1710, imagens 61, 91 e 100), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4178ce88637845b08a6969a8481fb5af"
+  },
+  {
+   "titulo": "Os Carvalho do Combe",
+   "grau": "Por provar",
+   "texto": "António Carvalho e Maria Francisca, do Combe de Baixo, batizaram uma filha, Isabel, em 1662. Pela época, pelo lugar e pelo apelido, podem ser os pais de Maria Carvalha, que casou em 1691. Falta o batismo dela.",
+   "fonte": "batismo de Isabel, 29/05/1662, Telões, Amarante (batismos 1652–1679, imagem 47), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1287fc9ff0494c7e85d52429e4f18006"
+  },
   {
    "titulo": "Um casal de Covelas em 1637",
    "grau": "Por provar",
