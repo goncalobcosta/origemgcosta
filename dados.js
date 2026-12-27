@@ -1624,7 +1624,7 @@ const DADOS = {
   "432": {
    "nome": "Custódio de Oliveira",
    "notas": [
-    "Foi assassinado pelos soldados franceses a 5 de abril de 1809. O irmão Bernardo morreu às mãos deles no mesmo dia. Foi enterrado em Bitarães, porque os franceses não deixavam passar para a igreja de Santiago. O registo chama-lhe Custódio Nunes de Oliveira, de Novelhe, marido de Custódia Maria.",
+    "Foi assassinado pelos soldados franceses a 5 de abril de 1809. Bernardo de Oliveira, muito provavelmente irmão dele, foi morto no mesmo dia. Foi enterrado em Bitarães, porque os franceses não deixavam passar para a igreja de Santiago. O registo chama-lhe Custódio Nunes de Oliveira, de Novelhe, marido de Custódia Maria.",
     "Vivia em Novelhe. Em 1804 uma filha casou com um filho de Manuel José da Rocha: dois casamentos entre as mesmas famílias.",
     "De Santiago, Penafiel."
    ],
@@ -3505,10 +3505,10 @@ const DADOS = {
   "1731": {
    "nome": "Catarina Nunes",
    "notas": [
-    "Morreu a 22 de dezembro de 1738, em Novelhe, viúva de Inácio de Sousa, com cerca de 50 anos.",
+    "Morreu a 22 de dezembro de 1737 ou 1738 (o último algarismo lê-se mal), em Novelhe, viúva de Inácio de Sousa, com cerca de 50 anos.",
     "Do lugar de Novelhe, em Santiago, Penafiel."
    ],
-   "fonte": "óbito de Catarina Nunes, 22/12/1738, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 19), Arquivo Distrital do Porto; casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
+   "fonte": "óbito de Catarina Nunes, 22/12/1737 ou 1738, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 19), Arquivo Distrital do Porto; casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/476c50ae873c4f3093a2ceaca5507438"
   },
   "1736": {
