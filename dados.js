@@ -1,7 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
-  "Avó Maria: há uma pista para o pai do bisavô Pedro, um Francisco nascido em Leça em 1892, filho de Augusto Pinheiro, de Amarante. Para a mãe há agora duas candidatas. Falta provar.",
+  "Avó Maria: encontrados os pais do bisavô Pedro. O Francisco nasceu em Gouveia, Amarante, em 1886, e a Francelina em Leça da Palmeira, em 1885. Entram dez antepassados novos. As pistas anteriores ficaram excluídas.",
   "Avó Arminda: o ramo dos Leite, de Fervença, chega a 1677, com os casamentos de Sebastião Álvares e de Gonçalo Leite.",
   "Avó Arminda: mais dois casamentos em Fervença, de 1717 e 1722, com oito antepassados novos. Os Leite vinham da Póvoa e de Dafões.",
   "Avó Arminda: encontrado o casamento de Manuel Coelho com Januária Leite, em Fervença, a 17 de junho de 1747. Entram os pais dos dois.",
@@ -475,11 +475,25 @@ const DADOS = {
   },
   "20": {
    "nome": "Francisco Pinheiro",
-   "fonte": "registo de nascimento da neta Maria, 1942"
+   "datas": "26/01/1886 – 17/08/1940",
+   "notas": [
+    "Nasceu às onze da noite no lugar de Paredes, em São Simão de Gouveia, Amarante.",
+    "Casou com a Francelina em Matosinhos, a 26/09/1912, com 26 anos. Morreu em Leça da Palmeira.",
+    "Ligação muito provável: batem certo os nomes do casal, a terra e as datas. A certidão de nascimento do Pedro confirmaria."
+   ],
+   "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7",
+   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto; margem do batismo da mulher, 1885; registo de nascimento da neta Maria, 1942"
   },
   "21": {
    "nome": "Francelina Rosa da Silva",
-   "fonte": "registo de nascimento da neta Maria, 1942"
+   "datas": "24/09/1885 – 27/05/1966",
+   "notas": [
+    "Nasceu na Rua da Amorosa, em Leça da Palmeira, filha de um carpinteiro. Morreu na mesma terra, com 80 anos.",
+    "A margem do batismo diz com quem casou, quando ficou viúva e quando morreu.",
+    "Ligação muito provável, pelas mesmas razões do marido."
+   ],
+   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5",
+   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto; registo de nascimento da neta Maria, 1942"
   },
   "22": {
    "nome": "Manuel António",
@@ -647,6 +661,39 @@ const DADOS = {
    "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
+  "40": {
+   "nome": "António Pinheiro",
+   "notas": [
+    "Natural de Gouveia, Amarante, onde casou. Era caseiro no lugar de Paredes em 1886."
+   ],
+   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
+  },
+  "41": {
+   "nome": "Cristina de Jesus",
+   "notas": [
+    "Natural de Gouveia, Amarante. Era filha de um exposto."
+   ],
+   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
+  },
+  "42": {
+   "nome": "Jacob Dias da Rocha",
+   "notas": [
+    "Carpinteiro, natural de Fornos, no concelho da Feira. Casou em Leça da Palmeira.",
+    "O batismo da filha diz que os pais dele eram desconhecidos."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
+  },
+  "43": {
+   "nome": "Ana Maria da Silva",
+   "notas": [
+    "Natural de Leça da Palmeira. Vivia na Rua da Amorosa em 1885."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
+  },
   "48": {
    "nome": "João Coelho da Silva",
    "datas": "26/01/1835",
@@ -811,6 +858,54 @@ const DADOS = {
    ],
    "fonte": "casamento da filha, 1869, Beiriz (imagem 15)",
    "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
+  },
+  "80": {
+   "nome": "António Pinheiro",
+   "notas": [
+    "Caseiro. O filho tinha o mesmo nome."
+   ],
+   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
+  },
+  "81": {
+   "nome": "Ana de Oliveira",
+   "notas": [
+    "Caseira."
+   ],
+   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
+  },
+  "82": {
+   "nome": "João Exposto",
+   "notas": [
+    "Caseiro. O apelido «Exposto» era dado às crianças abandonadas, por isso os pais dele dificilmente se saberão."
+   ],
+   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
+  },
+  "83": {
+   "nome": "Francisca Teresa",
+   "notas": [
+    "Caseira."
+   ],
+   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
+  },
+  "86": {
+   "nome": "José dos Santos Milhara",
+   "notas": [
+    "O último apelido lê-se mal no registo."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
+  },
+  "87": {
+   "nome": "Rosa Maria da Silva",
+   "notas": [
+    "Avó materna da Francelina."
+   ],
+   "fonte": "Batismos de Leça da Palmeira, 1885, 26 de setembro, assento n.º 9, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f9f8bd902588420b9decdddf0f2a05d5"
   },
   "96": {
    "nome": "Manuel de Meireles Coelho da Silva",
@@ -9119,20 +9214,6 @@ const DADOS = {
   }
  },
  "pistas": [
-  {
-   "titulo": "Será este o Francisco Pinheiro, pai do bisavô Pedro?",
-   "grau": "Por provar",
-   "texto": "Um Francisco nasceu em Leça da Palmeira a 6 de setembro de 1892. O pai era Augusto Pinheiro, trabalhador, de Padornelo, e a mãe Ana de Jesus, de Gouveia. As duas terras são em Amarante, e o casal casou em Gondar. Viviam na Rua de Fuzelhas, em Leça. Os avós eram Manuel Pinheiro e Ana Pereira, José Monteiro de Miranda e Delfina de Jesus. Batem certo o nome, a terra e a idade: teria uns 21 anos quando o Pedro nasceu. Falta um registo que o ligue ao Pedro ou à Francelina.",
-   "fonte": "Batismos de Leça da Palmeira, 1892, assento n.º 75, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/413ee758b1a24c738315120658fef1a8"
-  },
-  {
-   "titulo": "Qual destas é a Francelina, mãe do bisavô Pedro?",
-   "grau": "Por provar",
-   "texto": "Há duas candidatas fortes, ambas nascidas em Leça da Palmeira. A primeira nasceu a 16 de agosto de 1888, filha de Francisco da Silva e Amélia Vieira, de Ancede, em Baião. Vivia na Rua de Fuzelhas, a mesma rua da família do Francisco Pinheiro. A segunda nasceu a 23 de dezembro de 1892, filha de Manuel Baltazar Leite, padeiro, de Ribeira de Pena, e de Ana Rosa da Silva, do concelho de Ovar. Falta um registo que diga qual casou com o Francisco.",
-   "fonte": "Batismos de Leça da Palmeira, 1888, assento n.º 72, e 1892, assento n.º 95, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/413ee758b1a24c738315120658fef1a8"
-  },
   {
    "titulo": "Quem era o padre Manuel Rodrigues, de Amarante",
    "grau": "Por provar",
