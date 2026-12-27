@@ -692,7 +692,8 @@ const DADOS = {
   "40": {
    "nome": "António Pinheiro",
    "notas": [
-    "Natural de Gouveia, Amarante, onde casou. Era caseiro no lugar de Paredes em 1886."
+    "Natural de Gouveia, Amarante. Era caseiro no lugar de Paredes em 1886.",
+    "O batismo do filho diz que casou em Gouveia, mas ainda não encontrei o casamento nos livros da freguesia."
    ],
    "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
