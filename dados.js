@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: Manuel José Teixeira, do Assento (Telões, Amarante), morreu a 27 de dezembro de 1836. E uma história nova: a passagem dos franceses por Telões, em 1809.",
   "Avô António: Catarina da Costa, das Lages (Sobrosa, Paredes), morreu a 1 de novembro de 1762. O marido, Manuel Rodrigues, deixou as terras ao filho José, em testamento.",
   "Avó Arminda: Ana Mendes, do Mosteiro (Telões, Amarante), morreu a 27/07/1850.",
   "Clara Maria nasceu a 5 de dezembro de 1747, no lugar das Lages, em Sobrosa, e morreu no dia de Natal de 1822, aos 75 anos.",
@@ -1349,7 +1350,7 @@ const DADOS = {
   "237": {
    "nome": "Custódia Maria Mendes",
    "notas": [
-    "Nasceu a 23/07/1810, no lugar do Alento, em Telões. O registo de batismo dá os quatro avós.",
+    "Nasceu a 23/07/1810, no lugar do Assento, em Telões. O registo de batismo dá os quatro avós.",
     "Vivia no lugar de Paredes, em Telões, Amarante."
    ],
    "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante; batismo de Maria, outubro de 1871, Telões, Amarante (assento n.º 38)",
@@ -1833,22 +1834,24 @@ const DADOS = {
   },
   "474": {
    "nome": "Manuel José Teixeira",
+   "datas": "† 27/12/1836",
    "notas": [
+    "Morreu a 27 de dezembro de 1836, no lugar do Assento, em Telões. O registo chama-lhe só Manuel José, casado com Ana Mendes. Muito provável: batem o nome, o da mulher e o lugar.",
     "A mãe era solteira, mas o padre escreveu o nome do pai no batismo da neta Custódia.",
     "Vivia no lugar do Mosteiro, em Telões, Amarante."
    ],
-   "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
   },
   "475": {
    "nome": "Ana Mendes",
    "datas": "† 27/07/1850",
    "notas": [
-    "Morreu a 27/07/1850, no Mosteiro, já viúva, e foi sepultada na igreja de Telões. Muito provável: batem o nome, o lugar e a freguesia, mas o registo não diz o nome do marido.",
-    "Em 1810 vivia no lugar do Alento, em Telões.",
+    "Morreu a 27/07/1850, no Mosteiro, já viúva, e foi sepultada na igreja de Telões. Muito provável: o registo não diz o nome do marido, mas ele tinha morrido em 1836.",
+    "Em 1810 vivia no lugar do Assento, em Telões.",
     "Vivia no lugar do Mosteiro, em Telões, Amarante."
    ],
-   "fonte": "Óbitos de Telões (Amarante), 1843–1859, imagem 29, Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "óbito de Manuel José, 27/12/1836, Telões, Amarante (óbitos 1822–1843, imagem 78), Arquivo Distrital do Porto; Óbitos de Telões (Amarante), 1843–1859, imagem 29, Arquivo Distrital do Porto; Batismos de Telões (Amarante), 1806–1813, imagem 122; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/a0080d6226304fdda619535034563dc5"
   },
   "476": {
@@ -2698,7 +2701,7 @@ const DADOS = {
   "951": {
    "nome": "Maria Mendes",
    "notas": [
-    "Natural de Telões. Vivia no lugar do Alento."
+    "Natural de Telões. Vivia no lugar do Assento."
    ],
    "fonte": "Batismos de Telões (Amarante), 1806–1813, imagem 122",
    "url": "https://digitarq.arquivos.pt/documentDetails/883ba9699dee49c088b85e84794f5ed5"
@@ -7222,6 +7225,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Os franceses em Telões",
+   "grau": "Documentado",
+   "texto": "Em abril e maio de 1809, os soldados franceses mataram pelo menos 15 pessoas em Telões, Amarante, a terra de muitos antepassados da avó Arminda. O reitor escreveu «morto pelos inimigos franceses» vez após vez. De Manuel Luís de Magalhães anotou que nem se sabia onde morrera nem onde fora enterrado. Outras duas mulheres morreram «na fugida dos franceses», e em junho uma doente ficou sem a extrema-unção porque eles a tinham destruído.",
+   "fonte": "Óbitos de Telões (Amarante), 1808–1822, imagens 8 a 13 e 16, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9b4c7b6345f240d199550cddd0a23a28"
+  },
   {
    "titulo": "Dois irmãos de Carrazedo",
    "grau": "Muito provável",
