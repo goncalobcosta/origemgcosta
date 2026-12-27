@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: mais quatro antepassados na Folhada, num casamento de 14 de novembro de 1616. Um deles era padre: João Pinheiro, antigo abade de Bustelo.",
   "Avó Maria: a família do Ribeiro, em Salvador do Monte, já lá vivia em 1593. Apareceram os batismos de dois filhos de Guiomar Dias.",
   "Avó Maria: apareceu o batismo de André Pinto, a 13 de março de 1622. A ligação ao casamento de 1620 fica provada.",
   "Avó Maria: o ramo Pinto recua a um casamento de 10 de dezembro de 1620, em Salvador do Monte, com quatro antepassados novos.",
@@ -8421,17 +8422,19 @@ const DADOS = {
   "5126": {
    "nome": "António Nogueira",
    "notas": [
+    "Casou com Maria Pinheira a 14 de novembro de 1616, na Folhada.",
     "Vivia no lugar do Arco, na Folhada."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "5127": {
    "nome": "Maria Pinheira",
    "notas": [
+    "Era filha de um padre, João Pinheiro, antigo abade de Bustelo. Casou com António Nogueira a 14 de novembro de 1616.",
     "Vivia no lugar do Arco, na Folhada. O bisneto Luís, nascido em 1699, usou o apelido dela."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "5136": {
@@ -9843,6 +9846,39 @@ const DADOS = {
    ],
    "fonte": "Batismos de Salvador do Monte, 1593 e 1596, Arquivo Distrital do Porto; Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7bfcb5476e344c8a3924a8fdd8a7687"
+  },
+  "10252": {
+   "nome": "Gonçalo Fernandes",
+   "notas": [
+    "Era do lugar do Arco, na Folhada."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "10253": {
+   "nome": "Iria Nogueira",
+   "notas": [
+    "Vivia no lugar do Arco, na Folhada. O nome próprio lê-se com alguma dúvida."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "10254": {
+   "nome": "João Pinheiro",
+   "notas": [
+    "Padre. O registo de casamento da filha, em 1616, chama-lhe «abade que foi de Bustelo», do arcebispado de Braga.",
+    "O apelido Pinheiro deste ramo vem dele."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
+  },
+  "10255": {
+   "nome": "Isabel Domingues",
+   "notas": [
+    "Mãe de Maria Pinheira. O registo não diz que fosse casada com o pai da filha. A terra dela lê-se «Condomil», com dúvida."
+   ],
+   "fonte": "Casamentos de São João da Folhada, 1616, 14 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "10272": {
    "nome": "Pedro Dias",
@@ -11546,7 +11582,7 @@ const DADOS = {
   {
    "titulo": "O apelido que saltou gerações",
    "grau": "Muito provável",
-   "texto": "Luís Pinheiro, batizado em 1699, era filho de António Francisco e Luísa Nogueira. Nenhum dos pais se chamava Pinheiro. O casamento dos avós, em 1656, explica: o apelido era o da bisavó, Maria Pinheira. Voltou três gerações depois.",
+   "texto": "Luís Pinheiro, batizado em 1699, era filho de António Francisco e Luísa Nogueira. Nenhum dos pais se chamava Pinheiro. O apelido era o da bisavó, Maria Pinheira, e ela recebeu-o do pai, o padre João Pinheiro, que tinha sido abade de Bustelo. Está escrito no casamento dela, em 1616.",
    "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
