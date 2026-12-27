@@ -11184,6 +11184,13 @@ const DADOS = {
  },
  "pistas": [
   {
+   "titulo": "Os pais de António de Queirós",
+   "grau": "Por provar",
+   "texto": "Um Francisco de Queirós, também da Bugalheira, casou em 1694 e era filho de António Dias e Maria Dias. O António de Queirós que casou em 1672 pode ser irmão dele, mas nenhum registo o diz.",
+   "fonte": "Casamentos de São Simão de Gouveia, 1694, 3 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b125ca47a1aa47adb980d9eab2ab99d6"
+  },
+  {
    "titulo": "Maria Pinheira pode ser filha de Domingos Pinheiro",
    "grau": "Provável",
    "texto": "A 7 de julho de 1638 foi batizada em Tabuado uma Maria, filha de uma Maria solteira, de Santiago, neta de Maria Gonçalves. A mãe «deu-lhe por pai» Domingos Pinheiro, solteiro, do mesmo lugar. Em 1660 foi madrinha uma Maria Pinheira, filha de Maria Gonçalves, de Santiago. Pode ser a que casou em 1673 com António da Silveira. Se este Domingos for o que casou em 1643 com Maria Delgada, a família descende dele por dois lados. Há outra candidata: uma gémea batizada em casa a 13 de junho de 1647, de «pai incerto».",
