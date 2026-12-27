@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: Maria Pacheca deve ser a Maria batizada a 21/03/1651, em Figueiras, Lousada (muito provável).",
   "Avô António: Gaspar João e Maria Pacheca casaram a 23/04/1674, em Figueiras, Lousada. São quatro antepassados novos, e dois irmãos que casaram com dois irmãos.",
   "Avó Arminda: casamento de Manuel José Teixeira e Ana Joaquina Lopes, a 19/01/1794, em Telões. Dá os oito avós dos noivos, todos novos na árvore.",
   "Avô António: Luís Pacheco foi batizado a 28 de outubro de 1685, em Nevogilde, Lousada, e o padrinho foi o abade. Era um de pelo menos cinco irmãos, do lugar de Lagoas.",
@@ -3681,11 +3682,13 @@ const DADOS = {
   },
   "1749": {
    "nome": "Maria Pacheca",
+   "datas": "bat. 21/03/1651",
    "notas": [
+    "Muito provável: foi batizada a 21/03/1651, em Figueiras. Batem o nome, o pai e a terra, mas o registo não diz o nome da mãe. Os padrinhos foram um irmão do pai e uma irmã da mãe.",
     "Era de Figueiras, Lousada, e casou lá a 23/04/1674. A mãe já tinha morrido.",
     "Moradora em Nevogilde, Lousada. Já tinha morrido em 1723. O apelido do filho, Pacheco, vem dela."
    ],
-   "fonte": "casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; batismo de Luís, 28/10/1685, Nevogilde, Lousada (batismos 1598–1720, imagem 107), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "batismo de Maria, 21/03/1651, Figueiras, Lousada (batismos 1588–1673, imagem 66), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; batismo de Luís, 28/10/1685, Nevogilde, Lousada (batismos 1598–1720, imagem 107), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1750": {
@@ -5010,9 +5013,10 @@ const DADOS = {
   "3498": {
    "nome": "Gonçalo Ferreira",
    "notas": [
+    "Muito provável: batizou em Figueiras o filho Gonçalo, em outubro de 1648, e a filha Maria, em março de 1651.",
     "De Figueiras, Lousada. Dois filhos casaram em 1674 com dois irmãos de Nevogilde."
    ],
-   "fonte": "casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "batismo de Gonçalo, 10/1648, Figueiras, Lousada (batismos 1588–1673, imagem 64), Arquivo Distrital do Porto; batismo de Maria, 21/03/1651, Figueiras, Lousada (batismos 1588–1673, imagem 66), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3499": {
