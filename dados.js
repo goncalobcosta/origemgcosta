@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: apareceu o casamento de Manuel de Sousa e Maria Nunes, em Lodares, Lousada, a 25 de agosto de 1687. Dá mais dois antepassados e liga, muito provavelmente, à família Sousa, de Carrazedo, que já estava na árvore.",
   "Avó Arminda: apareceu o batismo de Josefa Moreira, que nasceu a 12 de setembro de 1767 no Vilar, em Freixo de Baixo. Confirma os quatro avós dela e um tio padre.",
   "Avô António: o casamento de Manuel Nunes da Cruz e Josefa Pinta, em Castelões de Cepeda, Paredes, a 16 de janeiro de 1731, deu mais quatro antepassados.",
   "Avô António: o casamento de Luís Pacheco e Maria de Sousa, em Lodares, Lousada, a 13 de setembro de 1723, deu quatro antepassados novos.",
@@ -2439,11 +2440,13 @@ const DADOS = {
   },
   "875": {
    "nome": "Maria Nunes de Sousa",
+   "datas": "n. 25/04/1689",
    "notas": [
+    "Muito provável: nasceu a 25/04/1689, no lugar de Melote. Batem os pais e o lugar. Perdeu a mãe aos seis anos. O pai teve outra Maria em 1701, de um segundo casamento.",
     "Casou a 13/09/1723, em Lodares. No registo chama-se só Maria de Sousa.",
     "De Lodares, Lousada."
    ],
-   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "batismo de Maria, Lodares, Lousada (batismos 1679–1719, imagem 19), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "876": {
@@ -3645,18 +3648,23 @@ const DADOS = {
   },
   "1750": {
    "nome": "Manuel de Sousa",
+   "datas": "n. 01/1658",
    "notas": [
+    "Casou a 25/08/1687, em Lodares. Era de Carrazedo, em Novelas, e foi viver para Melote, a terra da mulher. Em 1701 já tinha outra mulher, Maria Coelha, de Sobrosa.",
+    "Muito provável: nasceu em janeiro de 1658 e era filho de Matias de Sousa e Catarina de Sousa. Batem o nome, o lugar e a idade, e uma filha do Matias foi madrinha do primeiro filho dele.",
     "Morador em Lodares, Lousada, em 1723."
    ],
-   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; batismos dos filhos Manuel (30/05/1688) e Maria (1701), Lodares (batismos 1679–1719, imagens 19 e 42), Arquivo Distrital do Porto; batismo de Manuel, Novelas, Penafiel (batismos 1643–1729, imagem 16), Arquivo Distrital do Porto; casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; batismos dos filhos Manuel (30/05/1688) e Maria (1701), Lodares (batismos 1679–1719, imagens 19 e 42), Arquivo Distrital do Porto; batismo de Manuel, Novelas, Penafiel (batismos 1643–1729, imagem 16), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1751": {
    "nome": "Maria Nunes",
    "notas": [
+    "Casou a 25/08/1687, em Lodares.",
+    "Morreu a 28 de junho de 1695, em Melote, com cerca de quarenta anos. Está sepultada na igreja, junto à pia batismal.",
     "Moradora em Lodares, Lousada. Já tinha morrido em 1723."
    ],
-   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Nunes, 28/06/1695, Lodares, Lousada (óbitos 1679–1719, imagem 14), Arquivo Distrital do Porto; casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; óbito de Maria Nunes, 28/06/1695, Lodares, Lousada (óbitos 1679–1719, imagem 14), Arquivo Distrital do Porto; casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1752": {
@@ -4782,7 +4790,8 @@ const DADOS = {
    "notas": [
     "Morreu a 30/03/1698, cinco semanas depois da mulher.",
     "Muito provável: nasceu a 25/02/1636, filho de João António, de Outeiro de Velhas, e de Camila Gaspar.",
-    "De Carrazedo, em Novelas. Já tinha morrido em abril de 1698."
+    "De Carrazedo, em Novelas. Já tinha morrido em abril de 1698.",
+    "Entra duas vezes na árvore: descende-se dos filhos Grácia e, muito provavelmente, Manuel."
    ],
    "fonte": "óbito de Matias de Sousa, 30/03/1698, Novelas, Penafiel (óbitos 1642–1728, imagem 26), Arquivo Distrital do Porto; batismo de Matias, Novelas, Penafiel (batismos 1614–1643, imagem 17), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8b59b7fdff1a4596a84c4a4487b62019"
@@ -4793,7 +4802,8 @@ const DADOS = {
    "notas": [
     "Morreu a 24/02/1698. O registo dá-lhe sessenta anos e diz que era mulher de Matias de Sousa, de Carrazedo.",
     "Muito provável: nasceu a 30/11/1631, filha de António Delgado, de Carrazedo, e de Catarina Fernandes.",
-    "Já tinha morrido em abril de 1698."
+    "Já tinha morrido em abril de 1698.",
+    "Entra duas vezes na árvore: descende-se dos filhos Grácia e, muito provavelmente, Manuel."
    ],
    "fonte": "óbito de Catarina de Sousa, 24/02/1698, Novelas, Penafiel (óbitos 1642–1728, imagem 26), Arquivo Distrital do Porto; batismo de Catarina, Novelas, Penafiel (batismos 1614–1643, imagem 14), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8b59b7fdff1a4596a84c4a4487b62019"
@@ -4833,6 +4843,47 @@ const DADOS = {
    ],
    "fonte": "casamento de Francisco de Sousa e Maria Rodrigues, 23/04/1674, Novelas, Penafiel (casamentos 1643–1726, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
+  },
+  "3500": {
+   "nome": "Matias de Sousa",
+   "datas": "n. 25/02/1636",
+   "notas": [
+    "Morreu a 30/03/1698, cinco semanas depois da mulher.",
+    "Muito provável: nasceu a 25/02/1636, filho de João António, de Outeiro de Velhas, e de Camila Gaspar.",
+    "De Carrazedo, em Novelas. Já tinha morrido em abril de 1698.",
+    "Entra duas vezes na árvore: descende-se dos filhos Grácia e, muito provavelmente, Manuel."
+   ],
+   "fonte": "óbito de Matias de Sousa, 30/03/1698, Novelas, Penafiel (óbitos 1642–1728, imagem 26), Arquivo Distrital do Porto; batismo de Matias, Novelas, Penafiel (batismos 1614–1643, imagem 17), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8b59b7fdff1a4596a84c4a4487b62019"
+  },
+  "3501": {
+   "nome": "Catarina de Sousa",
+   "datas": "n. 30/11/1631",
+   "notas": [
+    "Morreu a 24/02/1698. O registo dá-lhe sessenta anos e diz que era mulher de Matias de Sousa, de Carrazedo.",
+    "Muito provável: nasceu a 30/11/1631, filha de António Delgado, de Carrazedo, e de Catarina Fernandes.",
+    "Já tinha morrido em abril de 1698.",
+    "Entra duas vezes na árvore: descende-se dos filhos Grácia e, muito provavelmente, Manuel."
+   ],
+   "fonte": "óbito de Catarina de Sousa, 24/02/1698, Novelas, Penafiel (óbitos 1642–1728, imagem 26), Arquivo Distrital do Porto; batismo de Catarina, Novelas, Penafiel (batismos 1614–1643, imagem 14), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8b59b7fdff1a4596a84c4a4487b62019"
+  },
+  "3502": {
+   "nome": "Pedro Álvares",
+   "notas": [
+    "Casou a 24/01/1655, em Lodares. Era do lugar da Jóia. Foi testemunha dos casamentos dos filhos Gonçalo, em 1686, e Maria, em 1687."
+   ],
+   "fonte": "casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; casamento de Pedro Álvares e Anastácia Nunes, 24/01/1655, Lodares (casamentos 1588–1679, imagens 14 e 15), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/00852ddc6d45481cbd91229684834f1e"
+  },
+  "3503": {
+   "nome": "Anastácia Nunes",
+   "notas": [
+    "Morreu a 28 de novembro de 1689, sem testamento.",
+    "Casou a 24/01/1655. Era do lugar de Melote, em Lodares."
+   ],
+   "fonte": "casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; casamento de Pedro Álvares e Anastácia Nunes, 24/01/1655, Lodares (casamentos 1588–1679, imagens 14 e 15), Arquivo Distrital do Porto; óbito de Anastácia Nunes, 28/11/1689, Lodares (óbitos 1679–1719, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/00852ddc6d45481cbd91229684834f1e"
   },
   "3624": {
    "nome": "José António",
@@ -5564,7 +5615,8 @@ const DADOS = {
     "Morreu a 3/03/1676, em Outeiro de Velhas, sem testamento. A mulher ainda era viva.",
     "Em 1670, o padrinho da neta Grácia era filho solteiro de um João António de Outeiro de Velhas, o que reforça a ligação.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "Casou a 27/02/1628. Vivia em Outeiro de Velhas, em Novelas."
+    "Casou a 27/02/1628. Vivia em Outeiro de Velhas, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de João António, 3/03/1676, Novelas, Penafiel (óbitos 1642–1728, imagem 15), Arquivo Distrital do Porto; batismo de Grácia, Novelas, Penafiel (batismos 1643–1729, imagem 26), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -5574,7 +5626,8 @@ const DADOS = {
    "notas": [
     "Morreu a 15/09/1687, em Outeiro de Velhas, quase sessenta anos depois de casar.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "Casou a 27/02/1628. Era de Outeiro de Velhas."
+    "Casou a 27/02/1628. Era de Outeiro de Velhas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de Camila Gaspar, 15/09/1687, Novelas, Penafiel (óbitos 1642–1728, imagem 21), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -5584,7 +5637,8 @@ const DADOS = {
    "notas": [
     "Muito provável: morreu a 8/02/1659. Foi uma filha quem mandou rezar as missas. O registo não diz o lugar.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "Casou a 8/02/1627. Era de Carrazedo."
+    "Casou a 8/02/1627. Era de Carrazedo.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de António Delgado, 8/02/1659, Novelas, Penafiel (óbitos 1642–1728, imagem 8), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -5595,7 +5649,8 @@ const DADOS = {
     "Morreu a 18/09/1652. Disse de viva voz as missas que queria, e o marido, António Delgado, de Carrazedo, mandou-as rezar.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
     "Casou a 8/02/1627. No mesmo dia, o irmão Gaspar casou com uma irmã do noivo.",
-    "Já tinha morrido em 1657."
+    "Já tinha morrido em 1657.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de Catarina Fernandes, 18/09/1652, Novelas, Penafiel (óbitos 1642–1728, imagem 6), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -5663,6 +5718,52 @@ const DADOS = {
    "notas": [],
    "fonte": "casamento de Francisco de Sousa e Maria Rodrigues, 23/04/1674, Novelas, Penafiel (casamentos 1643–1726, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4fa5198772634c47862352fe9b5ce81c"
+  },
+  "7000": {
+   "nome": "João António",
+   "notas": [
+    "Morreu a 3/03/1676, em Outeiro de Velhas, sem testamento. A mulher ainda era viva.",
+    "Em 1670, o padrinho da neta Grácia era filho solteiro de um João António de Outeiro de Velhas, o que reforça a ligação.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "Casou a 27/02/1628. Vivia em Outeiro de Velhas, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de João António, 3/03/1676, Novelas, Penafiel (óbitos 1642–1728, imagem 15), Arquivo Distrital do Porto; batismo de Grácia, Novelas, Penafiel (batismos 1643–1729, imagem 26), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "7001": {
+   "nome": "Camila Gaspar",
+   "notas": [
+    "Morreu a 15/09/1687, em Outeiro de Velhas, quase sessenta anos depois de casar.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "Casou a 27/02/1628. Era de Outeiro de Velhas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de Camila Gaspar, 15/09/1687, Novelas, Penafiel (óbitos 1642–1728, imagem 21), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "7002": {
+   "nome": "António Delgado",
+   "notas": [
+    "Muito provável: morreu a 8/02/1659. Foi uma filha quem mandou rezar as missas. O registo não diz o lugar.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "Casou a 8/02/1627. Era de Carrazedo.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de António Delgado, 8/02/1659, Novelas, Penafiel (óbitos 1642–1728, imagem 8), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "7003": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Morreu a 18/09/1652. Disse de viva voz as missas que queria, e o marido, António Delgado, de Carrazedo, mandou-as rezar.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "Casou a 8/02/1627. No mesmo dia, o irmão Gaspar casou com uma irmã do noivo.",
+    "Já tinha morrido em 1657.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de Catarina Fernandes, 18/09/1652, Novelas, Penafiel (óbitos 1642–1728, imagem 6), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "7248": {
    "nome": "José Pereira",
@@ -6171,7 +6272,8 @@ const DADOS = {
    "notas": [
     "Morreu a 4/07/1656, no Monte, onde vivia. Deixou um testamento fechado, e foi o genro, Gonçalo João, quem tratou do enterro.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "Do lugar do Monte, em Novelas."
+    "Do lugar do Monte, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de Domingos António, 4/07/1656, Novelas, Penafiel (óbitos 1642–1728, imagem 7), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6181,7 +6283,8 @@ const DADOS = {
    "notas": [
     "Morreu a 28/11/1644. O registo diz que era mulher de Domingos António, do Monte.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "Do lugar do Monte. Não é a Catarina Pedra que casou em 1631."
+    "Do lugar do Monte. Não é a Catarina Pedra que casou em 1631.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de Catarina Pedra, 28/11/1644, Novelas, Penafiel (óbitos 1642–1728, imagem 3), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6191,7 +6294,8 @@ const DADOS = {
    "notas": [
     "Morreu a 14/01/1625, em Outeiro de Velhas, sem deixar testamento.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "Já tinha morrido em 1628."
+    "Já tinha morrido em 1628.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de Gervásio Martins, 14/01/1625, Novelas, Penafiel (óbitos 1601–1643, imagem 11), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6201,7 +6305,8 @@ const DADOS = {
    "notas": [
     "Morreu a 7/04/1655, em Outeiro de Velhas, trinta anos depois do marido. Deixou como herdeiro o filho João Martins.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "De Outeiro de Velhas, em Novelas."
+    "De Outeiro de Velhas, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de Antónia Gaspar, 7/04/1655, Novelas, Penafiel (óbitos 1642–1728, imagem 6), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6211,7 +6316,8 @@ const DADOS = {
    "notas": [
     "Morreu a 30/08/1632. Mandou dizer trinta missas pela alma, e mais uma no altar de Nossa Senhora da Ajuda.",
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "De Carrazedo, em Novelas."
+    "De Carrazedo, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de Gonçalo Delgado, 30/08/1632, Novelas, Penafiel (óbitos 1601–1643, imagem 13), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6220,7 +6326,8 @@ const DADOS = {
    "nome": "Maria Gonçalves",
    "notas": [
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "De Carrazedo."
+    "De Carrazedo.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6229,7 +6336,8 @@ const DADOS = {
    "nome": "Domingos Fernandes",
    "notas": [
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "De Carrazedo. Já tinha morrido em 1627."
+    "De Carrazedo. Já tinha morrido em 1627.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6238,7 +6346,8 @@ const DADOS = {
    "nome": "Maria Gonçalves",
    "notas": [
     "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
-    "De Carrazedo. Já tinha morrido em 1627."
+    "De Carrazedo. Já tinha morrido em 1627.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
@@ -6314,6 +6423,91 @@ const DADOS = {
     "Do lugar de Novelas."
    ],
    "fonte": "casamento de Gaspar Francisco e Catarina Pedra, 17/02/1631, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14000": {
+   "nome": "Domingos António",
+   "notas": [
+    "Morreu a 4/07/1656, no Monte, onde vivia. Deixou um testamento fechado, e foi o genro, Gonçalo João, quem tratou do enterro.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "Do lugar do Monte, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de Domingos António, 4/07/1656, Novelas, Penafiel (óbitos 1642–1728, imagem 7), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14001": {
+   "nome": "Catarina Pedra",
+   "notas": [
+    "Morreu a 28/11/1644. O registo diz que era mulher de Domingos António, do Monte.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "Do lugar do Monte. Não é a Catarina Pedra que casou em 1631.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de Catarina Pedra, 28/11/1644, Novelas, Penafiel (óbitos 1642–1728, imagem 3), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14002": {
+   "nome": "Gervásio Martins",
+   "notas": [
+    "Morreu a 14/01/1625, em Outeiro de Velhas, sem deixar testamento.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "Já tinha morrido em 1628.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de Gervásio Martins, 14/01/1625, Novelas, Penafiel (óbitos 1601–1643, imagem 11), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14003": {
+   "nome": "Antónia Gaspar",
+   "notas": [
+    "Morreu a 7/04/1655, em Outeiro de Velhas, trinta anos depois do marido. Deixou como herdeiro o filho João Martins.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "De Outeiro de Velhas, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de Antónia Gaspar, 7/04/1655, Novelas, Penafiel (óbitos 1642–1728, imagem 6), Arquivo Distrital do Porto; casamento de João António e Camila Gaspar, 27/02/1628, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14004": {
+   "nome": "Gonçalo Delgado",
+   "notas": [
+    "Morreu a 30/08/1632. Mandou dizer trinta missas pela alma, e mais uma no altar de Nossa Senhora da Ajuda.",
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "De Carrazedo, em Novelas.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de Gonçalo Delgado, 30/08/1632, Novelas, Penafiel (óbitos 1601–1643, imagem 13), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14005": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "De Carrazedo.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14006": {
+   "nome": "Domingos Fernandes",
+   "notas": [
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "De Carrazedo. Já tinha morrido em 1627.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "14007": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Muito provável: vem do casamento de 1657. Batem os nomes do casal e o lugar de Carrazedo.",
+    "De Carrazedo. Já tinha morrido em 1627.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
   },
   "14500": {
@@ -6597,7 +6791,8 @@ const DADOS = {
    "nome": "João Martins",
    "notas": [
     "Muito provável: morreu a 14/11/1612, em Outeiro de Velhas. Deixou em testamento como herdeiros os filhos Gervásio Martins e Senhorinha Martins. Batem o nome do filho, que é raro, e o lugar.",
-    "Pediu 14 missas no enterro, 14 ao fim de um mês, 14 ao fim de um ano e mais dez à parte."
+    "Pediu 14 missas no enterro, 14 ao fim de um mês, 14 ao fim de um ano e mais dez à parte.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
    ],
    "fonte": "óbito de João Martins, 14/11/1612, Novelas, Penafiel (óbitos 1601–1643, imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/577b6d03fb054e93a1b85014ed332a9f"
@@ -6620,6 +6815,16 @@ const DADOS = {
    ],
    "fonte": "casamento de Baltasar Rangel e Catarina Antónia, 24/04/1633, Novelas, Penafiel (casamentos 1602–1642, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "28004": {
+   "nome": "João Martins",
+   "notas": [
+    "Muito provável: morreu a 14/11/1612, em Outeiro de Velhas. Deixou em testamento como herdeiros os filhos Gervásio Martins e Senhorinha Martins. Batem o nome do filho, que é raro, e o lugar.",
+    "Pediu 14 missas no enterro, 14 ao fim de um mês, 14 ao fim de um ano e mais dez à parte.",
+    "Entra duas vezes na árvore, por dois ramos da família de Carrazedo."
+   ],
+   "fonte": "óbito de João Martins, 14/11/1612, Novelas, Penafiel (óbitos 1601–1643, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/577b6d03fb054e93a1b85014ed332a9f"
   },
   "29000": {
    "nome": "Domingos Vaz",
@@ -6878,6 +7083,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos de Carrazedo",
+   "grau": "Muito provável",
+   "texto": "Matias e Catarina de Sousa, de Carrazedo, em Novelas, entram duas vezes na árvore: pela filha Grácia, que ficou na terra, e pelo filho Manuel, que casou em 1687 em Melote, em Lodares. Os descendentes dos dois voltaram a juntar-se em 1845, no casamento de António de Oliveira e Maria Coelho.",
+   "fonte": "Casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; batismo de Manuel, 1658, Novelas, Penafiel (batismos 1643–1729, imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/00852ddc6d45481cbd91229684834f1e"
+  },
   {
    "titulo": "A última vontade do fidalgo Egas Moniz",
    "grau": "Documentado, ligação muito provável",
