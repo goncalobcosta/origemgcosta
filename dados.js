@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: mais oito antepassados em Arnoia, Celorico de Basto, com os casamentos de 1823 e de 1790.",
   "Avô António: há um galego na família. Narciso Garcia, de perto de Pontevedra, casou em Lustosa em 1753. Mais oito casamentos, de 1707 a 1742, levam os Camelo e os Monteiro para lá de 1700.",
   "Avô António: três casamentos novos em Lustosa, de 1764, 1774 e 1801, com doze antepassados. Entre eles estão os Camelo, do lugar de Sequeiros.",
   "O ramo de Lustosa, do avô António, recuou de 1750 até 1672, com nove casamentos novos. Entre os antepassados há um mercador, Francisco João Pereira.",
@@ -1353,17 +1354,19 @@ const DADOS = {
   "228": {
    "nome": "Manuel Carvalho",
    "notas": [
+    "Casou a 7/07/1823, em Arnoia, com Luísa Vieira. Era do lugar de São Jorge.",
     "Vivia em Arnoia, Celorico de Basto. O lugar é São Jorge num registo e Torre no outro."
    ],
-   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "fonte": "casamento, 7/07/1823, Arnoia (imagem 141), Arquivo Distrital de Braga; casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
   },
   "229": {
    "nome": "Luísa Teresa Vieira",
    "notas": [
+    "Casou a 7/07/1823, em Arnoia. Era do lugar de Santo Tirso, na mesma freguesia.",
     "Vivia em Arnoia, Celorico de Basto."
    ],
-   "fonte": "casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
+   "fonte": "casamento, 7/07/1823, Arnoia (imagem 141), Arquivo Distrital de Braga; casamento, 13/08/1849, Moreira do Castelo, Arquivo de Braga (imagem 8)",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1013480"
   },
   "230": {
@@ -2004,6 +2007,43 @@ const DADOS = {
     "Vivia no lugar do Castelo, em Arnoia."
    ],
    "fonte": "Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga; Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7); casamento, 8/08/1818, Arnoia, Arquivo de Braga (imagem 131)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "456": {
+   "nome": "Alexandre José de Carvalho",
+   "notas": [
+    "Vivia no lugar de São Jorge, em Arnoia.",
+    "Também era pai de Ana Joaquina, que casou lá em 1818."
+   ],
+   "fonte": "casamento, 7/07/1823, Arnoia (imagem 141), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "457": {
+   "nome": "Maria Teresa",
+   "notas": [
+    "Vivia no lugar de São Jorge, em Arnoia.",
+    "Já tinha morrido em 1818, quando a filha Ana Joaquina casou."
+   ],
+   "fonte": "casamento, 7/07/1823, Arnoia (imagem 141); casamento de Ana Joaquina, 1818, Arnoia (imagem 131), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "458": {
+   "nome": "João Luís Vieira (ou João Luís da Mota)",
+   "notas": [
+    "Casou a 14/12/1790, em Arnoia, com Luísa Pereira.",
+    "Usou o apelido da mãe, Mota, ao casar, e o do pai, Vieira, nos casamentos das filhas. Os pais são os mesmos nos dois casos.",
+    "Era do lugar de Cerqueda e ficou a viver em Santo Tirso, a terra da mulher."
+   ],
+   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24); casamento da neta Maria Romana, 19/09/1815, Arnoia (imagens 118 e 119), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "459": {
+   "nome": "Luísa Teresa Pereira",
+   "notas": [
+    "Casou a 14/12/1790, em Arnoia.",
+    "Era do lugar de Santo Tirso."
+   ],
+   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
   },
   "461": {
@@ -2987,6 +3027,41 @@ const DADOS = {
     "O batismo da neta Maria, em 1788, confirma esta família: dá o nome dos quatro avós."
    ],
    "fonte": "Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga; Casamento de José Coelho e Maria de Sousa, 2/09/1744, Arnoia, Arquivo Distrital de Braga (imagem 28); Casamento de João Luís e Josefa Maria de Sousa, 26/06/1786, Arnoia, Arquivo Distrital de Braga (imagem 7)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "916": {
+   "nome": "Manuel Vieira",
+   "notas": [
+    "Vivia no lugar de Cerqueda, em Arnoia.",
+    "Um Manuel Vieira de Cerqueda foi testemunha do casamento do João Luís, em 1790; deve ser o pai."
+   ],
+   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "917": {
+   "nome": "Teresa da Mota",
+   "notas": [
+    "Vivia no lugar de Cerqueda, em Arnoia."
+   ],
+   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "918": {
+   "nome": "Manuel Novais",
+   "notas": [
+    "Vivia no lugar de Santo Tirso, em Arnoia.",
+    "Casou três filhas em Arnoia: Antónia em 1786, Maria Clara em 1788 e Luísa em 1790.",
+    "Não sabia escrever: em 1788 assinou com uma cruz."
+   ],
+   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24); casamentos de 1786 e 1788 (imagens 6, 14 e 15), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
+  },
+  "919": {
+   "nome": "Luísa Teresa Pereira",
+   "notas": [
+    "Vivia no lugar de Santo Tirso, em Arnoia. A filha tinha o mesmo nome."
+   ],
+   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24); casamento da filha Antónia, 10/04/1786 (imagem 6), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
   },
   "924": {
