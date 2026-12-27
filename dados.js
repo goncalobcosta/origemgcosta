@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Luís de Sousa, de Leça do Balio, ficou viúvo da Ana da Silva e voltou a casar a 10/10/1736 com uma vizinha dela, de Requarém de Cima.",
   "Avó Maria: Manuel António e Margarida Francisca, de Custóias, já estavam casados em janeiro de 1663, quando nasceu a filha Maria.",
   "Avó Maria: o casamento de 1632 de Domingos André e Domingas Gonçalves, em Leça do Balio, dá quatro antepassados novos. Um tinha a alcunha de «Larache». O Domingos estava no site como Domingos António, por erro de leitura; já está corrigido.",
   "Avó Maria: Domingas Coelha nasceu em Leça do Balio em julho de 1666, com uma irmã gémea que morreu.",
@@ -4238,18 +4239,19 @@ const DADOS = {
   "1388": {
    "nome": "Luís de Sousa",
    "notas": [
+    "Ficou viúvo da Ana e voltou a casar a 10/10/1736, com Joana da Silva, de Requarém de Cima, a mesma aldeia da primeira mulher.",
     "Batizado em Leça do Balio a 28/01/1703. Casou aos 20 anos. O padrinho, Pantaleão Coelho de Sousa, era cirurgião no Porto.",
     "Era do lugar de Araújo. Casou com a Ana em Leça do Balio, a 6/10/1723.",
     "Natural de Leça do Balio."
    ],
-   "fonte": "Batismos de Leça do Balio, 1703, 28 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1736, 10 de outubro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1703, 28 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1389": {
    "nome": "Ana da Silva",
    "notas": [
     "Batizada em Leça do Balio a 29/04/1700. Muito provável: batem os nomes dos pais, o lugar e a idade. Já era viúva aos 23 anos, quando casou com o Luís.",
-    "Era de Requarém de Cima. Já era viúva de Manuel Álvares quando casou com o Luís, em 1723. Morreu antes de fevereiro de 1749.",
+    "Era de Requarém de Cima. Já era viúva de Manuel Álvares quando casou com o Luís, em 1723. Morreu antes de outubro de 1736.",
     "Natural de Leça do Balio."
    ],
    "fonte": "Batismos de Leça do Balio, 1700, 29 de abril, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
@@ -6399,20 +6401,22 @@ const DADOS = {
   "2768": {
    "nome": "João de Seabra",
    "notas": [
+    "Teve também um filho António, que casou pela segunda vez a 22/09/1729.",
     "Teve pelo menos cinco filhos batizados em Leça do Balio: Rafaela (1686), Miguel (1688), Agostinho (1690), José (1692) e João (1693).",
     "Vivia em Requarém de Baixo, em Leça do Balio. Já tinha morrido em janeiro de 1719.",
     "Teve um filho padre, Miguel de Sousa."
    ],
-   "fonte": "Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1729, 22 de setembro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2769": {
    "nome": "Catarina da Silva",
    "notas": [
+    "Já tinha morrido em setembro de 1729.",
     "Já estava casada em outubro de 1686, quando batizou a filha Rafaela.",
     "Vivia em Requarém de Baixo, em Leça do Balio. Era viúva em janeiro de 1719."
    ],
-   "fonte": "Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1729, 22 de setembro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2770": {
@@ -6485,11 +6489,12 @@ const DADOS = {
    "nome": "Domingas Coelha",
    "datas": "nasceu em julho de 1666",
    "notas": [
+    "Já tinha morrido em outubro de 1736.",
     "Nasceu com uma irmã gémea, que morreu. O registo é de 11/07/1666 e chama-lhe só Domingas, filha de Martim Coelho, do Araújo. Casou aos 19 anos.",
     "Casou com o António em Leça do Balio, a 27/08/1685.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Batismos de Leça do Balio, 1666, 11 de julho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1736, 10 de outubro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1666, 11 de julho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2778": {
