@@ -857,9 +857,10 @@ const DADOS = {
   "110": {
    "nome": "António Gomes de Carvalho",
    "notas": [
+    "Muito provável: é o António Gomes de Carvalho, proprietário e viúvo, do lugar dos Moinhos, em Beire, que entre 1882 e 1887 foi testemunha de vários casamentos e assinava o nome.",
     "Avô materno de Cândida. A filha Emília nasceu em Beire, Paredes."
    ],
-   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
+   "fonte": "casamentos de Beire, 1882 e 1883 (testemunha), Arquivo Distrital do Porto; batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
   },
   "111": {
