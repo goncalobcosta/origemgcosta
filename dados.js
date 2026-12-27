@@ -1,7 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
-  "O ramo de Lustosa, do avô António, recuou de 1750 até 1672, com oito casamentos novos. Entre os antepassados há um mercador, Francisco João Pereira.",
+  "O ramo de Lustosa, do avô António, recuou de 1750 até 1672, com nove casamentos novos. Entre os antepassados há um mercador, Francisco João Pereira.",
   "Avô António: mais 24 antepassados em Lustosa, Lousada, e a história de um espanhol que entrou na família em 1816.",
   "Avô António: 16 antepassados novos em Lousada, encontrados em três casamentos, de 1827, 1834 e 1845.",
   "Avó Arminda: uma pista nova, por provar. Maria Cerqueira, de Telões, pode ser da família de um reitor de Mancelos.",
