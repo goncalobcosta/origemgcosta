@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: António Pinheiro e Maria Teixeira casaram a 30 de julho de 1753, em Várzea da Ovelha. O registo dá os nomes dos oito avós dos noivos.",
   "Avó Maria: mais dois casamentos, um em Soalhães em 1835 e outro em Várzea da Ovelha em 1781, e dez antepassados novos no Marco de Canaveses.",
   "Avó Maria: o casamento de José Pinheiro com Ana Monteira, a 6 de novembro de 1805, deu os nomes dos oito avós dos noivos.",
   "Avó Maria: encontrado o batismo de António Pinheiro, de 1849, em Várzea da Ovelha. Dá mais oito antepassados ao ramo do bisavô Pedro.",
@@ -1719,21 +1720,23 @@ const DADOS = {
   "320": {
    "nome": "António Pinheiro",
    "notas": [
+    "Casou com Maria Teixeira a 30 de julho de 1753. Nasceu no lugar do Brunhedo, em Várzea da Ovelha.",
     "Vivia no lugar da Longra.",
     "Era de Várzea da Ovelha, no Marco de Canaveses.",
     "O nome vem do casamento de um neto, João Pinheiro, em 1858."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
   },
   "321": {
    "nome": "Maria Teixeira",
    "notas": [
+    "Casou com António Pinheiro a 30 de julho de 1753. Nasceu no lugar de Agrochão.",
     "Vivia no lugar da Longra.",
     "Era de Várzea da Ovelha, no Marco de Canaveses.",
     "O nome vem do casamento de um neto, João Pinheiro, em 1858."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
   },
   "322": {
@@ -2547,18 +2550,20 @@ const DADOS = {
   "640": {
    "nome": "Luís Pinheiro",
    "notas": [
+    "Em 1753 vivia no lugar do Brunhedo.",
     "Vivia no lugar da Longra, em Várzea da Ovelha.",
     "O nome vem dos casamentos de dois netos, em 1794 e 1805."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "641": {
    "nome": "Rosa de Oliveira",
    "notas": [
+    "Em 1753 vivia no lugar do Brunhedo.",
     "Vivia no lugar da Longra, em Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "642": {
@@ -3874,6 +3879,70 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1280": {
+   "nome": "António Francisco",
+   "notas": [
+    "Era de Várzea da Ovelha. O filho usou o apelido Pinheiro, que não vem de nenhum dos pais."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
+  },
+  "1281": {
+   "nome": "Luísa Nogueira",
+   "notas": [
+    "Nasceu no lugar do Arco, em São João da Folhada, e vivia em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
+  },
+  "1282": {
+   "nome": "João de Oliveira",
+   "notas": [
+    "Vivia no lugar do Brunhedo, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
+  },
+  "1283": {
+   "nome": "Isabel Francisca",
+   "notas": [
+    "Vivia no lugar do Brunhedo, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
+  },
+  "1284": {
+   "nome": "João Teixeira",
+   "notas": [
+    "Nasceu no lugar do Burgo e vivia no lugar do Souto, em Várzea da Ovelha. O filho teve o mesmo nome."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
+  },
+  "1285": {
+   "nome": "Teresa Nogueira",
+   "notas": [
+    "Vivia no lugar do Souto, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
+  },
+  "1286": {
+   "nome": "Manuel Fernandes",
+   "notas": [
+    "Vivia no lugar de Agrochão, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
+  },
+  "1287": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Era de Soalhães, no Marco de Canaveses, e vivia no lugar de Agrochão."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1753, 30 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ed80616596dc424b925f4fab5d33cea4"
   },
   "1288": {
    "nome": "Francisco de Araújo",
