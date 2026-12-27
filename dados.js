@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: os Teixeira do lugar do Burgo recuam até ao casamento de João Teixeira e Isabel Pires, em 1629.",
+  "Avó Maria: José de Oliveira e Maria Luísa casaram duas vezes em Soalhães, em 1781 e em 1783, porque eram parentes sem o saberem. Há seis avós novos.",
   "Avó Maria: o casamento do capitão Gaspar Pinheiro com Maria Coelho, em Várzea da Ovelha, por volta de 1656.",
   "Avó Maria: Vicente Monteiro, abandonado em bebé na Santa Casa do Porto, casou a 27 de abril de 1808 em Soalhães. O registo dá também os avós da noiva.",
   "Avó Maria: um antepassado padre, João de Araújo, de Amarante, pai de Francisco, que casou na Folhada em 1697 (muito provável). E o casamento de Manuel de Araújo e Maria de Queirós, em 1723.",
@@ -1768,17 +1770,19 @@ const DADOS = {
   "326": {
    "nome": "José de Oliveira",
    "notas": [
+    "Casou com Maria Luísa a 23 de agosto de 1781 e outra vez a 13 de fevereiro de 1783, porque se descobriu que eram parentes.",
     "Vivia no lugar de Quintela, em Soalhães, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b0af7fe70e184db1ba8c0b3b44afa654"
   },
   "327": {
    "nome": "Maria Luísa",
    "notas": [
+    "Casou com José de Oliveira a 23 de agosto de 1781 e outra vez a 13 de fevereiro de 1783. O pai era desconhecido.",
     "Vivia no lugar de Quintela, em Soalhães, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b0af7fe70e184db1ba8c0b3b44afa654"
   },
   "344": {
@@ -2634,17 +2638,19 @@ const DADOS = {
   "652": {
    "nome": "António José",
    "notas": [
+    "O pai chamava-se Manuel Pinto e era de Fornos, no Marco de Canaveses.",
     "Vivia no lugar de Quintela, em Soalhães, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
   },
   "653": {
    "nome": "Josefa de Oliveira",
    "notas": [
+    "Nos casamentos do filho, em 1781 e 1783, chamam-lhe Josefa Maria.",
     "Vivia no lugar de Quintela, em Soalhães. O filho usou o apelido dela."
    ],
-   "fonte": "Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
   },
   "655": {
@@ -4053,6 +4059,54 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1304": {
+   "nome": "Manuel Pinto",
+   "notas": [
+    "Vivia no lugar de Vila Maior, em Fornos, no Marco de Canaveses."
+   ],
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
+  },
+  "1305": {
+   "nome": "Domingas Pinta",
+   "notas": [
+    "Vivia no lugar de Vila Maior, em Fornos, no Marco de Canaveses."
+   ],
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
+  },
+  "1306": {
+   "nome": "António Lopes",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães."
+   ],
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
+  },
+  "1307": {
+   "nome": "Mariana de Oliveira",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães. O apelido dela passou à filha e ao neto."
+   ],
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
+  },
+  "1310": {
+   "nome": "Luís Pinheiro",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães."
+   ],
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
+  },
+  "1311": {
+   "nome": "Joana Nogueira",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães."
+   ],
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
   },
   "1378": {
    "nome": "José da Silva",
@@ -6019,9 +6073,10 @@ const DADOS = {
   "2568": {
    "nome": "João Teixeira",
    "notas": [
+    "Batizado em 1631. Em 1654 foi padrinho, com a irmã Maria, e o registo chama-lhes filhos de João Teixeira, do Burgo. Muito provável: batem os nomes, a época e o lugar do Burgo.",
     "Vivia no lugar do Burgo, em Várzea da Ovelha. O filho e o neto tiveram o mesmo nome."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1631, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1703, 3 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
   },
   "2569": {
@@ -8118,6 +8173,22 @@ const DADOS = {
    "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
    "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
   },
+  "5136": {
+   "nome": "João Teixeira",
+   "notas": [
+    "Era do lugar do Burgo, em Várzea da Ovelha. Casou com Isabel Pires em 1629. Muito provável: batem os nomes, a época e o lugar do Burgo."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
+  },
+  "5137": {
+   "nome": "Isabel Pires",
+   "notas": [
+    "Casou com João Teixeira em 1629, em Várzea da Ovelha. Muito provável: batem os nomes, a época e o lugar do Burgo."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
+  },
   "5512": {
    "nome": "Manuel António",
    "notas": [
@@ -9427,6 +9498,38 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "10272": {
+   "nome": "Pedro Dias",
+   "notas": [
+    "Já tinha morrido em 1629. Muito provável: batem os nomes, a época e o lugar do Burgo."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
+  },
+  "10273": {
+   "nome": "Isabel Teixeira",
+   "notas": [
+    "O apelido dela passou a pelo menos quatro gerações de homens chamados João Teixeira. Muito provável: batem os nomes, a época e o lugar do Burgo."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
+  },
+  "10274": {
+   "nome": "Jorge (nome próprio ilegível)",
+   "notas": [
+    "Já tinha morrido em 1629. Jorge é o apelido; o nome próprio não se lê bem. Muito provável: batem os nomes, a época e o lugar do Burgo."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
+  },
+  "10275": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Era de Várzea da Ovelha. Muito provável: batem os nomes, a época e o lugar do Burgo."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1629, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/89108b644cf34340b70ca9c0c71b8ead"
   },
   "11052": {
    "nome": "António Fernandes",
@@ -11017,6 +11120,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Casaram duas vezes",
+   "grau": "Documentado",
+   "texto": "José de Oliveira e Maria Luísa, vizinhos do lugar de Quintela, em Soalhães, casaram a 23 de agosto de 1781. Depois descobriu-se que eram parentes em quarto grau, ou seja, tinham trisavós em comum, e o casamento não valia. Pediram uma dispensa, que veio a 17 de janeiro de 1783, e a 13 de fevereiro voltaram à igreja para casar outra vez.",
+   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
+  },
   {
    "titulo": "O enjeitado da Santa Casa do Porto",
    "grau": "Documentado",
