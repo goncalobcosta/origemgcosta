@@ -4665,7 +4665,7 @@ const DADOS = {
    "nome": "Matias de Sousa",
    "datas": "n. 25/02/1636",
    "notas": [
-    "Nasceu a 25/02/1636, filho de João António, de Outeiro de Velhas, e de Camila Gaspar.",
+    "Muito provável: nasceu a 25/02/1636, filho de João António, de Outeiro de Velhas, e de Camila Gaspar.",
     "De Carrazedo, em Novelas. Já tinha morrido em abril de 1698."
    ],
    "fonte": "batismo de Matias, Novelas, Penafiel (batismos 1614–1643, imagem 17), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
@@ -4675,7 +4675,7 @@ const DADOS = {
    "nome": "Catarina de Sousa",
    "datas": "n. 30/11/1631",
    "notas": [
-    "Nasceu a 30/11/1631, filha de António Delgado, de Carrazedo, e de Catarina Fernandes.",
+    "Muito provável: nasceu a 30/11/1631, filha de António Delgado, de Carrazedo, e de Catarina Fernandes.",
     "Já tinha morrido em abril de 1698."
    ],
    "fonte": "batismo de Catarina, Novelas, Penafiel (batismos 1614–1643, imagem 14), Arquivo Distrital do Porto; casamento de Bento da Rocha e Grácia de Sousa, 29/05/1701, Novelas, Penafiel (casamentos 1643–1726, imagem 27), Arquivo Distrital do Porto",
