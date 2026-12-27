@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Maria da Costa, de Gilhe, em Ferreira, morreu a 31 de julho de 1729, aos 59 anos, e foi sepultada dentro da igreja do mosteiro.",
   "Avô António: descobri quando morreram três antepassados de Ferreira, Paços de Ferreira. António Freire em 1679, Manuel Velho em 1687 e Serafina da Costa em 1723, viúva há mais de 35 anos.",
   "Avô António: a pista dos pais de Serafina da Costa ficou mais forte. Gaspar Francisco e Catarina da Costa viviam em 1641 em Ferreiró, o mesmo lugar onde ela morou depois de casada.",
   "Avô António: pista para os pais de Serafina da Costa, de Ferreira, Paços de Ferreira. Uma Apolónia da Costa, que pode ser irmã dela, casou um mês antes, com duas testemunhas em comum.",
@@ -3730,22 +3731,23 @@ const DADOS = {
    "nome": "Manuel António",
    "datas": "n. 19/02/1672",
    "notas": [
+    "Ficou viúvo a 31 de julho de 1729, depois de 32 anos de casado.",
     "Nasceu a 19 de fevereiro de 1672 e foi batizado a 25. É filho de António Freire e de Maria Brás.",
     "Muito provável: casou a 24 de abril de 1697, em Ferreira. Batem os nomes dos dois e o lugar de Gilhe.",
     "Vivia no lugar de Gilhe, em Ferreira, Paços de Ferreira."
    ],
-   "fonte": "batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria da Costa, 31/07/1729, Ferreira, Paços de Ferreira (óbitos 1728–1772, imagem 5), Arquivo Distrital do Porto; batismo de Manuel, 25/02/1672, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 48), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   "1759": {
    "nome": "Maria da Costa",
-   "datas": "n. 17/05/1670",
+   "datas": "17/05/1670 – 31/07/1729",
    "notas": [
     "Nasceu a 17 de maio de 1670. Foi batizada em casa, por Ana da Costa, e o padre completou a cerimónia dias depois.",
     "Muito provável: casou a 24 de abril de 1697. Era do lugar de Ferreiró, em Ferreira.",
-    "Já tinha morrido em fevereiro de 1737, quando a filha Catarina casou."
+    "Morreu a 31 de julho de 1729, aos 59 anos, em Gilhe, e foi sepultada dentro da igreja do mosteiro. O registo chama-lhe mulher de Manuel António, de Gilhe. A filha Catarina casou em 1737, já sem mãe."
    ],
-   "fonte": "nascimento de Maria, 17/05/1670, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 42), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria da Costa, 31/07/1729, Ferreira, Paços de Ferreira (óbitos 1728–1772, imagem 5), Arquivo Distrital do Porto; nascimento de Maria, 17/05/1670, Ferreira, Paços de Ferreira (batismos 1641–1728, imagem 42), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Manuel António e Maria da Costa, 24/04/1697, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagens 49 e 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   "1808": {
