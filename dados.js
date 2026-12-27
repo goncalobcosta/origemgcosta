@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: uma pista nova, por provar. Maria Cerqueira, de Telões, pode ser da família de um reitor de Mancelos.",
   "Avô António: Catarina Gaspar morreu em 1649 e o marido, Gonçalo António, em 1656, em Bitarães, Paredes. Os bens dele ficaram com o genro.",
   "Telões, Amarante: encontrados os batismos de António Mendes (12/10/1704) e de Rosa Maria Cerqueira (2/10/1700).",
   "Telões, Amarante: Maria Mendes nasceu a 24/10/1736 e os pais casaram a 11/01/1728. Há quatro antepassados novos da avó Arminda: João Mendes, Maria Carvalha, António João e Maria Cerqueira.",
@@ -7468,6 +7469,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "O reitor Cerqueira de Mancelos",
+   "grau": "Por provar",
+   "texto": "A nossa Maria Cerqueira, de Telões, escolheu para madrinha da filha, em 1695, uma Bernarda Cerqueira, de Mancelos. Em 21 de abril de 1692 casou em Mancelos uma Bernarda Cerqueira do Couto, filha natural do padre Manuel Cerqueira do Couto, que tinha sido reitor da freguesia, e de Maria de Queirós, solteira, de Santiago de Figueiró. Uma das testemunhas chamava-se António João, como o marido da Maria. A Maria pode ser irmã da Bernarda, mas falta o registo que o diga.",
+   "fonte": "casamento de Aleixo Teixeira e Bernarda Cerqueira do Couto, 21/04/1692, Mancelos, Amarante (casamentos 1667–1701, imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aa4f84cd6dbe4573aedda03a4bac12c4"
+  },
   {
    "titulo": "Dois Manuéis Carvalho Coutinho na Covilhã",
    "grau": "Por provar",
