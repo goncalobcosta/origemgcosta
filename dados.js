@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Figueiras, Lousada: Luísa Pedra morreu a 28/01/1656, quando a filha Maria tinha 4 anos. O marido, Gonçalo Ferreira, muito provavelmente voltou a casar.",
   "Aboim, Amarante: seis datas de morte novas e uma antepassada nova, Domingas, dos Vales, solteira, que deixou os bens ao neto José Rodrigues em 1744.",
   "Paredes: Gaspar João nasceu em Besteiros a 23/09/1606 e Isabel Antónia em Bitarães a 23/01/1611. Os pais dele casaram a 28/01/1601. Correção: a mãe chamava-se Maria João, e não Maria Jerónima.",
   "Bitarães, Paredes: encontrado o casamento de Isabel Antónia, a 11/10/1637. Há cinco antepassados novos do avô António, de Cabo Vila (Bitarães), Besteiros e Lagoas (Nevogilde).",
@@ -5042,18 +5043,21 @@ const DADOS = {
   "3498": {
    "nome": "Gonçalo Ferreira",
    "notas": [
+    "Muito provável: voltou a casar, com Ana Ribeira, que morreu de apoplexia a 24 de janeiro de 1680. Ele ainda vivia.",
     "Muito provável: batizou em Figueiras o filho Gonçalo, em outubro de 1648, e a filha Maria, em março de 1651.",
     "De Figueiras, Lousada. Dois filhos casaram em 1674 com dois irmãos de Nevogilde."
    ],
-   "fonte": "batismo de Gonçalo, 10/1648, Figueiras, Lousada (batismos 1588–1673, imagem 64), Arquivo Distrital do Porto; batismo de Maria, 21/03/1651, Figueiras, Lousada (batismos 1588–1673, imagem 66), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "óbito de Ana Ribeira, 24/01/1680, Figueiras, Lousada (óbitos 1588–1696, imagem 50), Arquivo Distrital do Porto; batismo de Gonçalo, 10/1648, Figueiras, Lousada (batismos 1588–1673, imagem 64), Arquivo Distrital do Porto; batismo de Maria, 21/03/1651, Figueiras, Lousada (batismos 1588–1673, imagem 66), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3499": {
    "nome": "Luísa Pedra",
+   "datas": "† 28/01/1656",
    "notas": [
+    "Morreu a 28 de janeiro de 1656. O enterro teve um ofício de doze padres. A filha Maria ainda não tinha 5 anos.",
     "De Figueiras, Lousada. Já tinha morrido em abril de 1674."
    ],
-   "fonte": "casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "óbito de Luísa Pedra, 28/01/1656, Figueiras, Lousada (óbitos 1588–1696, imagem 29), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3500": {
