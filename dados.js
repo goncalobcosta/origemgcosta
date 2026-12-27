@@ -7739,9 +7739,10 @@ const DADOS = {
   "5527": {
    "nome": "Domingas Fernandes",
    "notas": [
+    "Foi batizada a 23/11/1653. Casou aos 23 anos.",
     "Era do lugar de Gueifar, em São João de Ver. Casou a 3/05/1677, à hora da missa."
    ],
-   "fonte": "Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de São João de Ver, 1653, 23 de novembro, Arquivo Distrital de Aveiro; Casamentos de São João de Ver, 1677, 3 de maio, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8f3395570f644372960091327c715b01"
   },
   "5528": {
