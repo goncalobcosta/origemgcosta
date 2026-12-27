@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: Domingos Duarte, de Ronfe, teve pelo menos seis filhos entre 1668 e 1685. Um deles foi batizado sem o padre escrever o nome.",
   "Avô António: João Duarte, de Meinedo, casou duas vezes, em 1704 e em 1714. A mãe dele era Francisca Cardosa, e não Cordeira.",
   "Avó Arminda: apareceu o batismo de Nuno, um dos seis irmãos fidalgos, em Veade, a 9 de junho de 1675.",
   "Avó Arminda: a primeira família nobre, muito provável. O Egas Coelho da árvore deve ser Egas Moniz Coelho da Silva, moço fidalgo em 1698.",
@@ -3732,10 +3733,11 @@ const DADOS = {
   "3348": {
    "nome": "Domingos Duarte",
    "notas": [
+    "Um Domingos Duarte, de Ronfe, muito provavelmente ele, batizou pelo menos seis filhos entre 1668 e 1685, entre eles Manuel (1672), António (1676), José (1681) e outro Manuel (1685).",
     "Vivia no lugar de Ronfe, em Meinedo.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Meinedo, Lousada, de 1642 a 1683 (imagens 73, 80, 84, 90 e 95), e de 1683 a 1721 (imagem 9), Arquivo Distrital do Porto; Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "3349": {
@@ -3919,10 +3921,11 @@ const DADOS = {
   "3380": {
    "nome": "Domingos Duarte",
    "notas": [
+    "Um Domingos Duarte, de Ronfe, muito provavelmente ele, batizou pelo menos seis filhos entre 1668 e 1685, entre eles Manuel (1672), António (1676), José (1681) e outro Manuel (1685).",
     "Vivia no lugar de Ronfe, em Meinedo.",
     "Entra duas vezes na árvore, porque dois descendentes casaram um com o outro em 1855."
    ],
-   "fonte": "Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Meinedo, Lousada, de 1642 a 1683 (imagens 73, 80, 84, 90 e 95), e de 1683 a 1721 (imagem 9), Arquivo Distrital do Porto; Casamentos de João Duarte, 7/01/1704 e 9/04/1714, Meinedo, Lousada (casamentos de 1642 a 1715, imagens 51 e 67), Arquivo Distrital do Porto; Casamento de Manuel Aires Pimenta e Rosa Maria Duarte, 13/08/1758, Meinedo, Lousada (casamentos de 1743 a 1758, imagens 44 e 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/29724915013749d0884b288712ae0f9d"
   },
   "3381": {
@@ -5729,6 +5732,20 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "O batismo de João Duarte",
+   "grau": "Por provar",
+   "texto": "João Duarte casou em 1704 e não encontrei o batismo dele em Meinedo. Há um candidato: um filho de Domingos Duarte, de Ronfe, batizado em dezembro de 1668. O padre só o escreveu dez anos depois, numa página de 1678, e não pôs o nome da criança. Há outra dúvida: no batismo de António, em 1676, a mãe chama-se Isabel Cardosa, mas os casamentos de João dizem Francisca Cardosa. Pode ser um engano do padre ou uma segunda mulher.",
+   "fonte": "Batismos de Meinedo, Lousada, de 1642 a 1683 (imagens 73, 80, 84, 90 e 95), e de 1683 a 1721 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0472f6a084144407945b6f2b60f83769"
+  },
+  {
+   "titulo": "Os Duarte vieram de Caíde?",
+   "grau": "Por provar",
+   "texto": "Em 1674 e 1676, Domingos Duarte, de Ronfe, foi buscar padrinhos à família de António Duarte, de Lama Grande, em Caíde de Rei, a freguesia ao lado. Podem ser parentes, mas falta o casamento de Domingos, que não reconheci em Meinedo.",
+   "fonte": "Batismos de Meinedo, Lousada, de 1642 a 1683 (imagens 73, 80, 84, 90 e 95), e de 1683 a 1721 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0472f6a084144407945b6f2b60f83769"
+  },
   {
    "titulo": "Egas Moniz Coelho da Silva, de Regadas",
    "grau": "Muito provável",
