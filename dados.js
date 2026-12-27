@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: mais 24 antepassados e três casamentos encontrados em São Mamede de Infesta, de 1792, 1798 e 1800. Um deles era neto de um abade.",
   "Avô Manuel, ramo da mãe: mais 12 antepassados. José Ferreira dos Santos e Rosa casaram a 30 de setembro de 1860, em Paranhos. O pai dele já era pedreiro.",
   "Avô Manuel, ramo da mãe: 15 antepassados novos. José Nogueira e Felizarda casaram em 1850, e os pais dela em 1822, em Custóias. O pai dela, Francisco Moreira de Paiva, era mestre ferreiro.",
   "Avô Manuel: a avó materna dele, Ana da Silva de Jesus, nasceu a 4 de dezembro de 1862 e morreu a 23 de março de 1937. O batismo dá os quatro avós dela.",
@@ -951,21 +952,23 @@ const DADOS = {
   "72": {
    "nome": "José Nogueira",
    "notas": [
+    "Casou a 17 de julho de 1800, em São Mamede de Infesta. O registo diz que era neto de um abade.",
     "Natural do lugar da Corogeira, em São Mamede de Infesta. Três filhas casaram na freguesia: Joaquina Rita (1826), Maria Joaquina e Albina (1835).",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avô paterno de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "73": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Casou a 17 de julho de 1800, em São Mamede de Infesta.",
     "Natural do lugar de Moalde, em São Mamede de Infesta.",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avó paterna de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "74": {
@@ -1402,17 +1405,19 @@ const DADOS = {
   "148": {
    "nome": "José Moreira de Paiva",
    "notas": [
+    "Casou a 14 de fevereiro de 1798, em São Mamede de Infesta. Este registo dá-o como natural do Souto, em Custóias, e diz que o pai é que era de São Pedro Fins.",
     "Natural de São Pedro Fins, na Maia. Em 1822 vivia com a mulher na Rua das Taipas, em Matosinhos."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "149": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Do lugar da Devesa. Casou a 14 de fevereiro de 1798, em São Mamede de Infesta.",
     "Natural de São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "150": {
@@ -1466,17 +1471,19 @@ const DADOS = {
   "156": {
    "nome": "José dos Santos",
    "notas": [
+    "Casou a 29 de janeiro de 1792, em São Mamede de Infesta.",
     "Avô paterno de Rosa, segundo o casamento de 1860. Viveu na Ventiela e no Telheiro, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "157": {
    "nome": "Eufrásia Maria de Jesus",
    "notas": [
+    "Casou a 29 de janeiro de 1792, em São Mamede de Infesta.",
     "Avó paterna de Rosa, segundo o casamento de 1860. De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "158": {
@@ -1969,18 +1976,83 @@ const DADOS = {
    "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
+  "288": {
+   "nome": "José de Andrade",
+   "notas": [
+    "Abade de São Lourenço das Pias, em Lousada. Teve um filho, Manuel, com Senhorinha Nogueira, que era solteira. Dizem-no os casamentos de dois netos, em 1793 e em 1800."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "289": {
+   "nome": "Senhorinha Nogueira",
+   "notas": [
+    "Solteira, do lugar de Vila Nova, em São Lourenço das Pias, Lousada. O apelido Nogueira passou dela para os descendentes."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "290": {
+   "nome": "José de Paiva",
+   "notas": [
+    "Natural da Corogeira, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "291": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Natural do lugar do Outeiro, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "292": {
+   "nome": "Manuel dos Santos",
+   "notas": [
+    "Natural do lugar do Eirado, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "293": {
+   "nome": "Quitéria de Paiva",
+   "notas": [
+    "Natural do lugar da Lagoa, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "294": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Natural do lugar da Lagoa, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "295": {
+   "nome": "Antónia Maria de Jesus",
+   "notas": [
+    "Natural do lugar de Moalde, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
   "296": {
    "nome": "Manuel Moreira de Paiva",
    "notas": [
+    "Natural do lugar dos Arcos.",
     "De São Pedro Fins, na Maia."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "297": {
    "nome": "Quitéria Maria de Jesus",
    "notas": [
-    "De São Pedro Fins, na Maia."
+    "Natural do lugar da Aldeia, em Custóias."
    ],
    "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
@@ -1988,17 +2060,19 @@ const DADOS = {
   "298": {
    "nome": "Manuel Lopes",
    "notas": [
+    "Também chamado Manuel da Silva Lopes, natural do lugar da Ermida.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "299": {
    "nome": "Ana dos Reis",
    "notas": [
+    "Também chamada Ana Maria dos Reis, natural do lugar da Devesa.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "300": {
@@ -2028,15 +2102,16 @@ const DADOS = {
   "312": {
    "nome": "Simão dos Santos",
    "notas": [
+    "Natural de São Martinho de Sardoura, no atual concelho de Castelo de Paiva.",
     "De São Mamede de Infesta. O nome vem do casamento da neta Joaquina, em 1814."
    ],
-   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "313": {
-   "nome": "Maria Rosa",
+   "nome": "Maria Clara",
    "notas": [
-    "De São Mamede de Infesta."
+    "Foi exposta: criaram-na no lugar do Marco, em São Mamede de Infesta. O casamento de uma neta, em 1814, chama-lhe Maria Rosa."
    ],
    "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
@@ -2044,9 +2119,10 @@ const DADOS = {
   "314": {
    "nome": "Francisco José da Silva",
    "notas": [
+    "Natural de Lousada, segundo o casamento da filha. Os pais dele eram desconhecidos.",
     "Do lugar do Carril Branco, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "315": {
@@ -2888,6 +2964,102 @@ const DADOS = {
    ],
    "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "592": {
+   "nome": "Manuel Moreira",
+   "notas": [
+    "Natural do lugar dos Arcos, em São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "593": {
+   "nome": "Isabel da Silva",
+   "notas": [
+    "Natural do lugar do Outeiro, em São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "594": {
+   "nome": "António José",
+   "notas": [
+    "Natural do lugar da Aldeia, em Custóias."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "595": {
+   "nome": "Josefa Maria",
+   "notas": [
+    "Natural do lugar de Passos, em São Martinho de Aldoar."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "596": {
+   "nome": "José da Silva Lopes",
+   "notas": [
+    "Natural do lugar de Moalde, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "597": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "Natural do lugar da Ermida, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "598": {
+   "nome": "António dos Reis",
+   "notas": [
+    "Natural do lugar do Eirado, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "599": {
+   "nome": "Maria da Conceição",
+   "notas": [
+    "Natural do lugar da Lagoa, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "624": {
+   "nome": "Manuel Moreira",
+   "notas": [
+    "Vivia em São Martinho de Sardoura, no atual concelho de Castelo de Paiva."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "625": {
+   "nome": "Clara Teixeira",
+   "notas": [
+    "Vivia em São Martinho de Sardoura, no atual concelho de Castelo de Paiva."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "630": {
+   "nome": "António da Silva",
+   "notas": [
+    "Chamavam-lhe «o Valente». Era de Santa Maria de Válega, em Ovar."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "631": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "De São Miguel do Souto, na Feira."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "640": {
    "nome": "Luís Pinheiro",
@@ -4264,6 +4436,38 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1192": {
+   "nome": "Manuel Lopes",
+   "notas": [
+    "Veio da cidade de Braga, da freguesia de São Jerónimo. O casamento de outra neta, em 1793, diz que era da Rua da Cónega."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/09/1790 (casamento do neto Custódio), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "1193": {
+   "nome": "Ana de Jesus",
+   "notas": [
+    "Natural do lugar de Moalde, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/09/1790 (casamento do neto Custódio), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "1194": {
+   "nome": "António da Silva",
+   "notas": [
+    "Natural do lugar do Carril Branco, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/09/1790 (casamento do neto Custódio), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
+  "1195": {
+   "nome": "Mariana da Silva",
+   "notas": [
+    "Natural do lugar de Moalde, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de São Mamede de Infesta, 29/09/1790 (casamento do neto Custódio), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "1280": {
    "nome": "António Francisco",
@@ -11929,6 +12133,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O abade das Pias",
+   "grau": "Provado",
+   "texto": "Quando José Nogueira casou, em 1800, o padre escreveu quem eram os avós dele: o reverendo José de Andrade, que fora abade de São Lourenço das Pias, em Lousada, e Senhorinha Nogueira, solteira. O casamento do irmão António, em 1793, diz o mesmo. O filho do abade, Manuel, saiu de Lousada e casou em São Mamede de Infesta.",
+   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800 e 4/09/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
+  },
   {
    "titulo": "O mestre ferreiro que sabia assinar",
    "grau": "Provado",
