@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: casamento de 1631 em Avioso, na Maia, com mais quatro antepassados, e um tremor de terra apontado pelo padre.",
   "Avó Maria: a viúva Ana Domingues voltou a casar em 1624, e o registo dá os pais dela, de Barreiros, na Maia.",
   "Avó Maria: mais seis antepassados de Ramalde e Lordelo do Ouro, com casamentos de 1646 e 1676.",
   "Avó Maria: um casal do Seixo, em Ramalde, casou a 28/04/1694, e o registo dá os pais dos dois.",
@@ -9043,19 +9044,21 @@ const DADOS = {
   "11108": {
    "nome": "Gaspar Gonçalves",
    "notas": [
+    "Casou com a Catarina Pires em Avioso, a 3/09/1631. Era de São Romão de Vermoim, na Maia.",
     "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11109": {
    "nome": "Catarina Pires",
    "notas": [
+    "Casou duas vezes em Avioso: em 1622 com Afonso Pires e, já viúva, a 3/09/1631 com o Gaspar.",
     "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11110": {
@@ -9937,6 +9940,38 @@ const DADOS = {
    "fonte": "Casamentos de Ramalde, 1624, 5 de setembro, Arquivo Distrital do Porto; Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
+  "22216": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "De São Romão de Vermoim, na Maia. Provavelmente da aldeia de Currais, onde um casal com os mesmos nomes casou outro filho em 1620."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
+  "22217": {
+   "nome": "Maria Pires",
+   "notas": [
+    "De São Romão de Vermoim, na Maia."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
+  "22218": {
+   "nome": "Pedro Anes",
+   "notas": [
+    "De Santa Maria de Avioso, na Maia. Casou a filha Catarina em 1622."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
+  "22219": {
+   "nome": "Isabel Pires",
+   "notas": [
+    "De Santa Maria de Avioso, na Maia."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
   "26804": {
    "nome": "Gonçalo Álvares",
    "notas": [
@@ -10432,6 +10467,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O padre que sentiu a terra tremer",
+   "grau": "Documentado",
+   "texto": "Em janeiro de 1631, o vigário de Santa Maria de Avioso, na Maia, estava a escrever o registo de um casamento quando a terra tremeu. Apontou-o no fundo da página: um tremor «mui grande», como não se tinha visto, «com tanto abalo». Em setembro, o mesmo padre casou ali Gaspar Gonçalves e Catarina Pires, antepassados da avó Maria.",
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 26 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
   {
    "titulo": "Dois irmãos casados no mesmo dia",
    "grau": "Muito provável",
