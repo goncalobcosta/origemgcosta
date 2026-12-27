@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: 16 antepassados novos em Lousada, encontrados em três casamentos, de 1827, 1834 e 1845.",
   "Avó Arminda: uma pista nova, por provar. Maria Cerqueira, de Telões, pode ser da família de um reitor de Mancelos.",
   "Avô António: Catarina Gaspar morreu em 1649 e o marido, Gonçalo António, em 1656, em Bitarães, Paredes. Os bens dele ficaram com o genro.",
   "Telões, Amarante: encontrados os batismos de António Mendes (12/10/1704) e de Rosa Maria Cerqueira (2/10/1700).",
@@ -794,30 +795,36 @@ const DADOS = {
   },
   "96": {
    "nome": "Manuel de Meireles Coelho da Silva",
-   "notas": [],
-   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "notas": [
+    "Casou a 25 de maio de 1834, na Ordem, Lousada, já viúvo de Angélica Maria Pinheiro. Vivia no lugar do Vale."
+   ],
+   "fonte": "casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
   },
   "97": {
    "nome": "Ana Floriana Rosa",
    "notas": [
+    "Foi uma criança enjeitada: deixaram-na na Roda dos Expostos do Porto e foi criada em São Miguel de Silvares, Lousada. No casamento, em 1834, chamam-lhe Floriana de Bessa.",
     "Os pais são desconhecidos: no batismo do filho João, o padre escreveu «avós incógnitos»."
    ],
-   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
   },
   "98": {
    "nome": "Domingos José de Sampaio",
    "notas": [
+    "Casou a 31 de janeiro de 1827, na Ordem, Lousada. Vinha do lugar da Barrada, em Silvares. O registo dá os nomes dos quatro avós dele e dos quatro dela.",
     "O neto Domingos tem o nome dele."
    ],
-   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
   },
   "99": {
    "nome": "Ana Joaquina Nunes",
-   "notas": [],
-   "fonte": "Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "notas": [
+    "Casou a 31 de janeiro de 1827, na Ordem, Lousada. Era do lugar da Bouça."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
   },
   "100": {
@@ -839,17 +846,19 @@ const DADOS = {
   "102": {
    "nome": "José Pereira de Castro",
    "notas": [
+    "Casou a 23 de janeiro de 1845, em Lustosa. Era do lugar do Pinheiro.",
     "Lavrador, de Lustosa. O batismo da neta chama-lhe «José de Castro Pinheiro»."
    ],
-   "fonte": "Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "103": {
    "nome": "Maria Joaquina Camelo",
    "notas": [
+    "Casou a 23 de janeiro de 1845, em Lustosa. Era do lugar de Sequeiros.",
     "Era de Lustosa."
    ],
-   "fonte": "Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "104": {
@@ -1076,49 +1085,55 @@ const DADOS = {
   "192": {
    "nome": "José Coelho da Silva",
    "notas": [
+    "Vivia no lugar do Vale. Já tinha morrido em dezembro de 1821.",
     "Era da Ordem, Lousada."
    ],
-   "fonte": "Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto; Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "193": {
    "nome": "Maria de Meireles",
    "notas": [
+    "Vivia no lugar do Vale. Já tinha morrido em dezembro de 1821. No casamento do filho, em 1834, chamam-lhe Maria Gonçalves, o apelido da mãe dela.",
     "Era da Ordem, Lousada."
    ],
-   "fonte": "Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto; Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "196": {
    "nome": "António José de Sampaio",
    "notas": [
+    "Era do lugar da Barrada, em Silvares.",
     "Vivia em Silvares, Lousada."
    ],
-   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "197": {
    "nome": "Josefa Maria",
    "notas": [
+    "Em 1827 chamam-lhe Josefa Maria de Sousa. Era do lugar da Barrada, em Silvares.",
     "Vivia em Silvares, Lousada."
    ],
-   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "198": {
    "nome": "José Nunes Gonçalves",
    "notas": [
+    "Era do lugar da Bouça.",
     "Era da Ordem, Lousada."
    ],
-   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "199": {
    "nome": "Custódia Maria Nogueira",
    "notas": [
-    "Era da Ordem, Lousada. O último apelido lê-se mal."
+    "Era do lugar da Bouça.",
+    "Era da Ordem, Lousada."
    ],
-   "fonte": "Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "200": {
@@ -1159,6 +1174,38 @@ const DADOS = {
    ],
    "fonte": "Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
+  },
+  "204": {
+   "nome": "José Pereira de Castro",
+   "notas": [
+    "Era do lugar do Pinheiro, em Lustosa, Lousada. O filho tinha o mesmo nome."
+   ],
+   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
+  },
+  "205": {
+   "nome": "Joaquina Monteiro",
+   "notas": [
+    "Era do lugar do Pinheiro, em Lustosa, Lousada."
+   ],
+   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
+  },
+  "206": {
+   "nome": "Manuel José Camelo",
+   "notas": [
+    "Era do lugar de Sequeiros, em Lustosa, Lousada. Já tinha morrido em janeiro de 1845."
+   ],
+   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
+  },
+  "207": {
+   "nome": "Maria Pereira",
+   "notas": [
+    "Era do lugar de Sequeiros, em Lustosa, Lousada."
+   ],
+   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
   },
   "208": {
    "nome": "António Cardoso",
@@ -1427,6 +1474,106 @@ const DADOS = {
    ],
    "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "384": {
+   "nome": "Manuel Coelho",
+   "notas": [
+    "Era de Rebordosa, Paredes.",
+    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+   ],
+   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "385": {
+   "nome": "Custódia Nunes",
+   "notas": [
+    "Era de Rebordosa, Paredes.",
+    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+   ],
+   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "386": {
+   "nome": "Francisco Borges",
+   "notas": [
+    "Era da Ordem, Lousada.",
+    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+   ],
+   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "387": {
+   "nome": "Águeda Gonçalves de Meireles",
+   "notas": [
+    "Era da Ordem, Lousada. É dela que vem o apelido Meireles.",
+    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+   ],
+   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "392": {
+   "nome": "Francisco de Sampaio",
+   "notas": [
+    "Avô paterno de Domingos José de Sampaio, de Silvares, Lousada."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "393": {
+   "nome": "Antónia Ferreira",
+   "notas": [
+    "Avó paterna de Domingos José de Sampaio, de Silvares, Lousada."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "394": {
+   "nome": "António Pinto de Sousa",
+   "notas": [
+    "Avô materno de Domingos José de Sampaio, de Silvares, Lousada."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "395": {
+   "nome": "Josefa Maria",
+   "notas": [
+    "Avó materna de Domingos José de Sampaio, de Silvares, Lousada."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "396": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Avô paterno de Ana Joaquina, da Ordem, Lousada."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "397": {
+   "nome": "Teodora Nunes",
+   "notas": [
+    "Avó paterna de Ana Joaquina, da Ordem, Lousada."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "398": {
+   "nome": "Manuel Nunes",
+   "notas": [
+    "Avô materno de Ana Joaquina, da Ordem, Lousada."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
+  "399": {
+   "nome": "Constantina Nogueira",
+   "notas": [
+    "Avó materna de Ana Joaquina, da Ordem, Lousada. O apelido Nogueira passou para a filha."
+   ],
+   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "400": {
    "nome": "Manuel de Beça Nunes",
@@ -7646,6 +7793,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A menina da Roda do Porto",
+   "grau": "Documentado",
+   "texto": "Floriana, trisavó do avô António, foi deixada em bebé na Roda dos Expostos do Porto, onde se entregavam crianças sem dizer quem eram os pais. Foi criada em Silvares, Lousada, e casou a 25 de maio de 1834 com Manuel de Meireles, viúvo. Oito meses depois nasceu o João. Os pais dela nunca se saberão pelos registos da igreja.",
+   "fonte": "casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
+  },
   {
    "titulo": "Maio de 1732",
    "grau": "Certo",
