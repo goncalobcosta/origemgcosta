@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Manuel Domingues e Domingas Antónia casaram em Custóias a 16/05/1696. O registo dá os pais dos dois.",
   "Avó Maria: Martim Coelho, de Avioso, na Maia, casou em Leça do Balio a 17/11/1659 com Maria Francisca. O registo dá mais quatro antepassados.",
   "Avó Maria: António Dias Peixoto veio de Braga e casou em Leça do Balio a 27/08/1685 com Domingas Coelha. O registo dá os pais dos dois.",
   "Avó Maria: Manuel da Silva e Domingas Francisca, de Custóias, casaram a 29/01/1709. O registo dá mais quatro antepassados.",
@@ -5773,17 +5774,20 @@ const DADOS = {
   "2770": {
    "nome": "Manuel Domingues",
    "notas": [
+    "Casou com a Domingas em Custóias, a 16/05/1696. O pai dele já tinha morrido.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719.",
     "Vivia no lugar de Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2771": {
    "nome": "Domingas Antónia",
    "notas": [
+    "Casou com o Manuel em Custóias, a 16/05/1696.",
     "Vivia no lugar de Custóias. Foi a primeira mulher do Manuel."
    ],
-   "fonte": "Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2772": {
@@ -7689,6 +7693,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
+  },
+  "5540": {
+   "nome": "Domingos Martins",
+   "notas": [
+    "Vivia em Custóias. Já tinha morrido em maio de 1696.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+   ],
+   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "5541": {
+   "nome": "Margarida André",
+   "notas": [
+    "Vivia em Custóias.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+   ],
+   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "5542": {
+   "nome": "Manuel António",
+   "notas": [
+    "Vivia em Custóias.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+   ],
+   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "5543": {
+   "nome": "Margarida Francisca",
+   "notas": [
+    "Vivia em Custóias.",
+    "Muito provável: os nomes e a freguesia batem certo com o casamento da filha, em 1719."
+   ],
+   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "5544": {
    "nome": "Mateus da Silva",
