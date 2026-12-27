@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: os Novais vieram de Fafe e de Baião para Arnoia, onde casaram em 1764 (muito provável).",
   "Avó Arminda: mais oito antepassados em Arnoia, Celorico de Basto, com os casamentos de 1823 e de 1790.",
   "Avô António: há um galego na família. Narciso Garcia, de perto de Pontevedra, casou em Lustosa em 1753. Mais oito casamentos, de 1707 a 1742, levam os Camelo e os Monteiro para lá de 1700.",
   "Avô António: três casamentos novos em Lustosa, de 1764, 1774 e 1801, com doze antepassados. Entre eles estão os Camelo, do lugar de Sequeiros.",
@@ -3049,19 +3050,22 @@ const DADOS = {
   "918": {
    "nome": "Manuel Novais",
    "notas": [
+    "Nasceu em Santa Leocádia de Baião, longe de Arnoia.",
+    "Muito provável: casou a 11/07/1764, em Arnoia. Nesse registo chama-se Manuel de Sousa Mendes, filho de Domingos Mendes de Novais; a mulher e o lugar batem certo.",
     "Vivia no lugar de Santo Tirso, em Arnoia.",
     "Casou três filhas em Arnoia: Antónia em 1786, Maria Clara em 1788 e Luísa em 1790.",
     "Não sabia escrever: em 1788 assinou com uma cruz."
    ],
-   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24); casamentos de 1786 e 1788 (imagens 6, 14 e 15), Arquivo Distrital de Braga",
+   "fonte": "casamento, 11/07/1764, Arnoia (imagens 75 e 76), Arquivo Distrital de Braga; casamento, 11/07/1764, Arnoia (imagens 75 e 76), Arquivo Distrital de Braga; casamento, 14/12/1790, Arnoia (imagens 23 e 24); casamentos de 1786 e 1788 (imagens 6, 14 e 15), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
   },
   "919": {
    "nome": "Luísa Teresa Pereira",
    "notas": [
+    "Muito provável: casou a 11/07/1764, em Arnoia. Nasceu no lugar de Santo Tirso.",
     "Vivia no lugar de Santo Tirso, em Arnoia. A filha tinha o mesmo nome."
    ],
-   "fonte": "casamento, 14/12/1790, Arnoia (imagens 23 e 24); casamento da filha Antónia, 10/04/1786 (imagem 6), Arquivo Distrital de Braga",
+   "fonte": "casamento, 11/07/1764, Arnoia (imagens 75 e 76), Arquivo Distrital de Braga; casamento, 14/12/1790, Arnoia (imagens 23 e 24); casamento da filha Antónia, 10/04/1786 (imagem 6), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004936"
   },
   "924": {
@@ -4644,6 +4648,42 @@ const DADOS = {
     "Do lugar do Castelo, em Arnoia."
    ],
    "fonte": "Batismo de Ana, junho de 1686, Arnoia, Celorico de Basto (batismos de 1660 a 1687, imagem 120), Arquivo Distrital de Braga; Casamento de Gonçalo de Sousa e Sebastiana Dias, 19/02/1716, Arnoia, Arquivo Distrital de Braga (imagem 42); Casamento de José Coelho e Maria de Sousa, 2/09/1744, Arnoia, Arquivo Distrital de Braga (imagem 28)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
+  "1836": {
+   "nome": "Domingos Mendes de Novais",
+   "notas": [
+    "Muito provável: é o pai de Manuel Novais, pelo casamento de 1764.",
+    "Era de uma freguesia de São Martinho, no antigo concelho de Monte Longo, hoje Fafe. O resto do nome da freguesia não se lê bem."
+   ],
+   "fonte": "casamento, 11/07/1764, Arnoia (imagens 75 e 76), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
+  "1837": {
+   "nome": "Rosária Maria",
+   "notas": [
+    "Muito provável: é a mãe de Manuel Novais.",
+    "Era de Santa Leocádia de Baião, onde o filho nasceu."
+   ],
+   "fonte": "casamento, 11/07/1764, Arnoia (imagens 75 e 76), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
+  "1838": {
+   "nome": "João Coelho",
+   "notas": [
+    "Muito provável: é o pai de Luísa Teresa Pereira, pelo casamento de 1764.",
+    "Era do lugar de Santo Tirso, em Arnoia."
+   ],
+   "fonte": "casamento, 11/07/1764, Arnoia (imagens 75 e 76), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
+  "1839": {
+   "nome": "Maria Pereira",
+   "notas": [
+    "Muito provável: é a mãe de Luísa Teresa Pereira.",
+    "Era do lugar de Cerqueda, em Arnoia."
+   ],
+   "fonte": "casamento, 11/07/1764, Arnoia (imagens 75 e 76), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
   },
   "1848": {
@@ -8688,6 +8728,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Os pais de Manuel Vieira, de Cerqueda",
+   "grau": "Por provar",
+   "texto": "Em Cerqueda, Arnoia, vivia o casal João Vieira, natural de Travanca, e Isabel Gomes. Casaram lá duas filhas, em 1740 e em 1762, e um Manuel Vieira foi testemunha em 1762. Podem ser os pais do nosso Manuel, mas falta o casamento dele com Teresa da Mota.",
+   "fonte": "casamentos de 1740 e de 1/05/1762, Arnoia (imagens 9 e 66), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1004935"
+  },
   {
    "titulo": "O reitor Cerqueira de Mancelos",
    "grau": "Por provar",
