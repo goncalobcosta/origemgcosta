@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: a família da bisavó dele, Ana Ferreira, era toda de Fajões, em Oliveira de Azeméis. Entraram 12 antepassados novos.",
   "Bisavô Joaquim: apareceram o casamento dos pais da Polónia, em 1871, e o batismo de Ana Luísa, em Touguinhó, em 1816.",
   "Bisavô Joaquim: apareceu o batismo da avó Polónia, em 1874, com os nomes dos quatro avós dela.",
   "Bisavó Adelina: mais 14 antepassados e oito casamentos, de 1672 a 1731. O ramo chega agora aos pais de quem casou em 1672.",
@@ -708,11 +709,13 @@ const DADOS = {
   },
   "35": {
    "nome": "Ana Ferreira",
+   "datas": "n. 20/01/1847",
    "notas": [
+    "Nasceu a 20/01/1847, no lugar da Torre, em Fajões, e foi batizada dois dias depois. Tinha 24 anos quando casou, e não 23, como disse ao padre.",
     "Casou em Paranhos a 10/04/1871, com 23 anos. Era criada de servir e não sabia escrever.",
     "De Fajões, Oliveira de Azeméis."
    ],
-   "fonte": "Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto; casamento de 1896, Paranhos (imagem 38)",
+   "fonte": "Batismos de Fajões, 22/01/1847, Arquivo Distrital de Aveiro; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto; casamento de 1896, Paranhos (imagem 38)",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
   },
   "36": {
@@ -981,21 +984,23 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
   },
   "70": {
-   "nome": "António Ferreira",
+   "nome": "António Ferreira Gomes",
    "notas": [
+    "Do lugar da Torre. Casou a 27/10/1836, em Fajões, às nove da manhã.",
     "De Fajões, Oliveira de Azeméis.",
     "Avô materno de Polónia."
    ],
-   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
   },
   "71": {
    "nome": "Margarida de Jesus",
    "notas": [
+    "Do lugar de Casalmarinho. Casou a 27/10/1836, em Fajões.",
     "De Fajões, Oliveira de Azeméis.",
     "Avó materna de Polónia."
    ],
-   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
   },
   "72": {
@@ -1371,7 +1376,7 @@ const DADOS = {
    "nome": "José António Luís",
    "notas": [
     "Do lugar de Vila Verde. Antes tinha sido casado com Custódia Maria das Neves, de quem teve filhos em 1809 e 1812.",
-    "De Touguinhó. O apelido «Luís» só aparece num dos registos."
+    "De Touguinhó."
    ],
    "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
@@ -1416,6 +1421,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "140": {
+   "nome": "Manuel Ferreira Gomes",
+   "notas": [
+    "Do lugar da Torre, em Fajões, Oliveira de Azeméis."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "141": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Do lugar da Torre, em Fajões. Os pais eram do lugar do Cadaval."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "142": {
+   "nome": "António de Bastos",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões, Oliveira de Azeméis."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "143": {
+   "nome": "Ana Maria",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões. Os pais eram do lugar da Baganha."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "144": {
    "nome": "Manuel Nogueira",
@@ -2063,6 +2100,70 @@ const DADOS = {
    ],
    "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
+  },
+  "280": {
+   "nome": "Manuel Ferreira",
+   "notas": [
+    "Do lugar da Torre, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "281": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "Do lugar da Torre, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "282": {
+   "nome": "Manuel Moreira",
+   "notas": [
+    "Do lugar do Cadaval, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "283": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Do lugar do Cadaval, em Fajões. A filha tinha o mesmo nome."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "284": {
+   "nome": "Domingos de Bastos",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "285": {
+   "nome": "Tomásia Maria",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "286": {
+   "nome": "Manuel Francisco",
+   "notas": [
+    "Do lugar da Baganha."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
+  },
+  "287": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Do lugar da Baganha."
+   ],
+   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "288": {
    "nome": "José Lucas de Andrade",
