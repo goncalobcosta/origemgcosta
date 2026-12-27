@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Nevogilde, Lousada: Gaspar João nasceu a 19/08/1654. Encontrados também os óbitos da mulher, Maria Pacheca (1706), da mãe, Isabel Antónia (1687), e muito provavelmente do pai (1665).",
   "Avó Arminda: oito antepassados novos em Aboim (Amarante) e Fervença, até 1673. O batismo de Ana Joaquina (1775) corrigiu o nome de uma avó: era Ana Gonçalves, e não Sebastiana Ribeiro.",
   "Avô António: Maria Pacheca deve ser a Maria batizada a 21/03/1651, em Figueiras, Lousada (muito provável).",
   "Avô António: Gaspar João e Maria Pacheca casaram a 23/04/1674, em Figueiras, Lousada. São quatro antepassados novos, e dois irmãos que casaram com dois irmãos.",
@@ -3676,23 +3677,26 @@ const DADOS = {
   },
   "1748": {
    "nome": "Gaspar João",
+   "datas": "n. 19/08/1654",
    "notas": [
+    "Nasceu a 19 de agosto de 1654, no lugar de Lagoas, em Nevogilde. Perdeu o pai aos 10 anos e casou aos 19. Em 1687 ficou encarregado das missas por alma da mãe e, em 1706, das da mulher.",
     "Casou a 23/04/1674, em Figueiras, Lousada. O pai, com o mesmo nome, já tinha morrido. Cinco meses depois, uma irmã casou com um irmão da mulher.",
     "Teve pelo menos seis filhos em Nevogilde: José (1681), Constantino (1683), Luís (1685), Jerónima (1688), Rosa (1689) e António (1692).",
     "Morador em Nevogilde, Lousada, no lugar de Lagoas. Já tinha morrido em 1723."
    ],
-   "fonte": "casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; batismos dos filhos, 1683–1692, Nevogilde (batismos 1598–1720, imagens 105, 107, 111, 113 e 119), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "batismo de Gaspar, agosto de 1654, Nevogilde, Lousada (batismos 1598–1720, imagem 75), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; batismos dos filhos, 1683–1692, Nevogilde (batismos 1598–1720, imagens 105, 107, 111, 113 e 119), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1749": {
    "nome": "Maria Pacheca",
-   "datas": "bat. 21/03/1651",
+   "datas": "bat. 21/03/1651 – 2/10/1706",
    "notas": [
+    "Morreu a 2 de outubro de 1706, em Lagoas, Nevogilde, com o marido ainda vivo. Teria 55 anos.",
     "Muito provável: foi batizada a 21/03/1651, em Figueiras. Batem o nome, o pai e a terra, mas o registo não diz o nome da mãe. Os padrinhos foram um irmão do pai e uma irmã da mãe.",
     "Era de Figueiras, Lousada, e casou lá a 23/04/1674. A mãe já tinha morrido.",
     "Moradora em Nevogilde, Lousada. Já tinha morrido em 1723. O apelido do filho, Pacheco, vem dela."
    ],
-   "fonte": "batismo de Maria, 21/03/1651, Figueiras, Lousada (batismos 1588–1673, imagem 66), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; batismo de Luís, 28/10/1685, Nevogilde, Lousada (batismos 1598–1720, imagem 107), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Pacheca, 2/10/1706, Nevogilde, Lousada (óbitos 1697–1743, imagem 10), Arquivo Distrital do Porto; batismo de Maria, 21/03/1651, Figueiras, Lousada (batismos 1588–1673, imagem 66), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; batismo de Luís, 28/10/1685, Nevogilde, Lousada (batismos 1598–1720, imagem 107), Arquivo Distrital do Porto; casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1750": {
@@ -5004,18 +5008,23 @@ const DADOS = {
   },
   "3496": {
    "nome": "Gaspar João",
+   "datas": "† 15/03/1665",
    "notas": [
+    "Muito provável: morreu a 15 de março de 1665, sem testamento. Batem o nome e o lugar, mas o registo não diz o nome da mulher.",
+    "Teve em Nevogilde pelo menos António (1643), Isabel (1646), Catarina (1648), João (1649), Gonçalo (1651) e Gaspar (1654).",
     "Era do lugar de Lagoas, em Nevogilde, Lousada. Já tinha morrido em abril de 1674. O filho tinha o mesmo nome."
    ],
-   "fonte": "casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "óbito de Gaspar João, 15/03/1665, Nevogilde, Lousada (óbitos 1580–1696, imagem 44), Arquivo Distrital do Porto; batismos dos filhos, 1643–1654, Nevogilde (batismos 1598–1720, imagens 61, 64, 67, 69, 71 e 75), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3497": {
    "nome": "Isabel Antónia",
+   "datas": "† 8/06/1687",
    "notas": [
+    "Morreu a 8 de junho de 1687, em Lagoas, sem testamento. O filho Gaspar João ficou encarregado das missas por alma dela.",
     "Era do lugar de Lagoas, em Nevogilde, Lousada."
    ],
-   "fonte": "casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
+   "fonte": "óbito de Isabel Antónia, 8/06/1687, Nevogilde, Lousada (óbitos 1580–1696, imagem 53), Arquivo Distrital do Porto; batismo da filha Isabel, maio de 1646, Nevogilde (batismos 1598–1720, imagem 64), Arquivo Distrital do Porto; casamento de Gaspar João e Maria Pacheca, 23/04/1674, Figueiras, Lousada (casamentos 1588–1701, imagem 36), Arquivo Distrital do Porto; casamento de Maria Gaspar e Gonçalo Pacheco, setembro de 1674, Nevogilde, Lousada (casamentos 1543–1695, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3498": {
