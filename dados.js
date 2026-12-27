@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: mais uma geração em Lodares, Lousada. Santos Nunes e Maria Gonçalves, de Melote, casaram a 27 de janeiro de 1613. São, muito provavelmente, os pais de Anastácia Nunes, batizada em 1616.",
   "Avó Arminda: Manuel José Teixeira, do Assento (Telões, Amarante), morreu a 27 de dezembro de 1836. E uma história nova: a passagem dos franceses por Telões, em 1809.",
   "Avô António: Catarina da Costa, das Lages (Sobrosa, Paredes), morreu a 1 de novembro de 1762. O marido, Manuel Rodrigues, deixou as terras ao filho José, em testamento.",
   "Avó Arminda: Ana Mendes, do Mosteiro (Telões, Amarante), morreu a 27/07/1850.",
@@ -4943,11 +4944,13 @@ const DADOS = {
   },
   "3503": {
    "nome": "Anastácia Nunes",
+   "datas": "28/05/1616 – 28/11/1689",
    "notas": [
+    "Muito provável: o batismo de 1616 é o único que encontrei de uma Anastácia Nunes de Melote, mas o casamento de 1655 não nomeia os pais e algumas páginas do livro estão ilegíveis. Teria 38 anos ao casar e 73 ao morrer.",
     "Morreu a 28 de novembro de 1689, sem testamento.",
     "Casou a 24/01/1655. Era do lugar de Melote, em Lodares."
    ],
-   "fonte": "casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; casamento de Pedro Álvares e Anastácia Nunes, 24/01/1655, Lodares (casamentos 1588–1679, imagens 14 e 15), Arquivo Distrital do Porto; óbito de Anastácia Nunes, 28/11/1689, Lodares (óbitos 1679–1719, imagem 11), Arquivo Distrital do Porto",
+   "fonte": "batismo de Anastácia, 29/05/1616, Lodares, Lousada (batismos 1587–1679, imagem 24), Arquivo Distrital do Porto; casamento de Manuel de Sousa e Maria Nunes, 25/08/1687, Lodares, Lousada (casamentos 1679–1719, imagem 5), Arquivo Distrital do Porto; casamento de Pedro Álvares e Anastácia Nunes, 24/01/1655, Lodares (casamentos 1588–1679, imagens 14 e 15), Arquivo Distrital do Porto; óbito de Anastácia Nunes, 28/11/1689, Lodares (óbitos 1679–1719, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/00852ddc6d45481cbd91229684834f1e"
   },
   "3516": {
@@ -5878,6 +5881,28 @@ const DADOS = {
    ],
    "fonte": "óbito de Catarina Fernandes, 18/09/1652, Novelas, Penafiel (óbitos 1642–1728, imagem 6), Arquivo Distrital do Porto; casamento de António Delgado e Catarina Fernandes, 8/02/1627, Novelas, Penafiel (casamentos 1602–1642, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e661cbfb1647494c9c7e504363343f9b"
+  },
+  "7006": {
+   "nome": "Santos Nunes",
+   "datas": "† 8/12/1653",
+   "notas": [
+    "Muito provável, tal como a ligação à filha Anastácia.",
+    "Era de Moreira e casou a 27/01/1613, em Lodares, com uma mulher de Melote, onde ficou a viver.",
+    "Viúvo em 1627, voltou a casar, com Camília Gaspar. Um filho desse casamento, Domingos, morreu em julho de 1653, com cerca de 20 anos; o pai morreu cinco meses depois.",
+    "Foi sepultado dentro da igreja, sem testamento."
+   ],
+   "fonte": "casamento de Santos Nunes e Maria Gonçalves, 27/01/1613, Lodares (casamentos 1588–1679, imagem 7), Arquivo Distrital do Porto; óbito de Santos Nunes, 8/12/1653, Lodares (óbitos 1587–1679, imagem 25), Arquivo Distrital do Porto; batismo de Anastácia, 29/05/1616, Lodares, Lousada (batismos 1587–1679, imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f0fb16566044e6d9d466f008e7b82a1"
+  },
+  "7007": {
+   "nome": "Maria Gonçalves",
+   "datas": "† 3/06/1627",
+   "notas": [
+    "Muito provável, tal como a ligação à filha Anastácia, que teria 11 anos quando a mãe morreu.",
+    "Era do lugar de Melote, em Lodares. Casou a 27/01/1613 e teve a filha Maria em outubro desse ano."
+   ],
+   "fonte": "casamento de Santos Nunes e Maria Gonçalves, 27/01/1613, Lodares (casamentos 1588–1679, imagem 7), Arquivo Distrital do Porto; óbito de Maria Gonçalves, mulher de Santos Nunes, 3/06/1627, Lodares (óbitos 1587–1679, imagem 15), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f0fb16566044e6d9d466f008e7b82a1"
   },
   "7248": {
    "nome": "José Pereira",
