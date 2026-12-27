@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Clara Maria nasceu a 5 de dezembro de 1747, no lugar das Lages, em Sobrosa, e morreu no dia de Natal de 1822, aos 75 anos.",
   "Maria da Costa, de Gilhe, em Ferreira, morreu a 31 de julho de 1729, aos 59 anos, e foi sepultada dentro da igreja do mosteiro.",
   "Avô António: descobri quando morreram três antepassados de Ferreira, Paços de Ferreira. António Freire em 1679, Manuel Velho em 1687 e Serafina da Costa em 1723, viúva há mais de 35 anos.",
   "Avô António: a pista dos pais de Serafina da Costa ficou mais forte. Gaspar Francisco e Catarina da Costa viviam em 1641 em Ferreiró, o mesmo lugar onde ela morou depois de casada.",
@@ -1706,12 +1707,14 @@ const DADOS = {
   },
   "439": {
    "nome": "Clara Maria",
+   "datas": "5/12/1747 – 25/12/1822",
    "notas": [
-    "Morreu no dia de Natal de 1822, sem ninguém esperar.",
+    "Nasceu a 5 de dezembro de 1747, no lugar das Lages, em Sobrosa, e foi batizada a 10. Um dos padrinhos foi o padre Manuel Henriques Duarte.",
+    "Morreu no dia de Natal de 1822, aos 75 anos, sem ninguém esperar.",
     "Clara Maria da Costa no registo de 1807, que a diz natural de Sobrosa, Paredes.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "óbito de Clara Maria, 25/12/1822, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "batismo de Clara, 10/12/1747, Sobrosa, Paredes (batismos 1738–1775, imagem 59), Arquivo Distrital do Porto; óbito de Clara Maria, 25/12/1822, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "452": {
@@ -2482,7 +2485,7 @@ const DADOS = {
     "Casou a 17 de fevereiro de 1737, em Ferreira, com Catarina da Costa. Era do lugar das Lages, em Sobrosa.",
     "De Sobrosa, Paredes."
    ],
-   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "batismo de Clara, 10/12/1747, Sobrosa, Paredes (batismos 1738–1775, imagem 59), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "879": {
@@ -2491,7 +2494,7 @@ const DADOS = {
     "Casou a 17 de fevereiro de 1737. Era do lugar de Gilhe, em Ferreira, Paços de Ferreira, e já não tinha mãe.",
     "Natural de Ferreira."
    ],
-   "fonte": "casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "batismo de Clara, 10/12/1747, Sobrosa, Paredes (batismos 1738–1775, imagem 59), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "904": {
