@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Quatro antepassados novos do lado do avô António: os avós da trisavó Cândida, de Santiago (Penafiel) e de Beire (Paredes). O batismo também corrige as datas dela: 1890 a 1945.",
   "Avó Arminda: Egas Moniz Coelho teve um filho feito fidalgo cavaleiro em 1748. Deve ser o Egas da árvore.",
   "Avô António: Domingos Duarte, de Ronfe, teve pelo menos seis filhos entre 1668 e 1685. Um deles foi batizado sem o padre escrever o nome.",
   "Avô António: João Duarte, de Meinedo, casou duas vezes, em 1704 e em 1714. A mãe dele era Francisca Cardosa, e não Cordeira.",
@@ -459,13 +460,14 @@ const DADOS = {
   },
   "27": {
    "nome": "Cândida Pacheco de Oliveira",
-   "datas": "25/04/1891 a 21/09/1947",
+   "datas": "25/04/1890 a 21/09/1945",
    "notas": [
-    "De Santiago, Penafiel. Casou com 24 anos.",
-    "O ano da morte é o da folha da família. Na nota do batismo do marido parece ler-se 1945.",
+    "Nasceu à uma da tarde no lugar de Novelhe, em Santiago, Penafiel, e foi batizada dois dias depois.",
+    "Casou com 24 anos.",
+    "Morreu em Aveleda, Lousada, com 55 anos. A folha da família diz 1891 e 1947, mas o batismo e a nota do óbito à margem dão 1890 e 1945.",
     "Noutras folhas da família está como Cândida de Oliveira Pacheco."
    ],
-   "fonte": "árvore da família Cardoso",
+   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto; árvore da família Cardoso",
    "doc": [
     "documentos/padres-familia-oliveira.jpg"
    ]
@@ -645,18 +647,20 @@ const DADOS = {
   "54": {
    "nome": "António Coelho de Oliveira",
    "notas": [
+    "Proprietário, natural de Santiago, Penafiel. Vivia no lugar de Novelhe.",
     "O nome vem da nota de casamento da filha Cândida."
    ],
-   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
-   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto; batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
   },
   "55": {
    "nome": "Emília Gomes Pacheco",
    "notas": [
+    "Natural de Beire, Paredes.",
     "O nome vem da nota de casamento da filha Cândida."
    ],
-   "fonte": "batismo de Joaquim, 1887, Aveleda (imagem 6)",
-   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto; batismo de Joaquim, 1887, Aveleda (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
   },
   "56": {
    "nome": "Manuel Pereira da Silva",
@@ -833,6 +837,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria José, 28/03/1837, Airães (batismos de 1836 a 1859, imagem 6); batismo de Joaquim, 1887, Aveleda (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  "108": {
+   "nome": "António de Oliveira",
+   "notas": [
+    "Avô paterno de Cândida. O filho António nasceu em Santiago, Penafiel."
+   ],
+   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
+  },
+  "109": {
+   "nome": "Maria Coelho",
+   "notas": [
+    "Avó paterna de Cândida."
+   ],
+   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
+  },
+  "110": {
+   "nome": "António Gomes de Carvalho",
+   "notas": [
+    "Avô materno de Cândida. A filha Emília nasceu em Beire, Paredes."
+   ],
+   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
+  },
+  "111": {
+   "nome": "Ana Pacheco",
+   "notas": [
+    "Avó materna de Cândida."
+   ],
+   "fonte": "batismo de Cândida, 27/04/1890, Penafiel (assento n.º 51, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
   },
   "112": {
    "nome": "Francisco Pereira",
