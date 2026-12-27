@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: Catarina da Costa, das Lages (Sobrosa, Paredes), morreu a 1 de novembro de 1762. O marido, Manuel Rodrigues, deixou as terras ao filho José, em testamento.",
   "Avó Arminda: Ana Mendes, do Mosteiro (Telões, Amarante), morreu a 27/07/1850.",
   "Clara Maria nasceu a 5 de dezembro de 1747, no lugar das Lages, em Sobrosa, e morreu no dia de Natal de 1822, aos 75 anos.",
   "Maria da Costa, de Gilhe, em Ferreira, morreu a 31 de julho de 1729, aos 59 anos, e foi sepultada dentro da igreja do mosteiro.",
@@ -2485,19 +2486,23 @@ const DADOS = {
   "878": {
    "nome": "Manuel Rodrigues",
    "notas": [
+    "Morreu antes de novembro de 1762. Deixou testamento, em que nomeou o filho José nos bens de raiz, ou seja, nas terras e casas.",
+    "Tinha uma irmã, Catarina, que morreu solteira nas Lages, a 4 de julho de 1763.",
     "Casou a 17 de fevereiro de 1737, em Ferreira, com Catarina da Costa. Era do lugar das Lages, em Sobrosa.",
     "De Sobrosa, Paredes."
    ],
-   "fonte": "batismo de Clara, 10/12/1747, Sobrosa, Paredes (batismos 1738–1775, imagem 59), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "óbito de Catarina da Costa, 1/11/1762, Sobrosa, Paredes (óbitos 1740–1776, imagem 15), Arquivo Distrital do Porto; óbito da irmã Catarina, 4/07/1763, Sobrosa, Paredes (óbitos 1740–1776, imagem 17), Arquivo Distrital do Porto; batismo de Clara, 10/12/1747, Sobrosa, Paredes (batismos 1738–1775, imagem 59), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "879": {
    "nome": "Catarina da Costa",
+   "datas": "† 1/11/1762",
    "notas": [
+    "Morreu a 1 de novembro de 1762, nas Lages, já viúva de Manuel Rodrigues, e foi sepultada dentro da igreja de Sobrosa. O filho José, solteiro, mandou fazer o ofício, com dez padres.",
     "Casou a 17 de fevereiro de 1737. Era do lugar de Gilhe, em Ferreira, Paços de Ferreira, e já não tinha mãe.",
     "Natural de Ferreira."
    ],
-   "fonte": "batismo de Clara, 10/12/1747, Sobrosa, Paredes (batismos 1738–1775, imagem 59), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "óbito de Catarina da Costa, 1/11/1762, Sobrosa, Paredes (óbitos 1740–1776, imagem 15), Arquivo Distrital do Porto; batismo de Clara, 10/12/1747, Sobrosa, Paredes (batismos 1738–1775, imagem 59), Arquivo Distrital do Porto; casamento de Manuel Rodrigues e Catarina da Costa, 17/02/1737, Ferreira, Paços de Ferreira (casamentos 1728–1771, imagem 22), Arquivo Distrital do Porto; casamento da filha Maria da Costa, 27/01/1764, Sobrosa, Paredes (casamentos 1741–1775, imagens 31 e 32), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "904": {
