@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o casamento de António José e Josefa Maria, em Soalhães, a 12 de março de 1749, e os quatro avós dela, do lugar de Quintela.",
   "Avó Maria: os Teixeira do lugar do Burgo recuam até ao casamento de João Teixeira e Isabel Pires, em 1629.",
   "Avó Maria: José de Oliveira e Maria Luísa casaram duas vezes em Soalhães, em 1781 e em 1783, porque eram parentes sem o saberem. Há seis avós novos.",
   "Avó Maria: o casamento do capitão Gaspar Pinheiro com Maria Coelho, em Várzea da Ovelha, por volta de 1656.",
@@ -2638,19 +2639,21 @@ const DADOS = {
   "652": {
    "nome": "António José",
    "notas": [
+    "Casou com Josefa Maria a 12 de março de 1749, em Soalhães.",
     "O pai chamava-se Manuel Pinto e era de Fornos, no Marco de Canaveses.",
     "Vivia no lugar de Quintela, em Soalhães, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1749, 12 de março, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
   },
   "653": {
    "nome": "Josefa de Oliveira",
    "notas": [
+    "Casou com António José a 12 de março de 1749. A mãe dela já tinha morrido.",
     "Nos casamentos do filho, em 1781 e 1783, chamam-lhe Josefa Maria.",
     "Vivia no lugar de Quintela, em Soalhães. O filho usou o apelido dela."
    ],
-   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1749, 12 de março, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1808, 27 de abril, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/3c157d8216764515990d960435e93430"
   },
   "655": {
@@ -4063,17 +4066,19 @@ const DADOS = {
   "1304": {
    "nome": "Manuel Pinto",
    "notas": [
+    "Em 1749 o registo diz que vivia no lugar de Canhões, em Tabuado; em 1781 outro diz que era de Fornos.",
     "Vivia no lugar de Vila Maior, em Fornos, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1749, 12 de março, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
   },
   "1305": {
    "nome": "Domingas Pinta",
    "notas": [
+    "No casamento do filho, em 1749, chamam-lhe Domingas Gonçalves; em 1781, Domingas Pinta.",
     "Vivia no lugar de Vila Maior, em Fornos, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1749, 12 de março, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
   },
   "1306": {
@@ -4087,17 +4092,19 @@ const DADOS = {
   "1307": {
    "nome": "Mariana de Oliveira",
    "notas": [
+    "Já tinha morrido em março de 1749.",
     "Vivia no lugar de Quintela, em Soalhães. O apelido dela passou à filha e ao neto."
    ],
-   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1749, 12 de março, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
   },
   "1310": {
    "nome": "Luís Pinheiro",
    "notas": [
+    "Casou outra filha, Maria Pinheira, em janeiro de 1727.",
     "Vivia no lugar de Quintela, em Soalhães."
    ],
-   "fonte": "Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1727, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1781, 23 de agosto, e 1783, 13 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e16c198116f9482e828dc1b5eac585fa"
   },
   "1311": {
@@ -6154,6 +6161,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Várzea da Ovelha, cerca de 1656, 25 de fevereiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1716, 4 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dea25469f99a4ac38afab2b1edfe2c42"
+  },
+  "2612": {
+   "nome": "Gonçalo Jorge",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães. O nome vem do casamento de uma neta, irmã de Josefa Maria."
+   ],
+   "fonte": "Casamentos de Soalhães, 1753, 12 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e8f034081f4a4a229f6cca32ce01ed86"
+  },
+  "2613": {
+   "nome": "Maria Lopes",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães. O filho usou o apelido dela. O nome vem do casamento de uma neta, irmã de Josefa Maria."
+   ],
+   "fonte": "Casamentos de Soalhães, 1753, 12 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e8f034081f4a4a229f6cca32ce01ed86"
+  },
+  "2614": {
+   "nome": "Manuel Francisco",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães. O nome vem do casamento de uma neta, irmã de Josefa Maria."
+   ],
+   "fonte": "Casamentos de Soalhães, 1753, 12 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e8f034081f4a4a229f6cca32ce01ed86"
+  },
+  "2615": {
+   "nome": "Maria de Oliveira",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães. O apelido dela passou durante seis gerações, até à Ana de Oliveira que casou em 1835. O nome vem do casamento de uma neta, irmã de Josefa Maria."
+   ],
+   "fonte": "Casamentos de Soalhães, 1753, 12 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e8f034081f4a4a229f6cca32ce01ed86"
   },
   "2756": {
    "nome": "Manuel António",
