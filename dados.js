@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Regadas, Fafe, 1724: um Egas Moniz Coelho da Silva assinou um casamento. Pode ser o nosso Egas Coelho, mas falta provar.",
   "Macieira, Lousada, 1692: o batismo de Mariana Fernandes prova que era filha de Domingos Peixoto e de Catarina Fernandes.",
   "Arnoia, 1788: o batismo de uma filha, Maria, prova quem eram os pais de João Gonçalves e de Josefa Maria.",
   "Macieira, Lousada, 1653: encontrado o batismo muito provável de Catarina Fernandes, com os pais que o casamento dela já dizia.",
@@ -5702,6 +5703,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Egas Moniz Coelho da Silva, de Regadas",
+   "grau": "Por provar",
+   "texto": "Em 1724, um Egas Moniz Coelho da Silva assinou um casamento em Santo Estêvão de Regadas, Fafe. Pode ser o Egas Coelho, «de Santo Estêvão», antepassado da avó Arminda: batem o nome, que é raro, o apelido, a terra e a época. Sabia escrever, e bem. O nome lembra Egas Moniz, o aio de D. Afonso Henriques, mas um nome não prova descendência. Falta o batismo dele e um registo que junte os dois.",
+   "fonte": "Casamento de 1724, Regadas, Fafe (casamentos de 1695 a 1734, imagem 23), Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1011445"
+  },
   {
    "titulo": "O casamento borrado de Chelo",
    "grau": "Por provar",
