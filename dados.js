@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: mais dois casamentos, um em Soalhães em 1835 e outro em Várzea da Ovelha em 1781, e dez antepassados novos no Marco de Canaveses.",
   "Avó Maria: o casamento de José Pinheiro com Ana Monteira, a 6 de novembro de 1805, deu os nomes dos oito avós dos noivos.",
   "Avó Maria: encontrado o batismo de António Pinheiro, de 1849, em Várzea da Ovelha. Dá mais oito antepassados ao ramo do bisavô Pedro.",
   "Avó Maria: o batismo de uma irmã do Francisco Pinheiro, em 1889, diz que o pai deles era de Várzea da Ovelha, no Marco de Canaveses.",
@@ -902,19 +903,21 @@ const DADOS = {
   "80": {
    "nome": "António Pinheiro",
    "notas": [
+    "Casou com Ana de Oliveira em Soalhães, em fevereiro de 1835.",
     "Vivia no lugar de Agrochão, em Várzea da Ovelha, Marco de Canaveses.",
     "Caseiro. O filho tinha o mesmo nome."
    ],
-   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
   },
   "81": {
    "nome": "Ana de Oliveira",
    "notas": [
+    "Casou com António Pinheiro em Soalhães, em fevereiro de 1835. Era do lugar de Quintela.",
     "Natural de Soalhães, Marco de Canaveses. Em 1851 teve também uma filha, Ana.",
     "Caseira."
    ],
-   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
   },
   "82": {
@@ -1261,18 +1264,20 @@ const DADOS = {
   "162": {
    "nome": "Vicente Monteiro",
    "notas": [
+    "O casamento da filha, em 1835, diz que os pais dele eram desconhecidos.",
     "Vivia no lugar de Quintela, em Soalhães, Marco de Canaveses. Já tinha morrido em abril de 1849."
    ],
-   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
   },
   "163": {
    "nome": "Ana de Oliveira",
    "notas": [
+    "Vivia no lugar de Quintela, em Soalhães.",
     "Vivia no lugar de Quintela, em Soalhães. Já tinha morrido em abril de 1849.",
     "A filha tinha o mesmo nome."
    ],
-   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto; Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
   },
   "172": {
@@ -1734,21 +1739,39 @@ const DADOS = {
   "322": {
    "nome": "Sebastião José de Queirós",
    "notas": [
+    "Casou com Josefa Monteiro a 7 de janeiro de 1781, em Várzea da Ovelha.",
     "Era natural de São João da Folhada, no Marco de Canaveses, e vivia no lugar do Pinheiro, em Várzea da Ovelha.",
     "O nome vem do casamento de um neto, João Pinheiro, em 1858."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
   },
   "323": {
    "nome": "Josefa Monteiro",
    "notas": [
+    "Casou com Sebastião José de Queirós a 7 de janeiro de 1781, em Várzea da Ovelha.",
     "Vivia no lugar do Pinheiro.",
     "Era de Várzea da Ovelha, no Marco de Canaveses.",
     "O nome vem do casamento de um neto, João Pinheiro, em 1858."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
+  },
+  "326": {
+   "nome": "José de Oliveira",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães, no Marco de Canaveses."
+   ],
+   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b0af7fe70e184db1ba8c0b3b44afa654"
+  },
+  "327": {
+   "nome": "Maria Luísa",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães, no Marco de Canaveses."
+   ],
+   "fonte": "Casamentos de Soalhães, 1835, fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b0af7fe70e184db1ba8c0b3b44afa654"
   },
   "344": {
    "nome": "Manuel dos Santos",
@@ -2557,15 +2580,17 @@ const DADOS = {
   "644": {
    "nome": "Manuel de Araújo",
    "notas": [
+    "Vivia no lugar de Cima de Vila, na Folhada. Já tinha morrido em dezembro de 1778.",
     "Era de São João da Folhada, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1805, 6 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "645": {
-   "nome": "Isabel de Queirós",
+   "nome": "Maria de Queirós",
    "notas": [
-    "O casamento de um neto, em 1804, chama-lhe Isabel e diz que era de São Simão de Gouveia, em Amarante. O de uma neta, em 1805, chama-lhe Maria. O nome próprio está por confirmar."
+    "Vivia no lugar de Cima de Vila, na Folhada. Já tinha morrido em dezembro de 1778.",
+    "Quatro registos chamam-lhe Maria; só o de um neto, em 1804, lhe chama Isabel."
    ],
    "fonte": "Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
@@ -2573,17 +2598,19 @@ const DADOS = {
   "646": {
    "nome": "Manuel Pinheiro",
    "notas": [
-    "Era natural de Tabuado, no Marco de Canaveses (leitura provável). Não se sabe se era parente dos Pinheiro da Longra."
+    "Vivia no lugar do Pinheiro, em Várzea da Ovelha. Já tinha morrido em outubro de 1783.",
+    "Era natural de Tabuado, no Marco de Canaveses. Não se sabe se era parente dos Pinheiro da Longra."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "647": {
    "nome": "Maria Monteiro",
    "notas": [
+    "Vivia no lugar do Pinheiro. Já tinha morrido em outubro de 1783.",
     "Era de Várzea da Ovelha."
    ],
-   "fonte": "Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1804, 26 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eedf8be069bd436d9d83ba1c1fcb88d9"
   },
   "688": {
@@ -3847,6 +3874,70 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1288": {
+   "nome": "Francisco de Araújo",
+   "notas": [
+    "Vivia no lugar de Cima de Vila, em São João da Folhada."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1289": {
+   "nome": "Isabel Fernandes",
+   "notas": [
+    "Vivia no lugar de Cima de Vila, em São João da Folhada."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1290": {
+   "nome": "Domingos Fernandes",
+   "notas": [
+    "Vivia no lugar de Travassos, em São João da Folhada (nome do lugar por confirmar)."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1291": {
+   "nome": "Maria de Queirós",
+   "notas": [
+    "Vivia no mesmo lugar da Folhada que o marido. A filha teve o mesmo nome."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1292": {
+   "nome": "Manuel Pinheiro de Carvalho",
+   "notas": [
+    "Vivia no lugar de São Mamede, em Tabuado, no Marco de Canaveses."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1293": {
+   "nome": "Domingas Pinheira",
+   "notas": [
+    "Era de Tabuado, no Marco de Canaveses."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1294": {
+   "nome": "António Coelho Monteiro de Carvalho",
+   "notas": [
+    "Vivia no lugar do Pinheiro, em Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
+  },
+  "1295": {
+   "nome": "Maria Monteira",
+   "notas": [
+    "Era de Várzea da Ovelha."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1378": {
    "nome": "José da Silva",
