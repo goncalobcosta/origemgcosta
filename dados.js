@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Mais oito antepassados em Santiago, Penafiel: dois casamentos, de 1723 e 1736. A família já era de Novelhe em 1736.",
   "António Teixeira de Araújo e Jerónima Alves casaram no Rego a 17/04/1757. Eram parentes, e o registo confirma uma ligação que era só muito provável.",
   "Mais 16 antepassados à volta de Penafiel: dois casamentos em Santiago, de 1804 e 1807, dão outra geração inteira.",
   "António Coelho de Oliveira nasceu a 13/01/1851, em Novelhe, Penafiel.",
@@ -1662,10 +1663,11 @@ const DADOS = {
   "438": {
    "nome": "Custódio Coelho",
    "notas": [
+    "Muito provável: já tinha casado a 13/05/1759 com Maria Nunes, também do Outeiro. Batem o nome, o lugar e os pais.",
     "Foi testemunha do casamento da filha, em 1807. Assinou com uma cruz.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "439": {
@@ -2303,17 +2305,19 @@ const DADOS = {
   "864": {
    "nome": "Manuel de Oliveira",
    "notas": [
+    "Casou a 29/04/1736 com Mariana Nunes, na igreja de Santiago.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "865": {
    "nome": "Mariana Nunes",
    "notas": [
+    "Casou a 29/04/1736. Já era do lugar de Novelhe, onde a família ficou pelo menos até 1890.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "866": {
@@ -2403,17 +2407,19 @@ const DADOS = {
   "876": {
    "nome": "Brás Coelho",
    "notas": [
+    "Casou a 24/05/1723 com Maria Barbosa. Já viúvo, voltou a casar a 8/11/1734, com Teresa Moreira. O nome certo é Brás: o registo de 1809 que lhe chama José confundiu-o com o pai.",
     "De Castelões de Cepeda, Paredes. Um registo de 1809 chama-lhe José Coelho; os de 1807 e 1814 dizem Brás."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "877": {
    "nome": "Maria Barbosa",
    "notas": [
+    "Casou a 24/05/1723 com o nome Maria Barbosa de Campos. Era do lugar do Outeiro. Morreu antes de novembro de 1734.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "878": {
@@ -3433,6 +3439,71 @@ const DADOS = {
    ],
    "fonte": "Casamento em Airães, Felgueiras, 23/05/1768 (casamentos de 1729 a 1818, imagem 76), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/63c0ec62260946c8868b8346caa5676f"
+  },
+  "1728": {
+   "nome": "Manuel de Oliveira",
+   "notas": [
+    "O filho tinha o mesmo nome. Já tinha morrido em 1736.",
+    "Uma nota do padre parece dizer que era natural de Arrifana de Sousa, o antigo nome de Penafiel."
+   ],
+   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/476c50ae873c4f3093a2ceaca5507438"
+  },
+  "1729": {
+   "nome": "Maria de Oliveira",
+   "notas": [
+    "Vivia em Santiago, Penafiel, em 1736."
+   ],
+   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/476c50ae873c4f3093a2ceaca5507438"
+  },
+  "1730": {
+   "nome": "Inácio de Sousa",
+   "notas": [
+    "Já tinha morrido em 1736. Um Inácio de Sousa, de Novelhe, casou em Santiago com Maria de Sousa por volta de 1717; pode ser ele, num casamento anterior, mas falta prová-lo."
+   ],
+   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/476c50ae873c4f3093a2ceaca5507438"
+  },
+  "1731": {
+   "nome": "Catarina Nunes",
+   "notas": [
+    "Do lugar de Novelhe, em Santiago, Penafiel."
+   ],
+   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/476c50ae873c4f3093a2ceaca5507438"
+  },
+  "1752": {
+   "nome": "José Coelho",
+   "notas": [
+    "Natural do lugar do Bairro, em Mouriz, Paredes. Em 1723 vivia em Castelões de Cepeda."
+   ],
+   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6296e0db829479eb659c07c2fc9b416"
+  },
+  "1753": {
+   "nome": "Francisca da Silva",
+   "notas": [
+    "Natural de Cima de Vila, em Guilhufe, Penafiel. O apelido lê-se mal: por confirmar."
+   ],
+   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6296e0db829479eb659c07c2fc9b416"
+  },
+  "1754": {
+   "nome": "Manuel de Campos",
+   "notas": [
+    "Do lugar do Outeiro, em Santiago, Penafiel."
+   ],
+   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6296e0db829479eb659c07c2fc9b416"
+  },
+  "1755": {
+   "nome": "Maria Barbosa",
+   "notas": [
+    "Natural do lugar do Monte, em Guilhufe, Penafiel. Já tinha morrido em 1723. O nome passou de mãe para filha."
+   ],
+   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6296e0db829479eb659c07c2fc9b416"
   },
   "1808": {
    "nome": "João da Costa",
