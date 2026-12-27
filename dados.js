@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: a viúva Ana Domingues voltou a casar em 1624, e o registo dá os pais dela, de Barreiros, na Maia.",
   "Avó Maria: mais seis antepassados de Ramalde e Lordelo do Ouro, com casamentos de 1646 e 1676.",
   "Avó Maria: um casal do Seixo, em Ramalde, casou a 28/04/1694, e o registo dá os pais dos dois.",
   "Avó Maria: Domingas Antónia nasceu em 1673 e Manuel Domingues em 1679. Quando casaram, em 1696, ela tinha 23 anos e ele 17.",
@@ -9920,17 +9921,20 @@ const DADOS = {
   "22166": {
    "nome": "Bartolomeu João",
    "notas": [
+    "Já tinha morrido em setembro de 1624, quando a viúva voltou a casar.",
     "Da aldeia do Viso, em Ramalde. Já tinha morrido em junho de 1646."
    ],
-   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Ramalde, 1624, 5 de setembro, Arquivo Distrital do Porto; Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
   "22167": {
    "nome": "Ana Domingues",
    "notas": [
+    "Viúva do Bartolomeu João, voltou a casar em Ramalde, a 5/09/1624, com outro André Afonso, de Ramalde de Baixo.",
+    "Era filha de um casal de Brandinhães, na freguesia de Barreiros, na Maia.",
     "Da aldeia do Viso, em Ramalde."
    ],
-   "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Ramalde, 1624, 5 de setembro, Arquivo Distrital do Porto; Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
   "26804": {
@@ -10192,6 +10196,22 @@ const DADOS = {
    "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
+  "44334": {
+   "nome": "Domingos Pires",
+   "notas": [
+    "De Brandinhães, na freguesia de Barreiros, na Maia."
+   ],
+   "fonte": "Casamentos de Ramalde, 1624, 5 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "44335": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Da freguesia de Barreiros, na Maia."
+   ],
+   "fonte": "Casamentos de Ramalde, 1624, 5 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
   "54668": {
    "nome": "Francisco Fernandes",
    "notas": [
@@ -10415,7 +10435,7 @@ const DADOS = {
   {
    "titulo": "Dois irmãos casados no mesmo dia",
    "grau": "Muito provável",
-   "texto": "A 4 de junho de 1646, os irmãos André e Bartolomeu, da Azenha, em Lordelo do Ouro, casaram em Ramalde com duas moças da aldeia do Viso, Maria João e Ana Domingues. Oito anos depois, a Ana foi madrinha da Margarida, filha do André e da Maria, antepassada da avó Maria.",
+   "texto": "A 4 de junho de 1646, os irmãos André e Bartolomeu, da Azenha, em Lordelo do Ouro, casaram em Ramalde com duas meias-irmãs da aldeia do Viso, Maria João e Ana Domingues. A mãe delas tinha enviuvado e voltado a casar em 1624. Oito anos depois, a Ana foi madrinha da Margarida, filha do André e da Maria, antepassada da avó Maria.",
    "fonte": "Casamentos de Ramalde, 1646, 4 de junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
