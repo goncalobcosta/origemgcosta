@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: encontrados os quatro avós do capitão da Barrada, no casamento dos pais dele, em Sousela, em 1732.",
   "Avó Arminda: encontrados os pais de Rosa Leite, do Eirô, em Fervença. Chamavam-se Manuel Luís e Maria Leite.",
   "Avô António: os Sampaio chegam a 1673, em Caramos, Felgueiras. Manuel de Sampaio nasceu gémeo, e o filho dele também teve gémeos, em 1748.",
   "Avô António: os Sampaio recuam mais uma geração, em Moure, Felgueiras. O marido e a mulher eram ambos Sampaio, e nenhum dos dois era filho de pais casados.",
@@ -2283,17 +2284,19 @@ const DADOS = {
   "788": {
    "nome": "António Pinto",
    "notas": [
+    "Casou a 14 de agosto de 1732, em Sousela, com Catarina Ribeira de Sousa. No registo chamam-lhe António Pinto Nunes.",
     "Era natural do lugar da Barrada, em Silvares, Lousada. É o pai do capitão António Pinto de Sousa."
    ],
-   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
+   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto; batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/134c7cce02a946658430a6dea1c62895"
   },
   "789": {
    "nome": "Catarina Ribeira",
    "notas": [
+    "Casou a 14 de agosto de 1732, na sua freguesia. No registo chamam-lhe Catarina Ribeira de Sousa: é dela que vem o apelido Sousa do filho capitão.",
     "Nasceu no lugar do Ribeiro, em Sousela, Lousada."
    ],
-   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
+   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto; batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/134c7cce02a946658430a6dea1c62895"
   },
   "790": {
@@ -3424,6 +3427,38 @@ const DADOS = {
    ],
    "fonte": "casamento de Francisco Leão e Maria Teixeira, 10/02/1724, Moure, Felgueiras (casamentos 1690–1812, imagem 37), Arquivo Distrital do Porto; batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
+  },
+  "1576": {
+   "nome": "André Fernandes",
+   "notas": [
+    "Vivia no lugar da Barrada, em Silvares, Lousada. É avô do capitão António Pinto de Sousa."
+   ],
+   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
+  },
+  "1577": {
+   "nome": "Isabel Gomes Pinta",
+   "notas": [
+    "Vivia na Barrada, em Silvares, Lousada. O apelido Pinto do neto capitão vem dela."
+   ],
+   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
+  },
+  "1578": {
+   "nome": "Manuel Ribeiro",
+   "notas": [
+    "Vivia no lugar do Ribeiro, em Sousela, Lousada."
+   ],
+   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
+  },
+  "1579": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "Vivia no lugar do Ribeiro, em Sousela, Lousada. O apelido Sousa passou dela para a filha e para o neto capitão."
+   ],
+   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
   },
   "1600": {
    "nome": "Manuel de Bessa",
