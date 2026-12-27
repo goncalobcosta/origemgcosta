@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: João Pinto da Cruz e Maria Coelha de Jesus casaram em Lourosa a 7/01/1737. O registo confirma os pais dos dois.",
   "Avó Maria: o casamento de uma irmã da Josefa Maria, em Lourosa, a 14/08/1768, dá os nomes dos quatro avós. Entram os Pinto de São João de Ver e os Dias e Coelho de Lourosa.",
   "Avó Maria: em São João de Ver, na Feira, apareceram quatro filhos de António Ferreira e Josefa Maria, de Albarrada. Uma é, muito provavelmente, a nossa Ana Joaquina, nascida a 28/08/1772.",
   "Avó Maria: um antepassado enjeitado, Joaquim José dos Santos, casou em Leça do Balio a 18/11/1761 com uma viúva de Custóias. Os pais dela casaram em 1735, e entram mais quatro antepassados.",
@@ -3718,18 +3719,20 @@ const DADOS = {
   "1382": {
    "nome": "João Pinto da Cruz",
    "notas": [
+    "Casou com a Maria Coelha em Lourosa, a 7/01/1737, de manhã.",
     "Era das Vendas de Baixo, em Lourosa."
    ],
-   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "1383": {
    "nome": "Maria Coelha de Jesus",
    "notas": [
+    "Casou com o João a 7/01/1737.",
     "Era do lugar do Paço, em Lourosa, e viveu nas Vendas de Baixo."
    ],
-   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "1384": {
    "nome": "Agostinho de Seabra",
@@ -5672,8 +5675,8 @@ const DADOS = {
     "Era do lugar de Gueifar, em São João de Ver, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
-   "url": "https://digitarq.arquivos.pt/documentDetails/b258238916a343ef8c2aaae199bf45c6"
+   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2765": {
    "nome": "Josefa da Cruz",
@@ -5681,8 +5684,8 @@ const DADOS = {
     "Era das Vendas de Baixo, em Lourosa, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
-   "url": "https://digitarq.arquivos.pt/documentDetails/b258238916a343ef8c2aaae199bf45c6"
+   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2766": {
    "nome": "António Dias",
@@ -5690,8 +5693,8 @@ const DADOS = {
     "Era do lugar do Boco, em Lourosa, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
-   "url": "https://digitarq.arquivos.pt/documentDetails/b258238916a343ef8c2aaae199bf45c6"
+   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2767": {
    "nome": "Isabel Coelha de Jesus",
@@ -5699,8 +5702,8 @@ const DADOS = {
     "Era do lugar de Vila Verde, em Lourosa, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
-   "url": "https://digitarq.arquivos.pt/documentDetails/b258238916a343ef8c2aaae199bf45c6"
+   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2768": {
    "nome": "João de Seabra",
