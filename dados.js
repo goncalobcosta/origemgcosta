@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô Manuel: a avó materna dele, Ana da Silva de Jesus, nasceu a 4 de dezembro de 1862 e morreu a 23 de março de 1937. O batismo dá os quatro avós dela.",
   "Ramo da bisavó Adelina: batismo do pai dela, Domingos, a 28 de julho de 1861, com os quatro avós.",
   "Amarante, 1654 a 1680: pode ter havido duas Marias Brochadas, mãe e filha. Falta saber qual delas teve filhos do padre João de Araújo.",
   "Amarante, 1680: outro filho de Maria Brochada, António, batizado como filho do padre João de Araújo.",
@@ -534,12 +535,13 @@ const DADOS = {
   },
   "19": {
    "nome": "Ana da Silva de Jesus",
-   "datas": "n. cerca de 1863",
+   "datas": "04/12/1862 – 23/03/1937",
    "notas": [
+    "Nasceu à uma da manhã, no Telheiro, e foi batizada a 7 de dezembro de 1862. Morreu em Infesta aos 74 anos: a data está escrita na margem do batismo.",
     "Lavadeira, do Telheiro, em São Mamede de Infesta. Casou aos 19 anos.",
     "Teve pelo menos 14 filhos em 20 anos."
    ],
-   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "20": {
@@ -720,9 +722,10 @@ const DADOS = {
   "38": {
    "nome": "José Ferreira dos Santos",
    "notas": [
+    "Casou com Rosa em Paranhos, no Porto, antes de dezembro de 1862.",
     "Pedreiro, de Paranhos. Em 1903 já era viúvo e foi padrinho da neta Adelina."
    ],
-   "fonte": "casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "39": {
@@ -970,6 +973,38 @@ const DADOS = {
    ],
    "fonte": "Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
+  },
+  "76": {
+   "nome": "Manuel Ferreira dos Santos",
+   "notas": [
+    "Avô paterno de Ana, segundo o batismo de 1862."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
+  },
+  "77": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Avó paterna de Ana, segundo o batismo de 1862."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
+  },
+  "78": {
+   "nome": "Joaquim António dos Santos",
+   "notas": [
+    "Carpinteiro, do Telheiro, em São Mamede de Infesta. Em 1861 já era viúvo e sabia assinar."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
+  },
+  "79": {
+   "nome": "Joaquina da Silva de Jesus",
+   "notas": [
+    "Do Telheiro, em São Mamede de Infesta. Morreu antes de março de 1861."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "80": {
    "nome": "António Pinheiro",
