@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o ramo Pinto recua a um casamento de 10 de dezembro de 1620, em Salvador do Monte, com quatro antepassados novos.",
   "Avó Maria: oito antepassados novos na Folhada e em Salvador do Monte. O casamento mais antigo é de 20 de fevereiro de 1656.",
   "Avó Maria: Teresa Nogueira nasceu a 21 de outubro de 1673. O padrinho foi o avô, Gaspar Dias, da Folhada.",
   "Avó Maria: Rosa de Oliveira nasceu a 31 de março de 1691, no lugar do Brunhedo, em Várzea da Ovelha.",
@@ -8397,17 +8398,19 @@ const DADOS = {
   "5124": {
    "nome": "António Pinto",
    "notas": [
+    "Casou com Maria Dias a 10 de dezembro de 1620, em Salvador do Monte. A família dele vivia no lugar da Pena. Ligação muito provável: batem os nomes e a freguesia, mas falta o batismo do filho André.",
     "Era da freguesia de Salvador do Monte, em Amarante."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "5125": {
    "nome": "Maria Dias",
    "notas": [
+    "Casou com António Pinto a 10 de dezembro de 1620. A família dela vivia no lugar do Ribeiro. Ligação muito provável: batem os nomes e a freguesia, mas falta o batismo do filho André.",
     "Era da freguesia de Salvador do Monte, em Amarante."
    ],
-   "fonte": "Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1656, 20 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a3a3d07bddf7480f99c05e72356695f4"
   },
   "5126": {
@@ -9801,6 +9804,42 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "10248": {
+   "nome": "Fernão Gonçalves",
+   "notas": [
+    "Vivia no lugar da Pena, em Salvador do Monte, em 1620.",
+    "Muito provável: depende da ligação do filho António Pinto a André Pinto."
+   ],
+   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7bfcb5476e344c8a3924a8fdd8a7687"
+  },
+  "10249": {
+   "nome": "Isabel Fernandes",
+   "notas": [
+    "Vivia no lugar da Pena, em Salvador do Monte, em 1620.",
+    "Muito provável: depende da ligação do filho António Pinto a André Pinto."
+   ],
+   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7bfcb5476e344c8a3924a8fdd8a7687"
+  },
+  "10250": {
+   "nome": "João Gonçalves",
+   "notas": [
+    "Vivia no lugar do Ribeiro, em Salvador do Monte, em 1620.",
+    "Muito provável: depende da ligação da filha Maria Dias a André Pinto."
+   ],
+   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7bfcb5476e344c8a3924a8fdd8a7687"
+  },
+  "10251": {
+   "nome": "Guiomar Dias",
+   "notas": [
+    "Vivia no lugar do Ribeiro, em Salvador do Monte, em 1620.",
+    "Muito provável: depende da ligação da filha Maria Dias a André Pinto."
+   ],
+   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a7bfcb5476e344c8a3924a8fdd8a7687"
   },
   "10272": {
    "nome": "Pedro Dias",
