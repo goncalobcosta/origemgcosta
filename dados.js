@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: Francisco Borges casou com Águeda Gonçalves de Meireles em 1754, na Ordem, e o registo dá os pais dos dois.",
   "Avó Arminda: os Novais vieram de Fafe e de Baião para Arnoia, onde casaram em 1764 (muito provável).",
   "Avó Arminda: mais oito antepassados em Arnoia, Celorico de Basto, com os casamentos de 1823 e de 1790.",
   "Avô António: há um galego na família. Narciso Garcia, de perto de Pontevedra, casou em Lustosa em 1753. Mais oito casamentos, de 1707 a 1742, levam os Camelo e os Monteiro para lá de 1700.",
@@ -1508,19 +1509,21 @@ const DADOS = {
   "386": {
    "nome": "Francisco Borges",
    "notas": [
+    "Casou a 23 de junho de 1754, na Ordem. Vinha do lugar da Fonte, em Silvares, e era filho de pais que não eram casados.",
     "Era da Ordem, Lousada.",
     "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
    ],
-   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "387": {
    "nome": "Águeda Gonçalves de Meireles",
    "notas": [
+    "Casou a 23 de junho de 1754, na Ordem. Os pais, do lugar da Quebrada, já tinham morrido.",
     "Era da Ordem, Lousada. É dela que vem o apelido Meireles.",
     "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
    ],
-   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "392": {
@@ -2192,6 +2195,40 @@ const DADOS = {
    ],
    "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "772": {
+   "nome": "Manuel Borges",
+   "notas": [
+    "Vivia no lugar da Fonte, em Silvares, Lousada. Não era casado com a mãe do filho Francisco, mas o padre escreveu o nome dele."
+   ],
+   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5a0de82c46614e4db62672a3766dbfad"
+  },
+  "773": {
+   "nome": "Mariana",
+   "notas": [
+    "Vivia no lugar da Fonte, em Silvares, Lousada. O registo do casamento do filho não diz o apelido dela."
+   ],
+   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5a0de82c46614e4db62672a3766dbfad"
+  },
+  "774": {
+   "nome": "Manuel Gonçalves Leal",
+   "notas": [
+    "Vivia no lugar da Quebrada, na Ordem, Lousada. Já tinha morrido em agosto de 1744.",
+    "Teve pelo menos três filhas que casaram na Ordem: Custódia em 1741, Maria em 1744 e Águeda em 1754."
+   ],
+   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5a0de82c46614e4db62672a3766dbfad"
+  },
+  "775": {
+   "nome": "Maria de Meireles",
+   "notas": [
+    "Vivia no lugar da Quebrada, na Ordem, Lousada. Já tinha morrido em junho de 1754.",
+    "É o Meireles mais antigo que encontrei nesta família: o apelido passou de mãe para filha até chegar a Manuel de Meireles, trisavô do avô António."
+   ],
+   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5a0de82c46614e4db62672a3766dbfad"
   },
   "800": {
    "nome": "Manuel de Beça Nunes",
