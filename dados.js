@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: casamento de 22/10/1727 em Leça do Balio, com mais quatro antepassados, dois deles de São Mamede de Infesta.",
   "Avó Maria: casamento de 1631 em Avioso, na Maia, com mais quatro antepassados, e um tremor de terra apontado pelo padre.",
   "Avó Maria: a viúva Ana Domingues voltou a casar em 1624, e o registo dá os pais dela, de Barreiros, na Maia.",
   "Avó Maria: mais seis antepassados de Ramalde e Lordelo do Ouro, com casamentos de 1646 e 1676.",
@@ -3809,17 +3810,19 @@ const DADOS = {
   "1390": {
    "nome": "Manuel Fernandes",
    "notas": [
+    "Casou com a Isabel em Leça do Balio, a 22/10/1727. Era do lugar da Cavada, em São Mamede de Infesta.",
     "Natural de São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1391": {
    "nome": "Isabel Duarte",
    "notas": [
+    "Casou em Leça do Balio, a 22/10/1727. Era do lugar de Santeiro. O pai já tinha morrido.",
     "Natural de Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1568": {
@@ -5869,6 +5872,38 @@ const DADOS = {
     "Vivia em Requarém de Cima, em Leça do Balio. Já tinha morrido em outubro de 1723."
    ],
    "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2780": {
+   "nome": "Agostinho Fernandes",
+   "notas": [
+    "Vivia no lugar da Cavada, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2781": {
+   "nome": "Domingas Antónia",
+   "notas": [
+    "Vivia no lugar da Cavada, em São Mamede de Infesta."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2782": {
+   "nome": "Manuel Duarte",
+   "notas": [
+    "Vivia no lugar de Santeiro, em Leça do Balio. Já tinha morrido em outubro de 1727."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "2783": {
+   "nome": "Bárbara Barbosa",
+   "notas": [
+    "Vivia no lugar de Santeiro, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "3164": {
