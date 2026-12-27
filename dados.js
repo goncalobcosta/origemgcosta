@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: a primeira família nobre, muito provável. O Egas Coelho da árvore deve ser Egas Moniz Coelho da Silva, moço fidalgo em 1698.",
   "Regadas, Fafe, 1724: um Egas Moniz Coelho da Silva assinou um casamento. Pode ser o nosso Egas Coelho, mas falta provar.",
   "Macieira, Lousada, 1692: o batismo de Mariana Fernandes prova que era filha de Domingos Peixoto e de Catarina Fernandes.",
   "Arnoia, 1788: o batismo de uma filha, Maria, prova quem eram os pais de João Gonçalves e de Josefa Maria.",
@@ -3258,10 +3259,11 @@ const DADOS = {
   "1820": {
    "nome": "Egas Coelho",
    "notas": [
+    "Muito provavelmente é Egas Moniz Coelho da Silva, de Veade e de Santo Estêvão de Regadas, feito moço fidalgo da casa real em 1698. Batem o nome, que é raro, o apelido, a terra e a época. Falta um registo que junte os dois.",
     "Era de Santo Estêvão. Não era casado com Domingas Ferreira, que o registo diz ser solteira.",
     "Só se soube quem era 13 anos depois do casamento do filho, José Coelho, quando o padre escreveu o nome dele no batismo da neta Josefa, em 1757. Está escrito «Eges», que deve ser Egas."
    ],
-   "fonte": "Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga",
+   "fonte": "Inquirição de Egas Moniz Coelho Silva, 8/03/1731, Arquivo Distrital de Braga; Alvará de moço fidalgo, 20/11/1698, Registo Geral de Mercês, Torre do Tombo (D. Pedro II, livro 12, folha 157v); Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004906"
   },
   "1821": {
@@ -4318,6 +4320,23 @@ const DADOS = {
    ],
    "fonte": "Batismos de Maria, 18/09/1689, Jerónima, 1693, e Isabel, 27/05/1697, Arnoia, Celorico de Basto (batismos de 1687 a 1715, imagens 16, 35 e 52), Arquivo Distrital de Braga; Batismos de Manuel, 30/08/1721, e de João, 1725, filhos de Isabel, Arnoia, Celorico de Basto (batismos de 1715 a 1731, imagem 91 e 144), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004904"
+  },
+  "3640": {
+   "nome": "João Coelho da Silva",
+   "notas": [
+    "Muito provável: depende de o Egas Coelho da árvore ser Egas Moniz Coelho da Silva. Foi pai de pelo menos seis filhos feitos moços fidalgos no mesmo dia, 20/11/1698: Egas, Baltasar, António, Luís, Álvaro e Nuno.",
+    "A família era de Veade, em Celorico de Basto, e de Regadas, em Fafe."
+   ],
+   "fonte": "Inquirição de Egas Moniz Coelho Silva, 8/03/1731, Arquivo Distrital de Braga; Alvará de moço fidalgo, 20/11/1698, Registo Geral de Mercês, Torre do Tombo (D. Pedro II, livro 12, folha 157v)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1376254"
+  },
+  "3641": {
+   "nome": "Maria de Sousa",
+   "notas": [
+    "Muito provável: depende de o Egas Coelho da árvore ser Egas Moniz Coelho da Silva. Mãe dos filhos de João Coelho da Silva. O nome dela vem nas inquirições de dois filhos que quiseram ser padres: Baltasar, em 1685, e Egas, em 1731."
+   ],
+   "fonte": "Inquirição de Egas Moniz Coelho Silva, 8/03/1731, Arquivo Distrital de Braga; Alvará de moço fidalgo, 20/11/1698, Registo Geral de Mercês, Torre do Tombo (D. Pedro II, livro 12, folha 157v)",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1376254"
   },
   "3643": {
    "nome": "Maria (sem apelido no registo)",
@@ -5705,10 +5724,17 @@ const DADOS = {
  "pistas": [
   {
    "titulo": "Egas Moniz Coelho da Silva, de Regadas",
-   "grau": "Por provar",
-   "texto": "Em 1724, um Egas Moniz Coelho da Silva assinou um casamento em Santo Estêvão de Regadas, Fafe. Pode ser o Egas Coelho, «de Santo Estêvão», antepassado da avó Arminda: batem o nome, que é raro, o apelido, a terra e a época. Sabia escrever, e bem. O nome lembra Egas Moniz, o aio de D. Afonso Henriques, mas um nome não prova descendência. Falta o batismo dele e um registo que junte os dois.",
+   "grau": "Muito provável",
+   "texto": "O Egas Coelho, «de Santo Estêvão», antepassado da avó Arminda, deve ser Egas Moniz Coelho da Silva, moço fidalgo em 1698. Em 1724 assinou um casamento em Santo Estêvão de Regadas, e em 1731 a Igreja dava-o como natural ou morador em Veade e Regadas. Falta um registo que diga que os dois são a mesma pessoa.",
    "fonte": "Casamento de 1724, Regadas, Fafe (casamentos de 1695 a 1734, imagem 23), Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1011445"
+  },
+  {
+   "titulo": "O pai de João Coelho da Silva",
+   "grau": "Por provar",
+   "texto": "A 10/06/1698, cinco meses antes dos seis irmãos, um João Coelho da Silva, filho de Baltasar Coelho da Silva, recebeu também um alvará do rei. Pode ser o pai deles, que deu o nome Baltasar a um filho. Mas pode ser outro homem com o mesmo nome.",
+   "fonte": "Registo Geral de Mercês, D. Pedro II, livro 11, folha 409, Torre do Tombo",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0eae7511bda043fc8853eb5f69767ca3"
   },
   {
    "titulo": "O casamento borrado de Chelo",
@@ -5817,6 +5843,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Seis irmãos fidalgos no mesmo dia",
+   "grau": "Documentado, ligação muito provável",
+   "texto": "A 20 de novembro de 1698, o rei D. Pedro II deu o foro de moço fidalgo a seis filhos de João Coelho da Silva: Egas Moniz, Baltasar, António, Luís, Álvaro e Nuno. O Egas teve pelo menos um filho de uma mulher solteira, Jerónima Vieira, que em 1734 quis ser padre. Em 1731 ele próprio tinha feito o mesmo pedido. O José Coelho da árvore, também filho de mãe solteira, deve ser outro filho dele.",
+   "fonte": "Registo Geral de Mercês, Torre do Tombo; inquirições de 1731 e 1734, Arquivo Distrital de Braga",
+   "url": "https://digitarq.arquivos.pt/documentDetails/19ba8ff4713f4e4ba096d54aabf5e0e3"
+  },
   {
    "titulo": "O avô padre que desapareceu dos registos",
    "grau": "Documentado",
@@ -6028,7 +6061,7 @@ const DADOS = {
   {
    "titulo": "Há reis na família?",
    "grau": "Até agora, não",
-   "texto": "A linha Costa já recua até 1624 e a família da mãe do avô António até 1764. Só aparecem pedreiros, lavradores, jornaleiras e lavadeiras. Nenhum registo lido tem título de nobreza. Para provar uma ligação a um rei seria preciso encontrar primeiro uma família nobre num destes ramos."
+   "texto": "A linha Costa já recua até 1624 e a família da mãe do avô António até 1764. Quase todos eram pedreiros, lavradores, jornaleiras e lavadeiras. A primeira família nobre apareceu do lado da avó Arminda, e é muito provável, ainda não provada: Egas Moniz Coelho da Silva, moço fidalgo em 1698. Ser moço fidalgo era ter um foro da casa real; não quer dizer descender de reis."
   },
   {
    "titulo": "Mais de um século na Quintã",
