@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: o casamento de Manuel Ferreira e Águeda da Silva, em São João de Ver, a 5/11/1719, deu mais quatro antepassados.",
   "Avó Maria: António Pinto e Josefa da Cruz casaram em São João de Ver, a 7/05/1712. O registo dá os pais dos dois: mais quatro antepassados.",
   "Avó Maria: os batismos mais antigos de Lourosa levam este ramo a março de 1620. Entram Gaspar André e Margarida Fernandes, de Vila Verde.",
   "Avó Maria: um casamento de 25/07/1649 em Lourosa dá mais quatro antepassados, entre eles Santos de Resende e Gregória Cardosa.",
@@ -3706,19 +3707,21 @@ const DADOS = {
   "1380": {
    "nome": "Manuel Ferreira",
    "notas": [
+    "Casou com a Águeda a 5/11/1719, em São João de Ver.",
     "Era do lugar da Cadinha, em Lourosa, e viveu em Albarrada, São João de Ver.",
     "Avô paterno da Ana Joaquina, que nasceu em São João de Ver, na Feira."
    ],
-   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro; Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1381": {
    "nome": "Águeda da Silva",
    "notas": [
+    "Casou com o Manuel a 5/11/1719, em São João de Ver. O pai dela já tinha morrido.",
     "Era de Albarrada, São João de Ver.",
     "Avó paterna da Ana Joaquina, que nasceu em São João de Ver, na Feira."
    ],
-   "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro; Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1382": {
@@ -5673,6 +5676,39 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Custóias, 1735, 14 de julho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "2760": {
+   "nome": "Manuel da Rosa",
+   "notas": [
+    "Vivia na Espinheira, em Lourosa.",
+    "O apelido lê-se mal no casamento do filho, mas um Manuel da Rosa da Espinheira aparece nos batismos de Lourosa entre 1693 e 1695, então casado com Isabel Coelha."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "2761": {
+   "nome": "Maria Ferreira",
+   "notas": [
+    "Vivia na Espinheira, em Lourosa. O filho Manuel ficou com o apelido dela."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "2762": {
+   "nome": "Manuel Mendes",
+   "notas": [
+    "Vivia em Albarrada, São João de Ver. Já tinha morrido quando a filha casou, em 1719."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
+  },
+  "2763": {
+   "nome": "Maria André",
+   "notas": [
+    "Vivia em Albarrada, São João de Ver."
+   ],
+   "fonte": "Casamentos de São João de Ver, 1719, 5 de novembro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bec1702ac1ea4710ae11672ef7ecea23"
   },
   "2764": {
    "nome": "António Pinto",
