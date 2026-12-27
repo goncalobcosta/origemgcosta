@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: os Sampaio chegam a 1673, em Caramos, Felgueiras. Manuel de Sampaio nasceu gémeo, e o filho dele também teve gémeos, em 1748.",
   "Avô António: os Sampaio recuam mais uma geração, em Moure, Felgueiras. O marido e a mulher eram ambos Sampaio, e nenhum dos dois era filho de pais casados.",
   "Avô António: o batismo de uma filha, em 1756, dá os pais do capitão António Pinto de Sousa e os da mulher.",
   "Avô António: Josefa Maria de Sousa, que casou em 1787 em Silvares, era filha do capitão António Pinto de Sousa.",
@@ -2246,10 +2247,11 @@ const DADOS = {
   "784": {
    "nome": "Manuel de Sampaio",
    "notas": [
+    "Muito provável: é o Manuel batizado a 9 de julho de 1673, em Caramos (o registo antigo escreve «Cramos»), com um irmão gémeo, João. Batem o nome, o apelido e o lugar da Quebrada. Em 1694 ainda era solteiro e foi padrinho. O filho Francisco também viria a ter gémeos.",
     "Nasceu no lugar da Quebrada, em Cramos (São Martinho), e vivia no lugar de Argonda, em Moure, Felgueiras.",
     "Não era casado com a mãe do filho Francisco, mas o padre escreveu o nome dele."
    ],
-   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
+   "fonte": "batismo dos gémeos Manuel e João, 9/07/1673, Caramos, Felgueiras (batismos 1673–1707, imagem 3), Arquivo Distrital do Porto; batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
   },
   "785": {
@@ -3377,12 +3379,31 @@ const DADOS = {
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
+  "1568": {
+   "nome": "João de Sampaio",
+   "notas": [
+    "Vivia no lugar da Quebrada, em Caramos, Felgueiras. Em julho de 1673 foi pai de gémeos, Manuel e João.",
+    "Muito provável: a ligação assenta no nome, no apelido e no lugar da Quebrada."
+   ],
+   "fonte": "batismo dos gémeos Manuel e João, 9/07/1673, Caramos, Felgueiras (batismos 1673–1707, imagem 3), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/49aa0878f3ff4fda81c739325e2a2d95"
+  },
+  "1569": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Vivia no lugar da Quebrada, em Caramos, Felgueiras. Foi mãe de gémeos em julho de 1673.",
+    "Muito provável, pela mesma razão que João de Sampaio."
+   ],
+   "fonte": "batismo dos gémeos Manuel e João, 9/07/1673, Caramos, Felgueiras (batismos 1673–1707, imagem 3), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/49aa0878f3ff4fda81c739325e2a2d95"
+  },
   "1570": {
    "nome": "Francisco Leão",
    "notas": [
+    "Já tinha morrido em fevereiro de 1724, quando casou outro filho, Francisco Leão. A mãe desse filho, Maria Marinha, também não era casada com ele.",
     "Vivia no lugar da Vinha Morta, em Moure, Felgueiras."
    ],
-   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
+   "fonte": "casamento de Francisco Leão e Maria Teixeira, 10/02/1724, Moure, Felgueiras (casamentos 1690–1812, imagem 37), Arquivo Distrital do Porto; batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0cbc137560294d40a4b95c2ceb195a86"
   },
   "1600": {
@@ -9042,6 +9063,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Os gémeos Sampaio",
+   "grau": "Muito provável",
+   "texto": "Em julho de 1673 nasceram em Caramos, Felgueiras, os gémeos Manuel e João de Sampaio. Setenta e cinco anos depois, a 9 de agosto de 1748, Francisco de Sampaio, filho de Manuel, teve também gémeos: António e Francisco. O António deve ter morrido em criança, porque em 1751 os pais deram o mesmo nome a outro filho. É deste segundo António que vem a família.",
+   "fonte": "batismos em Caramos, 9/07/1673, e em Moure, 12/08/1748 e 2/11/1751, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/49aa0878f3ff4fda81c739325e2a2d95"
+  },
   {
    "titulo": "O capitão da Barrada",
    "grau": "Documentado",
