@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: já se sabe quem eram os pais do capitão Manuel Pinheiro de Carvalho. Domingos Pinheiro e Maria Delgada casaram em Tabuado em 1643.",
   "Encontrado o batismo de Luís Pinheiro, em Tabuado, a 8 de outubro de 1672: nasceu antes de os pais casarem.",
   "Nova história: um criado, uma moça solteira e um casamento três anos depois, em Tabuado, no século XVII.",
   "Nova pista: Maria Pinheira, de Tabuado, pode ter sido uma gémea batizada em casa em 1647, filha de mãe solteira.",
@@ -4037,11 +4038,13 @@ const DADOS = {
   "1292": {
    "nome": "Manuel Pinheiro de Carvalho",
    "notas": [
+    "Já era capitão em dezembro de 1697, quando foi padrinho com a irmã Catarina. Em 1702 foi padrinho com outra irmã, a Ana. É por elas que se chega aos pais.",
+    "Deve ser o Manuel que foi batizado em Tabuado a 11 de novembro de 1646, com dois tios como padrinhos. Teve pelo menos cinco irmãos: Martinho (1648), Mariana (1650), Catarina (1657), Ana (1660) e, ao que parece, Isabel.",
     "Muito provavelmente, teve também duas filhas com Natália Jorge, de Quintela, em Soalhães: Ana, que casou em 1712, e Catarina, que casou em 1719.",
     "Era capitão.",
     "Vivia no lugar de São Mamede, em Tabuado, no Marco de Canaveses."
    ],
-   "fonte": "Casamentos de Soalhães, 1712, 30 de maio, e 1719, julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Tabuado, 1692, 10 de janeiro; 1697, 29 de dezembro; 1702, 23 de outubro, Arquivo Distrital do Porto; Casamentos de Soalhães, 1712, 30 de maio, e 1719, julho, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1736, 6 de março, Arquivo Distrital do Porto; Casamentos de Várzea da Ovelha, 1781, 7 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e3016768f6e849169b2d1140f201ff40"
   },
   "1293": {
@@ -6155,6 +6158,25 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São João da Folhada, 1655, maio, Arquivo Distrital do Porto; Casamentos de São João da Folhada, 1697, junho, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73de6a1154754e60914a80ee375d2d0a"
+  },
+  "2584": {
+   "nome": "Domingos Pinheiro",
+   "notas": [
+    "Casou com a Maria a 26 de maio de 1643, em Tabuado, no Marco de Canaveses. O registo não diz os pais dos noivos.",
+    "A família vivia no lugar de São Mamede. Dois irmãos dele, Manuel e Isabel, foram padrinhos do primeiro filho conhecido, em 1646.",
+    "Muito provável: o capitão Manuel Pinheiro é irmão da Ana de São Mamede, e em 1692 o padre escreveu que ela era filha de Maria Delgada."
+   ],
+   "fonte": "Casamentos de Tabuado, 1643, 26 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/36102dafcbbc4df881e6accf9afbe16a"
+  },
+  "2585": {
+   "nome": "Maria Delgada",
+   "notas": [
+    "Casou com o Domingos a 26 de maio de 1643, em Tabuado, no Marco de Canaveses.",
+    "Teve filhos entre 1646 e 1660. Em janeiro de 1692 é ela que o padre nomeia como mãe de Martinho e de Ana, solteiros, moradores em São Mamede."
+   ],
+   "fonte": "Casamentos de Tabuado, 1643, 26 de maio, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/36102dafcbbc4df881e6accf9afbe16a"
   },
   "2588": {
    "nome": "Gaspar Pinheiro de Carvalho",
@@ -11279,6 +11301,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O capitão e as irmãs",
+   "grau": "Muito provável",
+   "texto": "O capitão Manuel Pinheiro de Carvalho, de São Mamede, em Tabuado, foi muitas vezes padrinho, e a madrinha era uma das irmãs: Catarina, Ana ou Isabel. Foi assim que se descobriram os pais, porque num batismo de 1692 o padre escreveu de quem a Ana era filha. Não se encontrou nenhum casamento dele, mas os registos dão-lhe filhos de várias mulheres: um em 1680, com uma viúva de Santiago, duas filhas com Natália Jorge, de Soalhães, e o Manuel Pinheiro desta árvore, com Domingas Pinheira.",
+   "fonte": "Batismos de Tabuado, 1680, 7 de dezembro; 1692, 10 de janeiro; 1697, 29 de dezembro; 1702, 23 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9556fc1864c043c7906048b4288727a0"
+  },
   {
    "titulo": "Primeiro os filhos, depois o casamento",
    "grau": "Muito provável",
