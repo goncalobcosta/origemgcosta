@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: em Lourosa, dois casamentos de 1681 e 1689 dão oito antepassados novos, entre eles Francisco de França e Maria de Resende.",
   "Avó Maria: António Dias e Isabel Coelha, de Lourosa, casaram a 22/04/1720 com dispensa do Papa, por serem parentes. Entram os pais dos dois.",
   "Avó Maria: João Pinto da Cruz e Maria Coelha de Jesus casaram em Lourosa a 7/01/1737. O registo confirma os pais dos dois.",
   "Avó Maria: o casamento de uma irmã da Josefa Maria, em Lourosa, a 14/08/1768, dá os nomes dos quatro avós. Entram os Pinto de São João de Ver e os Dias e Coelho de Lourosa.",
@@ -7573,33 +7574,39 @@ const DADOS = {
   "5532": {
    "nome": "António Dias Ribeiro",
    "notas": [
+    "Casou com a Maria em Lourosa, a 17/02/1681. No mesmo dia, um irmão dele casou com uma irmã dela.",
+    "Era da Ribeira, em Lourosa, e em 1681 aparece só como António Dias. Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720.",
     "Vivia no lugar do Boco, em Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "5533": {
    "nome": "Maria Fernandes",
    "notas": [
+    "Casou com o António em Lourosa, a 17/02/1681.",
     "Vivia no lugar do Boco, em Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "5534": {
    "nome": "João Coelho",
    "notas": [
+    "Casou com a Maria André em Lourosa, a 16/03/1689.",
     "Vivia no lugar de Vila Verde, em Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "5535": {
    "nome": "Maria André",
    "notas": [
+    "Casou com o João em Lourosa, a 16/03/1689. Era viúva de outro António Dias, com quem tinha casado a 11/06/1682.",
+    "Em novembro de 1692 batizou um filho, João.",
     "Vivia no lugar de Vila Verde, em Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "6408": {
@@ -8659,6 +8666,76 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "11064": {
+   "nome": "Frutuoso Gonçalves",
+   "notas": [
+    "Vivia na Ribeira, em Lourosa, na Feira.",
+    "Já era viúvo em fevereiro de 1681, quando casou dois filhos no mesmo dia.",
+    "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
+   ],
+   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11065": {
+   "nome": "Domingas Fernandes",
+   "notas": [
+    "Vivia na Ribeira, em Lourosa. Morreu antes de fevereiro de 1681.",
+    "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
+   ],
+   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11066": {
+   "nome": "Francisco de França",
+   "notas": [
+    "Vivia no lugar do Boco, em Lourosa, na Feira.",
+    "Casou duas filhas no mesmo dia, em 1681, com dois irmãos.",
+    "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
+   ],
+   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11067": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Vivia no lugar do Boco, em Lourosa, na Feira.",
+    "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
+   ],
+   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11068": {
+   "nome": "Manuel Coelho",
+   "notas": [
+    "Vivia em Lourosa, na Feira. Já tinha morrido em março de 1689."
+   ],
+   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11069": {
+   "nome": "Maria de Resende",
+   "notas": [
+    "Vivia em Lourosa, na Feira. Era viúva em março de 1689."
+   ],
+   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11070": {
+   "nome": "Manuel André",
+   "notas": [
+    "Vivia em Lourosa, na Feira. Era viúvo em março de 1689."
+   ],
+   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11071": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Vivia em Lourosa, na Feira. Morreu antes de março de 1689."
+   ],
+   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "12816": {
    "nome": "Pero Freire",
@@ -9909,6 +9986,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos casam com duas irmãs, no mesmo dia",
+   "grau": "Muito provável",
+   "texto": "A 17 de fevereiro de 1681, em Lourosa, António Dias casou com Maria Fernandes e o irmão dele, Domingos Gonçalves, casou com a irmã dela, Ana Fernandes. Houve quem dissesse na freguesia que os noivos eram parentes. O caso foi ao tribunal da Igreja, que deu sentença a favor, e o padre contou tudo numa nota no fim do registo.",
+   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
   {
    "titulo": "Casar com licença do Papa",
    "grau": "Documentado",
