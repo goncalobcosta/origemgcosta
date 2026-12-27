@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: a família do Ribeiro, em Salvador do Monte, já lá vivia em 1593. Apareceram os batismos de dois filhos de Guiomar Dias.",
   "Avó Maria: apareceu o batismo de André Pinto, a 13 de março de 1622. A ligação ao casamento de 1620 fica provada.",
   "Avó Maria: o ramo Pinto recua a um casamento de 10 de dezembro de 1620, em Salvador do Monte, com quatro antepassados novos.",
   "Avó Maria: oito antepassados novos na Folhada e em Salvador do Monte. O casamento mais antigo é de 20 de fevereiro de 1656.",
@@ -9828,17 +9829,19 @@ const DADOS = {
   "10250": {
    "nome": "João Gonçalves",
    "notas": [
+    "Já era casado com Guiomar Dias em julho de 1593 e já vivia no Ribeiro.",
     "Vivia no lugar do Ribeiro, em Salvador do Monte, em 1620."
    ],
-   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Salvador do Monte, 1593 e 1596, Arquivo Distrital do Porto; Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7bfcb5476e344c8a3924a8fdd8a7687"
   },
   "10251": {
    "nome": "Guiomar Dias",
    "notas": [
+    "Além de Maria, teve Diogo, batizado a 25 de julho de 1593, e Guiomar, batizada a 2 de julho de 1596 com o nome da mãe.",
     "Vivia no lugar do Ribeiro, em Salvador do Monte, em 1620."
    ],
-   "fonte": "Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Salvador do Monte, 1593 e 1596, Arquivo Distrital do Porto; Casamentos de Salvador do Monte, 1620, 10 de dezembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7bfcb5476e344c8a3924a8fdd8a7687"
   },
   "10272": {
