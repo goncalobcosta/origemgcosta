@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: o casamento de Luís Pacheco e Maria de Sousa, em Lodares, Lousada, a 13 de setembro de 1723, deu quatro antepassados novos.",
   "Avó Arminda: apareceu a morte do fidalgo Egas Moniz, em 1749, com uma doação fingida a um sobrinho. E a de cinco antepassados de Telões, entre 1736 e 1748.",
   "Avô António: Custódio Nunes de Oliveira, antepassado direto, foi morto pelos soldados franceses a 5 de abril de 1809. E mais 15 antepassados de Santiago, Penafiel, com a data ou o ano da morte.",
   "História nova: quatro soldados de Telões que morreram em hospitais do Alentejo em 1710.",
@@ -2425,17 +2426,19 @@ const DADOS = {
   "874": {
    "nome": "Luís Pacheco",
    "notas": [
+    "Casou a 13/09/1723, em Lodares. Os pais já tinham morrido.",
     "De Nevogilde, Lousada."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "875": {
    "nome": "Maria Nunes de Sousa",
    "notas": [
+    "Casou a 13/09/1723, em Lodares. No registo chama-se só Maria de Sousa.",
     "De Lodares, Lousada."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "876": {
@@ -3584,6 +3587,38 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel José da Rocha e Ana Maria de Sousa, 14/06/1778, Novelas, Penafiel (casamentos 1733–1780, imagem 47), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/03d6bd924ce14838aeb7760b5ee14bd9"
+  },
+  "1748": {
+   "nome": "Gaspar João",
+   "notas": [
+    "Morador em Nevogilde, Lousada, num lugar que parece ser Lagoas. Já tinha morrido em 1723."
+   ],
+   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
+  },
+  "1749": {
+   "nome": "Maria Pacheca",
+   "notas": [
+    "Moradora em Nevogilde, Lousada. Já tinha morrido em 1723. O apelido do filho, Pacheco, vem dela."
+   ],
+   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
+  },
+  "1750": {
+   "nome": "Manuel de Sousa",
+   "notas": [
+    "Morador em Lodares, Lousada, em 1723."
+   ],
+   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
+  },
+  "1751": {
+   "nome": "Maria Nunes",
+   "notas": [
+    "Moradora em Lodares, Lousada. Já tinha morrido em 1723."
+   ],
+   "fonte": "casamento de Luís Pacheco e Maria de Sousa, 13/09/1723, Lodares, Lousada (casamentos 1719–1776, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4821727375204b61a4dbbfeb515c5636"
   },
   "1752": {
    "nome": "José Coelho",
