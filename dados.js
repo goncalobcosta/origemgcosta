@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: encontrado o batismo de António Pinheiro, de 1849, em Várzea da Ovelha. Dá mais oito antepassados ao ramo do bisavô Pedro.",
   "Avó Maria: o batismo de uma irmã do Francisco Pinheiro, em 1889, diz que o pai deles era de Várzea da Ovelha, no Marco de Canaveses.",
   "Avó Maria: em São João de Ver, na Feira, mais oito antepassados. Manuel Mendes casou aos 19 anos, em 1699, e os avós da mulher dele já lá viviam antes de 1677.",
   "Avó Maria: Agostinho Fernandes e Domingas Antónia casaram em São Mamede de Infesta a 23/09/1693.",
@@ -694,11 +695,13 @@ const DADOS = {
   "40": {
    "nome": "António Pinheiro",
    "notas": [
+    "Nasceu a 20/04/1849 no lugar de Agrochão, em Várzea da Ovelha, e foi batizado três dias depois. O padrinho foi um padre, António Pinheiro de Melo.",
+    "Ligação muito provável: batem certo o nome dele, os nomes dos pais e a freguesia.",
     "Natural de Várzea da Ovelha, Marco de Canaveses, segundo o batismo da filha Maria, em 1889. O do filho Francisco, em 1886, dizia que era de Gouveia.",
     "Era caseiro no lugar de Paredes, em Gouveia, em 1886. Três anos depois vivia no lugar de Belece.",
     "O batismo do filho diz que casou em Gouveia, mas ainda não encontrei o casamento nos livros da freguesia."
    ],
-   "fonte": "Batismos de São Simão de Gouveia, 1889, assento n.º 4, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1889, assento n.º 4, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
   },
   "41": {
@@ -898,17 +901,19 @@ const DADOS = {
   "80": {
    "nome": "António Pinheiro",
    "notas": [
+    "Vivia no lugar de Agrochão, em Várzea da Ovelha, Marco de Canaveses.",
     "Caseiro. O filho tinha o mesmo nome."
    ],
-   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
   },
   "81": {
    "nome": "Ana de Oliveira",
    "notas": [
+    "Natural de Soalhães, Marco de Canaveses. Em 1851 teve também uma filha, Ana.",
     "Caseira."
    ],
-   "fonte": "Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto; Batismos de São Simão de Gouveia, 1886, assento n.º 3, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d92ea2cef4384f2ca253ee0e792380e7"
   },
   "82": {
@@ -1233,6 +1238,39 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "160": {
+   "nome": "José Pinheiro",
+   "notas": [
+    "Vivia no lugar de Agrochão, em Várzea da Ovelha. Já tinha morrido em abril de 1849."
+   ],
+   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
+  },
+  "161": {
+   "nome": "Ana Monteira",
+   "notas": [
+    "Vivia no lugar de Agrochão, em Várzea da Ovelha. Já tinha morrido em abril de 1849."
+   ],
+   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
+  },
+  "162": {
+   "nome": "Vicente Monteiro",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães, Marco de Canaveses. Já tinha morrido em abril de 1849."
+   ],
+   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
+  },
+  "163": {
+   "nome": "Ana de Oliveira",
+   "notas": [
+    "Vivia no lugar de Quintela, em Soalhães. Já tinha morrido em abril de 1849.",
+    "A filha tinha o mesmo nome."
+   ],
+   "fonte": "Batismos de Várzea da Ovelha, 1849, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1724cb83debc47c8a43cbbbae6a694a8"
   },
   "172": {
    "nome": "Joaquim dos Santos",
@@ -1669,6 +1707,42 @@ const DADOS = {
    ],
    "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
+  },
+  "320": {
+   "nome": "António Pinheiro",
+   "notas": [
+    "Era de Várzea da Ovelha, no Marco de Canaveses.",
+    "O nome vem do casamento de um neto, João Pinheiro, em 1858."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
+  },
+  "321": {
+   "nome": "Maria Teixeira",
+   "notas": [
+    "Era de Várzea da Ovelha, no Marco de Canaveses.",
+    "O nome vem do casamento de um neto, João Pinheiro, em 1858."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
+  },
+  "322": {
+   "nome": "Sebastião José de Queirós",
+   "notas": [
+    "Era de Várzea da Ovelha, no Marco de Canaveses.",
+    "O nome vem do casamento de um neto, João Pinheiro, em 1858."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
+  },
+  "323": {
+   "nome": "Josefa Monteiro",
+   "notas": [
+    "Era de Várzea da Ovelha, no Marco de Canaveses.",
+    "O nome vem do casamento de um neto, João Pinheiro, em 1858."
+   ],
+   "fonte": "Casamentos de Várzea da Ovelha, 1858, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4bbd9d3752504e099112eb32a28944c7"
   },
   "344": {
    "nome": "Manuel dos Santos",
