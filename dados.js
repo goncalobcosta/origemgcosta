@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: apareceu a morte do fidalgo Egas Moniz, em 1749, com uma doação fingida a um sobrinho. E a de cinco antepassados de Telões, entre 1736 e 1748.",
   "Avô António: Custódio Nunes de Oliveira, antepassado direto, foi morto pelos soldados franceses a 5 de abril de 1809. E mais 15 antepassados de Santiago, Penafiel, com a data ou o ano da morte.",
   "História nova: quatro soldados de Telões que morreram em hospitais do Alentejo em 1710.",
   "Salvador Rodrigues, da Longra, em Telões (lado da avó Arminda), morreu a 7 de outubro de 1614 e fez um testamento de viva voz.",
@@ -2630,9 +2631,10 @@ const DADOS = {
   "947": {
    "nome": "Joana de Macedo",
    "notas": [
+    "Deve ter nascido entre 1735 e 1736: a mãe casou em abril de 1735 e morreu em outubro de 1736. O batismo ainda não apareceu, nem em Telões nem em Freixo de Baixo.",
     "Vivia no Vilar, em Freixo de Baixo, Amarante, o lugar do pai."
    ],
-   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "óbito de Clara Carvalha, 6/10/1736, Telões, Amarante (óbitos 1729–1770, imagem 22), Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "948": {
@@ -3735,11 +3737,12 @@ const DADOS = {
   "1820": {
    "nome": "Egas Coelho",
    "notas": [
+    "Muito provável: morreu a 23 de agosto de 1749 em Laboris, Telões, solteiro. O padre chama-lhe Egas Moniz Pinto Coelho, «fidalgo da casa de Sua Majestade». Depende de ser o mesmo Egas.",
     "Muito provavelmente é Egas Moniz Coelho da Silva, de Veade e de Santo Estêvão de Regadas, feito moço fidalgo da casa real em 1698. Batem o nome, que é raro, o apelido, a terra e a época. Falta um registo que junte os dois.",
     "Era de Santo Estêvão. Não era casado com Domingas Ferreira, que o registo diz ser solteira.",
     "Só se soube quem era 13 anos depois do casamento do filho, José Coelho, quando o padre escreveu o nome dele no batismo da neta Josefa, em 1757. Está escrito «Eges», que deve ser Egas."
    ],
-   "fonte": "Inquirição de Egas Moniz Coelho Silva, 8/03/1731, Arquivo Distrital de Braga; Alvará de moço fidalgo, 20/11/1698, Registo Geral de Mercês, Torre do Tombo (D. Pedro II, livro 12, folha 157v); Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga",
+   "fonte": "óbito de Egas Moniz Pinto Coelho, 23/08/1749, Telões, Amarante (óbitos 1729–1770, imagem 56), Arquivo Distrital do Porto; Inquirição de Egas Moniz Coelho Silva, 8/03/1731, Arquivo Distrital de Braga; Alvará de moço fidalgo, 20/11/1698, Registo Geral de Mercês, Torre do Tombo (D. Pedro II, livro 12, folha 157v); Batismos de Josefa, 30/01/1757 (batismos de 1754 a 1771, imagem 22), e de Manuel, 29/06/1749 (batismos de 1731 a 1754, imagem 162), Arnoia, Celorico de Basto, Arquivo Distrital de Braga",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1004906"
   },
   "1821": {
@@ -3877,10 +3880,11 @@ const DADOS = {
   "1895": {
    "nome": "Clara Carvalho",
    "notas": [
+    "Morreu a 6 de outubro de 1736, no Combe, só ano e meio depois de casar. O registo chama-lhe mulher de André de Macedo.",
     "Casou em Telões, Amarante, a 18 de abril de 1735.",
     "Natural de Telões, Amarante."
    ],
-   "fonte": "casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
+   "fonte": "óbito de Clara Carvalha, 6/10/1736, Telões, Amarante (óbitos 1729–1770, imagem 22), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20); casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1904": {
@@ -4971,12 +4975,13 @@ const DADOS = {
   "3780": {
    "nome": "Boaventura Carvalho",
    "notas": [
+    "Morreu a 3 de dezembro de 1736, na Covilhã. O herdeiro foi o filho.",
     "Casou em Telões, a 30 de setembro de 1700. O registo chama ao noivo Ventura Carvalho.",
     "Os noivos eram parentes em 2.º grau, ou seja, primos direitos, e precisaram de dispensa da Igreja.",
     "Era do lugar da Covilhã, em Telões, Amarante. Tinha o mesmo nome do filho.",
     "Já tinha morrido em setembro de 1741."
    ],
-   "fonte": "casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
+   "fonte": "óbito de Boaventura Carvalho, 3/12/1736, Telões, Amarante (óbitos 1729–1770, imagem 23), Arquivo Distrital do Porto; casamento de Ventura Carvalho e Catarina Coelha, 30/09/1700, Telões, Amarante (imagem 22); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3781": {
@@ -4992,19 +4997,21 @@ const DADOS = {
   "3782": {
    "nome": "Domingos Fernandes",
    "notas": [
+    "Morreu a 14 de dezembro de 1748, no Arieiro do Combe. O registo parece dar-lhe a alcunha «o Grilo».",
     "Casou em Telões, a 29 de julho de 1697. A ligação é muito provável: batem os nomes do casal e a freguesia.",
     "Vivia no Arieiro, no lugar do Combe, em Telões, Amarante."
    ],
-   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
+   "fonte": "óbito de Domingos Fernandes, 14/12/1748, Telões, Amarante (óbitos 1729–1770, imagem 54), Arquivo Distrital do Porto; casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3783": {
    "nome": "Domingas da Fonseca",
    "notas": [
+    "Morreu a 31 de julho de 1745, no Arieiro do Combe. Fez testamento e deixou os bens ao filho João Fernandes.",
     "Casou em Telões, a 29 de julho de 1697. A ligação é muito provável: batem os nomes do casal e a freguesia.",
     "Vivia no Arieiro, no lugar do Combe, em Telões, Amarante."
    ],
-   "fonte": "casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
+   "fonte": "óbito de Domingas de Afonseca, 31/07/1745, Telões, Amarante (óbitos 1729–1770, imagem 44), Arquivo Distrital do Porto; casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17); casamento de Boaventura de Carvalho e Mariana da Fonseca, 3/09/1741, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3784": {
@@ -5065,10 +5072,11 @@ const DADOS = {
   "3790": {
    "nome": "Gonçalo Francisco",
    "notas": [
+    "Morreu a 10 de outubro de 1747, viúvo, no Combe, 56 anos depois de casar.",
     "Casou em Telões a 17/06/1691. No casamento da filha, em 1735, o nome está partido em duas linhas; relido, confirma-se Gonçalo Francisco.",
     "Vivia no Combe, em Telões, Amarante."
    ],
-   "fonte": "Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
+   "fonte": "óbito de Gonçalo Francisco, 10/10/1747, Telões, Amarante (óbitos 1729–1770, imagem 51), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Maria Carvalha, 17/06/1691, Telões, Amarante (casamentos de 1681 a 1729, imagem 10), Arquivo Distrital do Porto; casamento de André de Macedo e Clara Carvalha, 18/04/1735, Telões, Amarante (imagem 20)",
    "url": "https://digitarq.arquivos.pt/documentDetails/94c31aa1c72c4b7eb3c7b7dcba73cdd0"
   },
   "3791": {
@@ -6792,6 +6800,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A última vontade do fidalgo Egas Moniz",
+   "grau": "Documentado, ligação muito provável",
+   "texto": "Egas Moniz Pinto Coelho, «fidalgo da casa de Sua Majestade», morreu solteiro em Laboris, Telões, a 23 de agosto de 1749. À hora da morte declarou que era fingida a doação que tinha feito a um sobrinho, José António Pinto Coelho, de Simães, e que valia a que fizera ao filho António José. Teve pelo menos mais dois filhos: João Caetano, que assinou com ele um batismo em 1736 e morreu em Laboris em 1764, e Jacinta Teresa, madrinha nesse batismo. O antepassado José Coelho, de Arnoia, deve ser outro filho dele, mas falta o registo que o diga.",
+   "fonte": "óbitos de Egas Moniz Pinto Coelho, 23/08/1749, e de João Caetano Pinto Coelho, 30/04/1764, Telões, Amarante (óbitos 1729–1770, imagens 56, 57 e 99); batismo de junho de 1736, Telões (batismos 1729–1744, imagem 81), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a6fa5cb22efd4bac97c9ac2fb60e0e24"
+  },
   {
    "titulo": "O antepassado morto pelos franceses",
    "grau": "Documentado",
