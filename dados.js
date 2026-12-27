@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Domingas Coelha nasceu em Leça do Balio em julho de 1666, com uma irmã gémea que morreu.",
   "Avó Maria: Agostinho de Seabra foi batizado em Leça do Balio a 27/10/1690. O irmão Miguel, que veio a ser padre, em 1688.",
   "Avó Maria: batismos de Ana da Silva (1700), Luís de Sousa e Maria de Sousa (1703), em Leça do Balio.",
   "Avó Maria: João de Seabra e Leonarda de Sousa casaram em Leça do Balio a 20/06/1757. Eram parentes.",
@@ -6480,11 +6481,13 @@ const DADOS = {
   },
   "2777": {
    "nome": "Domingas Coelha",
+   "datas": "nasceu em julho de 1666",
    "notas": [
+    "Nasceu com uma irmã gémea, que morreu. O registo é de 11/07/1666 e chama-lhe só Domingas, filha de Martim Coelho, do Araújo. Casou aos 19 anos.",
     "Casou com o António em Leça do Balio, a 27/08/1685.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1666, 11 de julho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2778": {
@@ -8586,11 +8589,12 @@ const DADOS = {
   "5554": {
    "nome": "Martim Coelho",
    "notas": [
+    "Teve pelo menos três partos em Leça do Balio: Manuel (1662), Jacinta (1664) e as gémeas (1666). Tinha um irmão, Luís, em São Mamede de Infesta, que foi padrinho da Jacinta.",
     "Este registo chama-lhe Martinho. Era de Santa Maria de Avioso, na Maia, e casou com a Maria em Leça do Balio, a 17/11/1659. Os pais dele estavam na igreja.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1662 a 1666, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "5555": {
@@ -11312,6 +11316,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A gémea que sobreviveu",
+   "grau": "Muito provável",
+   "texto": "Em julho de 1666 nasceram duas filhas a Martim Coelho, no lugar de Araújo, em Leça do Balio. Uma morreu. A outra, Domingas, sobreviveu e casou aos 19 anos com um homem que tinha vindo de Braga. É antepassada da avó Maria. Batem certo o nome, o pai, o lugar e a idade, mas o registo não diz o nome da mãe.",
+   "fonte": "Batismos de Leça do Balio, 1666, 11 de julho, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
+  },
   {
    "titulo": "O padre que já tinha dois filhos",
    "grau": "Muito provável",
