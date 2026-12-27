@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: apareceu o batismo de Nuno, um dos seis irmãos fidalgos, em Veade, a 9 de junho de 1675.",
   "Avó Arminda: a primeira família nobre, muito provável. O Egas Coelho da árvore deve ser Egas Moniz Coelho da Silva, moço fidalgo em 1698.",
   "Regadas, Fafe, 1724: um Egas Moniz Coelho da Silva assinou um casamento. Pode ser o nosso Egas Coelho, mas falta provar.",
   "Macieira, Lousada, 1692: o batismo de Mariana Fernandes prova que era filha de Domingos Peixoto e de Catarina Fernandes.",
@@ -4324,10 +4325,11 @@ const DADOS = {
   "3640": {
    "nome": "João Coelho da Silva",
    "notas": [
+    "O filho Nuno foi batizado em Veade a 9/06/1675, pelo prior de Santo Estêvão. O registo diz «João Coelho da Silva e sua mulher», sem o nome dela.",
     "Muito provável: depende de o Egas Coelho da árvore ser Egas Moniz Coelho da Silva. Foi pai de pelo menos seis filhos feitos moços fidalgos no mesmo dia, 20/11/1698: Egas, Baltasar, António, Luís, Álvaro e Nuno.",
     "A família era de Veade, em Celorico de Basto, e de Regadas, em Fafe."
    ],
-   "fonte": "Inquirição de Egas Moniz Coelho Silva, 8/03/1731, Arquivo Distrital de Braga; Alvará de moço fidalgo, 20/11/1698, Registo Geral de Mercês, Torre do Tombo (D. Pedro II, livro 12, folha 157v)",
+   "fonte": "Batismo de Nuno, 9/06/1675, Veade, Celorico de Basto (batismos de 1669 a 1685, imagem 17), Arquivo Distrital de Braga; Inquirição de Egas Moniz Coelho Silva, 8/03/1731, Arquivo Distrital de Braga; Alvará de moço fidalgo, 20/11/1698, Registo Geral de Mercês, Torre do Tombo (D. Pedro II, livro 12, folha 157v)",
    "url": "https://pesquisa.adb.uminho.pt/descriptions/1376254"
   },
   "3641": {
