@@ -1,7 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
-  "Avó Arminda: Manuel Carvalho Coutinho, da Covilhã (Telões, Amarante), morreu a 6/03/1845, de apoplexia, e Ana Mendes, do Mosteiro, a 27/07/1850.",
+  "Avó Arminda: Ana Mendes, do Mosteiro (Telões, Amarante), morreu a 27/07/1850.",
   "Clara Maria nasceu a 5 de dezembro de 1747, no lugar das Lages, em Sobrosa, e morreu no dia de Natal de 1822, aos 75 anos.",
   "Maria da Costa, de Gilhe, em Ferreira, morreu a 31 de julho de 1729, aos 59 anos, e foi sepultada dentro da igreja do mosteiro.",
   "Avô António: descobri quando morreram três antepassados de Ferreira, Paços de Ferreira. António Freire em 1679, Manuel Velho em 1687 e Serafina da Costa em 1723, viúva há mais de 35 anos.",
@@ -1814,19 +1814,16 @@ const DADOS = {
   },
   "472": {
    "nome": "Manuel Carvalho Coutinho",
-   "datas": "† 6/03/1845",
    "notas": [
-    "Morreu a 6/03/1845, na Covilhã, já viúvo, de uma apoplexia (hoje dir-se-ia um AVC). Teve ofício de corpo presente com dez padres. O registo é assinado pelo reitor Manuel Carvalho Coutinho, que deve ser o filho. Muito provável: batem o nome, o lugar e a freguesia.",
     "Casou em Telões, Amarante, a 2/02/1796. Os pais eram de Fregim. Foi viver para a Covilhã, o lugar dos avós maternos, em Telões.",
     "Um filho com o mesmo nome candidatou-se a padre em 1811. Deve ser o reitor de Telões, tio da neta Ana."
    ],
-   "fonte": "Óbitos de Telões (Amarante), 1843–1859, imagem 10, Arquivo Distrital do Porto; casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
+   "fonte": "casamento de Manuel Carvalho e Josefa Moreira, 2/02/1796, Telões, Amarante; batismo de Ana, irmã de Manuel Moreira de Carvalho, 2/05/1844, Telões, Amarante",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "473": {
    "nome": "Josefa Moreira",
    "notas": [
-    "Morreu antes de março de 1845: o marido já era viúvo.",
     "Nasceu a 12/09/1767, no Vilar, e foi batizada como Josefa Eugénia pelo padre Manuel Moreira, do mesmo lugar. O registo dá os quatro avós. Casou com 28 anos.",
     "Era do Vilar, em Freixo de Baixo, Amarante. Casou em Telões a 2/02/1796."
    ],
@@ -7050,6 +7047,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Dois Manuéis Carvalho Coutinho na Covilhã",
+   "grau": "Por provar",
+   "texto": "A 6 de março de 1845 morreu na Covilhã, em Telões, um Manuel Carvalho Coutinho, viúvo, de uma apoplexia. Pode ser o marido de Josefa Moreira, antepassado da avó Arminda. Mas no mesmo lugar vivia outro com o mesmo nome, casado com Rosa Teixeira da Cunha, que morreu a 24 de agosto de 1832. O registo de 1845 não diz de quem era viúvo.",
+   "fonte": "Óbitos de Telões (Amarante), 1822–1843, imagem 54, e 1843–1859, imagem 10, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a83cea41a5ec4afa8cda48c4a8d609bc"
+  },
   {
    "titulo": "Os pais de Serafina da Costa",
    "grau": "Por provar",
