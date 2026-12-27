@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: um casamento de 25/07/1649 em Lourosa dá mais quatro antepassados, entre eles Santos de Resende e Gregória Cardosa.",
   "Avó Maria: em Lourosa, dois casamentos de 1681 e 1689 dão oito antepassados novos, entre eles Francisco de França e Maria de Resende.",
   "Avó Maria: António Dias e Isabel Coelha, de Lourosa, casaram a 22/04/1720 com dispensa do Papa, por serem parentes. Entram os pais dos dois.",
   "Avó Maria: João Pinto da Cruz e Maria Coelha de Jesus casaram em Lourosa a 7/01/1737. O registo confirma os pais dos dois.",
@@ -8670,11 +8671,12 @@ const DADOS = {
   "11064": {
    "nome": "Frutuoso Gonçalves",
    "notas": [
+    "Em julho de 1649 foi testemunha do casamento de Manuel Coelho e Maria de Resende, que também são teus antepassados.",
     "Vivia na Ribeira, em Lourosa, na Feira.",
     "Já era viúvo em fevereiro de 1681, quando casou dois filhos no mesmo dia.",
     "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
    ],
-   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11065": {
@@ -8689,11 +8691,12 @@ const DADOS = {
   "11066": {
    "nome": "Francisco de França",
    "notas": [
+    "Morreu no Boco, a 25/07/1684. A mulher mandou fazer um ofício com dez padres.",
     "Vivia no lugar do Boco, em Lourosa, na Feira.",
     "Casou duas filhas no mesmo dia, em 1681, com dois irmãos.",
     "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
    ],
-   "fonte": "Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "fonte": "Óbitos de Lourosa, 1684, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11067": {
@@ -8708,17 +8711,19 @@ const DADOS = {
   "11068": {
    "nome": "Manuel Coelho",
    "notas": [
+    "Casou com a Maria em Lourosa, a 25/07/1649.",
     "Vivia em Lourosa, na Feira. Já tinha morrido em março de 1689."
    ],
-   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11069": {
    "nome": "Maria de Resende",
    "notas": [
+    "Casou com o Manuel em Lourosa, a 25/07/1649. Nesse registo chama-se Maria Gomes, e à margem Maria Gomes de Resende.",
     "Vivia em Lourosa, na Feira. Era viúva em março de 1689."
    ],
-   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11070": {
@@ -9506,6 +9511,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
+  },
+  "22136": {
+   "nome": "Domingos Coelho",
+   "notas": [
+    "Vivia em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "22137": {
+   "nome": "Gregória Cardosa",
+   "notas": [
+    "Vivia em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "22138": {
+   "nome": "Santos de Resende",
+   "notas": [
+    "Vivia em Lourosa, na Feira. Santos era o nome próprio dele."
+   ],
+   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "22139": {
+   "nome": "Benta Gomes",
+   "notas": [
+    "Vivia em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "26804": {
    "nome": "Gonçalo Álvares",
