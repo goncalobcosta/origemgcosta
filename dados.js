@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Francisco André da Torre, viúvo, casou com a criada, Domingas Francisca, em Custóias, a 9/10/1677. São mais quatro antepassados.",
   "Avó Maria: Manuel Domingues e Domingas Antónia casaram em Custóias a 16/05/1696. O registo dá os pais dos dois.",
   "Avó Maria: Martim Coelho, de Avioso, na Maia, casou em Leça do Balio a 17/11/1659 com Maria Francisca. O registo dá mais quatro antepassados.",
   "Avó Maria: António Dias Peixoto veio de Braga e casou em Leça do Balio a 27/08/1685 com Domingas Coelha. O registo dá os pais dos dois.",
@@ -5803,10 +5804,11 @@ const DADOS = {
   "2773": {
    "nome": "Domingas Francisca",
    "notas": [
+    "Nasceu a 4/06/1681, em Custóias. Casou aos 27 anos.",
     "Casou com o Manuel a 29/01/1709. A mãe dela já tinha morrido.",
     "Era de Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 1681, 4 de junho, Arquivo Distrital do Porto; Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2774": {
@@ -7751,20 +7753,23 @@ const DADOS = {
   "5546": {
    "nome": "Francisco André",
    "notas": [
+    "Chamavam-lhe Francisco André da Torre. Era viúvo quando casou com a Domingas, criada dele, a 9/10/1677. A família vinha de Barreiros, na Maia.",
+    "Muito provável: os nomes batem certo no casamento de 1677 e nos batismos dos filhos, de 1679 a 1694.",
     "Vivia no lugar de Gondivinho, em Custóias.",
     "Outro filho, o Domingos, casou em 1697 e, já viúvo, outra vez em 1708.",
     "Muito provável: os nomes e a freguesia batem certo com o casamento do filho, em 1732."
    ],
-   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto; Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "5547": {
    "nome": "Domingas Francisca",
    "notas": [
+    "Era criada do Francisco, que era viúvo. Casaram a 9/10/1677. Veio de Guifões e teve filhos pelo menos até 1694.",
     "Vivia no lugar de Gondivinho, em Custóias. Morreu entre abril de 1697 e outubro de 1708.",
     "Muito provável: os nomes e a freguesia batem certo com o casamento do filho, em 1732."
    ],
-   "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto; Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "5552": {
@@ -8937,6 +8942,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "11092": {
+   "nome": "Domingos Pires",
+   "notas": [
+    "Vivia em São Miguel de Barreiros, na Maia. Já tinha morrido em outubro de 1677.",
+    "Muito provável: os nomes batem certo no casamento de 1677 e nos batismos dos filhos, de 1679 a 1694."
+   ],
+   "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "11093": {
+   "nome": "Andreza Francisca",
+   "notas": [
+    "Vivia em São Miguel de Barreiros, na Maia.",
+    "Muito provável: os nomes batem certo no casamento de 1677 e nos batismos dos filhos, de 1679 a 1694."
+   ],
+   "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "11094": {
+   "nome": "Francisco Domingues",
+   "notas": [
+    "Vivia em Guifões.",
+    "Muito provável: os nomes batem certo no casamento de 1677 e nos batismos dos filhos, de 1679 a 1694."
+   ],
+   "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "11095": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Vivia em Guifões.",
+    "Muito provável: os nomes batem certo no casamento de 1677 e nos batismos dos filhos, de 1679 a 1694."
+   ],
+   "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "11108": {
    "nome": "Gaspar Gonçalves",
@@ -10279,6 +10320,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O viúvo que casou com a criada",
+   "grau": "Muito provável",
+   "texto": "A 9 de outubro de 1677, em Custóias, Francisco André da Torre, viúvo, casou com Domingas Francisca. O padre escreveu no registo que ela era «sua criada». Tiveram vários filhos. Uma, também Domingas, nasceu em 1681 e é antepassada da avó Maria.",
+   "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
   {
    "titulo": "A freguesia que ficou sem igreja",
    "grau": "Documentado",
