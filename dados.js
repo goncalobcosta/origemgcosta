@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: o batismo de uma filha, em 1756, dá os pais do capitão António Pinto de Sousa e os da mulher.",
+  "Avô António: Josefa Maria de Sousa, que casou em 1787 em Silvares, era filha do capitão António Pinto de Sousa.",
   "Avô António: Francisco Borges casou com Águeda Gonçalves de Meireles em 1754, na Ordem, e o registo dá os pais dos dois.",
   "Avó Arminda: os Novais vieram de Fafe e de Baião para Arnoia, onde casaram em 1764 (muito provável).",
   "Avó Arminda: mais oito antepassados em Arnoia, Celorico de Basto, com os casamentos de 1823 e de 1790.",
@@ -1110,19 +1112,21 @@ const DADOS = {
   "196": {
    "nome": "António José de Sampaio",
    "notas": [
+    "Casou a 15 de janeiro de 1787, em Silvares. Vinha do lugar do Monte, em Moure, Felgueiras.",
     "Era do lugar da Barrada, em Silvares.",
     "Vivia em Silvares, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "197": {
    "nome": "Josefa Maria",
    "notas": [
+    "Casou a 15 de janeiro de 1787, em Silvares. Era filha de um capitão.",
     "Em 1827 chamam-lhe Josefa Maria de Sousa. Era do lugar da Barrada, em Silvares.",
     "Vivia em Silvares, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "198": {
@@ -1529,33 +1533,38 @@ const DADOS = {
   "392": {
    "nome": "Francisco de Sampaio",
    "notas": [
+    "Vivia no lugar do Monte, em Moure, Felgueiras.",
     "Avô paterno de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "393": {
    "nome": "Antónia Ferreira",
    "notas": [
+    "No casamento do filho chamam-lhe Antónia Ferreira de Sampaio. Vivia no lugar do Monte, em Moure, Felgueiras.",
     "Avó paterna de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "394": {
    "nome": "António Pinto de Sousa",
    "notas": [
+    "O pai já vivia no mesmo lugar da Barrada.",
+    "Era capitão e vivia no lugar da Barrada, em Silvares. Sabia escrever: assinou como testemunha em vários casamentos da freguesia, já como capitão em 1764.",
     "Avô materno de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "395": {
    "nome": "Josefa Maria",
    "notas": [
+    "No casamento da filha chamam-lhe Josefa Maria Pereira Soares.",
     "Avó materna de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "396": {
@@ -2229,6 +2238,38 @@ const DADOS = {
    ],
    "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5a0de82c46614e4db62672a3766dbfad"
+  },
+  "788": {
+   "nome": "António Pinto",
+   "notas": [
+    "Era natural do lugar da Barrada, em Silvares, Lousada. É o pai do capitão António Pinto de Sousa."
+   ],
+   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/134c7cce02a946658430a6dea1c62895"
+  },
+  "789": {
+   "nome": "Catarina Ribeira",
+   "notas": [
+    "Nasceu no lugar do Ribeiro, em Sousela, Lousada."
+   ],
+   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/134c7cce02a946658430a6dea1c62895"
+  },
+  "790": {
+   "nome": "João Nunes",
+   "notas": [
+    "Era de São Miguel de Lousada. Em 1756 ainda era vivo e foi padrinho da neta Gertrudes."
+   ],
+   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/134c7cce02a946658430a6dea1c62895"
+  },
+  "791": {
+   "nome": "Domingas Mendes Soares",
+   "notas": [
+    "Era do lugar de Barrosas, em Idães, Felgueiras. O apelido Soares passou para a filha."
+   ],
+   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/134c7cce02a946658430a6dea1c62895"
   },
   "800": {
    "nome": "Manuel de Beça Nunes",
@@ -8949,6 +8990,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O capitão da Barrada",
+   "grau": "Documentado",
+   "texto": "António Pinto de Sousa, antepassado do avô António, era capitão em Silvares, Lousada. Entre 1764 e 1775 aparece como testemunha em casamentos da freguesia, com assinatura própria. A filha Josefa casou em 1787 com António José de Sampaio, de Moure. Ser capitão dava importância na terra, mas não prova nobreza.",
+   "fonte": "casamentos de Silvares, 1741–1859, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/58fcfef98e1c4949822e4ce75a410741"
+  },
   {
    "titulo": "O galego de Tourón",
    "grau": "Documentado",
