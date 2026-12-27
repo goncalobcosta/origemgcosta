@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Telões, Amarante: encontrados os batismos de António Mendes (12/10/1704) e de Rosa Maria Cerqueira (2/10/1700).",
   "Telões, Amarante: Maria Mendes nasceu a 24/10/1736 e os pais casaram a 11/01/1728. Há quatro antepassados novos da avó Arminda: João Mendes, Maria Carvalha, António João e Maria Cerqueira.",
   "Figueiras, Lousada: Luísa Pedra morreu a 28/01/1656, quando a filha Maria tinha 4 anos. O marido, Gonçalo Ferreira, muito provavelmente voltou a casar.",
   "Aboim, Amarante: seis datas de morte novas e uma antepassada nova, Domingas, dos Vales, solteira, que deixou os bens ao neto José Rodrigues em 1744.",
@@ -4133,20 +4134,24 @@ const DADOS = {
   },
   "1902": {
    "nome": "António Mendes",
+   "datas": "bat. 12/10/1704",
    "notas": [
+    "Do lugar do Assento, em Telões, onde foi batizado a 12/10/1704. O padrinho foi o tio, também António Mendes. Casou com 23 anos.",
     "Casou a 11/01/1728, em Telões. Sabia assinar: o nome dele aparece como testemunha em vários registos da década de 1730.",
     "Natural de Telões, segundo o casamento da neta Ana, em 1794."
    ],
-   "fonte": "casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "fonte": "batismo de António, 12/10/1704, Telões, Amarante (batismos 1680–1710, imagem 111), Arquivo Distrital do Porto; casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1903": {
    "nome": "Rosa Maria Cerqueira",
+   "datas": "bat. 2/10/1700",
    "notas": [
+    "Foi batizada em Telões a 2/10/1700. Casou com 27 anos, quatro anos mais velha do que o marido.",
     "Do lugar da Era, em Telões. Quando casou, em 1728, o pai já tinha morrido.",
     "Natural de Telões, segundo o casamento da neta Ana, em 1794."
    ],
-   "fonte": "casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
+   "fonte": "batismo de Rosa, 2/10/1700, Telões, Amarante (batismos 1680–1710, imagem 91), Arquivo Distrital do Porto; casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; casamento de Manuel José Teixeira e Ana Joaquina Lopes, 19/01/1794, Telões, Amarante (casamentos 1765–1801, imagem 99), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfa4fcd85b524833a6775ba73c0b043f"
   },
   "1904": {
@@ -5548,7 +5553,7 @@ const DADOS = {
    "nome": "João Mendes",
    "notas": [
     "Do lugar do Assento, em Telões, Amarante. Casou lá a 29/03/1693 com Maria Carvalha.",
-    "Teve pelo menos três filhos: Francisco (1695), António e Rosa.",
+    "Teve pelo menos quatro filhos: Francisco (1695), Maria (1700), Rosa (1702) e António (1704).",
     "Sabia assinar."
    ],
    "fonte": "casamento de João Mendes e Maria Carvalha, 29/03/1693, Telões, Amarante (casamentos 1681–1729, imagem 12), Arquivo Distrital do Porto; casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; batismo de Francisco, 7/10/1695, Telões, Amarante (batismos 1680–1710, imagem 67), Arquivo Distrital do Porto; casamento de Luís Monteiro de Medeiros e Rosa Mendes de Carvalho, 27/08/1731, Telões, Amarante (casamentos 1729–1765, imagem 11), Arquivo Distrital do Porto",
@@ -5567,7 +5572,7 @@ const DADOS = {
    "datas": "† antes de 1728",
    "notas": [
     "Do lugar da Era, em Telões, Amarante. Já tinha morrido em janeiro de 1728, quando a filha Rosa casou.",
-    "Teve pelo menos três filhas: Bernarda (1695), Rosa e Micaela."
+    "Teve pelo menos cinco filhas: Bernarda (1695), Teresa (1697), Rosa (1700), Micaela (1702) e Maria (1704)."
    ],
    "fonte": "casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; batismo de Bernarda, 28/10/1695, Telões, Amarante (batismos 1680–1710, imagem 67), Arquivo Distrital do Porto; casamento de Luís Pinheiro e Micaela Maria Cerqueira, 21/10/1731, Telões, Amarante (casamentos 1729–1765, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
@@ -5577,7 +5582,7 @@ const DADOS = {
    "datas": "† antes de 21/10/1731",
    "notas": [
     "Do lugar da Era, em Telões, Amarante. O apelido passou para as filhas. Já tinha morrido em outubro de 1731.",
-    "A madrinha da filha Bernarda, em 1695, era uma Bernarda Cerqueira, de Mancelos. A família pode vir de lá, mas falta prová-lo."
+    "A madrinha da filha Bernarda, em 1695, era uma Bernarda Cerqueira, de Mancelos, e o padrinho da filha Teresa, em 1697, também era de lá. A família pode vir de lá, mas falta prová-lo."
    ],
    "fonte": "casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; batismo de Bernarda, 28/10/1695, Telões, Amarante (batismos 1680–1710, imagem 67), Arquivo Distrital do Porto; casamento de Luís Pinheiro e Micaela Maria Cerqueira, 21/10/1731, Telões, Amarante (casamentos 1729–1765, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
