@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: Catarina Gaspar morreu em 1649 e o marido, Gonçalo António, em 1656, em Bitarães, Paredes. Os bens dele ficaram com o genro.",
   "Telões, Amarante: encontrados os batismos de António Mendes (12/10/1704) e de Rosa Maria Cerqueira (2/10/1700).",
   "Telões, Amarante: Maria Mendes nasceu a 24/10/1736 e os pais casaram a 11/01/1728. Há quatro antepassados novos da avó Arminda: João Mendes, Maria Carvalha, António João e Maria Cerqueira.",
   "Figueiras, Lousada: Luísa Pedra morreu a 28/01/1656, quando a filha Maria tinha 4 anos. O marido, Gonçalo Ferreira, muito provavelmente voltou a casar.",
@@ -6111,20 +6112,24 @@ const DADOS = {
   },
   "6994": {
    "nome": "Gonçalo António",
+   "datas": "† 3/11/1656",
    "notas": [
+    "Morreu a 3 de novembro de 1656, em Cabo Vila, sem testamento. O padre escreveu que foi o genro, Francisco Barbosa, quem ficou com os bens.",
     "Vivia em Cabo Vila, na freguesia de Bitarães, Paredes. Entre 1612 e 1618 foi padrinho de muitas crianças da terra.",
     "Teve pelo menos três filhas: uma batizada em janeiro de 1609, Isabel (1611) e Gracia (1613)."
    ],
-   "fonte": "batismo de uma filha, 5/01/1609, Bitarães, Paredes (batismos 1599–1680, imagem 15), Arquivo Distrital do Porto; batismo de Isabel, 27/01/1611, Bitarães, Paredes (batismos 1599–1680, imagem 18), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto; batismo de Gracia, maio de 1613, Bitarães, Paredes (batismos 1599–1680, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "óbito de Gonçalo António, 3/11/1656, Bitarães, Paredes (casamentos e óbitos 1594–1680, imagem 28), Arquivo Distrital do Porto; batismo de uma filha, 5/01/1609, Bitarães, Paredes (batismos 1599–1680, imagem 15), Arquivo Distrital do Porto; batismo de Isabel, 27/01/1611, Bitarães, Paredes (batismos 1599–1680, imagem 18), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto; batismo de Gracia, maio de 1613, Bitarães, Paredes (batismos 1599–1680, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
   },
   "6995": {
    "nome": "Catarina Gaspar",
+   "datas": "† 27/04/1649",
    "notas": [
+    "Morreu a 27 de abril de 1649, em Cabo Vila. Teve três ofícios de dez padres cada um.",
     "Já estava casada em janeiro de 1609, quando batizou uma filha.",
     "Vivia em Cabo Vila, na freguesia de Bitarães, Paredes."
    ],
-   "fonte": "batismo de uma filha, 5/01/1609, Bitarães, Paredes (batismos 1599–1680, imagem 15), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto",
+   "fonte": "óbito de Catarina Gaspar, 27/04/1649, Bitarães, Paredes (casamentos e óbitos 1594–1680, imagem 24), Arquivo Distrital do Porto; batismo de uma filha, 5/01/1609, Bitarães, Paredes (batismos 1599–1680, imagem 15), Arquivo Distrital do Porto; casamento de Gaspar João e Isabel Antónia, 11/10/1637, Bitarães, Paredes (casamentos 1594–1680, imagem 14), Arquivo Distrital do Porto; casamento de Gracia Antónia e Francisco Barbosa, 6/03/1639, Bitarães (casamentos 1594–1680, imagem 15), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c83db0c66b5d4563b660cb7371a77b06"
   },
   "7000": {
