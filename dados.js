@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: a pista dos pais de Serafina da Costa ficou mais forte. Gaspar Francisco e Catarina da Costa viviam em 1641 em Ferreiró, o mesmo lugar onde ela morou depois de casada.",
   "Avô António: pista para os pais de Serafina da Costa, de Ferreira, Paços de Ferreira. Uma Apolónia da Costa, que pode ser irmã dela, casou um mês antes, com duas testemunhas em comum.",
   "Avó Arminda: mais três filhos de Gonçalo Francisco e Maria Carvalha, do Combe, entre 1694 e 1702. Os padrinhos dão uma pista: a família dele pode ter vindo de Sanguinhedo, em Felgueiras.",
   "Avô António: encontrados dois 10.os avós em Ferreira, Paços de Ferreira: António Freire e Manuel Velho, que casou em 1669.",
@@ -7033,8 +7034,8 @@ const DADOS = {
   {
    "titulo": "Os pais de Serafina da Costa",
    "grau": "Por provar",
-   "texto": "Serafina casou em Ferreira a 3 de março de 1669. Um mês antes, a 3 de fevereiro, casou Apolónia da Costa, filha de Gaspar Francisco e de Catarina da Costa, já falecidos. Dois homens, Gonçalo António e Domingos Gaspar, foram testemunhas dos dois casamentos. Podem ser irmãs, mas o registo de Serafina não diz quem eram os pais. Falta o batismo dela.",
-   "fonte": "casamentos de 3/02/1669 e 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21), Arquivo Distrital do Porto",
+   "texto": "Serafina casou em Ferreira a 3 de março de 1669. Um mês antes, a 3 de fevereiro, casou Apolónia da Costa, filha de Gaspar Francisco e de Catarina da Costa, já falecidos. Dois homens, Gonçalo António e Domingos Gaspar, foram testemunhas dos dois casamentos. Em 1641, Gaspar e Catarina viviam em Ferreiró, o mesmo lugar onde Serafina morou depois de casada, e batizaram lá uma filha, Ana. Em 1670 foi uma Ana da Costa quem batizou em casa a filha de Serafina: pode ser essa irmã. Tudo aponta para a mesma família, mas nenhum registo lido diz quem eram os pais de Serafina. O batismo dela não apareceu, e o livro avisa que há batismos por assentar por volta de 1652.",
+   "fonte": "casamentos de 3/02/1669 e 3/03/1669, Ferreira, Paços de Ferreira (casamentos 1643–1728, imagem 21); batismo de Ana, 14/03/1641, Ferreira (batismos 1584–1641, imagem 53); batismos 1641–1728 (imagens 17 e 42), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c264f42898143ab95751c040cedb191"
   },
   {
