@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avô António: Custódio Nunes de Oliveira, antepassado direto, foi morto pelos soldados franceses a 5 de abril de 1809. E mais 15 antepassados de Santiago, Penafiel, com a data ou o ano da morte.",
   "História nova: quatro soldados de Telões que morreram em hospitais do Alentejo em 1710.",
   "Salvador Rodrigues, da Longra, em Telões (lado da avó Arminda), morreu a 7 de outubro de 1614 e fez um testamento de viva voz.",
   "Avô António: a morte de oito antepassados em Novelas, Penafiel, entre 1739 e 1793, e duas histórias do tempo das invasões francesas.",
@@ -1214,27 +1215,30 @@ const DADOS = {
   "217": {
    "nome": "Maria Caetana da Rocha",
    "notas": [
+    "Morreu a 11 de fevereiro de 1850, em Novelhe. O marido ainda era vivo.",
     "Natural de Novelas, Penafiel. Vivia em Novelhe."
    ],
-   "fonte": "casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Caetana, 11/02/1850, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 14), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "218": {
    "nome": "Agostinho José Nunes",
    "notas": [
+    "Morreu a 13 de maio de 1818, no Outeiro, menos de onze anos depois de casar. No testamento pediu trezentas missas e deixou a mulher como tutora dos filhos.",
     "Casou a 5/10/1807 na igreja de Santiago. Os pais dos dois noivos foram as testemunhas.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Agostinho José Nunes, 13/05/1818, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "219": {
    "nome": "Maria Joaquina Coelho",
    "notas": [
+    "Morreu a 10 de dezembro de 1857, no Outeiro. Esteve viúva 39 anos.",
     "Casou a 5/10/1807.",
     "De Santiago, Penafiel. A filha tinha o mesmo nome."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Coelho, 10/12/1857, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 19), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "226": {
@@ -1620,10 +1624,11 @@ const DADOS = {
   "432": {
    "nome": "Custódio de Oliveira",
    "notas": [
+    "Foi assassinado pelos soldados franceses a 5 de abril de 1809. O irmão Bernardo morreu às mãos deles no mesmo dia. Foi enterrado em Bitarães, porque os franceses não deixavam passar para a igreja de Santiago. O registo chama-lhe Custódio Nunes de Oliveira, de Novelhe, marido de Custódia Maria.",
     "Vivia em Novelhe. Em 1804 uma filha casou com um filho de Manuel José da Rocha: dois casamentos entre as mesmas famílias.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Custódio Nunes de Oliveira, 5/04/1809, Santiago de Subarrifana, Penafiel (óbitos 1769–1813, imagem 41), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "433": {
@@ -1658,38 +1663,42 @@ const DADOS = {
   "436": {
    "nome": "Custódio José Nunes",
    "notas": [
+    "Morreu a 4 de agosto de 1816, viúvo, em Monterroso. O filho Agostinho ficou de cumprir o testamento.",
     "Foi testemunha do casamento do filho, em 1807, e assinou o nome.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Custódio José Nunes, 4/08/1816, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 4), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "437": {
    "nome": "Maria de Jesus",
    "notas": [
+    "Morreu a 30 de janeiro de 1810, em Monterroso, com cerca de 80 anos. Tinha feito testamento em conjunto com o marido e pediu duzentas missas.",
     "Maria de Jesus de Sousa no registo de 1807, que a diz natural de Lodares, Lousada.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria de Jesus, 30/01/1810, Santiago de Subarrifana, Penafiel (óbitos 1769–1813, imagem 42), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "438": {
    "nome": "Custódio Coelho",
    "notas": [
+    "Morreu de uma apoplexia a 16 de julho de 1825, viúvo. Deixou os bens aos filhos e aos netos.",
     "Muito provável: já tinha casado a 13/05/1759 com Maria Nunes, também do Outeiro. Batem o nome, o lugar e os pais.",
     "Foi testemunha do casamento da filha, em 1807. Assinou com uma cruz.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Custódio Coelho, 16/07/1825, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 6), Arquivo Distrital do Porto; casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "439": {
    "nome": "Clara Maria",
    "notas": [
+    "Morreu no dia de Natal de 1822, sem ninguém esperar.",
     "Clara Maria da Costa no registo de 1807, que a diz natural de Sobrosa, Paredes.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "óbito de Clara Maria, 25/12/1822, Santiago de Subarrifana, Penafiel (óbitos 1813–1859, imagem 5), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto; casamento de António de Oliveira e Maria Coelho, 17/11/1845, Santiago de Subarrifana, Penafiel (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407893f086bd4978b92599cb6c5e999a"
   },
   "452": {
@@ -2318,19 +2327,21 @@ const DADOS = {
   "864": {
    "nome": "Manuel de Oliveira",
    "notas": [
+    "Muito provável: morreu a 30 de junho de 1800, viúvo, com cerca de 90 anos. Batem o nome, o nome da mulher e a freguesia, mas o registo põe-no no lugar do Aido, não em Novelhe.",
     "Casou a 29/04/1736 com Mariana Nunes, na igreja de Santiago.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "óbito de Manuel de Oliveira, 30/06/1800, Santiago de Subarrifana, Penafiel (óbitos 1769–1813, imagem 33), Arquivo Distrital do Porto; casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "865": {
    "nome": "Mariana Nunes",
    "notas": [
+    "Muito provável: morreu a 27 de julho de 1775. Batem o nome, o nome do marido e a freguesia, mas o registo põe-na no lugar do Aido, não em Novelhe.",
     "Casou a 29/04/1736. Já era do lugar de Novelhe, onde a família ficou pelo menos até 1890.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
+   "fonte": "óbito de Mariana Nunes, 27/07/1775, Santiago de Subarrifana, Penafiel (óbitos 1769–1813, imagem 10), Arquivo Distrital do Porto; casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto; casamento de António José da Rocha e Ana Joaquina Barbosa, 30/11/1804, Santiago de Subarrifana, Penafiel (imagens 34 e 35), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "866": {
@@ -2404,9 +2415,10 @@ const DADOS = {
   "873": {
    "nome": "Josefa Pinto",
    "notas": [
+    "Morreu a 30 de abril de 1787, já viúva, no Outeiro. O filho Custódio José Nunes, lavrador, tratou dos ofícios.",
     "Natural de Castelões de Cepeda, Paredes."
    ],
-   "fonte": "casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "óbito de Josefa Pinto, 30/04/1787, Santiago de Subarrifana, Penafiel (óbitos 1769–1813, imagem 21), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "874": {
@@ -2437,10 +2449,11 @@ const DADOS = {
   "877": {
    "nome": "Maria Barbosa",
    "notas": [
+    "Morreu a 3 de junho de 1734, no Outeiro, com cerca de 35 anos. O marido voltou a casar cinco meses depois.",
     "Casou a 24/05/1723 com o nome Maria Barbosa de Campos. Era do lugar do Outeiro. Morreu antes de novembro de 1734.",
     "De Santiago, Penafiel."
    ],
-   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Barbosa, 3/06/1734, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 16), Arquivo Distrital do Porto; casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto; casamento de Agostinho José Nunes e Maria Joaquina Coelho, 5/10/1807, Santiago de Subarrifana, Penafiel (imagem 37), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4336a7ce86b04cbba57fa64ded8b125e"
   },
   "878": {
@@ -3483,17 +3496,19 @@ const DADOS = {
   "1730": {
    "nome": "Inácio de Sousa",
    "notas": [
-    "Já tinha morrido em 1736. Um Inácio de Sousa, de Novelhe, casou em Santiago com Maria de Sousa por volta de 1717; pode ser ele, num casamento anterior, mas falta prová-lo."
+    "Muito provável: morreu em Novelhe em 1722, talvez em junho. O registo lê-se mal, mas parece dizer que foi Catarina Nunes quem deu as ofertas do funeral.",
+    "Já tinha morrido em 1736. O Inácio de Sousa de Novelhe que casou por volta de 1717 com Maria de Sousa era outro homem: essa mulher só morreu em 1731."
    ],
-   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
+   "fonte": "óbito de Inácio de Sousa, 1722, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 5), Arquivo Distrital do Porto; casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/476c50ae873c4f3093a2ceaca5507438"
   },
   "1731": {
    "nome": "Catarina Nunes",
    "notas": [
+    "Morreu a 22 de dezembro de 1738, em Novelhe, viúva de Inácio de Sousa, com cerca de 50 anos.",
     "Do lugar de Novelhe, em Santiago, Penafiel."
    ],
-   "fonte": "casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
+   "fonte": "óbito de Catarina Nunes, 22/12/1738, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 19), Arquivo Distrital do Porto; casamento de Manuel de Oliveira e Mariana Nunes, 29/04/1736, Santiago de Subarrifana, Penafiel (casamentos 1729–1743, imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/476c50ae873c4f3093a2ceaca5507438"
   },
   "1736": {
@@ -3587,17 +3602,19 @@ const DADOS = {
   "1754": {
    "nome": "Manuel de Campos",
    "notas": [
+    "Morreu em novembro de 1729, viúvo, no Outeiro, com cerca de 70 anos. Os herdeiros foram a filha e o genro, Brás Coelho.",
     "Do lugar do Outeiro, em Santiago, Penafiel."
    ],
-   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "óbito de Manuel de Campos, novembro de 1729, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 12), Arquivo Distrital do Porto; casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6296e0db829479eb659c07c2fc9b416"
   },
   "1755": {
    "nome": "Maria Barbosa",
    "notas": [
+    "Morreu na noite de 26 para 27 de janeiro de 1723, com cerca de 70 anos, quatro meses antes de a filha casar.",
     "Natural do lugar do Monte, em Guilhufe, Penafiel. Já tinha morrido em 1723. O nome passou de mãe para filha."
    ],
-   "fonte": "casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Barbosa, 27/01/1723, Santiago de Subarrifana, Penafiel (óbitos 1716–1743, imagem 6), Arquivo Distrital do Porto; casamento de Brás Coelho e Maria Barbosa, 24/05/1723, Santiago de Subarrifana, Penafiel (casamentos 1588–1728, imagens 24 e 25), e do filho Custódio, 13/05/1759 (casamentos 1745–1764, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6296e0db829479eb659c07c2fc9b416"
   },
   "1808": {
@@ -6775,6 +6792,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O antepassado morto pelos franceses",
+   "grau": "Documentado",
+   "texto": "Custódio Nunes de Oliveira, de Novelhe, em Santiago (Penafiel), trisavô de Cândida, a avó do avô António, foi assassinado pelos soldados franceses a 5 de abril de 1809. No mesmo dia mataram Bernardo, que tudo indica ser irmão dele, e mais três homens da freguesia. Foram enterrados em Bitarães, porque os franceses guardavam a ponte e não deixavam passar para a igreja. Uma semana depois mataram mais três pessoas. Uma delas, Maria Nunes, ia a fugir para casa da filha e foi atirada ao rio Sousa.",
+   "fonte": "óbitos de abril de 1809, Santiago de Subarrifana, Penafiel (óbitos 1769–1813, imagens 40 a 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c2950699eb8a496ebf7c9d1f3698ba51"
+  },
   {
    "titulo": "Os quatro soldados de Telões que não voltaram",
    "grau": "Documentado",
