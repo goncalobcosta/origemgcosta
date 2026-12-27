@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Arminda: Egas Moniz Coelho teve um filho feito fidalgo cavaleiro em 1748. Deve ser o Egas da árvore.",
   "Avô António: Domingos Duarte, de Ronfe, teve pelo menos seis filhos entre 1668 e 1685. Um deles foi batizado sem o padre escrever o nome.",
   "Avô António: João Duarte, de Meinedo, casou duas vezes, em 1704 e em 1714. A mãe dele era Francisca Cardosa, e não Cordeira.",
   "Avó Arminda: apareceu o batismo de Nuno, um dos seis irmãos fidalgos, em Veade, a 9 de junho de 1675.",
@@ -5868,6 +5869,13 @@ const DADOS = {
  ],
  "historias": [
   {
+   "titulo": "O filho de Egas que foi fidalgo cavaleiro",
+   "grau": "Muito provável",
+   "texto": "A 24 de março de 1748, o rei D. João V fez fidalgo cavaleiro António José Moniz Pinto Coelho, filho de Egas Moniz Coelho. O pai deve ser o mesmo Egas que foi moço fidalgo em 1698: o nome é raro, e outro filho dele, João Caetano, também usava Pinto Coelho em 1734. Se assim for, António José era meio-irmão do José Coelho da árvore, que vivia no lugar do Castelo, em Arnoia.",
+   "fonte": "Alvará de fidalgo cavaleiro, 24/03/1748, Registo Geral de Mercês, Torre do Tombo (D. João V, livro 38, folha 48); inquirição de João Caetano Pinto Coelho, 25/01/1734, Arquivo Distrital de Braga",
+   "url": "https://digitarq.arquivos.pt/documentDetails/61fe2fb285ed4a7ea8a76da59073e2c3"
+  },
+  {
    "titulo": "Seis irmãos fidalgos no mesmo dia",
    "grau": "Documentado, ligação muito provável",
    "texto": "A 20 de novembro de 1698, o rei D. Pedro II deu o foro de moço fidalgo a seis filhos de João Coelho da Silva: Egas Moniz, Baltasar, António, Luís, Álvaro e Nuno. O Egas teve pelo menos um filho de uma mulher solteira, Jerónima Vieira, que em 1734 quis ser padre. Em 1731 ele próprio tinha feito o mesmo pedido. O José Coelho da árvore, também filho de mãe solteira, deve ser outro filho dele.",
@@ -6085,7 +6093,7 @@ const DADOS = {
   {
    "titulo": "Há reis na família?",
    "grau": "Até agora, não",
-   "texto": "A linha Costa já recua até 1624 e a família da mãe do avô António até 1764. Quase todos eram pedreiros, lavradores, jornaleiras e lavadeiras. A primeira família nobre apareceu do lado da avó Arminda, e é muito provável, ainda não provada: Egas Moniz Coelho da Silva, moço fidalgo em 1698. Ser moço fidalgo era ter um foro da casa real; não quer dizer descender de reis."
+   "texto": "A linha Costa já recua até 1624 e a família do avô António até antes de 1538. Quase todos eram pedreiros, lavradores, jornaleiras e lavadeiras. A primeira família nobre apareceu do lado da avó Arminda, e é muito provável, ainda não provada: Egas Moniz Coelho da Silva, moço fidalgo em 1698. Ser moço fidalgo era ter um foro da casa real; não quer dizer descender de reis."
   },
   {
    "titulo": "Mais de um século na Quintã",
