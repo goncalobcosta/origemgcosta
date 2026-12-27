@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: António Dias e Isabel Coelha, de Lourosa, casaram a 22/04/1720 com dispensa do Papa, por serem parentes. Entram os pais dos dois.",
   "Avó Maria: João Pinto da Cruz e Maria Coelha de Jesus casaram em Lourosa a 7/01/1737. O registo confirma os pais dos dois.",
   "Avó Maria: o casamento de uma irmã da Josefa Maria, em Lourosa, a 14/08/1768, dá os nomes dos quatro avós. Entram os Pinto de São João de Ver e os Dias e Coelho de Lourosa.",
   "Avó Maria: em São João de Ver, na Feira, apareceram quatro filhos de António Ferreira e Josefa Maria, de Albarrada. Uma é, muito provavelmente, a nossa Ana Joaquina, nascida a 28/08/1772.",
@@ -5690,19 +5691,21 @@ const DADOS = {
   "2766": {
    "nome": "António Dias",
    "notas": [
+    "Casou com a Isabel Coelha em Lourosa, a 22/04/1720. Eram parentes e tiveram dispensa do Papa.",
     "Era do lugar do Boco, em Lourosa, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2767": {
    "nome": "Isabel Coelha de Jesus",
    "notas": [
+    "Casou com o António, seu parente, a 22/04/1720.",
     "Era do lugar de Vila Verde, em Lourosa, na Feira.",
     "O nome vem do casamento de uma neta, Bernarda Maria de Jesus, irmã da Josefa Maria."
    ],
-   "fonte": "Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1737, 7 de janeiro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1768, 14 de agosto, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "2768": {
@@ -7566,6 +7569,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
    "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
+  },
+  "5532": {
+   "nome": "António Dias Ribeiro",
+   "notas": [
+    "Vivia no lugar do Boco, em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
+  },
+  "5533": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Vivia no lugar do Boco, em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
+  },
+  "5534": {
+   "nome": "João Coelho",
+   "notas": [
+    "Vivia no lugar de Vila Verde, em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
+  },
+  "5535": {
+   "nome": "Maria André",
+   "notas": [
+    "Vivia no lugar de Vila Verde, em Lourosa, na Feira."
+   ],
+   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
   "6408": {
    "nome": "Pedro Freire",
@@ -9874,6 +9909,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Casar com licença do Papa",
+   "grau": "Documentado",
+   "texto": "António Dias e Isabel Coelha eram parentes e não podiam casar sem autorização. Pediram dispensa a «Sua Santidade», que passou pelo tribunal da Igreja em Braga, e casaram em Lourosa a 22 de abril de 1720. Uma das testemunhas foi Martinho Guedes Monis, cavaleiro do hábito de Santiago.",
+   "fonte": "Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
+  },
   {
    "titulo": "O enjeitado de Esposade",
    "grau": "Documentado",
