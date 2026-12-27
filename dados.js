@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: António Dias Peixoto veio de Braga e casou em Leça do Balio a 27/08/1685 com Domingas Coelha. O registo dá os pais dos dois.",
   "Avó Maria: Manuel da Silva e Domingas Francisca, de Custóias, casaram a 29/01/1709. O registo dá mais quatro antepassados.",
   "Avó Maria: o casamento de Manuel Ferreira e Águeda da Silva, em São João de Ver, a 5/11/1719, deu mais quatro antepassados.",
   "Avó Maria: António Pinto e Josefa da Cruz casaram em São João de Ver, a 7/05/1712. O registo dá os pais dos dois: mais quatro antepassados.",
@@ -5822,17 +5823,19 @@ const DADOS = {
   "2776": {
    "nome": "António Dias Peixoto",
    "notas": [
+    "Veio de Braga, da freguesia de São Victor, fora dos muros da cidade. Casou com a Domingas em Leça do Balio, a 27/08/1685.",
     "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em outubro de 1723."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2777": {
    "nome": "Domingas Coelha",
    "notas": [
+    "Casou com o António em Leça do Balio, a 27/08/1685.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2778": {
@@ -7722,6 +7725,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "5552": {
+   "nome": "Custódio Dias Peixoto",
+   "notas": [
+    "Vivia em Braga, na freguesia de São Victor, fora dos muros da cidade."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "5553": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Vivia em Braga, na freguesia de São Victor."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "5554": {
+   "nome": "Martim Coelho",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "5555": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio. Tem o mesmo nome da mãe do genro, mas são duas pessoas."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "6408": {
    "nome": "Pedro Freire",
