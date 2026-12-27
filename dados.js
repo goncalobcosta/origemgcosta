@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: os batismos mais antigos de Lourosa levam este ramo a março de 1620. Entram Gaspar André e Margarida Fernandes, de Vila Verde.",
   "Avó Maria: um casamento de 25/07/1649 em Lourosa dá mais quatro antepassados, entre eles Santos de Resende e Gregória Cardosa.",
   "Avó Maria: em Lourosa, dois casamentos de 1681 e 1689 dão oito antepassados novos, entre eles Francisco de França e Maria de Resende.",
   "Avó Maria: António Dias e Isabel Coelha, de Lourosa, casaram a 22/04/1720 com dispensa do Papa, por serem parentes. Entram os pais dos dois.",
@@ -8671,12 +8672,13 @@ const DADOS = {
   "11064": {
    "nome": "Frutuoso Gonçalves",
    "notas": [
+    "Batizou filhos em Lourosa entre 1634 e 1647.",
     "Em julho de 1649 foi testemunha do casamento de Manuel Coelho e Maria de Resende, que também são teus antepassados.",
     "Vivia na Ribeira, em Lourosa, na Feira.",
     "Já era viúvo em fevereiro de 1681, quando casou dois filhos no mesmo dia.",
     "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
    ],
-   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Lourosa, 1634, 26 de novembro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11065": {
@@ -8691,12 +8693,13 @@ const DADOS = {
   "11066": {
    "nome": "Francisco de França",
    "notas": [
+    "Já era casado com a Catarina em março de 1646, quando batizaram um filho, André.",
     "Morreu no Boco, a 25/07/1684. A mulher mandou fazer um ofício com dez padres.",
     "Vivia no lugar do Boco, em Lourosa, na Feira.",
     "Casou duas filhas no mesmo dia, em 1681, com dois irmãos.",
     "Muito provável: os nomes, os lugares e as datas batem certo com o casamento do filho, em 1720."
    ],
-   "fonte": "Óbitos de Lourosa, 1684, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Lourosa, 1646, 12 de março, Arquivo Distrital de Aveiro; Óbitos de Lourosa, 1684, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1681, 17 de fevereiro, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11067": {
@@ -8720,18 +8723,20 @@ const DADOS = {
   "11069": {
    "nome": "Maria de Resende",
    "notas": [
+    "Foi batizada em Lourosa, a 25/07/1624. Casou no dia em que fazia 25 anos de batizada.",
     "Casou com o Manuel em Lourosa, a 25/07/1649. Nesse registo chama-se Maria Gomes, e à margem Maria Gomes de Resende.",
     "Vivia em Lourosa, na Feira. Era viúva em março de 1689."
    ],
-   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Lourosa, 1624, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11070": {
    "nome": "Manuel André",
    "notas": [
+    "Vivia em Vila Verde, em Lourosa. Em 1677 morreu-lhe um filho solteiro, Domingos.",
     "Vivia em Lourosa, na Feira. Era viúvo em março de 1689."
    ],
-   "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
+   "fonte": "Óbitos de Lourosa, 1677, 16 de outubro, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "11071": {
@@ -9515,33 +9520,57 @@ const DADOS = {
   "22136": {
    "nome": "Domingos Coelho",
    "notas": [
+    "Já era casado com a Gregória em março de 1620, quando batizaram um filho em Lourosa.",
+    "Vivia no lugar de Além, em Lourosa. Tiveram mais filhos em 1624 e 1630.",
     "Vivia em Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Lourosa, 1620, 29 de março, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "22137": {
    "nome": "Gregória Cardosa",
    "notas": [
+    "Já era casada com o Domingos em março de 1620.",
     "Vivia em Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Lourosa, 1620, 29 de março, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "22138": {
    "nome": "Santos de Resende",
    "notas": [
+    "Vivia em Aldeiro, em Lourosa. Batizou filhos entre 1624 e 1639.",
     "Vivia em Lourosa, na Feira. Santos era o nome próprio dele."
    ],
-   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Lourosa, 1624, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "22139": {
    "nome": "Benta Gomes",
    "notas": [
+    "Vivia em Aldeiro, em Lourosa.",
     "Vivia em Lourosa, na Feira."
    ],
-   "fonte": "Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Lourosa, 1624, 25 de julho, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1649, 25 de julho, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "22140": {
+   "nome": "Gaspar André",
+   "notas": [
+    "Vivia em Vila Verde, em Lourosa, na Feira. Já era adulto em março de 1620, quando foi padrinho de um filho de Domingos Coelho.",
+    "Batizou um filho, Pedro, em maio de 1626.",
+    "Muito provável: em 1647 há em Vila Verde um Manuel André «filho de Margarida Fernandes», e era lá que vivia a filha dele, Maria André."
+   ],
+   "fonte": "Batismos de Lourosa, 1626, maio, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
+  "22141": {
+   "nome": "Margarida Fernandes",
+   "notas": [
+    "Vivia em Vila Verde, em Lourosa, na Feira.",
+    "Muito provável: em 1647 há em Vila Verde um Manuel André «filho de Margarida Fernandes», e era lá que vivia a filha dele, Maria André."
+   ],
+   "fonte": "Batismos de Lourosa, 1647, 18 de agosto, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
   "26804": {
@@ -10023,6 +10052,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Quando a igreja de Lourosa esteve fechada",
+   "grau": "Documentado",
+   "texto": "Entre 1640 e 1641, a igreja de Lourosa esteve «interdita» e não se podia batizar lá. Os bebés da terra iam a batizar às freguesias vizinhas de Lamas e de Fiães. O livro não diz porquê. Vários antepassados teus viviam então em Lourosa.",
+   "fonte": "Batismos de Lourosa, 1640 e 1641, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
+  },
   {
    "titulo": "Dois irmãos casam com duas irmãs, no mesmo dia",
    "grau": "Muito provável",
