@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Avó Maria: Manuel António e Margarida Francisca, de Custóias, já estavam casados em janeiro de 1663, quando nasceu a filha Maria.",
   "Avó Maria: o casamento de 1632 de Domingos André e Domingas Gonçalves, em Leça do Balio, dá quatro antepassados novos. Um tinha a alcunha de «Larache». O Domingos estava no site como Domingos António, por erro de leitura; já está corrigido.",
   "Avó Maria: Domingas Coelha nasceu em Leça do Balio em julho de 1666, com uma irmã gémea que morreu.",
   "Avó Maria: Agostinho de Seabra foi batizado em Leça do Balio a 27/10/1690. O irmão Miguel, que veio a ser padre, em 1688.",
@@ -8518,17 +8519,19 @@ const DADOS = {
   "5542": {
    "nome": "Manuel António",
    "notas": [
+    "Já estava casado em janeiro de 1663, quando nasceu a filha Maria. Vivia no lugar de Esposade do Fundo.",
     "Vivia em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 1663, 1 de janeiro, e 1667, 2 de abril, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "5543": {
    "nome": "Margarida Francisca",
    "notas": [
+    "Teve pelo menos três filhos em Custóias: Maria (1663), Manuel (1667) e Domingas (1673).",
     "Vivia em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 1663, 1 de janeiro, e 1667, 2 de abril, Arquivo Distrital do Porto; Casamentos de Custóias, 1696, 16 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "5544": {
