@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "História nova: quatro soldados de Telões que morreram em hospitais do Alentejo em 1710.",
+  "Salvador Rodrigues, da Longra, em Telões (lado da avó Arminda), morreu a 7 de outubro de 1614 e fez um testamento de viva voz.",
   "Avô António: a morte de oito antepassados em Novelas, Penafiel, entre 1739 e 1793, e duas histórias do tempo das invasões francesas.",
   "Avó Arminda: a morte de cinco antepassados em Telões, Amarante, entre 1627 e 1654, e a história de uma queda de uma árvore em 1639.",
   "Outro livro de óbitos de Novelas, Penafiel, dá a morte de treze antepassados do avô António, entre 1644 e 1722, e a história de um filho que morreu no Brasil.",
@@ -5659,10 +5661,11 @@ const DADOS = {
   "7567": {
    "nome": "Isabel de Afonseca",
    "notas": [
+    "Por provar: uma Isabel de Afonseca, viúva, morreu em Telões a 15 de maio de 1710, num lugar que parece ser a Grã, e deixou filhos e um genro. Pode ser ela, mas o registo não diz o nome do marido.",
     "Casou a 19/08/1657. Antes de casar vivia no lugar da Grã, em Telões. O apelido já vinha da mãe.",
     "Vivia em Covelas de Cima, Telões, Amarante. É dela que vem o apelido Fonseca."
    ],
-   "fonte": "casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto; casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
+   "fonte": "óbito de Isabel de Afonseca, 15/05/1710, Telões, Amarante (óbitos de 1699 a 1729, imagem 31), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto; casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
    "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
   },
   "7574": {
@@ -6537,11 +6540,12 @@ const DADOS = {
   "30248": {
    "nome": "Salvador Rodrigues",
    "notas": [
+    "Morreu a 7 de outubro de 1614, na Longra. Recebeu todos os sacramentos e disse de viva voz o que queria deixar (uma «manda verbal»).",
     "Casou duas vezes; Catarina foi a segunda mulher. Em 1611 já casava uma filha dos dois, Maria.",
     "Era do lugar da Longra, em Telões, Amarante. Já tinha morrido em agosto de 1625.",
     "Deve ter nascido ainda no século XVI, porque três filhos casaram em 1625 e 1626."
    ],
-   "fonte": "casamento da filha Maria Carvalha, 11/04/1611, Telões, Amarante (livro de 1590 a 1623, imagem 11); casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
+   "fonte": "óbito de Salvador Rodrigues, 7/10/1614, Telões, Amarante (óbitos de 1590 a 1615, imagem 11), Arquivo Distrital do Porto; casamento da filha Maria Carvalha, 11/04/1611, Telões, Amarante (livro de 1590 a 1623, imagem 11); casamento de Sebastião Carvalho e Maria Francisca, 25/08/1625, Telões, Amarante (imagem 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "30249": {
@@ -6771,6 +6775,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Os quatro soldados de Telões que não voltaram",
+   "grau": "Documentado",
+   "texto": "Em 1710, durante a guerra da Sucessão de Espanha, morreram em hospitais do Alentejo quatro soldados solteiros de Telões, a terra de muitos antepassados da avó Arminda. António e Gonçalo morreram em Elvas, Domingos Carvalho em Seda e Manuel Ribeiro, de Covelas de Cima, em Estremoz. O reitor só fez os registos em agosto de 1711, com o que contaram os pais e outros soldados da terra ou com certidões vindas de lá. A de Domingos dizia o preço do enterro e da missa: 550 réis. Eram vizinhos; não lhes conheço parentesco com a família.",
+   "fonte": "óbitos de Telões, Amarante (1699 a 1729, imagens 33 e 34), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a0b4043328ba450a9f4231f80880cd5d"
+  },
   {
    "titulo": "O soldado que morreu no hospital do Porto",
    "grau": "Muito provável",
