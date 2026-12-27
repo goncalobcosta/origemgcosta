@@ -2437,8 +2437,7 @@ const DADOS = {
   "690": {
    "nome": "António Ferreira",
    "notas": [
-    "Era do lugar de Albarrada, São João de Ver. Teve pelo menos quatro filhos com a Josefa: Francisco (1768), Maria (1770), Ana (1772) e Rosa (1776).",
-    "Natural de São João de Ver, na Feira."
+    "Era do lugar de Albarrada, São João de Ver. Teve pelo menos quatro filhos com a Josefa: Francisco (1768), Maria (1770), Ana (1772) e Rosa (1776)."
    ],
    "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
@@ -2447,7 +2446,7 @@ const DADOS = {
    "nome": "Josefa Maria de São José",
    "notas": [
     "Nasceu nas Vendas de Baixo, em Lourosa, e viveu em Albarrada, São João de Ver.",
-    "Natural de São João de Ver, na Feira."
+    "O registo de 1796 dava-a como natural de São João de Ver, mas os batismos dos filhos dizem que nasceu em Lourosa."
    ],
    "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
@@ -3718,8 +3717,7 @@ const DADOS = {
   "1382": {
    "nome": "João Pinto da Cruz",
    "notas": [
-    "Era das Vendas de Baixo, em Lourosa.",
-    "Era de Lourosa, na Feira."
+    "Era das Vendas de Baixo, em Lourosa."
    ],
    "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
@@ -3727,8 +3725,7 @@ const DADOS = {
   "1383": {
    "nome": "Maria Coelha de Jesus",
    "notas": [
-    "Era do lugar do Paço, em Lourosa, e viveu nas Vendas de Baixo.",
-    "Era de Lourosa, na Feira."
+    "Era do lugar do Paço, em Lourosa, e viveu nas Vendas de Baixo."
    ],
    "fonte": "Batismos de São João de Ver, 1768 a 1776, Arquivo Distrital de Aveiro; Casamentos de Custóias, 1796, 28 de fevereiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
