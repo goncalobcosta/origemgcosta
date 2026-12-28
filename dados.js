@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: Maria João foi batizada em Águas Santas a 3 de novembro de 1650, filha de dois solteiros. O registo dá também o avô, António Jorge, de Ardegães.",
   "Ramo da bisavó Adelina: o casal de Real, em Folgosa, já tem os quatro pais, com filhos batizados desde 1604.",
   "Ramo da bisavó Adelina: os Paiva recuam a João de Paiva, de Alfena, que casou em 1609 e em 1620, e aos pais dele.",
   "Ramo da bisavó Adelina: mais quatro antepassados da aldeia de Real, em Folgosa, com um casamento de 1639. E o casamento de Catarina de Paiva, em Alfena: 22 de dezembro de 1643.",
@@ -6795,12 +6796,13 @@ const DADOS = {
   },
   "1241": {
    "nome": "Maria João",
-   "datas": "c. 29/01/1675",
+   "datas": "bat. 03/11/1650; c. 29/01/1675",
    "notas": [
-    "O pai era de Lamas e a mãe de Ardegães, em Águas Santas. O registo não diz que fossem casados.",
+    "O pai era de Lamas e a mãe de Ardegães, em Águas Santas. Eram ambos solteiros quando ela nasceu. Foi batizada em Águas Santas e casou aos 24 anos.",
+    "Ligação muito provável: entre 1639 e 1655, é a única Maria de Ardegães que encontrei com mãe solteira chamada Maria e pai chamado Pedro.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Águas Santas, 03/11/1650, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
   },
   "1242": {
@@ -10347,17 +10349,19 @@ const DADOS = {
   "2482": {
    "nome": "Pedro João",
    "notas": [
+    "Era solteiro em 1650, quando a mãe da filha Maria o indicou como pai.",
     "Vivia na aldeia de Lamas, em Paranhos. Pode ser o Pedro João de Rio Tinto que casou em 1659 com Inácia Gonçalves, de Lamas; falta a prova."
    ],
    "fonte": "Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
   },
   "2483": {
-   "nome": "Maria Vieira",
+   "nome": "Maria",
    "notas": [
-    "Da aldeia de Ardegães, em Águas Santas, na Maia. O apelido lê-se mal no registo."
+    "Da aldeia de Ardegães, em Águas Santas, na Maia. Era solteira quando teve a filha Maria, em 1650. O registo do casamento da filha, de tinta muito sumida, não lhe dá apelido: diz «solteira», que antes parecia «Vieira».",
+    "Ligação muito provável: entre 1639 e 1655, é a única Maria de Ardegães que encontrei com mãe solteira chamada Maria e pai chamado Pedro."
    ],
-   "fonte": "Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Águas Santas, 03/11/1650, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
   },
   "2484": {
@@ -13748,6 +13752,16 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Rio Tinto, 17/06/1646, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 10/08/1667, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "4966": {
+   "nome": "António Jorge",
+   "datas": "vivo em 1650",
+   "notas": [
+    "Da aldeia de Ardegães, em Águas Santas, na Maia. O batismo da neta Maria, em 1650, diz que era o pai da mãe dela.",
+    "Ligação muito provável: entre 1639 e 1655, é a única Maria de Ardegães que encontrei com mãe solteira chamada Maria e pai chamado Pedro."
+   ],
+   "fonte": "Batismos de Águas Santas, 03/11/1650, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/faa8ac1c412f479c8de1c5ee0ed49404"
   },
   "5124": {
    "nome": "António Pinto",
