@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Custóias, 1833: a família do mestre ferreiro perdeu três pessoas em nove dias, durante o Cerco do Porto. Três histórias novas.",
   "Ramo da bisavó Adelina: nove antepassados de São Mamede de Infesta já têm a data da morte, entre 1762 e 1796. E uma história nova: o enteado morto no terramoto de Lisboa.",
   "Ramo da bisavó Adelina: as mortes de Maria Antónia (1802), Simão dos Santos (1803) e Maria Clara (1805), e os 16 vizinhos mortos pelos franceses em 1809.",
   "São Mamede de Infesta: já se sabe quando morreram o pedreiro José Nogueira (1833), os sogros dele (1815 e 1824) e José dos Santos (1833). Quatro histórias novas.",
@@ -1165,19 +1166,22 @@ const DADOS = {
   "74": {
    "nome": "Francisco Moreira de Paiva",
    "notas": [
+    "Em agosto de 1833 perdeu a mãe e a mulher em três dias. O irmão Manuel tinha morrido a 29 de julho.",
     "Mestre ferreiro no lugar do Souto, em Custóias. Sabia escrever: assinou como testemunha em 1830 e em 1850. Casou a 2 de maio de 1822.",
     "Avô materno de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 29/07 a 6/08/1833 (imagens 50, 51 e 57), Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "75": {
    "nome": "Margarida Rosa",
    "notas": [
+    "Perdeu pelo menos três filhas pequenas: duas chamadas Ana (1823 e 1825) e Joaquina (1830).",
+    "Morreu a 6 de agosto de 1833, durante o Cerco do Porto, três dias depois da sogra. Não deixou testamento. O padre perdoou à família as cinco rasas de milho que lhe eram devidas.",
     "Casou a 2 de maio de 1822, em Custóias. Pelo menos três filhas casaram na mesma igreja: Maria Joaquina (1847), Felizarda (1850) e Ana Joaquina (1856).",
     "Avó materna de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 6/08/1833 (imagem 51), 7/05/1823 (21), 7/07/1825 (25) e 20/12/1830 (36), Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "76": {
@@ -1708,27 +1712,30 @@ const DADOS = {
   "148": {
    "nome": "José Moreira de Paiva",
    "notas": [
+    "Ferreiro, segundo o óbito da filha Maria (1868). Já tinha morrido em agosto de 1833.",
     "Casou a 14 de fevereiro de 1798, em São Mamede de Infesta. Este registo dá-o como natural do Souto, em Custóias, e diz que o pai é que era de São Pedro Fins.",
     "Natural de São Pedro Fins, na Maia. Em 1822 vivia com a mulher na Rua das Taipas, em Matosinhos."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 3/08/1833 e 4/01/1868, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "149": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Morreu a 3 de agosto de 1833, viúva, no lugar do Souto, em Custóias. O padre escreveu «pobre». O filho Manuel tinha morrido cinco dias antes. O registo de uma filha chama-lhe Ana Joaquina dos Reis.",
     "Do lugar da Devesa. Casou a 14 de fevereiro de 1798, em São Mamede de Infesta.",
     "Natural de São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 3/08/1833 (imagem 57) e 4/01/1868 (imagem 3), Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "150": {
    "nome": "José Domingues",
    "notas": [
+    "Lavrador. Foi pai de José Domingues, que morreu a 30 de novembro de 1866 com 86 anos, e de Felizarda da Silva, que morreu solteira a 25 de julho de 1862.",
     "Do lugar da Fonte, em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 1862, n.º 10, e 1866, n.º 18, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "151": {
@@ -2611,12 +2618,20 @@ const DADOS = {
    "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
+  "302": {
+   "nome": "José de Sousa",
+   "notas": [
+    "Muito provável. De Leça do Balio. É o nome que dão o batismo da neta Margarida e o óbito da neta Felizarda, em 1862. Os casamentos de duas netas dizem Estêvão da Silva, por isso ainda pode haver troca."
+   ],
+   "fonte": "Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd66e59b828441a099a7d9a1e33e51c8"
+  },
   "303": {
    "nome": "Antónia Maria da Silva",
    "notas": [
-    "De Leça do Balio. O nome do marido está por confirmar: os casamentos de duas netas dizem Estêvão da Silva, mas o padre notou à margem que o batismo da neta Margarida diz José de Sousa."
+    "De Leça do Balio. Os casamentos de duas netas chamam ao marido Estêvão da Silva. O batismo da neta Margarida e o óbito da neta Felizarda (1862) dizem José de Sousa."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "304": {
@@ -19433,6 +19448,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Um acampamento de soldados na freguesia",
+   "grau": "Documentado",
+   "texto": "No Cerco do Porto, os soldados miguelistas acamparam no Padrão da Légua, em Custóias, a freguesia do ferreiro. A 25 de julho de 1833, no ataque ao Porto, uma bala matou o oficial D. Sebastião Manuel de Vilhena. Foi enterrado na capela-mor da igreja, com vinte e um padres e música. Vários soldados foram enterrados no adro. Não são antepassados.",
+   "fonte": "Óbitos de Custóias, 25/07/1833 (imagem 49), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/58fc580bb36b4e92b4de0986927e00ac"
+  },
+  {
+   "titulo": "Órfãos com um dia de diferença",
+   "grau": "Provado",
+   "texto": "Margarida Rosa morreu em Custóias a 6 de agosto de 1833. No dia seguinte, em São Mamede de Infesta, morreu o pedreiro José Nogueira. Dezassete anos depois, a filha dela, Felizarda, casou com o filho dele, também José. São avós da bisavó Adelina.",
+   "fonte": "Óbitos de Custóias, 6/08/1833 (imagem 51); Óbitos de São Mamede de Infesta, 7/08/1833; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/58fc580bb36b4e92b4de0986927e00ac"
+  },
+  {
+   "titulo": "Nove dias de 1833",
+   "grau": "Provado",
+   "texto": "No lugar do Souto, em Custóias, a família do mestre ferreiro Francisco Moreira de Paiva perdeu três pessoas em nove dias, durante o Cerco do Porto. O irmão Manuel morreu a 29 de julho, a mãe, Ana Joaquina, a 3 de agosto, e a mulher, Margarida Rosa, a 6. O registo não diz a causa. O ferreiro e a mulher são bisavós da bisavó Adelina.",
+   "fonte": "Óbitos de Custóias, 29/07, 3/08 e 6/08/1833 (imagens 50, 51 e 57), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/58fc580bb36b4e92b4de0986927e00ac"
+  },
   {
    "titulo": "Morrer longe de casa",
    "grau": "Documentado",
