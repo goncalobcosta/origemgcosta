@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do Joaquim: mais 21 óbitos em Beiriz, de 1630 a 1705, e quatro histórias. O primeiro «Cascão» morreu em Lisboa.",
   "Ramo do Joaquim: mais 17 óbitos em Beiriz, de 1753 a 1791, e três histórias: um poço em Paredes, um rapaz que morreu em Lisboa e um funeral com 23 padres.",
   "Bisavô Joaquim: as mortes de mais 24 antepassados em Beiriz, entre 1712 e 1746, e três histórias: o Manuel João que não teve lugar na igreja, o Manuel da Costa que desapareceu e os três filhos do alfaiate.",
   "Bisavô Joaquim: as mortes de mais 15 antepassados em Terroso, entre 1593 e 1662, e três histórias: o gaiteiro de São Lourenço, o Domingos que pedia pelas portas e a Cecília, que deixou o pão que houvesse em casa.",
@@ -9451,10 +9452,12 @@ const DADOS = {
   },
   "2050": {
    "nome": "Agostinho Francisco",
+   "datas": "† 03/04/1695",
    "notas": [
+    "Morreu em Fraião a 3/04/1695. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Do lugar de Fraião, em Beiriz. Já tinha morrido em 1703."
    ],
-   "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
+   "fonte": "Óbitos de Beiriz, 03/04/1695 (imagem 27), Arquivo Distrital do Porto; casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2051": {
@@ -9702,11 +9705,12 @@ const DADOS = {
   },
   "2095": {
    "nome": "Maria João",
-   "datas": "c. 27/09/1683",
+   "datas": "c. 27/09/1683; † 31/07/1705",
    "notas": [
+    "Morreu em Fraião a 31/07/1705. O registo diz que era mulher de Manuel Francisco, «o Frade».",
     "Vivia em Fraião, em Beiriz. Foi a segunda mulher de Manuel Francisco."
    ],
-   "fonte": "Casamentos de Beiriz, 27/09/1683 (imagem 12); Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 31/07/1705 (imagem 35), Arquivo Distrital do Porto; Casamentos de Beiriz, 27/09/1683 (imagem 12); Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2104": {
@@ -13361,19 +13365,23 @@ const DADOS = {
   },
   "4096": {
    "nome": "Brás Gonçalves",
+   "datas": "† 12/04/1688",
    "notas": [
+    "Morreu em Beiriz a 12/04/1688. O padre anotou que era pobre e tinha dívidas.",
     "Era viúvo de Maria Rodrigues quando casou com Isabel, a 16 de junho de 1654.",
     "A ligação ao filho Francisco assenta nos nomes, no lugar e nas datas: é muito provável."
    ],
-   "fonte": "casamento de Brás, 1654, Beiriz (imagem 4)",
+   "fonte": "Óbitos de Beiriz, 12/04/1688 (imagem 21), Arquivo Distrital do Porto; casamento de Brás, 1654, Beiriz (imagem 4)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "4097": {
    "nome": "Isabel Gonçalves",
+   "datas": "† 28/03/1697",
    "notas": [
+    "Morreu em Beiriz a 28/03/1697, viúva de Brás Gonçalves.",
     "Casou com Brás a 16 de junho de 1654."
    ],
-   "fonte": "casamento de Brás, 1654, Beiriz (imagem 4)",
+   "fonte": "Óbitos de Beiriz, 28/03/1697 (imagem 29), Arquivo Distrital do Porto; casamento de Brás, 1654, Beiriz (imagem 4)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "4098": {
@@ -13396,7 +13404,7 @@ const DADOS = {
   },
   "4136": {
    "nome": "Pedro Fernandes",
-   "datas": "bat. 18/05/1631; c. 01/07/1657",
+   "datas": "bat. 18/05/1631; c. 01/07/1657; † 06/09/1703",
    "notas": [
     "Muito provável: foi batizado a 18/05/1631, filho de Pedro Fernandes e Ana Fernandes, da aldeia de Paredes. No casamento, o padre chama Maria à mãe, mas nos batismos de 1623 a 1650 só aparece este casal em Paredes.",
     "Teve pelo menos onze filhos, batizados em Beiriz entre 1659 e 1678: Maria, Manuel, Bento, António, Domingas, Pedro, Ângela, Joaquim, Águeda, Domingos e Luís.",
@@ -13406,7 +13414,7 @@ const DADOS = {
     "Entre 1695 e 1697 chegou-lhe a notícia da morte de quatro filhos: um em Moçambique, dois na Baía, no Brasil, e um em casa.",
     "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
    ],
-   "fonte": "Batismos de Beiriz, 18/05/1631, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 06/09/1703 (imagem 33), Arquivo Distrital do Porto; Batismos de Beiriz, 18/05/1631, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4137": {
@@ -13594,11 +13602,12 @@ const DADOS = {
   },
   "4187": {
    "nome": "Maria Francisca",
-   "datas": "c. 03/05/1658; † antes de 17/05/1696",
+   "datas": "c. 03/05/1658; † 08/01/1695",
    "notas": [
+    "Morreu no lugar da Pedreira, em Fraião, a 8/01/1695. O registo diz que era mulher de Manuel João.",
     "De Fraião, em Beiriz. Já tinha morrido quando casou a filha Catarina."
    ],
-   "fonte": "Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4); Casamentos de Beiriz, 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 08/01/1695 (imagem 27), Arquivo Distrital do Porto; Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4); Casamentos de Beiriz, 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4188": {
@@ -13623,13 +13632,14 @@ const DADOS = {
   },
   "4190": {
    "nome": "Sebastião João",
-   "datas": "c. 15/10/1656; † antes de 27/09/1683",
+   "datas": "c. 15/10/1656; † 28/03/1664",
    "notas": [
+    "Morreu em Fraião a 28/03/1664. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Veio de Amorim e ficou a viver em Fraião, em Beiriz, terra da mulher.",
     "Já tinha morrido quando casou a filha Maria.",
     "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
    ],
-   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3); Casamentos de Beiriz, 27/09/1683 (imagem 12), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 28/03/1664 (imagem 7), Arquivo Distrital do Porto; Casamentos de Beiriz, 15/10/1656 (imagem 3); Casamentos de Beiriz, 27/09/1683 (imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4191": {
@@ -13660,7 +13670,7 @@ const DADOS = {
   },
   "4214": {
    "nome": "Pedro Fernandes",
-   "datas": "bat. 18/05/1631; c. 01/07/1657",
+   "datas": "bat. 18/05/1631; c. 01/07/1657; † 06/09/1703",
    "notas": [
     "Entra duas vezes na árvore: é também antepassado por outra filha do casal Pedro Fernandes e Francisca Martins, a Ângela, que casou em 1687.",
     "Muito provável: foi batizado a 18/05/1631, filho de Pedro Fernandes e Ana Fernandes, da aldeia de Paredes. No casamento, o padre chama Maria à mãe, mas nos batismos de 1623 a 1650 só aparece este casal em Paredes.",
@@ -13671,7 +13681,7 @@ const DADOS = {
     "Entre 1695 e 1697 chegou-lhe a notícia da morte de quatro filhos: um em Moçambique, dois na Baía, no Brasil, e um em casa.",
     "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
    ],
-   "fonte": "Batismos de Beiriz, 18/05/1631, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 06/09/1703 (imagem 33), Arquivo Distrital do Porto; Batismos de Beiriz, 18/05/1631, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4215": {
@@ -13691,22 +13701,24 @@ const DADOS = {
   },
   "4220": {
    "nome": "Pedro Manuel",
-   "datas": "† antes de 16/11/1694",
+   "datas": "† 06/10/1677",
    "notas": [
+    "Muito provável: morreu em Beiriz a 6/10/1677. Fez testamento só de palavra.",
     "Muito provável: é o Pedro batizado a 17/03/1630, filho de Manuel Gonçalves Cascão e Isabel Luís. Casou primeiro com Ana Manuel, a 25/08/1655. Em janeiro de 1666 já batizava um filho da segunda mulher, Domingas Gonçalves.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694."
    ],
-   "fonte": "Casamentos de Beiriz, 25/08/1655 (imagem 2), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 06/10/1677 (imagem 13), Arquivo Distrital do Porto; Casamentos de Beiriz, 25/08/1655 (imagem 2), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4221": {
    "nome": "Domingas Gonçalves",
-   "datas": "† antes de 16/11/1694",
+   "datas": "† 25/01/1689",
    "notas": [
+    "Morreu em Beiriz a 25/01/1689, viúva de Pedro Manuel. Não se confessou, porque a doença já não a deixava.",
     "Foi a segunda mulher de Pedro Manuel.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694."
    ],
-   "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 25/01/1689 (imagem 22), Arquivo Distrital do Porto; Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4288": {
@@ -13807,43 +13819,48 @@ const DADOS = {
   },
   "4298": {
    "nome": "Manuel Martins",
+   "datas": "† 19/10/1694",
    "notas": [
+    "Morreu de repente em Fraião a 19/10/1694. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "De Fraião.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 02/08/1696 (imagem 19), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 19/10/1694 (imagem 26), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/08/1696 (imagem 19), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4299": {
    "nome": "Catarina Gonçalves",
-   "datas": "† antes de 02/08/1696",
+   "datas": "† 24/02/1692",
    "notas": [
+    "Morreu no lugar da Pedreira, em Fraião, a 24/02/1692. O registo diz que era mulher de Manuel Martins.",
     "De Fraião. Já tinha morrido em agosto de 1696.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 02/08/1696 (imagem 19), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 24/02/1692 (imagem 25), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/08/1696 (imagem 19), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4300": {
    "nome": "Pedro Manuel",
-   "datas": "† antes de 16/11/1694",
+   "datas": "† 06/10/1677",
    "notas": [
+    "Muito provável: morreu em Beiriz a 6/10/1677. Fez testamento só de palavra.",
     "Muito provável: é o Pedro batizado a 17/03/1630, filho de Manuel Gonçalves Cascão e Isabel Luís. Casou primeiro com Ana Manuel, a 25/08/1655. Em janeiro de 1666 já batizava um filho da segunda mulher, Domingas Gonçalves.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 25/08/1655 (imagem 2), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 06/10/1677 (imagem 13), Arquivo Distrital do Porto; Casamentos de Beiriz, 25/08/1655 (imagem 2), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4301": {
    "nome": "Domingas Gonçalves",
-   "datas": "† antes de 16/11/1694",
+   "datas": "† 25/01/1689",
    "notas": [
+    "Morreu em Beiriz a 25/01/1689, viúva de Pedro Manuel. Não se confessou, porque a doença já não a deixava.",
     "Foi a segunda mulher de Pedro Manuel.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 25/01/1689 (imagem 22), Arquivo Distrital do Porto; Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4324": {
@@ -16111,20 +16128,24 @@ const DADOS = {
   },
   "8194": {
    "nome": "Manuel Gonçalves Cascão",
+   "datas": "† 04/08/1684",
    "notas": [
+    "Muito provável: morreu em Beiriz a 4/08/1684, de um ataque súbito, já com mais de 75 anos. Outro com o mesmo nome, «o Novo», morreu no ano seguinte.",
     "Casou a 21 de julho de 1624. A alcunha «Cascão» aparece no casamento da filha.",
     "A ligação entre os dois registos assenta nos nomes do casal e nas datas: é muito provável."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 04/08/1684 (imagem 17), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "8195": {
    "nome": "Isabel Luís",
+   "datas": "† 28/12/1658",
    "notas": [
+    "Morreu em Beiriz a 28/12/1658. O registo diz que era casada com Manuel Gonçalves Cascão.",
     "De Beiriz. Casou a 21 de julho de 1624.",
     "A 17 de março de 1630 batizou um filho, Pedro, em Beiriz."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 28/12/1658 (imagem 4), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "8272": {
@@ -16139,12 +16160,13 @@ const DADOS = {
   },
   "8273": {
    "nome": "Ana Fernandes (ou Maria)",
-   "datas": "c. 10/06/1621",
+   "datas": "c. 10/06/1621; † 17/09/1641",
    "notas": [
+    "Morreu em Paredes a 17/09/1641. O registo chama-lhe Ana e diz que era mulher de Pedro Fernandes.",
     "Muito provável: filha de Manuel Pires e Catarina Pires, de Paredes. Nos batismos dos filhos chama-se Ana; só o casamento do filho Pedro, em 1657, lhe chama Maria. O batismo dela não aparece em Beiriz entre 1591 e 1610.",
     "Muito provável. Do lugar de Paredes, em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 17/09/1641 (imagem 5), Arquivo Distrital do Porto; Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8274": {
@@ -16350,19 +16372,23 @@ const DADOS = {
   },
   "8374": {
    "nome": "Gonçalo Fernandes",
+   "datas": "† 07/03/1659",
    "notas": [
+    "Morreu em Beiriz a 7/03/1659. Foi casado duas vezes: a segunda mulher, Isabel Gonçalves, só morreu em 1687.",
     "Morava em Fraião, em Beiriz. O padre junta-lhe quase sempre uma alcunha abreviada, que parece «Pesqueiro». Batizou ali Andresa em 1644 e Francisca em 1648."
    ],
-   "fonte": "Batismos de Beiriz, 02/12/1644 (imagem 66) e 16/02/1648 (imagem 68); Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 07/03/1659 (imagem 5), Arquivo Distrital do Porto; Batismos de Beiriz, 02/12/1644 (imagem 66) e 16/02/1648 (imagem 68); Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8375": {
    "nome": "Maria Francisca",
+   "datas": "† 14/04/1634",
    "notas": [
+    "Muito provável: morreu em Fraião a 14/04/1634, e ficou por herdeiro o marido, Gonçalo Fernandes. A filha Maria já tinha de ter nascido.",
     "De Beiriz.",
     "O apelido está abreviado e gasto: Francisca é a leitura mais provável."
    ],
-   "fonte": "Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 14/04/1634 (imagem 3), Arquivo Distrital do Porto; Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8376": {
@@ -16415,20 +16441,24 @@ const DADOS = {
   },
   "8382": {
    "nome": "Domingos João",
+   "datas": "† 22/03/1673",
    "notas": [
+    "Morreu em Fraião a 22/03/1673, sem fala, de um ataque que durou um dia. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Moradores em Fraião, em Beiriz. Tiveram pelo menos João (1621), Maria (1629), Manuel (1632) e Isabel (1635).",
     "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
    ],
-   "fonte": "Batismos de Beiriz, 1621 a 1635 (imagens 43, 56, 59 e 61); Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 22/03/1673 (imagem 11), Arquivo Distrital do Porto; Batismos de Beiriz, 1621 a 1635 (imagens 43, 56, 59 e 61); Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8383": {
    "nome": "Maria Gonçalves",
+   "datas": "† 17/06/1675",
    "notas": [
+    "Morreu em Fraião a 17/06/1675, viúva de Domingos João. O padre escreveu que «andava de pé» e que morreu depressa.",
     "Moradores em Fraião, em Beiriz. Tiveram pelo menos João (1621), Maria (1629), Manuel (1632) e Isabel (1635).",
     "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
    ],
-   "fonte": "Batismos de Beiriz, 1621 a 1635 (imagens 43, 56, 59 e 61); Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 17/06/1675 (imagem 12), Arquivo Distrital do Porto; Batismos de Beiriz, 1621 a 1635 (imagens 43, 56, 59 e 61); Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8428": {
@@ -16444,13 +16474,14 @@ const DADOS = {
   },
   "8429": {
    "nome": "Ana Fernandes (ou Maria)",
-   "datas": "c. 10/06/1621",
+   "datas": "c. 10/06/1621; † 17/09/1641",
    "notas": [
+    "Morreu em Paredes a 17/09/1641. O registo chama-lhe Ana e diz que era mulher de Pedro Fernandes.",
     "Entra duas vezes na árvore: é também antepassado por outra filha do casal Pedro Fernandes e Francisca Martins, a Ângela, que casou em 1687.",
     "Muito provável: filha de Manuel Pires e Catarina Pires, de Paredes. Nos batismos dos filhos chama-se Ana; só o casamento do filho Pedro, em 1657, lhe chama Maria. O batismo dela não aparece em Beiriz entre 1591 e 1610.",
     "Muito provável. Do lugar de Paredes, em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 17/09/1641 (imagem 5), Arquivo Distrital do Porto; Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8430": {
@@ -16477,22 +16508,26 @@ const DADOS = {
   },
   "8440": {
    "nome": "Manuel Gonçalves Cascão",
+   "datas": "† 04/08/1684",
    "notas": [
+    "Muito provável: morreu em Beiriz a 4/08/1684, de um ataque súbito, já com mais de 75 anos. Outro com o mesmo nome, «o Novo», morreu no ano seguinte.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "Casou a 21 de julho de 1624. A alcunha «Cascão» aparece no casamento da filha.",
     "A ligação entre os dois registos assenta nos nomes do casal e nas datas: é muito provável."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 04/08/1684 (imagem 17), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "8441": {
    "nome": "Isabel Luís",
+   "datas": "† 28/12/1658",
    "notas": [
+    "Morreu em Beiriz a 28/12/1658. O registo diz que era casada com Manuel Gonçalves Cascão.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Casou a 21 de julho de 1624.",
     "A 17 de março de 1630 batizou um filho, Pedro, em Beiriz."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 28/12/1658 (imagem 4), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "8584": {
@@ -16533,22 +16568,26 @@ const DADOS = {
   },
   "8600": {
    "nome": "Manuel Gonçalves Cascão",
+   "datas": "† 04/08/1684",
    "notas": [
+    "Muito provável: morreu em Beiriz a 4/08/1684, de um ataque súbito, já com mais de 75 anos. Outro com o mesmo nome, «o Novo», morreu no ano seguinte.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "Casou a 21 de julho de 1624. A alcunha «Cascão» aparece no casamento da filha.",
     "A ligação entre os dois registos assenta nos nomes do casal e nas datas: é muito provável."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 04/08/1684 (imagem 17), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "8601": {
    "nome": "Isabel Luís",
+   "datas": "† 28/12/1658",
    "notas": [
+    "Morreu em Beiriz a 28/12/1658. O registo diz que era casada com Manuel Gonçalves Cascão.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Casou a 21 de julho de 1624.",
     "A 17 de março de 1630 batizou um filho, Pedro, em Beiriz."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 28/12/1658 (imagem 4), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "9192": {
@@ -18247,35 +18286,43 @@ const DADOS = {
   },
   "16388": {
    "nome": "Manuel Gonçalves",
+   "datas": "† 1630, em Lisboa",
    "notas": [
+    "Morreu em Lisboa em 1630. O registo já lhe chama «Cascão» e diz que os herdeiros eram a mulher, Andresa Martins, e o filho Manuel.",
     "De Beiriz. Tinha um filho em idade de casar em 1624, por isso deve ter nascido no século XVI."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 1630 (imagem 9), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "16389": {
    "nome": "Andresa Martins",
+   "datas": "† 24/03/1638",
    "notas": [
+    "Morreu em Beiriz a 24/03/1638. Muito provável: o apelido está cortado pela dobra do livro.",
     "De Beiriz."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 24/03/1638 (imagem 4), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "16390": {
    "nome": "Amador Luís",
+   "datas": "† 16/01/1646",
    "notas": [
+    "Morreu em Beiriz a 16/01/1646. O registo diz que era casado com Isabel Antónia.",
     "De Beiriz. Tinha uma filha em idade de casar em 1624, por isso deve ter nascido no século XVI.",
     "A 15 de julho de 1613 batizou outra filha, Maria."
    ],
-   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "fonte": "Óbitos de Beiriz, 16/01/1646 (imagem 6), Arquivo Distrital do Porto; batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
   "16391": {
    "nome": "Isabel Antónia",
+   "datas": "† 07/08/1647",
    "notas": [
+    "Morreu em Beiriz a 7/08/1647, viúva de Amador Luís. O genro, Manuel Gonçalves, deu à igreja trigo e um carneiro por ela.",
     "De Beiriz. Teve uma filha, Maria, em 1613."
    ],
-   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "fonte": "Óbitos de Beiriz, 07/08/1647 (imagem 7), Arquivo Distrital do Porto; batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
   "16546": {
@@ -18524,76 +18571,92 @@ const DADOS = {
   },
   "16880": {
    "nome": "Manuel Gonçalves",
+   "datas": "† 1630, em Lisboa",
    "notas": [
+    "Morreu em Lisboa em 1630. O registo já lhe chama «Cascão» e diz que os herdeiros eram a mulher, Andresa Martins, e o filho Manuel.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Tinha um filho em idade de casar em 1624, por isso deve ter nascido no século XVI."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 1630 (imagem 9), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "16881": {
    "nome": "Andresa Martins",
+   "datas": "† 24/03/1638",
    "notas": [
+    "Morreu em Beiriz a 24/03/1638. Muito provável: o apelido está cortado pela dobra do livro.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 24/03/1638 (imagem 4), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "16882": {
    "nome": "Amador Luís",
+   "datas": "† 16/01/1646",
    "notas": [
+    "Morreu em Beiriz a 16/01/1646. O registo diz que era casado com Isabel Antónia.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Tinha uma filha em idade de casar em 1624, por isso deve ter nascido no século XVI.",
     "A 15 de julho de 1613 batizou outra filha, Maria."
    ],
-   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "fonte": "Óbitos de Beiriz, 16/01/1646 (imagem 6), Arquivo Distrital do Porto; batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
   "16883": {
    "nome": "Isabel Antónia",
+   "datas": "† 07/08/1647",
    "notas": [
+    "Morreu em Beiriz a 7/08/1647, viúva de Amador Luís. O genro, Manuel Gonçalves, deu à igreja trigo e um carneiro por ela.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Teve uma filha, Maria, em 1613."
    ],
-   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "fonte": "Óbitos de Beiriz, 07/08/1647 (imagem 7), Arquivo Distrital do Porto; batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
   "17200": {
    "nome": "Manuel Gonçalves",
+   "datas": "† 1630, em Lisboa",
    "notas": [
+    "Morreu em Lisboa em 1630. O registo já lhe chama «Cascão» e diz que os herdeiros eram a mulher, Andresa Martins, e o filho Manuel.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Tinha um filho em idade de casar em 1624, por isso deve ter nascido no século XVI."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 1630 (imagem 9), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "17201": {
    "nome": "Andresa Martins",
+   "datas": "† 24/03/1638",
    "notas": [
+    "Morreu em Beiriz a 24/03/1638. Muito provável: o apelido está cortado pela dobra do livro.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz."
    ],
-   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "fonte": "Óbitos de Beiriz, 24/03/1638 (imagem 4), Arquivo Distrital do Porto; casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
   "17202": {
    "nome": "Amador Luís",
+   "datas": "† 16/01/1646",
    "notas": [
+    "Morreu em Beiriz a 16/01/1646. O registo diz que era casado com Isabel Antónia.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Tinha uma filha em idade de casar em 1624, por isso deve ter nascido no século XVI.",
     "A 15 de julho de 1613 batizou outra filha, Maria."
    ],
-   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "fonte": "Óbitos de Beiriz, 16/01/1646 (imagem 6), Arquivo Distrital do Porto; batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
   "17203": {
    "nome": "Isabel Antónia",
+   "datas": "† 07/08/1647",
    "notas": [
+    "Morreu em Beiriz a 7/08/1647, viúva de Amador Luís. O genro, Manuel Gonçalves, deu à igreja trigo e um carneiro por ela.",
     "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
     "De Beiriz. Teve uma filha, Maria, em 1613."
    ],
-   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "fonte": "Óbitos de Beiriz, 07/08/1647 (imagem 7), Arquivo Distrital do Porto; batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
   "18964": {
@@ -19922,6 +19985,34 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Uma casa deixada de palavra",
+   "grau": "Provado",
+   "texto": "Isabel Gonçalves, segunda mulher de Gonçalo Fernandes, de Fraião, morreu na véspera de Natal de 1687. Era pobre e não fez testamento escrito. Deixou uma casa a uma neta só de palavra, diante de testemunhas.",
+   "fonte": "Óbitos de Beiriz, 24/12/1687 (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7677f811590b421fa8f3a2b9100a30fc"
+  },
+  {
+   "titulo": "Uma certidão com selo real",
+   "grau": "Provado",
+   "texto": "Domingos Francisco, filho de Manuel Francisco, «o Frade», de Fraião, vivia em Lisboa. Entrou no Hospital de Todos os Santos a 26/11/1707 e morreu quatro dias depois. O pai levou ao padre de Beiriz a certidão do hospital, com selo real, e o padre copiou-a inteira para o livro.",
+   "fonte": "Óbitos de Beiriz, 26/02/1708 (imagem 38), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7677f811590b421fa8f3a2b9100a30fc"
+  },
+  {
+   "titulo": "O neto que o avô chorou de longe",
+   "grau": "Provado",
+   "texto": "Manuel, neto de Manuel Gonçalves Cascão, de Beiriz, morreu solteiro em Lisboa, no Hospital de Todos os Santos, a 15/01/1666. Os pais já tinham morrido. Foi o avô que mandou fazer os ofícios por ele, registados só em março de 1671.",
+   "fonte": "Óbitos de Beiriz, 16/03/1671 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7677f811590b421fa8f3a2b9100a30fc"
+  },
+  {
+   "titulo": "O primeiro Cascão morreu em Lisboa",
+   "grau": "Provado",
+   "texto": "A alcunha «Cascão» é mais antiga do que se sabia. Em 1630 o padre de Beiriz registou a morte de Manuel Gonçalves Cascão em Lisboa, «segundo me disseram seus herdeiros»: a mulher, Andresa Martins, e o filho Manuel, que herdou também a alcunha.",
+   "fonte": "Óbitos de Beiriz, 1630 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/94e10129cbfc438382d9f9d0e4a7975b"
+  },
   {
    "titulo": "Vinte e três padres no funeral",
    "grau": "Provado",
@@ -21436,7 +21527,7 @@ const DADOS = {
   {
    "titulo": "Brás, o viúvo que voltou a casar",
    "grau": "Documentado, ligação muito provável",
-   "texto": "Brás Gonçalves era viúvo de Maria Rodrigues. A 16 de junho de 1654 casou em Beiriz com Isabel Gonçalves, filha de Manuel Gonçalves, o «Cascão». Desse casamento veio Francisco, e dele toda a linha Costa.",
+   "texto": "Brás Gonçalves era viúvo de Maria Rodrigues. A 16 de junho de 1654 casou em Beiriz com Isabel Gonçalves, filha de Manuel Gonçalves, o «Cascão». Maria tinha morrido havia quatro semanas, a 19 de maio. Desse casamento veio Francisco, e dele toda a linha Costa.",
    "fonte": "Casamentos de Beiriz, 1592 a 1655 (imagem 4)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
