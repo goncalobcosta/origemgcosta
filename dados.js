@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: mais um degrau, em Rio Tinto, Campanhã e São Pedro Fins, com casamentos de 1612 e 1621.",
   "Bisavó Adelina: Salvador João e Isabel Francisca casaram em São Pedro Fins a 15/05/1621, no mesmo dia que outros dois casais.",
   "Bisavó Adelina: três casamentos de Rio Tinto, de 1646 e 1647, dão mais uma geração. Um dos noivos veio de São Pedro Fins, na Maia.",
   "Bisavó Adelina: três casamentos de Rio Tinto (1667, 1669 e 1672) dão mais doze lugares na árvore, entre eles António da Silva Toscano, cidadão do Porto.",
@@ -11656,12 +11657,14 @@ const DADOS = {
    "nome": "Salvador João",
    "datas": "c. 15/05/1621",
    "notas": [
+    "Em 1614 foi padrinho duas vezes. O padre diz sempre: «filho de Catarina Anes, viúva, do Forno».",
+    "Batizou mais dois filhos em São Pedro Fins: Gonçalo, a 19/06/1633, e outro a 29/11/1637.",
     "Casou com a Isabel em São Pedro Fins, a 15/05/1621. No mesmo dia casaram mais dois casais.",
     "Da freguesia de São Pedro Fins, na Maia.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 19/06/1633 e 29/11/1637, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4881": {
@@ -11678,22 +11681,26 @@ const DADOS = {
   },
   "4882": {
    "nome": "André Miguéis",
+   "datas": "c. 16/06/1612",
    "notas": [
+    "Casou com a Maria em Rio Tinto, a 16/06/1612. Era da aldeia do Ameal e já não tinha pai.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4883": {
    "nome": "Maria João",
+   "datas": "c. 16/06/1612",
    "notas": [
+    "Casou com o André em Rio Tinto, a 16/06/1612. Já não tinha pai.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4906": {
@@ -13414,22 +13421,80 @@ const DADOS = {
    "fonte": "Casamentos de Nevogilde, 14/01/1618, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
   },
+  "9761": {
+   "nome": "Catarina Anes",
+   "notas": [
+    "Viúva em 1614. Vivia no Forno, em São Pedro Fins, na Maia.",
+    "Muito provável: é o único Salvador João que aparece na freguesia nesses anos.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8c85550380564a07a4c1d5ffc78ba476"
+  },
+  "9764": {
+   "nome": "André Miguel",
+   "notas": [
+    "Já tinha morrido em 1612.",
+    "Da aldeia do Ameal, em Rio Tinto. O filho tinha o mesmo nome.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "9765": {
+   "nome": "Francisca André",
+   "notas": [
+    "Da aldeia do Ameal, em Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "9766": {
+   "nome": "João Anes",
+   "notas": [
+    "Já tinha morrido em 1612.",
+    "Da aldeia de Medancelhe, em Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "9767": {
+   "nome": "Benta Miguel",
+   "notas": [
+    "Da aldeia de Medancelhe, em Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
   "9824": {
    "nome": "André Fernandes",
+   "datas": "c. 29/11/1621",
    "notas": [
+    "Casou com a Jerónima em Rio Tinto, a 29/11/1621.",
+    "Em 1621 e em 1667 o padre chama-lhe André Gonçalves. Muito provável que seja o mesmo: o filho Manuel de Azevedo foi padrinho do Silvestre.",
     "Da freguesia de Campanhã, no Porto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 26/10/1669, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 29/11/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 26/10/1669, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9825": {
    "nome": "Jerónima Fernandes",
+   "datas": "c. 29/11/1621",
    "notas": [
+    "Casou com o André em Rio Tinto, a 29/11/1621. Era da aldeia de Soutelo.",
     "Da freguesia de Campanhã, no Porto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 26/10/1669, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 29/11/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 26/10/1669, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9826": {
@@ -13457,9 +13522,9 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9832": {
-   "nome": "António",
+   "nome": "António Manuel",
    "notas": [
-    "Da aldeia de Santegãos, em Rio Tinto. O apelido lê-se mal: talvez Manuel.",
+    "Da aldeia de Santegãos, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
    "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
@@ -14675,16 +14740,54 @@ const DADOS = {
    "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
+  "19648": {
+   "nome": "António de Azevedo",
+   "notas": [
+    "Da freguesia de Campanhã, no Porto. O apelido está abreviado; um neto usava o apelido Azevedo.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 29/11/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19649": {
+   "nome": "Isabel Gonçalves",
+   "notas": [
+    "Da freguesia de Campanhã, no Porto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 29/11/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19650": {
+   "nome": "Fernão de Anes",
+   "notas": [
+    "Da aldeia de Soutelo, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 29/11/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19651": {
+   "nome": "Helena Gonçalves",
+   "notas": [
+    "Da aldeia de Soutelo, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 29/11/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
   "19652": {
    "nome": "Salvador João",
    "datas": "c. 15/05/1621",
    "notas": [
+    "Em 1614 foi padrinho duas vezes. O padre diz sempre: «filho de Catarina Anes, viúva, do Forno».",
+    "Batizou mais dois filhos em São Pedro Fins: Gonçalo, a 19/06/1633, e outro a 29/11/1637.",
     "Casou com a Isabel em São Pedro Fins, a 15/05/1621. No mesmo dia casaram mais dois casais.",
     "Da freguesia de São Pedro Fins, na Maia.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 19/06/1633 e 29/11/1637, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "19653": {
@@ -14701,22 +14804,26 @@ const DADOS = {
   },
   "19654": {
    "nome": "André Miguéis",
+   "datas": "c. 16/06/1612",
    "notas": [
+    "Casou com a Maria em Rio Tinto, a 16/06/1612. Era da aldeia do Ameal e já não tinha pai.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "19655": {
    "nome": "Maria João",
+   "datas": "c. 16/06/1612",
    "notas": [
+    "Casou com o André em Rio Tinto, a 16/06/1612. Já não tinha pai.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "22136": {
@@ -15138,6 +15245,59 @@ const DADOS = {
    "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
+  "39305": {
+   "nome": "Catarina Anes",
+   "notas": [
+    "Viúva em 1614. Vivia no Forno, em São Pedro Fins, na Maia.",
+    "Muito provável: é o único Salvador João que aparece na freguesia nesses anos.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8c85550380564a07a4c1d5ffc78ba476"
+  },
+  "39308": {
+   "nome": "André Miguel",
+   "notas": [
+    "Já tinha morrido em 1612.",
+    "Da aldeia do Ameal, em Rio Tinto. O filho tinha o mesmo nome.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "39309": {
+   "nome": "Francisca André",
+   "notas": [
+    "Da aldeia do Ameal, em Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "39310": {
+   "nome": "João Anes",
+   "notas": [
+    "Já tinha morrido em 1612.",
+    "Da aldeia de Medancelhe, em Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "39311": {
+   "nome": "Benta Miguel",
+   "notas": [
+    "Da aldeia de Medancelhe, em Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
   "44334": {
    "nome": "Domingos Pires",
    "notas": [
@@ -15437,6 +15597,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos casam com dois irmãos",
+   "grau": "Muito provável",
+   "texto": "A 24/06/1646 a igreja de Rio Tinto teve uma troca de irmãos. O Manuel João, de Santegãos, casou com a Catarina Jorge, de Medancelhe. No mesmo dia, o irmão dela, Manuel Jorge, casou com a irmã dele, Isabel João.",
+   "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
   {
    "titulo": "Três casamentos no mesmo dia",
    "grau": "Muito provável",
