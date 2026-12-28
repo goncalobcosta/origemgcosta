@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: o casamento de Manuel José dos Santos com Maria Francisca, em Paranhos, em 1797, trouxe 12 antepassados novos, de Lamas, Espargo, Vila da Feira e Rio Meão.",
   "Bisavó Adelina: um antepassado de Nevogilde, Gonçalo André, morreu na Baía, no Brasil, por volta de 1648.",
   "Bisavó Adelina: Joana da Costa, de Nevogilde, casou em 1698 e outra vez em 1702. Os pais dela casaram em 1654.",
   "Bisavó Adelina: três casamentos de 1703, 1718 e 1728 trouxeram mais oito antepassados, de Custóias, Guifões e Leça do Balio.",
@@ -1572,18 +1573,22 @@ const DADOS = {
   },
   "154": {
    "nome": "Manuel José dos Santos",
+   "datas": "c. 29/11/1797",
    "notas": [
+    "Era de Espargo, na Feira. Casou em Paranhos com Maria Francisca, do lugar de Lamas, e ficou a viver ali: em 1813 foi testemunha do casamento do irmão Francisco. A ligação é muito provável: os nomes e o lugar são os que constam do casamento do neto, em 1860.",
     "Avô materno de José Ferreira dos Santos, segundo o casamento de 1860."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "155": {
    "nome": "Maria Francisca",
+   "datas": "c. 29/11/1797",
    "notas": [
+    "Do lugar de Lamas, em Paranhos. Era irmã de Custódia, casada em 1801, e de António João Cedreira, casado em 1804.",
     "Avó materna de José Ferreira dos Santos, segundo o casamento de 1860."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "156": {
@@ -2350,6 +2355,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "308": {
+   "nome": "Sebastião José da Costa",
+   "notas": [
+    "De Espargo, na Feira. Pai de Manuel e de Francisco José dos Santos, que foram ambos viver para Lamas, em Paranhos."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "309": {
+   "nome": "Eufrásia Maria",
+   "notas": [
+    "De Espargo, na Feira."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "310": {
+   "nome": "Domingos João",
+   "notas": [
+    "Do lugar de Lamas, em Paranhos. Teve pelo menos três filhos: Maria Francisca, Custódia e António."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "311": {
+   "nome": "Maria do Carmo",
+   "notas": [
+    "Do lugar de Lamas, em Paranhos. O filho António usou o apelido Cedreira, da avó materna."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "312": {
    "nome": "Simão dos Santos",
@@ -3661,6 +3698,70 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "616": {
+   "nome": "Sebastião da Silva",
+   "notas": [
+    "Da freguesia da Vila da Feira."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "617": {
+   "nome": "Joana Maria",
+   "notas": [
+    "Da freguesia da Vila da Feira."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "618": {
+   "nome": "José Coelho",
+   "notas": [
+    "De Rio Meão, na Feira."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "619": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "De Rio Meão, na Feira."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "620": {
+   "nome": "Pedro João",
+   "notas": [
+    "Do lugar de Lamas, em Paranhos."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "621": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Do lugar de Lamas, em Paranhos."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "622": {
+   "nome": "José Rodrigues",
+   "notas": [
+    "Os registos dos netos não concordam na terra: um parece dizer Macarelos, outro São Pedro de Riba do Muro."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+  },
+  "623": {
+   "nome": "Domingas Cedreira",
+   "notas": [
+    "O apelido passou ao neto António João Cedreira. Os registos dos netos não concordam na terra dela."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "624": {
    "nome": "Manuel Moreira",
