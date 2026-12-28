@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: três casamentos de 1703, 1718 e 1728 trouxeram mais oito antepassados, de Custóias, Guifões e Leça do Balio.",
   "Bisavô Joaquim: mais 11 antepassados em Beiriz e Amorim, com casamentos de 1681, 1657 e 1649, e a história de um pai com o nome em branco.",
   "Bisavô Joaquim: mais 6 antepassados da Fontainha, em Amorim, e de Navais, num casamento de 1710.",
   "Bisavô Joaquim: mais 10 antepassados, em Beiriz, Amorim e Navais, com casamentos de 1699, 1673 e 1605.",
@@ -3559,18 +3560,23 @@ const DADOS = {
   },
   "594": {
    "nome": "António José",
+   "datas": "c. 1728",
    "notas": [
+    "Era viúvo de outra Josefa Maria, também de Aldoar, com quem casara a 23 de maio de 1723.",
+    "Casou a 24 de outubro de 1728, em Aldoar.",
     "Natural do lugar da Aldeia, em Custóias."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Aldoar, 23/05/1723, Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "595": {
    "nome": "Josefa Maria",
+   "datas": "c. 1728",
    "notas": [
+    "Casou a 24 de outubro de 1728, em Aldoar.",
     "Natural do lugar de Passos, em São Martinho de Aldoar."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "596": {
@@ -3613,36 +3619,45 @@ const DADOS = {
   },
   "600": {
    "nome": "Manuel Domingues",
+   "datas": "c. 1703",
    "notas": [
+    "Casou a 4 de outubro de 1703, em Custóias.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "601": {
    "nome": "Ana Barbosa de Jesus",
+   "datas": "c. 1703",
    "notas": [
+    "Morreu antes de maio de 1735, quando casou o filho João.",
+    "Casou a 4 de outubro de 1703, em Custóias.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Custóias, 12/05/1735, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "602": {
    "nome": "Damião Lopes",
+   "datas": "c. 1718",
    "notas": [
+    "Casou a 18 de março de 1718, em Leça do Balio.",
     "Vivia em Gondivai, em Leça do Balio.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "603": {
    "nome": "Maria da Silva",
+   "datas": "c. 1718",
    "notas": [
+    "Casou a 18 de março de 1718, em Leça do Balio.",
     "Vivia em Gondivai, em Leça do Balio.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "624": {
@@ -5528,9 +5543,10 @@ const DADOS = {
   "1189": {
    "nome": "Maria Antónia",
    "notas": [
+    "Morreu antes de outubro de 1728.",
     "O casamento de um neto, em 1778, diz que era de Santa Cruz do Bispo."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1190": {
@@ -5619,6 +5635,70 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
+  },
+  "1200": {
+   "nome": "Manuel Domingues",
+   "notas": [
+    "Vivia em Esposade, em Custóias. Esteve no casamento do filho, em 1703."
+   ],
+   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "1201": {
+   "nome": "Luzia Dias",
+   "notas": [
+    "Vivia em Esposade, em Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "1202": {
+   "nome": "Domingos Afonso",
+   "notas": [
+    "Vivia no lugar da Fonte, em Custóias. Esteve no casamento da filha, em 1703."
+   ],
+   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "1203": {
+   "nome": "Marcelina Barbosa",
+   "notas": [
+    "Vivia no lugar da Fonte, em Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
+  },
+  "1204": {
+   "nome": "António Lopes",
+   "notas": [
+    "Vivia no lugar de Gatões, em Guifões."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1205": {
+   "nome": "Maria Lopes",
+   "notas": [
+    "Vivia no lugar de Gatões, em Guifões."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1206": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio. Casou duas vezes."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1207": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio. Foi a primeira mulher de Domingos Gonçalves e morreu antes de março de 1718."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1280": {
    "nome": "António Francisco",
@@ -14269,6 +14349,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Duas Josefas Marias",
+   "grau": "Provado",
+   "texto": "António José, de Custóias, casou em Aldoar com Josefa Maria, em maio de 1723. Ficou viúvo e voltou à mesma igreja em outubro de 1728, para casar com outra Josefa Maria. Descendemos da segunda.",
+   "fonte": "Casamentos de Aldoar, 23/05/1723 e 24/10/1728, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/af376d0f03214554928dfc5e660cf845"
+  },
   {
    "titulo": "No ano em que o país teve novo rei",
    "grau": "Contexto",
