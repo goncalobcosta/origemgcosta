@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Quatro histórias novas de tetravós: a tropa, o padrinho viúvo, o casamento aos 38 e o jornaleiro que passou a carpinteiro.",
   "Irmãos da bisavó Adelina: António, Albertino e Isolina morreram em bebés. Está nas histórias.",
   "Quatro histórias novas dos trisavós: sessenta anos casados, seis gerações no Outeirinho, só no registo civil e noiva aos 17 anos.",
   "Começaram as histórias geração a geração. Quatro novas dos bisavós: Pedro e Fernanda, Adelina, Luís e Emília, e Maria Amélia.",
@@ -19359,6 +19360,34 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Para casar, provar que não ia para a tropa",
+   "grau": "Provado",
+   "texto": "José Nogueira, carpinteiro, quis casar com Felizarda, do Souto, em Custóias, em 1850. Ainda não tinha a idade da lei. Precisou do consentimento do pai e de provar que não estava recrutado para a tropa. Casaram a 3 de julho. São avós da bisavó Adelina.",
+   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  {
+   "titulo": "Casar aos 38 e aos 30",
+   "grau": "Provado",
+   "texto": "João Coelho da Silva e Felicidade da Conceição Sampaio nasceram os dois em Silvares, Lousada, mas casaram já na Ordem, a 26 de outubro de 1873. Ele tinha 38 anos e ela 30. João sabia assinar. É dela que vem o apelido Sampaio. São avós do bisavô Luís.",
+   "fonte": "Casamento na Ordem, Lousada, 26/10/1873, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
+  },
+  {
+   "titulo": "O avô viúvo que foi padrinho",
+   "grau": "Provado",
+   "texto": "José Ferreira dos Santos, pedreiro, casou em Paranhos em 1860, com 22 anos. A noiva, Rosa, tinha 20. Nenhum sabia escrever: assinaram com uma cruz. Em 1903 José já era viúvo, e foi ele o padrinho da neta, a bisavó Adelina.",
+   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; batismo de Adelina, 1903, São Mamede de Infesta, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
+  },
+  {
+   "titulo": "De jornaleiro a carpinteiro",
+   "grau": "Provado",
+   "texto": "Quando casaram, a 6 de agosto de 1882, em Moreira do Castelo, Manuel Pereira da Silva e Albina Carvalho eram os dois jornaleiros: trabalhavam ao dia. Já viviam no mesmo lugar, os Combros. Onze anos depois, no batismo do filho António, Manuel aparece como carpinteiro. São avós do bisavô Adriano.",
+   "fonte": "Casamento, 6/08/1882, e batismo de António, 17/01/1893, Moreira do Castelo, Arquivo de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013469"
+  },
   {
    "titulo": "Vinte e cinco dias em 1898",
    "grau": "Provado",
