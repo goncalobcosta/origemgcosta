@@ -1,6 +1,7 @@
 const DADOS = {
- "atualizado": "27/12/2026",
+ "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: quatro casamentos de Beiriz (1776 a 1814) dão mais seis antepassados. Uma delas, a Romásia, foi deixada em bebé na Roda do Porto.",
   "Ramo do bisavô Joaquim: José Luís, de Beiriz, casou em 1814 com Maria Teresa, da vila de Rates. Aparecem os pais dos dois.",
   "Ramo do bisavô Joaquim: em Amorim, Pedro Gonçalves e Antónia Gonçalves batizaram quatro irmãos de Manuel António entre 1610 e 1626.",
   "Ramo do bisavô Joaquim: o casamento de Manuel António com a viúva Isabel Antónia, a 29/05/1633, dá mais 4 antepassados de Amorim.",
@@ -1436,26 +1437,30 @@ const DADOS = {
   },
   "130": {
    "nome": "José António Luís",
+   "datas": "c. 15/01/1814",
    "notas": [
+    "Já viúvo, casou em Beiriz a 15/01/1814.",
     "Do lugar de Vila Verde. Antes tinha sido casado com Custódia Maria das Neves, de quem teve filhos em 1809 e 1812.",
     "De Touguinhó."
    ],
-   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "fonte": "Casamentos de Beiriz, 15/01/1814 (imagem 44), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "131": {
    "nome": "Maria Luísa (ou Maria Teresa Martins)",
+   "datas": "c. 15/01/1814",
    "notas": [
+    "Casou em Beiriz a 15/01/1814.",
     "Os registos dão-lhe três nomes: Maria Luísa, Maria Teresa e Maria Martins. Em 1819 teve gémeos, Custódio e Marcelina.",
     "Os pais eram do Outeiro, em Beiriz."
    ],
-   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "fonte": "Casamentos de Beiriz, 15/01/1814 (imagem 44), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "132": {
    "nome": "Manuel Alves",
    "notas": [
-    "De Terroso."
+    "Do lugar de Paçô, em Terroso. Casaram lá três filhos: Manuel (2/07/1826), José (30/08/1827) e Francisco (4/02/1834)."
    ],
    "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
@@ -1463,7 +1468,7 @@ const DADOS = {
   "133": {
    "nome": "Maria Lopes",
    "notas": [
-    "De Terroso."
+    "Do lugar de Paçô, em Terroso."
    ],
    "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
@@ -2150,19 +2155,23 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "260": {
-   "nome": "Manuel Francisco",
+   "nome": "Manuel Francisco Vila Verde",
+   "datas": "c. 02/12/1783",
    "notas": [
+    "Casou em Beiriz a 2/12/1783.",
     "Do lugar de Vila Verde, em Touguinhó."
    ],
-   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
   },
   "261": {
-   "nome": "Mariana Antónia",
+   "nome": "Mariana Antónia Teresa",
+   "datas": "c. 02/12/1783",
    "notas": [
+    "Era do lugar de Fraião, em Beiriz, onde casou. Não houve bênçãos, por ser tempo do Advento.",
     "Do lugar de Vila Verde, em Touguinhó."
    ],
-   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
   },
   "262": {
@@ -2183,20 +2192,24 @@ const DADOS = {
   },
   "268": {
    "nome": "Manuel Luís",
+   "datas": "c. 20/12/1776",
    "notas": [
+    "Casou em Beiriz a 20/12/1776 com uma rapariga criada na freguesia, no lugar de Calvos.",
     "Do lugar de Paredes, em Beiriz. Uma filha, Maria Teresa Luísa, casou a 26/02/1805 com Manuel Fernandes, de Touguinhó.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "269": {
    "nome": "Romásia Joaquina",
+   "datas": "c. 20/12/1776",
    "notas": [
+    "Foi enjeitada: deixaram-na em bebé na Roda do Porto. Criou-a Sebastiana Tomé, mulher de Manuel Francisco, do lugar de Calvos, em Beiriz. Para casar, mostrou a certidão de batismo. Os pais são desconhecidos.",
     "Do lugar de Paredes, em Beiriz.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "270": {
@@ -3440,6 +3453,56 @@ const DADOS = {
    ],
    "fonte": "Batismos de Amorim, 17/06/1712, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "520": {
+   "nome": "Luís António",
+   "notas": [
+    "Do lugar de Vila Verde, em Touguinhó."
+   ],
+   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "521": {
+   "nome": "Antónia Fernandes",
+   "notas": [
+    "Do lugar de Vila Verde, em Touguinhó."
+   ],
+   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "522": {
+   "nome": "João de Azevedo",
+   "notas": [
+    "Do lugar de Fraião, em Beiriz. Ficou viúvo e voltou a casar em janeiro de 1779, com a viúva Serafina Fernandes."
+   ],
+   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "523": {
+   "nome": "Antónia Manuel",
+   "notas": [
+    "Do lugar de Fraião, em Beiriz. Foi a primeira mulher de João de Azevedo e já tinha morrido em janeiro de 1779."
+   ],
+   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "536": {
+   "nome": "Manuel Luís",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz. Já tinha morrido a 24/06/1779, quando a filha Ana casou.",
+    "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da bisneta, em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "537": {
+   "nome": "Maria Martins",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz.",
+    "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da bisneta, em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "560": {
    "nome": "Paulo Ferreira Gomes",
@@ -15942,6 +16005,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A bebé da Roda do Porto",
+   "grau": "Muito provável",
+   "texto": "Romásia Joaquina foi deixada em bebé na Roda do Porto. Levou-a para casa Sebastiana Tomé, do lugar de Calvos, em Beiriz, que a criou. A 20 de dezembro de 1776 casou com Manuel Luís, do lugar de Paredes. Na família do bisavô Joaquim, a linha dela acaba aqui: ninguém sabe quem eram os pais.",
+   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
   {
    "titulo": "Três casamentos em dois meses",
    "grau": "Muito provável",
