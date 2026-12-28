@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: encontradas as mortes de José Nogueira (1870), da mãe dele, Ana Joaquina (1861), e de Joaquim António dos Santos (1872).",
   "Descobertas cinco mortes em Beiriz, no ramo do bisavô Joaquim, entre 1876 e 1908. E um ofício novo na família: armador.",
   "Descobertas as mortes de duas irmãs bebés da bisavó Adelina e de um tio pedreiro. Seis histórias novas dos trisavós e tetravós.",
   "Encontradas as mortes das duas avós da bisavó Adelina: Rosa, em 1900, e Felizarda, em 1906.",
@@ -835,17 +836,18 @@ const DADOS = {
   "36": {
    "nome": "José Nogueira",
    "notas": [
-    "Morreu antes de julho de 1906: a mulher já era viúva.",
+    "Morreu a 11 de setembro de 1870, às seis da manhã, na casa n.º 1 do lugar da Aldeia. Tinha 42 anos e deixou seis filhos. O registo diz que era seareiro.",
     "Casou a 3 de julho de 1850, em Custóias. Ainda não tinha a idade da lei: precisou do consentimento do pai e de provar que não estava recrutado para a tropa.",
     "Era carpinteiro, do lugar da Aldeia. Casou com Felizarda em Custóias. Outro filho, Manuel, nasceu a 11 de dezembro de 1863.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Óbitos de São Mamede de Infesta, 1870, n.º 33, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "37": {
    "nome": "Felizarda de Jesus",
    "notas": [
+    "Ficou viúva em setembro de 1870, com seis filhos.",
     "Lavadeira. Morreu a 22 de julho de 1906, às seis da manhã, na casa n.º 7 do Largo da Igreja, em São Mamede de Infesta. Tinha 79 anos e era viúva.",
     "Casou a 3 de julho de 1850, em Custóias.",
     "Era do lugar do Souto, em Custóias.",
@@ -1129,23 +1131,25 @@ const DADOS = {
   "72": {
    "nome": "José Nogueira",
    "notas": [
+    "Pedreiro. Morreu antes de abril de 1861.",
     "Casou a 17 de julho de 1800, em São Mamede de Infesta. O registo diz que era neto de um abade.",
     "Natural do lugar da Corogeira, em São Mamede de Infesta. Três filhas casaram na freguesia: Joaquina Rita (1826), Maria Joaquina e Albina (1835).",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avô paterno de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 1861, n.º 10, e 1870, n.º 33, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "73": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Costureira. Morreu a 5 de abril de 1861, às nove da noite, no lugar da Aldeia. Era viúva, tinha 79 anos segundo o registo e deixou testamento.",
     "Casou a 17 de julho de 1800, em São Mamede de Infesta.",
     "Natural do lugar de Moalde, em São Mamede de Infesta.",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avó paterna de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 1861, n.º 10, e 1870, n.º 33, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "74": {
@@ -1193,9 +1197,10 @@ const DADOS = {
   "78": {
    "nome": "Joaquim António dos Santos",
    "notas": [
+    "Morreu a 9 de novembro de 1872, às oito da noite, no Hospital da Ordem Terceira do Carmo, no Porto. Tinha 65 anos e deixou cinco filhos. Foi sepultado em São Mamede de Infesta.",
     "Carpinteiro, do Telheiro, em São Mamede de Infesta. Em 1861 já era viúvo e sabia assinar."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 1872, n.º 53, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "79": {
@@ -19375,6 +19380,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O carpinteiro que morreu no hospital do Carmo",
+   "grau": "Provado",
+   "texto": "Joaquim António dos Santos, carpinteiro do Telheiro, morreu a 9 de novembro de 1872 no Hospital da Ordem Terceira do Carmo, no Porto. Tinha 65 anos e era viúvo. Levaram-no de volta para ser sepultado em São Mamede de Infesta.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1872, n.º 53, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42c78c17563741a1abbdca5d14b75ccc"
+  },
+  {
+   "titulo": "Seis filhos e um pai morto aos 42 anos",
+   "grau": "Provado",
+   "texto": "José Nogueira morreu a 11 de setembro de 1870, na casa n.º 1 da Aldeia, em São Mamede de Infesta. Tinha 42 anos e seis filhos. Domingos, avô do avô Manuel, tinha 9. A mãe, Felizarda, lavadeira, viveu viúva quase 36 anos.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1870, n.º 33, e 1906, n.º 51, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6643fee2b003411d9feb4b49bf52abed"
+  },
   {
    "titulo": "Uma família de armadores",
    "grau": "Provado",
