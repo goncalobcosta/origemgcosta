@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: mais três pessoas em Custóias e Leça do Balio. António Domingues, nascido em 1666, casou em 1689 e mudou-se para a terra da mulher.",
   "Ramo da bisavó Adelina: José da Silva e Mariana da Silva casaram a 14 de abril de 1711, em Leça do Balio. O registo dá os pais dos dois, quatro pessoas novas.",
   "O avô Manuel e a avó Maria eram, muito provavelmente, primos afastados: descendem de dois irmãos de Leça do Balio, José e Bernardo de Sousa, filhos do mesmo casal de 1723.",
   "Ramo da bisavó Adelina: achado o casamento de José Domingues e Josefa da Silva, a 18 de abril de 1779, em Leça do Balio. Dá quatro pessoas novas e resolve a dúvida sobre o avô José de Sousa.",
@@ -4227,21 +4228,23 @@ const DADOS = {
   "606": {
    "nome": "José da Silva",
    "notas": [
+    "Batizado em Leça do Balio a 19 de março de 1692. Casou aos 19 anos.",
     "Casou a 14 de abril de 1711, em Leça do Balio.",
     "Outras três filhas casaram na mesma igreja: Ana Maria (1745), Rita Maria (1748) e Basília (1760).",
     "De Leça do Balio. Era do lugar do Araújo e depois viveu em Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40); Casamentos de Leça do Balio, 27/01/1745 e 20/11/1748 (imagens 20 e 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 19/03/1692 (imagem 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40); Casamentos de Leça do Balio, 27/01/1745 e 20/11/1748 (imagens 20 e 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
   },
   "607": {
    "nome": "Mariana da Silva",
    "notas": [
+    "Batizada em Leça do Balio a 27 de janeiro de 1695. Casou aos 16 anos. O padrinho foi o vigário de Aldoar, Domingos da Silva.",
     "Casou a 14 de abril de 1711, em Leça do Balio.",
     "Outras três filhas casaram na mesma igreja: Ana Maria (1745), Rita Maria (1748) e Basília (1760).",
     "De Leça do Balio. Vivia no lugar de Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40); Casamentos de Leça do Balio, 27/01/1745 e 20/11/1748 (imagens 20 e 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 27/01/1695 (imagem 38), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40); Casamentos de Leça do Balio, 27/01/1745 e 20/11/1748 (imagens 20 e 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
   },
   "608": {
@@ -6860,17 +6863,19 @@ const DADOS = {
   "1212": {
    "nome": "António Domingues",
    "notas": [
+    "Nasceu em Esposade de Cima, Custóias, a 5 de novembro de 1666. Casou com a Maria em Leça do Balio, a 6 de fevereiro de 1689, e foi viver para o Araújo, a terra dela.",
     "Vivia no lugar do Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 6/02/1689 (imagem 10), Arquivo Distrital do Porto; Batismos de Leça do Balio, 25/01/1697 (imagem 42), Arquivo Distrital do Porto; Batismos de Custóias, 5/11/1666 (imagem 32), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1213": {
    "nome": "Maria da Silva",
    "notas": [
+    "Casou com o António a 6 de fevereiro de 1689. Era do Araújo.",
     "Vivia no lugar do Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 6/02/1689 (imagem 10), Arquivo Distrital do Porto; Batismos de Leça do Balio, 25/01/1697 (imagem 42), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1214": {
@@ -6878,7 +6883,7 @@ const DADOS = {
    "notas": [
     "Vivia no lugar de Gondivai, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 27/01/1695 (imagem 38), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1215": {
@@ -6886,7 +6891,7 @@ const DADOS = {
    "notas": [
     "Vivia no lugar de Gondivai, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 27/01/1695 (imagem 38), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 14/04/1711 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/01/1760 (imagem 49), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1216": {
@@ -10600,6 +10605,30 @@ const DADOS = {
     "Vivia no lugar de Araújo, em Leça do Balio. Tem o mesmo nome da mãe do genro, mas são duas pessoas."
    ],
    "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "2424": {
+   "nome": "Miguel Domingues",
+   "notas": [
+    "Vivia em Esposade de Cima, em Custóias. Batizou Manuel em 1665 e António em 1666."
+   ],
+   "fonte": "Batismos de Custóias, 5/11/1666 (imagem 32); Casamentos de Leça do Balio, 6/02/1689 (imagem 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "2425": {
+   "nome": "Madalena Francisca",
+   "notas": [
+    "Vivia em Esposade de Cima, em Custóias."
+   ],
+   "fonte": "Batismos de Custóias, 5/11/1666 (imagem 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "2426": {
+   "nome": "Gonçalo Gonçalves",
+   "notas": [
+    "Vivia no lugar do Araújo, em Leça do Balio. O nome próprio está abreviado no registo e lê-se com alguma dúvida."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 6/02/1689 (imagem 10), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2440": {
