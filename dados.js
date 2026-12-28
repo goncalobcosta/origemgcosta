@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: nove antepassados de São Mamede de Infesta já têm a data da morte, entre 1762 e 1796. E uma história nova: o enteado morto no terramoto de Lisboa.",
   "Ramo da bisavó Adelina: as mortes de Maria Antónia (1802), Simão dos Santos (1803) e Maria Clara (1805), e os 16 vizinhos mortos pelos franceses em 1809.",
   "São Mamede de Infesta: já se sabe quando morreram o pedreiro José Nogueira (1833), os sogros dele (1815 e 1824) e José dos Santos (1833). Quatro histórias novas.",
   "Paranhos, 1832: uma granada do Cerco do Porto matou um carpinteiro e a filha, na freguesia dos nossos Ferreira.",
@@ -1661,13 +1662,13 @@ const DADOS = {
   "144": {
    "nome": "Manuel Nogueira",
    "notas": [
-    "Morreu antes de janeiro de 1802, quando a mulher já era viúva.",
+    "Morreu a 29 de agosto de 1796, com 67 anos, no lugar da Corogeira. Acompanharam-no dez padres.",
     "Casou a 10/02/1754, em São Mamede de Infesta. Aí o padre já escreveu o nome do pai: José Lucas de Andrade.",
     "Nasceu a 30/09/1728, em Vila Nova, e foi batizado a 3/10/1728. O registo só diz que era filho de Senhorinha, solteira; não diz quem era o pai.",
     "Natural de Vila Nova, em São Lourenço das Pias.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 26/01/1802, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 10/02/1754, Arquivo Distrital do Porto; Batismos de São Lourenço das Pias, 3/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 29/08/1796, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 26/01/1802, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 10/02/1754, Arquivo Distrital do Porto; Batismos de São Lourenço das Pias, 3/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "145": {
@@ -1684,12 +1685,13 @@ const DADOS = {
   "146": {
    "nome": "António José dos Santos",
    "notas": [
+    "Em 1795 vivia em Moalde. Um irmão solteiro, Manuel, deixou-lhe nesse ano o testamento a cargo.",
     "Morreu de repente a 29 de junho de 1815, com 64 anos. Deixou testamento, com oitenta missas, e o genro José Nogueira como primeiro testamenteiro.",
     "Casou a 22/12/1776, em São Mamede de Infesta.",
     "Do lugar da Aldeia. Os casamentos de três netas chamam-lhe António José dos Santos; o do neto José, em 1850, só José dos Santos.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 29/06/1815, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 3/07/1795, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 29/06/1815, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "147": {
@@ -2501,51 +2503,55 @@ const DADOS = {
   "291": {
    "nome": "Maria Antónia",
    "notas": [
+    "Muito provável: morreu a 26 de outubro de 1762, viúva, no lugar da Corogeira, a terra do marido.",
     "Casou a 6/11/1730. A mãe já tinha morrido.",
     "Natural do lugar do Outeiro, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 6/11/1730, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 26/10/1762, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 6/11/1730, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "292": {
    "nome": "Manuel dos Santos",
    "datas": "bat. 24/04/1697",
    "notas": [
-    "Do primeiro casamento teve Violante e Ana, que morreram solteiras no lugar da Aldeia: Ana em 1806, com 71 anos, e Violante em 1810, com 78.",
+    "Do primeiro casamento teve Manuel, Ana e Violante, que morreram solteiros no lugar da Aldeia: ele em 1795, com 69 anos, Ana em 1806, com 71, e Violante em 1810, com 78.",
     "Em 1719 era clérigo de ordens menores, o primeiro passo para ser padre. Afinal, casou duas vezes.",
     "Casou a 21/01/1745. Era viúvo de Isabel da Silva.",
     "Morreu antes de outubro de 1766, quando casou a filha Maria.",
     "Natural do lugar do Eirado, em São Mamede de Infesta."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 3/11/1806 e 17/11/1810, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 12/10/1766, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 3/07/1795, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 3/11/1806 e 17/11/1810, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 12/10/1766, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "293": {
    "nome": "Quitéria de Paiva",
    "datas": "bat. dezembro de 1716",
    "notas": [
+    "Morreu a 3 de agosto de 1773, com 56 anos, já viúva, no lugar da Aldeia.",
     "Casou a 21/01/1745. Era irmã de Maria da Conceição, que também está na árvore.",
     "Natural do lugar da Lagoa, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 3/08/1773, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "294": {
    "nome": "Manuel Gonçalves",
    "notas": [
+    "Em junho de 1790, quando a mulher morreu, estava ausente. O registo não diz onde.",
     "Casou a 23/06/1748. A mãe já tinha morrido.",
     "Natural do lugar da Lagoa, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 6/06/1790, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "295": {
    "nome": "Antónia Maria de Jesus",
    "notas": [
+    "Morreu de repente a 6 de junho de 1790, em Moalde. O padre escreveu «pobre» na margem e disse que o marido estava ausente.",
     "Casou a 23/06/1748.",
     "Natural do lugar de Moalde, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 6/06/1790, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "296": {
@@ -2711,11 +2717,12 @@ const DADOS = {
   "313": {
    "nome": "Maria Clara",
    "notas": [
+    "Um filho, Custódio, morreu em casa dos pais em janeiro de 1797, com 24 anos.",
     "Morreu a 4 de dezembro de 1805, viúva, no lugar do Telheiro. Foi enterrada envolta num lençol, sem testamento.",
     "Casou a 6/02/1762. O registo chama-lhe enjeitada, do lugar do Marco.",
     "Foi exposta: criaram-na no lugar do Marco, em São Mamede de Infesta. O casamento de uma neta, em 1814, chama-lhe Maria Rosa."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 4/12/1805, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 6/02/1762, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 29/01/1797, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 4/12/1805, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 6/02/1762, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "314": {
@@ -3987,30 +3994,33 @@ const DADOS = {
    "nome": "André de Paiva",
    "datas": "bat. 20/06/1688",
    "notas": [
+    "Morreu a 31 de janeiro de 1766, já viúvo, no lugar da Lagoa. Deixou testamento a cargo da filha Joana, solteira.",
     "Muito provável: nasceu em 1688 e teria 15 anos quando casou. O registo de 1704 chama-lhe André de Paiva, o novo.",
     "Casou a 31/01/1704.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore: duas filhas dele são antepassadas."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 31/01/1766, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "587": {
    "nome": "Maria Duarte",
    "notas": [
+    "Morreu antes de janeiro de 1766. Uma filha, Antónia Maria de Paiva, morreu solteira em 1800, com 75 anos.",
     "Casou a 31/01/1704.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore, com o marido."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 31/01/1766 e 28/09/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "588": {
    "nome": "Francisco Gonçalves",
    "datas": "bat. 22/03/1705",
    "notas": [
+    "Morreu a 22 de março de 1788, viúvo pela segunda vez, com 83 anos, no lugar da Lagoa. Foi enterrado num lençol, sem testamento.",
     "Casou com Águeda Pereira a 14/01/1731.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Já viúvo, voltou a casar a 4/05/1744, com Josefa Maria de Jesus, que fora enjeitada."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/01/1731, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 4/05/1744 e 23/06/1748, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 22/03/1788, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/01/1731, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 4/05/1744 e 23/06/1748, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "589": {
@@ -4026,20 +4036,22 @@ const DADOS = {
   "590": {
    "nome": "Manuel Francisco",
    "notas": [
+    "Morreu a 28 de julho de 1768, viúvo, em Moalde. Deixou testamento a cargo de António Ferreira.",
     "Casou a 28/07/1713. Era viúvo de outra mulher, Maria Antónia. Muito provável: os nomes e o lugar, Moalde, batem certo com os do casamento da filha, em 1748.",
     "De Moalde, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 28/07/1713, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 28/07/1768, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 28/07/1713, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "591": {
    "nome": "Maria Ferreira",
    "datas": "bat. 25/03/1688",
    "notas": [
+    "Morreu a 13 de dezembro de 1767, com 79 anos, em Moalde.",
     "Casou a 28/07/1713. O pai já tinha morrido. Muito provável: os nomes e o lugar, Moalde, batem certo com os do casamento da filha, em 1748.",
     "De Moalde, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 28/07/1713, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 13/12/1767, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 28/07/1713, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 23/06/1748, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "592": {
@@ -6652,20 +6664,22 @@ const DADOS = {
    "nome": "André de Paiva",
    "datas": "bat. 20/06/1688",
    "notas": [
+    "Morreu a 31 de janeiro de 1766, já viúvo, no lugar da Lagoa. Deixou testamento a cargo da filha Joana, solteira.",
     "Muito provável: nasceu em 1688 e teria 15 anos quando casou. O registo de 1704 chama-lhe André de Paiva, o novo.",
     "Casou a 31/01/1704.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore: duas filhas dele são antepassadas."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 31/01/1766, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "1199": {
    "nome": "Maria Duarte",
    "notas": [
+    "Morreu antes de janeiro de 1766. Uma filha, Antónia Maria de Paiva, morreu solteira em 1800, com 75 anos.",
     "Casou a 31/01/1704.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore, com o marido."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 31/01/1766 e 28/09/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/01/1704, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 31/08/1740, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a61ec9a583f3434a9cb2e02b32f1d112"
   },
   "1200": {
@@ -19419,6 +19433,34 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Morrer longe de casa",
+   "grau": "Documentado",
+   "texto": "O padre de São Mamede de Infesta também anotava as missas por quem morria fora. Entre 1762 e 1785 registou mortos no Brasil, um filho desaparecido há anos por lá, um homem morto na cadeia da Relação do Porto e João Higino, da Bouça. João ia para Lisboa num iate que se perdeu em Peniche, e morreu afogado. Não são antepassados conhecidos, mas eram da mesma freguesia.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1762 a 1785, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0feb005640f14f64b5ddb5bd45cfc140"
+  },
+  {
+   "titulo": "Os escravos de São Mamede de Infesta",
+   "grau": "Documentado",
+   "texto": "Em dezembro de 1767 morreu de repente, na cama, Maria, escrava do padre José dos Santos Ferreira, de Moalde. Foi enterrada dentro da igreja e o padre pagou-lhe um ofício com dez padres. Em julho de 1780 morreu João, escravo do capitão João de Paiva, da Ermida, também enterrado na igreja. De nenhum se escreveu a idade nem a terra. Eram vizinhos de antepassados da bisavó Adelina.",
+   "fonte": "Óbitos de São Mamede de Infesta, 20/12/1767 e 2/07/1780, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0feb005640f14f64b5ddb5bd45cfc140"
+  },
+  {
+   "titulo": "O marido ausente",
+   "grau": "Provado",
+   "texto": "Antónia Maria de Jesus casou em 1748 com Manuel Gonçalves. Quando ela morreu de repente em Moalde, em junho de 1790, o padre escreveu «pobre» na margem e notou que o marido estava ausente. Não disse onde nem há quanto tempo. O livro regista outros homens da freguesia mortos no Brasil, por isso pode ter emigrado, mas isso não está provado. São antepassados da bisavó Adelina.",
+   "fonte": "Óbitos de São Mamede de Infesta, 6/06/1790, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0feb005640f14f64b5ddb5bd45cfc140"
+  },
+  {
+   "titulo": "Morto no terramoto de Lisboa",
+   "grau": "Provado",
+   "texto": "José Rodrigues era enteado de Francisco Gonçalves, da Lagoa, em São Mamede de Infesta, antepassado da bisavó Adelina. Era solteiro e estava em Lisboa quando se deu o terramoto de 1755. Só em abril de 1774, mais de 18 anos depois, o padre obrigou Francisco e a mulher, Josefa, a mandar fazer o ofício pela alma dele. Vieram cinco padres.",
+   "fonte": "Óbitos de São Mamede de Infesta, 12/04/1774; Casamentos de São Mamede de Infesta, 4/05/1744, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0feb005640f14f64b5ddb5bd45cfc140"
+  },
   {
    "titulo": "A enjeitada e o lençol",
    "grau": "Provado",
