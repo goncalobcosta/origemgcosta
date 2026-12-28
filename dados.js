@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavó Adelina: entraram os pais de várias pessoas de São Mamede de Infesta, já nascidas antes de 1700. Um dos antepassados esteve quase a ser padre.",
   "Ramo do bisavô Joaquim: em 1594, dois irmãos casaram com dois irmãos «por troco», em Terroso. Entram mais quatro antepassados.",
   "Ramo do bisavô Joaquim: mais quatro casamentos em Terroso e Rio Mau. O mais antigo é de 5 de novembro de 1584.",
   "Ramo do bisavô Joaquim: mais três casamentos de Beiriz, de 1656, 1658 e 1683, e um casal de Terroso que entra na árvore por dois filhos.",
@@ -2418,7 +2419,9 @@ const DADOS = {
   },
   "292": {
    "nome": "Manuel dos Santos",
+   "datas": "bat. 24/04/1697",
    "notas": [
+    "Em 1719 era clérigo de ordens menores, o primeiro passo para ser padre. Afinal, casou duas vezes.",
     "Casou a 21/01/1745. Era viúvo de Isabel da Silva.",
     "Morreu antes de outubro de 1766, quando casou a filha Maria.",
     "Natural do lugar do Eirado, em São Mamede de Infesta."
@@ -2428,6 +2431,7 @@ const DADOS = {
   },
   "293": {
    "nome": "Quitéria de Paiva",
+   "datas": "bat. dezembro de 1716",
    "notas": [
     "Casou a 21/01/1745. Era irmã de Maria da Conceição, que também está na árvore.",
     "Natural do lugar da Lagoa, em São Mamede de Infesta."
@@ -3868,7 +3872,9 @@ const DADOS = {
   },
   "584": {
    "nome": "Domingos António",
+   "datas": "bat. 31/10/1663",
    "notas": [
+    "Muito provável: a data é a do único Domingos deste casal que se encontrou.",
     "De São Mamede de Infesta."
    ],
    "fonte": "Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
@@ -3884,7 +3890,9 @@ const DADOS = {
   },
   "586": {
    "nome": "André de Paiva",
+   "datas": "bat. 20/06/1688",
    "notas": [
+    "Muito provável: nasceu em 1688 e teria 15 anos quando casou. O registo de 1704 chama-lhe André de Paiva, o novo.",
     "Casou a 31/01/1704.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore: duas filhas dele são antepassadas."
    ],
@@ -3902,6 +3910,7 @@ const DADOS = {
   },
   "588": {
    "nome": "Francisco Gonçalves",
+   "datas": "bat. 22/03/1705",
    "notas": [
     "Casou com Águeda Pereira a 14/01/1731.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Já viúvo, voltou a casar a 4/05/1744, com Josefa Maria de Jesus, que fora enjeitada."
@@ -3911,6 +3920,7 @@ const DADOS = {
   },
   "589": {
    "nome": "Águeda Pereira",
+   "datas": "bat. 14/02/1710",
    "notas": [
     "Casou a 14/01/1731.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Morreu antes de maio de 1744."
@@ -3929,6 +3939,7 @@ const DADOS = {
   },
   "591": {
    "nome": "Maria Ferreira",
+   "datas": "bat. 25/03/1688",
    "notas": [
     "Casou a 28/07/1713. O pai já tinha morrido. Muito provável: os nomes e o lugar, Moalde, batem certo com os do casamento da filha, em 1748.",
     "De Moalde, em São Mamede de Infesta."
@@ -3993,6 +4004,7 @@ const DADOS = {
   },
   "598": {
    "nome": "António dos Reis",
+   "datas": "bat. 28/07/1715",
    "notas": [
     "Casou a 31/08/1740 com Maria da Conceição, com licença especial da Igreja. Sabia assinar.",
     "Casou duas vezes. O casamento do filho José, em 1774, chama a Maria da Conceição a primeira mulher.",
@@ -6250,6 +6262,62 @@ const DADOS = {
    "fonte": "Casamentos de São Lourenço das Pias, 20/02/1672, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7ac0fe87506f41f4b3c54817350154c4"
   },
+  "1168": {
+   "nome": "André António",
+   "notas": [
+    "Vivia no lugar do Eirado, em São Mamede de Infesta.",
+    "Já era casado em 1663.",
+    "Entra duas vezes na árvore, porque dois filhos deste casal são antepassados: Domingos António e Madalena Antónia."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 31/10/1663, 15/12/1680, 24/04/1697 e 21/12/1700, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
+  },
+  "1169": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Vivia no lugar do Eirado, em São Mamede de Infesta.",
+    "Ainda é nomeada no batismo de uma neta, em dezembro de 1700.",
+    "Entra duas vezes na árvore, porque dois filhos deste casal são antepassados: Domingos António e Madalena Antónia."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 31/10/1663, 15/12/1680, 24/04/1697 e 21/12/1700, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
+  },
+  "1170": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Vivia no lugar do Tronco, em São Mamede de Infesta.",
+    "O batismo de uma neta, em 1700, chama tio a Domingos, filho dele."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 15/11/1677 e 21/12/1700, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
+  },
+  "1171": {
+   "nome": "Catarina Jorge",
+   "notas": [
+    "Vivia no lugar do Tronco, em São Mamede de Infesta. O apelido Jorge da filha Maria vem dela."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 15/11/1677 e 21/12/1700, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "1172": {
+   "nome": "André de Paiva, o velho",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta.",
+    "Em 1709 foi testemunha de um casamento ao lado do filho. O padre distinguiu-os: «o velho» e «o novo».",
+    "Entra duas vezes na árvore: duas netas são antepassadas."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 27/03/1679, 20/06/1688 e 14/12/1704; Casamentos de São Mamede de Infesta, 24/01/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "1173": {
+   "nome": "Margarida Antónia",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Teve filhos entre 1679 e 1688.",
+    "Entra duas vezes na árvore: duas netas são antepassadas."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 27/03/1679, 20/06/1688 e 14/12/1704; Casamentos de São Mamede de Infesta, 24/01/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
   "1176": {
    "nome": "Frutuoso Gonçalves",
    "notas": [
@@ -6382,6 +6450,7 @@ const DADOS = {
   },
   "1193": {
    "nome": "Ana de Jesus",
+   "datas": "bat. 25/07/1706",
    "notas": [
     "Casou a 25/09/1726.",
     "Natural do lugar de Moalde, em São Mamede de Infesta."
@@ -6416,7 +6485,9 @@ const DADOS = {
   },
   "1197": {
    "nome": "Madalena Antónia",
+   "datas": "bat. 15/12/1680",
    "notas": [
+    "Teria quase 18 anos quando casou.",
     "Casou a 5/11/1698.",
     "De São Mamede de Infesta."
    ],
@@ -6425,7 +6496,9 @@ const DADOS = {
   },
   "1198": {
    "nome": "André de Paiva",
+   "datas": "bat. 20/06/1688",
    "notas": [
+    "Muito provável: nasceu em 1688 e teria 15 anos quando casou. O registo de 1704 chama-lhe André de Paiva, o novo.",
     "Casou a 31/01/1704.",
     "Do lugar da Lagoa, em São Mamede de Infesta. Aparece duas vezes na árvore: duas filhas dele são antepassadas."
    ],
@@ -9744,6 +9817,24 @@ const DADOS = {
    "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
+  "2344": {
+   "nome": "João de Paiva",
+   "notas": [
+    "Muito provável: em 1673 foi padrinho um André, filho de João de Paiva, e não se conhece outro André de Paiva dessa idade na freguesia.",
+    "Entra duas vezes na árvore: duas netas são antepassadas."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, agosto de 1673, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "2356": {
+   "nome": "António Pereira, o velho",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Já tinha morrido em julho de 1713.",
+    "Ainda não se sabe quem foi a mãe do filho António: este António Pereira casou mais do que uma vez, ou havia dois com o mesmo nome."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 1/05/1703; Casamentos de São Mamede de Infesta, 15/07/1713, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
+  },
   "2381": {
    "nome": "Margarida",
    "notas": [
@@ -9791,6 +9882,7 @@ const DADOS = {
   },
   "2386": {
    "nome": "André de Barros",
+   "datas": "bat. 29/09/1677",
    "notas": [
     "Casou a 17/04/1701. Vivia em Moalde, em São Mamede de Infesta."
    ],
@@ -9804,6 +9896,45 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Mamede de Infesta, 17/04/1701 e 25/09/1726, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7cc6b14442b14230a8195a8cbd33378b"
+  },
+  "2394": {
+   "nome": "André António",
+   "notas": [
+    "Vivia no lugar do Eirado, em São Mamede de Infesta.",
+    "Já era casado em 1663.",
+    "Entra duas vezes na árvore, porque dois filhos deste casal são antepassados: Domingos António e Madalena Antónia."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 31/10/1663, 15/12/1680, 24/04/1697 e 21/12/1700, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
+  },
+  "2395": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Vivia no lugar do Eirado, em São Mamede de Infesta.",
+    "Ainda é nomeada no batismo de uma neta, em dezembro de 1700.",
+    "Entra duas vezes na árvore, porque dois filhos deste casal são antepassados: Domingos António e Madalena Antónia."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 31/10/1663, 15/12/1680, 24/04/1697 e 21/12/1700, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
+  },
+  "2396": {
+   "nome": "André de Paiva, o velho",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta.",
+    "Em 1709 foi testemunha de um casamento ao lado do filho. O padre distinguiu-os: «o velho» e «o novo».",
+    "Entra duas vezes na árvore: duas netas são antepassadas."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 27/03/1679, 20/06/1688 e 14/12/1704; Casamentos de São Mamede de Infesta, 24/01/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "2397": {
+   "nome": "Margarida Antónia",
+   "notas": [
+    "Do lugar da Lagoa, em São Mamede de Infesta. Teve filhos entre 1679 e 1688.",
+    "Entra duas vezes na árvore: duas netas são antepassadas."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 27/03/1679, 20/06/1688 e 14/12/1704; Casamentos de São Mamede de Infesta, 24/01/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
   },
   "2440": {
    "nome": "Domingos João",
@@ -12968,6 +13099,48 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Nevogilde, 14/01/1618; óbitos de Nevogilde, 1648 e 1650, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/440573f6dcea4120a98d91e7b1bf6187"
+  },
+  "4772": {
+   "nome": "Domingos de Barros",
+   "notas": [
+    "Do lugar de Moalde, em São Mamede de Infesta. Teve filhos entre 1660 e 1677."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 29/09/1677, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "4773": {
+   "nome": "Isabel Fernandes",
+   "notas": [
+    "Do lugar de Moalde, em São Mamede de Infesta."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 29/09/1677, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "4774": {
+   "nome": "Domingos Jorge",
+   "notas": [
+    "Do lugar do Tronco, em São Mamede de Infesta.",
+    "Muito provável: a filha Polónia foi madrinha em 1691 e, ainda solteira, em janeiro de 1701. Três meses depois casou uma Polónia Jorge."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 15/06/1678, 29/12/1691 e janeiro de 1701, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "4775": {
+   "nome": "Margarida João",
+   "notas": [
+    "Do lugar do Tronco, em São Mamede de Infesta. É a mãe dos outros filhos de Domingos Jorge batizados entre 1671 e 1691."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, 15/06/1678, 29/12/1691 e janeiro de 1701, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "4792": {
+   "nome": "João de Paiva",
+   "notas": [
+    "Muito provável: em 1673 foi padrinho um André, filho de João de Paiva, e não se conhece outro André de Paiva dessa idade na freguesia.",
+    "Entra duas vezes na árvore: duas netas são antepassadas."
+   ],
+   "fonte": "Batismos de São Mamede de Infesta, agosto de 1673, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
   },
   "4880": {
    "nome": "Salvador João",
@@ -17760,6 +17933,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Estava a caminho de ser padre",
+   "grau": "Provado",
+   "texto": "Manuel dos Santos, do lugar do Eirado, em São Mamede de Infesta, foi batizado a 24 de abril de 1697. Aos 22 anos, num batizado de agosto de 1719, o padre chama-lhe «clérigo in minoribus»: já tinha as ordens menores, o primeiro passo para ser padre. Não seguiu esse caminho. Casou com Isabel da Silva e, depois de viúvo, com Quitéria de Paiva, em 1745. É desse segundo casamento que descende a bisavó Adelina.",
+   "fonte": "Batismos de São Mamede de Infesta, 24/04/1697 e 27/08/1719; Casamentos de São Mamede de Infesta, 21/01/1745, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
+  },
   {
    "titulo": "Uma dispensa vinda de Roma",
    "grau": "Provado",
