@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais uma geração em Fajões, com um casamento de 1808. Entraram sete antepassados, dois deles de Carregosa.",
   "Ramo do bisavô Joaquim: a família da bisavó dele, Ana Ferreira, era toda de Fajões, em Oliveira de Azeméis. Entraram 12 antepassados novos.",
   "Bisavô Joaquim: apareceram o casamento dos pais da Polónia, em 1871, e o batismo de Ana Luísa, em Touguinhó, em 1816.",
   "Bisavô Joaquim: apareceu o batismo da avó Polónia, em 1874, com os nomes dos quatro avós dela.",
@@ -1439,19 +1440,21 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "142": {
-   "nome": "António de Bastos",
+   "nome": "António de Bastos (ou António Gomes)",
    "notas": [
+    "Casou a 16/05/1808, em Fajões, às oito da manhã. Nesse registo o padre chamou-lhe António Gomes.",
     "Do lugar de Casalmarinho, em Fajões, Oliveira de Azeméis."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "143": {
    "nome": "Ana Maria",
    "notas": [
+    "Casou a 16/05/1808, em Fajões. A irmã Maria tinha casado em 1805.",
     "Do lugar de Casalmarinho, em Fajões. Os pais eram do lugar da Baganha."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "144": {
@@ -2134,11 +2137,12 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "284": {
-   "nome": "Domingos de Bastos",
+   "nome": "Domingos José de Bastos",
    "notas": [
+    "Os pais eram de Azagães, em Carregosa.",
     "Do lugar de Casalmarinho, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "285": {
@@ -2152,17 +2156,19 @@ const DADOS = {
   "286": {
    "nome": "Manuel Francisco",
    "notas": [
+    "Filho de Maria Correia, do lugar da Torre. Os casamentos de duas filhas, em 1805 e em 1808, dizem «avô incerto»: não se sabe quem era o pai dele.",
     "Do lugar da Baganha."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "287": {
    "nome": "Maria Francisca",
    "notas": [
+    "Os pais também eram da Baganha.",
     "Do lugar da Baganha."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "288": {
@@ -3174,6 +3180,62 @@ const DADOS = {
    ],
    "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "568": {
+   "nome": "Pedro Vaz",
+   "notas": [
+    "Do lugar de Azagães, em Carregosa, Oliveira de Azeméis."
+   ],
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
+  },
+  "569": {
+   "nome": "Mariana de Bastos",
+   "notas": [
+    "Do lugar de Azagães, em Carregosa. O apelido Bastos veio dela."
+   ],
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
+  },
+  "570": {
+   "nome": "António Correia",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
+  },
+  "571": {
+   "nome": "Antónia Maria",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
+  },
+  "573": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Do lugar da Torre, em Fajões. Teve o filho Manuel; os registos não dizem quem era o pai."
+   ],
+   "fonte": "Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
+  },
+  "574": {
+   "nome": "José Francisco",
+   "notas": [
+    "Do lugar da Baganha, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
+  },
+  "575": {
+   "nome": "Maria Francisca de Almeida",
+   "notas": [
+    "Do lugar da Baganha, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
   },
   "578": {
    "nome": "Francisco Nogueira",
