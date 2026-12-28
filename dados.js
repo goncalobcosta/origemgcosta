@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: Salvador João e Isabel Francisca casaram em São Pedro Fins a 15/05/1621, no mesmo dia que outros dois casais.",
   "Bisavó Adelina: três casamentos de Rio Tinto, de 1646 e 1647, dão mais uma geração. Um dos noivos veio de São Pedro Fins, na Maia.",
   "Bisavó Adelina: três casamentos de Rio Tinto (1667, 1669 e 1672) dão mais doze lugares na árvore, entre eles António da Silva Toscano, cidadão do Porto.",
   "Bisavó Adelina: três batismos de Rio Tinto (1692, 1694 e 1699) e mais dois antepassados, Salvador Fernandes e Maria João, de Medancelhe.",
@@ -11653,22 +11654,26 @@ const DADOS = {
   },
   "4880": {
    "nome": "Salvador João",
+   "datas": "c. 15/05/1621",
    "notas": [
+    "Casou com a Isabel em São Pedro Fins, a 15/05/1621. No mesmo dia casaram mais dois casais.",
     "Da freguesia de São Pedro Fins, na Maia.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4881": {
    "nome": "Isabel Francisca",
+   "datas": "c. 15/05/1621",
    "notas": [
+    "Casou com o Salvador em São Pedro Fins, a 15/05/1621.",
     "Da freguesia de São Pedro Fins, na Maia.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4882": {
@@ -14672,22 +14677,26 @@ const DADOS = {
   },
   "19652": {
    "nome": "Salvador João",
+   "datas": "c. 15/05/1621",
    "notas": [
+    "Casou com a Isabel em São Pedro Fins, a 15/05/1621. No mesmo dia casaram mais dois casais.",
     "Da freguesia de São Pedro Fins, na Maia.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "19653": {
    "nome": "Isabel Francisca",
+   "datas": "c. 15/05/1621",
    "notas": [
+    "Casou com o Salvador em São Pedro Fins, a 15/05/1621.",
     "Da freguesia de São Pedro Fins, na Maia.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "19654": {
@@ -15428,6 +15437,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Três casamentos no mesmo dia",
+   "grau": "Muito provável",
+   "texto": "A 15 de maio de 1621, o padre Gaspar Vaz casou três pares em São Pedro Fins, na Maia, e juntou-os todos num só registo de poucas linhas. O primeiro era Salvador João e Isabel Francisca. O filho deles, Domingos, foi casar a Rio Tinto em 1647.",
+   "fonte": "Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0be3196edb994ea8a2d54ce2503f4659"
+  },
   {
    "titulo": "A filha de um cidadão do Porto",
    "grau": "Muito provável",
