@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: encontrei as mortes do capitão Manuel Álvares de Sousa (1707) e da mulher, Francisca (1717), e o batismo de Domingas Francisca, de 1635.",
   "Correção: a mulher do escrivão Manuel de Sousa chamava-se Catarina Pereira, e não Ferreira. Quatro batismos de filhos, de 1624 a 1628, e uma história nova.",
   "Avó Maria: mais uma geração dos Seabra, de Requarém de Baixo, com um escrivão dos impostos da Maia e um padre que casou a irmã. A árvore passa a 2010 lugares.",
   "Avós paternos: nove mortes novas em Leça do Balio, de 1626 a 1654, e três histórias. Um pai e um filho Camelo morreram com doze dias de diferença.",
@@ -11831,43 +11832,50 @@ const DADOS = {
   },
   "3234": {
    "nome": "João Barbosa",
+   "datas": "† 11/1721",
    "notas": [
+    "Muito provável: morreu viúvo, em Sanguinhães, em novembro de 1721, com mais de 80 anos, porque tinha casado 64 anos antes. Deixou os bens às filhas.",
     "Casou em Carvalhosa a 23 de dezembro de 1657.",
     "Batizou a filha Domingas em Carvalhosa em outubro de 1672.",
     "Era de Santo Estêvão de Vilela, em Paredes, filho de pais solteiros.",
     "Vivia no lugar de Sanguinhães, em Carvalhosa, Paços de Ferreira. Foi testemunha no casamento da filha Ângela, em 1697.",
     "Encontrei mais duas filhas que casaram em Carvalhosa: Ana em 1699 e Joana em 1714."
    ],
-   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 11/1721 (imagem 46), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3235": {
    "nome": "Domingas Francisca",
-   "datas": "† antes de 03/1714",
+   "datas": "bat. 13/06/1635; † antes de 03/1714",
    "notas": [
+    "Foi batizada em Carvalhosa a 13 de junho de 1635. Casou com 22 anos.",
     "Casou em Carvalhosa a 23 de dezembro de 1657.",
     "Vivia em Carvalhosa, Paços de Ferreira. Já tinha morrido quando a filha Joana casou, em março de 1714."
    ],
-   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Carvalhosa, 13/06/1635 (batismos 1616–1640, imagem 24), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3236": {
    "nome": "Manuel Álvares de Sousa",
+   "datas": "† 19/08/1707",
    "notas": [
+    "Morreu em Cete, Paredes, de morte súbita, a 19 de agosto de 1707. Foi enterrado no mosteiro de Ferreira, onde um filho era pároco. No enterro houve um ofício com 55 padres.",
     "Era capitão e vivia no lugar do Moinho Velho, em Carvalhosa, Paços de Ferreira. A família também viveu em Friamunde, por volta de 1688.",
     "A ligação faz-se pela filha Ana Maria: em 1705 é filha de Manuel Álvares, do Moinho Velho, e em 1708 é irmã de Fernando e do capitão João.",
     "Outras filhas: Maria, batizada em 1683, Mariana e Joana, que casaram em 1704."
    ],
-   "fonte": "Batismos de Carvalhosa, Paços de Ferreira: Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688 (batismos 1641–1703, imagens 64, 71 e 80); Manuel, 25/10/1705, e Manuel, 15/06/1708 (batismos 1703–1738, imagens 11 e 23); casamentos de Mariana, 26/10/1704, e Joana, 23/11/1704 (casamentos 1702–1731, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 19/08/1707 (imagem 5), Arquivo Distrital do Porto; Batismos de Carvalhosa, Paços de Ferreira: Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688 (batismos 1641–1703, imagens 64, 71 e 80); Manuel, 25/10/1705, e Manuel, 15/06/1708 (batismos 1703–1738, imagens 11 e 23); casamentos de Mariana, 26/10/1704, e Joana, 23/11/1704 (casamentos 1702–1731, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/74a5b64f927c4e4abd5bf0bba5dc7a5b"
   },
   "3237": {
    "nome": "Francisca Fernandes de Sousa",
+   "datas": "† 8/06/1717",
    "notas": [
+    "Morreu viúva, no Moinho Velho, a 8 de junho de 1717, sem testamento. Os filhos escolheram enterrá-la na igreja do mosteiro de Ferreira, a mesma do marido.",
     "Muito provável: é a mãe de Ana Maria, irmã de Fernando. O batismo de Fernando ainda não apareceu.",
     "Um irmão ou cunhado, António de Sousa, era abade e foi padrinho da filha Maria em 1683."
    ],
-   "fonte": "Batismos de Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688, Carvalhosa, Paços de Ferreira (batismos 1641–1703, imagens 64, 71 e 80), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 8/06/1717 (imagem 36), Arquivo Distrital do Porto; Batismos de Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688, Carvalhosa, Paços de Ferreira (batismos 1641–1703, imagens 64, 71 e 80), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/74a5b64f927c4e4abd5bf0bba5dc7a5b"
   },
   "3240": {
@@ -15338,10 +15346,11 @@ const DADOS = {
   "6470": {
    "nome": "Gonçalo Francisco",
    "notas": [
+    "Além de Domingas, batizou em Carvalhosa Francisco, em fevereiro de 1626, e Gonçalo, em dezembro de 1630.",
     "Casou em Carvalhosa a 10 de maio de 1625.",
     "Vivia em Sanguinhães, Carvalhosa, Paços de Ferreira. Outro filho, Francisco, casou em novembro de 1654."
    ],
-   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Carvalhosa, 20/02/1626 e 14/12/1630 (batismos 1616–1640, imagens 14 e 19), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "6471": {
@@ -20288,6 +20297,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O capitão que morreu fora de casa",
+   "grau": "Provado",
+   "texto": "O capitão Manuel Álvares de Sousa, do Moinho Velho, morreu de repente em Cete, a 19 de agosto de 1707. Trouxeram-no para o mosteiro de Ferreira, onde o filho era padre. Rezaram por ele 55 padres num só dia. Dez anos depois, os filhos enterraram a mãe, Francisca Fernandes, na mesma igreja, e juntaram 50 padres.",
+   "fonte": "Óbitos de Carvalhosa, Paços de Ferreira, 19/08/1707 e 8/06/1717 (imagens 5 e 36), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5f56adcfbf97475c8d9f9c0c6300eaa8"
+  },
   {
    "titulo": "O padrinho escrivão",
    "grau": "Muito provável",
