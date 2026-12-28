@@ -12537,12 +12537,12 @@ const DADOS = {
   },
   "4191": {
    "nome": "Maria João",
-   "datas": "c. 15/10/1656",
+   "datas": "bat. 09/12/1629; c. 15/10/1656",
    "notas": [
     "De Fraião, em Beiriz. A filha tinha o mesmo nome.",
     "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
    ],
-   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3); Casamentos de Beiriz, 27/09/1683 (imagem 12), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 09/12/1629 (imagem 56); Casamentos de Beiriz, 15/10/1656 (imagem 3); Casamentos de Beiriz, 27/09/1683 (imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4212": {
@@ -14743,9 +14743,9 @@ const DADOS = {
   "8374": {
    "nome": "Gonçalo Fernandes",
    "notas": [
-    "De Beiriz."
+    "Morava em Fraião, em Beiriz. O padre junta-lhe quase sempre uma alcunha abreviada, que parece «Pesqueiro». Batizou ali Andresa em 1644 e Francisca em 1648."
    ],
-   "fonte": "Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 02/12/1644 (imagem 66) e 16/02/1648 (imagem 68); Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8375": {
@@ -14807,19 +14807,19 @@ const DADOS = {
   "8382": {
    "nome": "Domingos João",
    "notas": [
-    "Morador em Fraião, em Beiriz.",
+    "Moradores em Fraião, em Beiriz. Tiveram pelo menos João (1621), Maria (1629), Manuel (1632) e Isabel (1635).",
     "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
    ],
-   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1621 a 1635 (imagens 43, 56, 59 e 61); Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8383": {
    "nome": "Maria Gonçalves",
    "notas": [
-    "Moradora em Fraião, em Beiriz.",
+    "Moradores em Fraião, em Beiriz. Tiveram pelo menos João (1621), Maria (1629), Manuel (1632) e Isabel (1635).",
     "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
    ],
-   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1621 a 1635 (imagens 43, 56, 59 e 61); Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8428": {
