@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: mais 8 mortes em Lustosa, entre 1696 e 1707, a doença que calou os sinos em 1698 e os soldados que não voltaram em 1704.",
   "Ramo do bisavô Luís: as mortes de José Pereira de Castro (1894) e de Maria Joaquina Camelo (1896), avós da trisavó Blandina.",
   "Ramo do bisavô Luís: as datas de morte de 28 antepassados de Lustosa, entre 1712 e 1771, uma antepassada nova, Maria Monteira, e três histórias.",
   "Ramo do bisavô Luís: três datas de morte em Lustosa, entre 1861 e 1873, e a história de quatro irmãos que nunca casaram.",
@@ -8236,10 +8237,12 @@ const DADOS = {
   },
   "1654": {
    "nome": "Serafim Ferreira de Meireles",
+   "datas": "† 23/03/1707",
    "notas": [
+    "Era lavrador. Fez testamento a favor da mulher e dos filhos. O filho Domingos, soldado, tinha morrido em novembro de 1704.",
     "Vivia no lugar de Sequeiros, em Lustosa. Já tinha morrido em janeiro de 1711."
    ],
-   "fonte": "casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "óbito de Serafim Ferreira de Meireles, 23/03/1707, Lustosa, Lousada (óbitos 1690–1709, imagem 47), Arquivo Distrital do Porto; casamento de Francisco Pedro Ferreira e Maria Ferreira Barbosa, 11/01/1711, Lustosa, Lousada (casamentos 1710–1759, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "1655": {
@@ -12072,10 +12075,12 @@ const DADOS = {
   },
   "3266": {
    "nome": "Francisco João Pereira",
+   "datas": "† 8/04/1696",
    "notas": [
+    "Foi sepultado dentro da igreja.",
     "Era mercador e vivia no Pinheiro, em Lustosa. Já tinha morrido em abril de 1708."
    ],
-   "fonte": "casamento de João de Castro e Maria Ferreira, 19/04/1708, Lustosa, Lousada (casamentos 1690–1708, imagem 29), Arquivo Distrital do Porto",
+   "fonte": "óbito de Francisco João Pereira, 8/04/1696, Lustosa, Lousada (óbitos 1690–1709, imagem 15), Arquivo Distrital do Porto; casamento de João de Castro e Maria Ferreira, 19/04/1708, Lustosa, Lousada (casamentos 1690–1708, imagem 29), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "3267": {
@@ -12126,20 +12131,24 @@ const DADOS = {
   },
   "3276": {
    "nome": "Miguel Luís",
+   "datas": "† 10/04/1704",
    "notas": [
+    "Morte muito provável: o registo diz só «Miguel Luís, viúvo», 18 dias depois da morte da mulher de Miguel Luís, da Gandra. Não fez testamento, porque delirou logo no princípio da doença.",
     "Era do lugar da Gandra, em Lustosa. Casou em dezembro de 1672 e já tinha morrido em abril de 1715.",
     "Este casal entra duas vezes na árvore: era pai de Gaspar Luís e de Manuel Luís. As ligações ao casamento de 1672 são muito prováveis: batem os nomes dos dois e o lugar."
    ],
-   "fonte": "casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
+   "fonte": "óbito de Miguel Luís, 10/04/1704, Lustosa, Lousada (óbitos 1690–1709, imagem 40), Arquivo Distrital do Porto; casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b4b9357ea9ef41c7b53658d885daa8b0"
   },
   "3277": {
    "nome": "Maria Francisca",
+   "datas": "† 23/03/1704",
    "notas": [
+    "Morte muito provável: o abade escreveu «Isabel», riscou e pôs outro nome na margem, que parece ser Maria.",
     "Viveu no lugar da Gandra, em Lustosa. Casou em dezembro de 1672.",
     "Este casal entra duas vezes na árvore: era pai de Gaspar Luís e de Manuel Luís. As ligações ao casamento de 1672 são muito prováveis: batem os nomes dos dois e o lugar."
    ],
-   "fonte": "casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
+   "fonte": "óbito da mulher de Miguel Luís, da Gandra, 23/03/1704, Lustosa, Lousada (óbitos 1690–1709, imagem 39), Arquivo Distrital do Porto; casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b4b9357ea9ef41c7b53658d885daa8b0"
   },
   "3278": {
@@ -12226,20 +12235,24 @@ const DADOS = {
   },
   "3286": {
    "nome": "Manuel António",
+   "datas": "† 30/05/1705",
    "notas": [
+    "Morreu viúvo e fez testamento.",
     "Muito provável, tal como o casamento de 1708.",
     "Vivia no lugar do Pinheiro, em Lustosa. Já tinha morrido em dezembro de 1708."
    ],
-   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
+   "fonte": "óbito de Manuel António, 30/05/1705, Lustosa, Lousada (óbitos 1690–1709, imagem 43), Arquivo Distrital do Porto; casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "3287": {
    "nome": "Maria Antónia",
+   "datas": "† 29/12/1703",
    "notas": [
+    "O registo da morte chama-lhe Mariana Antónia. Foi sepultada diante do altar de São Sebastião.",
     "Muito provável, tal como o casamento de 1708.",
     "Vivia no lugar do Pinheiro, em Lustosa. Já tinha morrido em dezembro de 1708."
    ],
-   "fonte": "casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
+   "fonte": "óbito de Mariana Antónia, 29/12/1703, Lustosa, Lousada (óbitos 1690–1709, imagem 39), Arquivo Distrital do Porto; casamento de António João e Maria Antónia, 30/12/1708, Lustosa, Lousada (casamentos 1690–1708, imagens 32 e 33), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "3288": {
@@ -12332,11 +12345,13 @@ const DADOS = {
   },
   "3314": {
    "nome": "Domingos Monteiro",
+   "datas": "† 13/07/1698",
    "notas": [
+    "Morreu na doença que atacou mais de cinquenta pessoas da freguesia no verão de 1698.",
     "Lavrador no lugar do Loureiro, em Lustosa. Já tinha morrido em novembro de 1715.",
     "Entra duas vezes na árvore, porque a família descende de dois dos filhos: Joana, que casou em 1707, e Domingos, que casou em 1715."
    ],
-   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos Monteiro, 13/07/1698, Lustosa, Lousada (óbitos 1690–1709, imagem 22), Arquivo Distrital do Porto; casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "3315": {
@@ -15646,11 +15661,13 @@ const DADOS = {
   },
   "6560": {
    "nome": "Domingos Monteiro",
+   "datas": "† 13/07/1698",
    "notas": [
+    "Morreu na doença que atacou mais de cinquenta pessoas da freguesia no verão de 1698.",
     "Lavrador no lugar do Loureiro, em Lustosa. Já tinha morrido em novembro de 1715.",
     "Entra duas vezes na árvore, porque a família descende de dois dos filhos: Joana, que casou em 1707, e Domingos, que casou em 1715."
    ],
-   "fonte": "casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos Monteiro, 13/07/1698, Lustosa, Lousada (óbitos 1690–1709, imagem 22), Arquivo Distrital do Porto; casamento de Manuel Ferreira e Joana Monteira, 15/10/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); casamento de Domingos Monteiro e Custódia Ferreira de Leão, 30/11/1715, Lustosa, Lousada (casamentos 1710–1759, imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "6561": {
@@ -15704,10 +15721,12 @@ const DADOS = {
   },
   "6566": {
    "nome": "António Ferreira",
+   "datas": "† fevereiro de 1705",
    "notas": [
+    "Era pobre. Tinha doado os bens que possuía à filha Jerónima, solteira.",
     "Vivia no lugar de Penelas, em Lustosa. Já tinha morrido em novembro de 1713."
    ],
-   "fonte": "casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "óbito de António Ferreira, fevereiro de 1705, Lustosa, Lousada (óbitos 1690–1709, imagem 42), Arquivo Distrital do Porto; casamento de Santos Francisco e Serafina Ferreira, 1/11/1713, Lustosa, Lousada (casamentos 1710–1759, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "6567": {
@@ -15720,20 +15739,24 @@ const DADOS = {
   },
   "6576": {
    "nome": "Miguel Luís",
+   "datas": "† 10/04/1704",
    "notas": [
+    "Morte muito provável: o registo diz só «Miguel Luís, viúvo», 18 dias depois da morte da mulher de Miguel Luís, da Gandra. Não fez testamento, porque delirou logo no princípio da doença.",
     "Era do lugar da Gandra, em Lustosa. Casou em dezembro de 1672 e já tinha morrido em abril de 1715.",
     "Este casal entra duas vezes na árvore: era pai de Gaspar Luís e de Manuel Luís. As ligações ao casamento de 1672 são muito prováveis: batem os nomes dos dois e o lugar."
    ],
-   "fonte": "casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
+   "fonte": "óbito de Miguel Luís, 10/04/1704, Lustosa, Lousada (óbitos 1690–1709, imagem 40), Arquivo Distrital do Porto; casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b4b9357ea9ef41c7b53658d885daa8b0"
   },
   "6577": {
    "nome": "Maria Francisca",
+   "datas": "† 23/03/1704",
    "notas": [
+    "Morte muito provável: o abade escreveu «Isabel», riscou e pôs outro nome na margem, que parece ser Maria.",
     "Viveu no lugar da Gandra, em Lustosa. Casou em dezembro de 1672.",
     "Este casal entra duas vezes na árvore: era pai de Gaspar Luís e de Manuel Luís. As ligações ao casamento de 1672 são muito prováveis: batem os nomes dos dois e o lugar."
    ],
-   "fonte": "casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
+   "fonte": "óbito da mulher de Miguel Luís, da Gandra, 23/03/1704, Lustosa, Lousada (óbitos 1690–1709, imagem 39), Arquivo Distrital do Porto; casamento de Miguel Luís e Maria Francisca, dezembro de 1672, Lustosa, Lousada (casamentos 1663–1690, imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b4b9357ea9ef41c7b53658d885daa8b0"
   },
   "6578": {
@@ -20516,6 +20539,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Os soldados que não voltaram",
+   "grau": "Provado",
+   "texto": "Em novembro de 1704, em plena Guerra da Sucessão de Espanha, o abade de Lustosa registou a morte de três rapazes: Domingos, soldado, filho de Serafim Ferreira de Meireles; João, soldado, enterrado em Amarante; e Manuel, que morreu em Palmela. A notícia deste veio pelo pai, Serafim Ferreira, do Canto. Os dois Serafins são teus antepassados. Outro filho do Canto, também Manuel, casou em 1707 e é dele que a família descende.",
+   "fonte": "óbitos de novembro de 1704, Lustosa, Lousada (óbitos 1690–1709, imagem 41), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3e80751542344e0d89fa46ce717f2156"
+  },
+  {
+   "titulo": "A doença que calou os sinos",
+   "grau": "Provado",
+   "texto": "Domingos Monteiro, do lugar do Loureiro, em Lustosa, morreu a 13 de julho de 1698. O abade escreveu que o sino não tocou, para não afligir os outros doentes do mesmo mal: eram mais de cinquenta na freguesia. Não disse que doença era.",
+   "fonte": "óbito de Domingos Monteiro, 13/07/1698, Lustosa, Lousada (óbitos 1690–1709, imagem 22), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3e80751542344e0d89fa46ce717f2156"
+  },
   {
    "titulo": "Sessenta anos casados, dez dias separados",
    "grau": "Provado",
