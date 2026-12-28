@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Figueiras, Lousada, a terra dos Beça: datas de morte de 11 antepassados do bisavô Luís, de 1700 a 1900, e três histórias da Casa da Quintã e do Moinho.",
   "Ramo do bisavô Luís, Raimonda: a data da morte de 17 antepassados, entre 1673 e 1853, e quatro histórias. Entre elas, a Casa da Velha, um casal com mais de 60 anos de casados e uma herança esperada do Brasil.",
   "Ramo do bisavô Luís: a morte de Tomé Pereira, em 1669, e as notícias do Brasil que chegavam a Lustosa.",
   "Ramo do bisavô Luís: mais 8 mortes em Lustosa, entre 1696 e 1707, a doença que calou os sinos em 1698 e os soldados que não voltaram em 1704.",
@@ -990,13 +991,14 @@ const DADOS = {
   },
   "51": {
    "nome": "Emília Pereira de Castro",
-   "datas": "cerca de 1849",
+   "datas": "cerca de 1849; † 22 ou 23/12/1891",
    "notas": [
+    "Morreu na Quintã às oito da noite, com cerca de 42 anos (o padre escreveu 47). O dia está emendado no registo. A filha Blandina tinha 4 anos.",
     "Um irmão, Constantino, morreu a 4 de janeiro de 1856.",
     "Vivia no lugar do Pinheiro, em Lustosa.",
     "Era de Lustosa, Lousada, e foi lá que casou."
    ],
-   "fonte": "óbito de Constantino, 4/01/1856, Lustosa, Lousada (óbitos 1846–1859, imagem 29), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 22 ou 23/12/1891 (óbitos de 1891, imagem 5), Arquivo Distrital do Porto; óbito de Constantino, 4/01/1856, Lustosa, Lousada (óbitos 1846–1859, imagem 29), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "52": {
@@ -1351,18 +1353,22 @@ const DADOS = {
   },
   "100": {
    "nome": "João de Beça Nunes Coelho Torres",
+   "datas": "† 15/09/1900",
    "notas": [
+    "Morreu na Casa da Quintã às dez da manhã, com 81 anos, viúvo. Era proprietário e não fez testamento.",
     "Era de Figueiras, Lousada. Casou em Raimonda, Paços de Ferreira, a 11 de outubro de 1841."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 15/09/1900 (óbitos de 1897 a 1908, imagem 13), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "101": {
    "nome": "Francisca Rodrigues Camelo",
+   "datas": "† 5/04/1893",
    "notas": [
+    "Morreu na Casa da Quintã às sete da tarde, com 74 anos. Foi sepultada dentro da igreja, «por não haver cemitério».",
     "Era do lugar de Rosende, em Raimonda. Quem a casou foi o irmão, o padre Paulino José Álvares Pinheiro."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 5/04/1893 (óbitos de 1893, imagens 3 e 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "102": {
@@ -2004,21 +2010,25 @@ const DADOS = {
   },
   "200": {
    "nome": "João de Beça Nunes",
+   "datas": "† 14/04/1844",
    "notas": [
+    "Morreu viúvo, na Casa da Quintã. No testamento pediu mais de 200 missas e mandou dar um carro de milho aos pobres da freguesia.",
     "Casou em Penamaior, Paços de Ferreira, na tarde de 22 de novembro de 1800.",
     "Vivia no lugar da Quintã, em Figueiras, como o pai.",
     "Era de Figueiras, Lousada."
    ],
-   "fonte": "Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 14/04/1844 (óbitos de 1797 a 1849, imagem 32), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
   },
   "201": {
    "nome": "Maria Josefa Coelho Torres",
+   "datas": "† 23/09/1840",
    "notas": [
+    "Deixou em testamento 200 missas por ela e 50 pelos pais, 25 por cada um.",
     "Era filha de um alferes e neta de um capitão. O apelido Torres vem da mãe.",
-    "Era de Penamaior, Paços de Ferreira. Já tinha morrido em 1841."
+    "Era de Penamaior, Paços de Ferreira."
    ],
-   "fonte": "Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 23/09/1840 (óbitos de 1797 a 1849, imagem 29), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
   },
   "202": {
@@ -3064,12 +3074,14 @@ const DADOS = {
   },
   "401": {
    "nome": "Ana Maria Nunes",
+   "datas": "† 31/01/1805",
    "notas": [
+    "Morreu viúva, na Quintã, com 68 anos. Deixou missas por si, pelos pais e pela madrinha, Mariana Nunes.",
     "Nasceu a 1 de maio de 1736, na aldeia do Cárcere, em Casais. Casou com 21 anos.",
     "Casou a 5 de junho de 1757 com Manuel de Beça Nunes. Era do lugar do Cárcere, em Casais.",
     "Era de Casais, Lousada."
    ],
-   "fonte": "Batismo em Casais, Lousada, 6/05/1736 (batismos de 1731 a 1748, imagem 8), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 31/01/1805 (óbitos de 1797 a 1849, imagens 6 e 7), Arquivo Distrital do Porto; Batismo em Casais, Lousada, 6/05/1736 (batismos de 1731 a 1748, imagem 8), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 5/06/1757 (casamentos de 1731 a 1780, imagem 20), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
   },
   "402": {
@@ -4890,11 +4902,13 @@ const DADOS = {
   },
   "801": {
    "nome": "Maria Nunes",
+   "datas": "† 16/09/1755",
    "notas": [
+    "Fez testamento de viva voz, diante de testemunhas. Deixou dez mil réis à filha Maria e o resto aos filhos Manuel e Matias.",
     "Casou a 31/05/1717 com Manuel de Bessa, seu parente. Os pais já tinham morrido. Uma filha, também Maria, casou a 26/11/1754.",
     "Era de Figueiras, Lousada."
    ],
-   "fonte": "Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 16/09/1755 (óbitos de 1696 a 1780, imagem 53), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
   },
   "802": {
@@ -7831,10 +7845,12 @@ const DADOS = {
   },
   "1600": {
    "nome": "Manuel de Bessa",
+   "datas": "† 2/04/1714",
    "notas": [
+    "Fez testamento. O filho Manuel ficou encarregado das missas.",
     "Vivia no lugar da Quintã, em Figueiras. Já tinha morrido em 1717."
    ],
-   "fonte": "Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 2/04/1714 (óbitos de 1696 a 1780, imagem 18), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/68aed3fcdfd3452d830c82d592709b3d"
   },
   "1601": {
@@ -7847,20 +7863,24 @@ const DADOS = {
   },
   "1602": {
    "nome": "Pedro Freire",
+   "datas": "† 1/01/1700",
    "notas": [
+    "Morreu de repente no primeiro dia do ano. Foram 18 padres ao ofício.",
     "Casou em setembro de 1684 com Catarina Nunes. Este registo confirma o apelido Freire e que veio de Alvarenga.",
     "Vivia no lugar do Moinho, em Figueiras, e já tinha morrido em 1717. O casamento de uma neta, em 1754, chama-lhe Pedro Fernandes e diz que era de Alvarenga."
    ],
-   "fonte": "Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 1/01/1700 (óbitos de 1696 a 1780, imagem 5), Arquivo Distrital do Porto; Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/68aed3fcdfd3452d830c82d592709b3d"
   },
   "1603": {
    "nome": "Catarina Nunes",
+   "datas": "† setembro de 1706",
    "notas": [
+    "Morreu viúva. A página está muito manchada de tinta e o dia não é seguro (parece 9).",
     "Casou em setembro de 1684 com Pedro Freire. A irmã Isabel casou a 24/05/1688 com João de Magalhães, de Nevogilde.",
     "Natural de Figueiras. Vivia no lugar do Moinho e já tinha morrido em 1717. Tem o mesmo nome da mãe do genro, mas é outra pessoa."
    ],
-   "fonte": "Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, setembro de 1706 (óbitos de 1696 a 1780, imagem 12), Arquivo Distrital do Porto; Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto; Casamentos em Figueiras, Lousada, 31/05/1717 e 26/11/1754 (casamentos de 1702 a 1774, imagens 25, 26, 56 e 57), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/68aed3fcdfd3452d830c82d592709b3d"
   },
   "1604": {
@@ -11875,10 +11895,12 @@ const DADOS = {
   },
   "3207": {
    "nome": "Isabel Nunes",
+   "datas": "† 26/08/1710 (muito provável)",
    "notas": [
+    "A morte é muito provável, mas não certa: o registo é de Isabel Nunes, viúva de Matias António, do lugar do Pombal, e não do Moinho. O padre Matias Nunes, irmão da filha Catarina, vivia no Pombal.",
     "Vivia no lugar do Moinho, em Figueiras."
    ],
-   "fonte": "Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Figueiras, Lousada, 26/08/1710 (óbitos de 1696 a 1780, imagem 16), Arquivo Distrital do Porto; Casamento em Figueiras, Lousada, setembro de 1684 (casamentos de 1588 a 1701, imagem 42), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5b126d71568b408db72f3acb5188decc"
   },
   "3208": {
@@ -20577,6 +20599,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Nove anos de lutos na Casa da Quintã",
+   "grau": "Provado",
+   "texto": "Emília Pereira de Castro morreu em dezembro de 1891, com cerca de 42 anos, e deixou a Blandina com 4. A sogra, Francisca, morreu em 1893. O filho João morreu em maio de 1899, ainda criança, e o avô João de Beça em setembro de 1900, com 81 anos.",
+   "fonte": "Óbitos de Figueiras, Lousada: 1891, imagem 5; 1893, imagens 3 e 4; 1897 a 1908, imagens 10 e 13, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f6de05e1dbb945168306b024e69bcc3f"
+  },
+  {
+   "titulo": "Morreu no primeiro dia de 1700",
+   "grau": "Provado",
+   "texto": "Pedro Freire, do lugar do Moinho, em Figueiras, morreu «de morte apressada» a 1 de janeiro de 1700. Não houve tempo para os sacramentos nem para um testamento, mas o cunhado, o padre Matias Nunes, ainda o absolveu.",
+   "fonte": "Óbitos de Figueiras, Lousada, 1696 a 1780, imagem 5, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e98a5202bc8c4b028ec134a2c2d00cd5"
+  },
+  {
+   "titulo": "Um carro de milho para os pobres",
+   "grau": "Provado",
+   "texto": "João de Beça Nunes, da Casa da Quintã, em Figueiras, morreu a 14 de abril de 1844. Mandou repartir um carro de milho pelos pobres da freguesia até oito dias depois da morte, e nesse dia os pobres deviam ouvir uma missa. Quis ir vestido com o hábito de São Francisco, num caixão simples. É antepassado do bisavô Luís.",
+   "fonte": "Óbitos de Figueiras, Lousada, 1797 a 1849, imagem 32, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/57e61db5a6124b758e800395288a82cb"
+  },
   {
    "titulo": "À espera da herança do Brasil",
    "grau": "Provado",
