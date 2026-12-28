@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do Luís, em Carvalhosa: mais 7 pessoas, entre elas um reitor, Brás Ferreira, e o filho mercador. Quatro histórias novas dos anos de 1665 a 1706.",
   "Bisavô Luís, em Carvalhosa: as mortes de Diogo Pinheiro (1722) e de Catarina João (1724), um casamento que precisou de licença do Papa e a história de Isabel, escrava no Moinho Velho.",
   "Ramo do bisavô Luís: encontrei as mortes do capitão Manuel Álvares de Sousa (1707) e da mulher, Francisca (1717), e o batismo de Domingas Francisca, de 1635.",
   "Correção: a mulher do escrivão Manuel de Sousa chamava-se Catarina Pereira, e não Ferreira. Quatro batismos de filhos, de 1624 a 1628, e uma história nova.",
@@ -7933,11 +7934,12 @@ const DADOS = {
   },
   "1619": {
    "nome": "Catarina Pinheira",
-   "datas": "† antes de 10/1732",
+   "datas": "bat. 31/07/1680; † 2/10/1706",
    "notas": [
+    "Foi batizada em Carvalhosa a 31 de julho de 1680. Morreu solteira, aos 26 anos, a 2 de outubro de 1706, quando a filha Maria tinha cerca de um ano. O padre chamou-lhe «filha do Nabeiro».",
     "Era solteira e vivia no lugar de Aldozinde, em Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Carvalhosa, 31/07/1680 (batismos 1641–1703, imagem 60), Arquivo Distrital do Porto; Óbitos de Carvalhosa, 2/10/1706 (óbitos 1641–1707, imagem 76), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1620": {
@@ -11854,25 +11856,27 @@ const DADOS = {
   },
   "3235": {
    "nome": "Domingas Francisca",
-   "datas": "bat. 13/06/1635; † antes de 03/1714",
+   "datas": "bat. 13/06/1635; † 12/07/1706",
    "notas": [
+    "Morreu a 12 de julho de 1706, sem testamento. Foi enterrada junto ao altar de São Miguel, com um ofício de 11 padres.",
     "Foi batizada em Carvalhosa a 13 de junho de 1635. Casou com 22 anos.",
     "Casou em Carvalhosa a 23 de dezembro de 1657.",
     "Vivia em Carvalhosa, Paços de Ferreira. Já tinha morrido quando a filha Joana casou, em março de 1714."
    ],
-   "fonte": "Batismos de Carvalhosa, 13/06/1635 (batismos 1616–1640, imagem 24), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 12/07/1706 (óbitos 1641–1707, imagem 76), Arquivo Distrital do Porto; Batismos de Carvalhosa, 13/06/1635 (batismos 1616–1640, imagem 24), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3236": {
    "nome": "Manuel Álvares de Sousa",
    "datas": "† 19/08/1707",
    "notas": [
+    "Tinha uma escrava, Guiomar, que morreu em junho de 1686.",
     "Morreu em Cete, Paredes, de morte súbita, a 19 de agosto de 1707. Foi enterrado no mosteiro de Ferreira, onde um filho era pároco. No enterro houve um ofício com 55 padres.",
     "Era capitão e vivia no lugar do Moinho Velho, em Carvalhosa, Paços de Ferreira. A família também viveu em Friamunde, por volta de 1688.",
     "A ligação faz-se pela filha Ana Maria: em 1705 é filha de Manuel Álvares, do Moinho Velho, e em 1708 é irmã de Fernando e do capitão João.",
     "Outras filhas: Maria, batizada em 1683, Mariana e Joana, que casaram em 1704."
    ],
-   "fonte": "Óbitos de Carvalhosa, 19/08/1707 (imagem 5), Arquivo Distrital do Porto; Batismos de Carvalhosa, Paços de Ferreira: Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688 (batismos 1641–1703, imagens 64, 71 e 80); Manuel, 25/10/1705, e Manuel, 15/06/1708 (batismos 1703–1738, imagens 11 e 23); casamentos de Mariana, 26/10/1704, e Joana, 23/11/1704 (casamentos 1702–1731, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 06/1686 (óbitos 1641–1707, imagem 38), Arquivo Distrital do Porto; Óbitos de Carvalhosa, 19/08/1707 (imagem 5), Arquivo Distrital do Porto; Batismos de Carvalhosa, Paços de Ferreira: Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688 (batismos 1641–1703, imagens 64, 71 e 80); Manuel, 25/10/1705, e Manuel, 15/06/1708 (batismos 1703–1738, imagens 11 e 23); casamentos de Mariana, 26/10/1704, e Joana, 23/11/1704 (casamentos 1702–1731, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/74a5b64f927c4e4abd5bf0bba5dc7a5b"
   },
   "3237": {
@@ -11885,6 +11889,27 @@ const DADOS = {
    ],
    "fonte": "Óbitos de Carvalhosa, 8/06/1717 (imagem 36), Arquivo Distrital do Porto; Batismos de Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688, Carvalhosa, Paços de Ferreira (batismos 1641–1703, imagens 64, 71 e 80), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/74a5b64f927c4e4abd5bf0bba5dc7a5b"
+  },
+  "3238": {
+   "nome": "António Ferreira",
+   "datas": "† 4/08/1689",
+   "notas": [
+    "Era mercador e vivia em Aldozinde, Carvalhosa, Paços de Ferreira. Tinha a alcunha de «o Nabeiro».",
+    "Era filho de Brás Ferreira, reitor de São Pedro Fins de Ferreira, e de uma mulher solteira.",
+    "Casou três vezes: com Madalena João, de Lamoso, com Maria Antónia, a 2 de dezembro de 1665, e com Maria Pinheira, em 1672.",
+    "Morreu a 4 de agosto de 1689, com um ofício de 10 padres."
+   ],
+   "fonte": "Óbitos de Carvalhosa, 4/08/1689 (óbitos 1641–1707, imagem 42), Arquivo Distrital do Porto; Casamento de António Ferreira e Maria Antónia, Carvalhosa, 2/12/1665 (casamentos 1641–1702, imagem 25), Arquivo Distrital do Porto; Casamento de António Ferreira e Maria Pinheira, Carvalhosa, 30/06 ou 30/07/1672 (casamentos 1641–1702, imagem 31), Arquivo Distrital do Porto; Batismos de Carvalhosa, 31/07/1680 (batismos 1641–1703, imagem 60), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "3239": {
+   "nome": "Maria Pinheira",
+   "notas": [
+    "Casou em Carvalhosa no dia 30 de junho ou de julho de 1672; o mês lê-se mal. Era de Real.",
+    "Além de Catarina, batizou Manuel, a 27 de maio de 1674."
+   ],
+   "fonte": "Casamento de António Ferreira e Maria Pinheira, Carvalhosa, 30/06 ou 30/07/1672 (casamentos 1641–1702, imagem 31), Arquivo Distrital do Porto; Batismos de Carvalhosa, 27/05/1674 e 31/07/1680 (batismos 1641–1703, imagens 51 e 60), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3240": {
    "nome": "João Martins",
@@ -15353,21 +15378,71 @@ const DADOS = {
   },
   "6470": {
    "nome": "Gonçalo Francisco",
+   "datas": "† 9/03/1678",
    "notas": [
+    "Muito provável: morreu a 9 de março de 1678, sem testamento, e foi enterrado na igreja de Carvalhosa.",
     "Além de Domingas, batizou em Carvalhosa Francisco, em fevereiro de 1626, e Gonçalo, em dezembro de 1630.",
     "Casou em Carvalhosa a 10 de maio de 1625.",
     "Vivia em Sanguinhães, Carvalhosa, Paços de Ferreira. Outro filho, Francisco, casou em novembro de 1654."
    ],
-   "fonte": "Batismos de Carvalhosa, 20/02/1626 e 14/12/1630 (batismos 1616–1640, imagens 14 e 19), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 9/03/1678 (óbitos 1641–1707, imagem 31), Arquivo Distrital do Porto; Batismos de Carvalhosa, 20/02/1626 e 14/12/1630 (batismos 1616–1640, imagens 14 e 19), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "6471": {
    "nome": "Marta Gonçalves",
+   "datas": "† 9/12/1669",
    "notas": [
+    "Morreu a 9 de dezembro de 1669, sem testamento. O registo diz que era pobre, mas teve um ofício de 10 padres.",
     "Casou em Carvalhosa a 10 de maio de 1625.",
     "Vivia em Sanguinhães, Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 9/12/1669 (óbitos 1641–1707, imagem 24), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "6475": {
+   "nome": "Isabel Borges",
+   "datas": "† 6/06/1689",
+   "notas": [
+    "Vivia no Moinho Velho, em Carvalhosa, com a filha e o genro, o capitão Manuel Álvares.",
+    "Morreu a 6 de junho de 1689, com todos os sacramentos. Fez testamento, deixou herdeiros a filha e o genro e teve um ofício de 16 padres."
+   ],
+   "fonte": "Óbitos de Carvalhosa, 6/06/1689 (óbitos 1641–1707, imagem 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/41ba5d5326b2403ba6ef8b3c195e2b17"
+  },
+  "6476": {
+   "nome": "Brás Ferreira",
+   "datas": "† antes de 12/1665",
+   "notas": [
+    "Era padre: reitor de São Pedro Fins de Ferreira, hoje em Paços de Ferreira.",
+    "Teve um filho, António, de uma mulher solteira da mesma freguesia. Os dois já tinham morrido em dezembro de 1665."
+   ],
+   "fonte": "Casamento de António Ferreira e Maria Antónia, Carvalhosa, 2/12/1665 (casamentos 1641–1702, imagem 25), Arquivo Distrital do Porto; Casamento de António Ferreira e Maria Pinheira, Carvalhosa, 30/06 ou 30/07/1672 (casamentos 1641–1702, imagem 31), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "6477": {
+   "nome": "… Gonçalves",
+   "datas": "† antes de 12/1665",
+   "notas": [
+    "O nome próprio não é certo: o registo de 1665 parece dizer Isabel e o de 1672 Catarina.",
+    "Era solteira e da freguesia de São Pedro Fins de Ferreira."
+   ],
+   "fonte": "Casamento de António Ferreira e Maria Antónia, Carvalhosa, 2/12/1665 (casamentos 1641–1702, imagem 25), Arquivo Distrital do Porto; Casamento de António Ferreira e Maria Pinheira, Carvalhosa, 30/06 ou 30/07/1672 (casamentos 1641–1702, imagem 31), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "6478": {
+   "nome": "Domingos Fernandes",
+   "notas": [
+    "Vivia em Real. O apelido está abreviado; a leitura Fernandes é muito provável."
+   ],
+   "fonte": "Casamento de António Ferreira e Maria Pinheira, Carvalhosa, 30/06 ou 30/07/1672 (casamentos 1641–1702, imagem 31), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "6479": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Vivia em Real."
+   ],
+   "fonte": "Casamento de António Ferreira e Maria Pinheira, Carvalhosa, 30/06 ou 30/07/1672 (casamentos 1641–1702, imagem 31), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "6492": {
@@ -17823,19 +17898,23 @@ const DADOS = {
   },
   "12940": {
    "nome": "Amador Francisco",
+   "datas": "† 1/06/1644",
    "notas": [
+    "Muito provável: morreu viúvo e pobre a 1 de junho de 1644. Os filhos mandaram-lhe fazer um ofício de 5 padres.",
     "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira.",
     "Outro filho, João, casou a 1 de setembro de 1631."
    ],
-   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 1/06/1644 (óbitos 1641–1707, imagem 5), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7a49bc3beca3439095c9523377b8a2ef"
   },
   "12941": {
    "nome": "Maria Gonçalves",
+   "datas": "† antes de 06/1644",
    "notas": [
+    "Muito provável: já tinha morrido em junho de 1644, quando o marido morreu viúvo.",
     "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Carvalhosa, 1/06/1644 (óbitos 1641–1707, imagem 5), Arquivo Distrital do Porto; Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7a49bc3beca3439095c9523377b8a2ef"
   },
   "12942": {
@@ -20305,6 +20384,34 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Guiomar, a outra escrava do Moinho Velho",
+   "grau": "Provado",
+   "texto": "Guiomar era escrava do capitão Manuel Álvares e morreu em junho de 1686. Só recebeu a penitência. O senhor mandou dizer uma missa e deu 400 réis de oferta; o filho dele, António, teve ofícios de 18 e de 30 padres.",
+   "fonte": "Óbitos de Carvalhosa, 06/1686 (óbitos 1641–1707, imagem 38), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/41ba5d5326b2403ba6ef8b3c195e2b17"
+  },
+  {
+   "titulo": "Morto na tarde de Natal",
+   "grau": "Provado",
+   "texto": "António Álvares de Sousa, clérigo e irmão do Doutor Fernando, morreu no Moinho Velho a 25 de dezembro de 1704. O padre foi chamado à pressa, mas chegou tarde. Foi enterrado na capela-mor e teve ofícios de 18 e de 30 padres.",
+   "fonte": "Óbitos de Carvalhosa, 25/12/1704 (óbitos 1641–1707, imagem 70), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/41ba5d5326b2403ba6ef8b3c195e2b17"
+  },
+  {
+   "titulo": "Catarina morreu com a filha de um ano",
+   "grau": "Provado",
+   "texto": "Catarina Pinheira, solteira, de Aldozinde, teve uma filha do Doutor Fernando Álvares de Sousa. Morreu a 2 de outubro de 1706, aos 26 anos, quando Maria tinha cerca de um ano. Maria cresceu e casou em 1732 com licença do Papa.",
+   "fonte": "Óbitos de Carvalhosa, 2/10/1706 (óbitos 1641–1707, imagem 76), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/41ba5d5326b2403ba6ef8b3c195e2b17"
+  },
+  {
+   "titulo": "O mercador que era filho do reitor",
+   "grau": "Provado",
+   "texto": "António Ferreira, «o Nabeiro», mercador em Aldozinde, Carvalhosa, era filho de Brás Ferreira, reitor de São Pedro Fins de Ferreira, e de uma mulher solteira. O padre escreveu-o às claras no casamento de 1665. Casou três vezes e morreu em 1689.",
+   "fonte": "Casamento de António Ferreira e Maria Antónia, Carvalhosa, 2/12/1665 (casamentos 1641–1702, imagem 25), Arquivo Distrital do Porto; Óbitos de Carvalhosa, 4/08/1689 (óbitos 1641–1707, imagem 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
   {
    "titulo": "Casar só com licença do Papa",
    "grau": "Provado",
