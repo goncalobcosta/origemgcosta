@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: Maria Martins nasceu em Beiriz a 4 de janeiro de 1676. E já se sabem as idades dos irmãos que morreram longe: o Domingos, carpinteiro na Baía, tinha 21 anos.",
   "Bisavô Joaquim: Manuel João, de Fraião, em Beiriz, foi batizado a 9 de janeiro de 1661.",
   "Bisavô Joaquim: apareceu o batismo de Manuel João, em Amorim, a 15 de fevereiro de 1683. A família de Fraião, em Beiriz, fica confirmada.",
   "Bisavô Joaquim: quatro irmãos de um antepassado de Beiriz morreram entre 1695 e 1697, um deles em Moçambique, depois de a nau em que voltava da Índia naufragar.",
@@ -5406,12 +5407,13 @@ const DADOS = {
   },
   "1039": {
    "nome": "Maria Martins",
-   "datas": "c. 19/01/1699",
+   "datas": "n. 04/01/1676; c. 19/01/1699",
    "notas": [
+    "Nasceu em Paredes, Beiriz, a 4 de janeiro de 1676, e foi batizada dois dias depois. Casou com 23 anos.",
     "Era do lugar de Paredes, em Beiriz. Quando casou, em 1699, o pai já tinha morrido.",
     "Do lugar de Amorim. Casou três filhas: Maria em 1729, Petronila em 1733 e Teresa em 1737."
    ],
-   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 06/01/1676, Arquivo Distrital do Porto; Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1120": {
@@ -8488,19 +8490,21 @@ const DADOS = {
    "nome": "Domingos Fernandes, o Novo",
    "datas": "c. 01/08/1673",
    "notas": [
+    "Batizou em Beiriz o Manuel (10/06/1673), o Domingos (1674), a Maria (1676), o Sebastião (1678), o João (1681) e o Luís (1685).",
     "Muito provável: morreu a 21/12/1687. O padre chama-lhe «Domingos Fernandes o novo, de Paredes», como no casamento.",
     "Do lugar de Paredes, em Beiriz. Casou na missa da paróquia, a 1 de agosto de 1673. Já tinha morrido em janeiro de 1699."
    ],
-   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1664 a 1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2079": {
    "nome": "Domingas Martins",
    "datas": "c. 01/08/1673",
    "notas": [
+    "O primeiro filho de Domingos, Manuel, foi batizado sete semanas antes do casamento. O registo não diz quem era a mãe; a madrinha foi Maria André, mãe da Domingas.",
     "Do lugar de Paredes, em Beiriz. Em 1712, já viúva, mandou uma filha ser madrinha da neta Petronila."
    ],
-   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1664 a 1685, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2244": {
@@ -11443,24 +11447,26 @@ const DADOS = {
    "nome": "Pedro Fernandes",
    "datas": "c. 01/07/1657",
    "notas": [
+    "Teve pelo menos onze filhos, batizados em Beiriz entre 1659 e 1678: Maria, Manuel, Bento, António, Domingas, Pedro, Ângela, Joaquim, Águeda, Domingos e Luís.",
     "Batizou em Beiriz a Maria (1659), o Manuel (1661) e o Bento (1662).",
     "Em 1685, uma filha dele, de Fraião, foi madrinha de uma filha de Bento João, em Amorim. É o que liga esta família à de Fraião.",
     "Vivia na aldeia de Fraião, em Beiriz. Muito provável: morreu a 06/09/1703, sem testamento, e foi enterrado no adro da igreja.",
     "Entre 1695 e 1697 chegou-lhe a notícia da morte de quatro filhos: um em Moçambique, dois na Baía, no Brasil, e um em casa.",
     "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
    ],
-   "fonte": "Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4137": {
    "nome": "Francisca Martins",
    "datas": "c. 01/07/1657",
    "notas": [
+    "Teve pelo menos onze filhos, batizados em Beiriz entre 1659 e 1678: Maria, Manuel, Bento, António, Domingas, Pedro, Ângela, Joaquim, Águeda, Domingos e Luís.",
     "Batizou em Beiriz a Maria (1659), o Manuel (1661) e o Bento (1662).",
-    "Vivia na aldeia de Fraião, em Beiriz. Teve pelo menos seis filhos; perdeu quatro entre 1695 e 1697.",
+    "Vivia na aldeia de Fraião, em Beiriz. Perdeu quatro filhos entre 1695 e 1697.",
     "Vivia em Beiriz."
    ],
-   "fonte": "Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4138": {
@@ -11528,9 +11534,11 @@ const DADOS = {
   "4159": {
    "nome": "Maria André",
    "notas": [
+    "Enviuvou e voltou a casar, com João Fernandes, também de Paredes: em 1672 o padre fala do «seu primeiro marido». Teve dele pelo menos uma filha, Pascoa.",
+    "Muito provável: morreu a 28/05/1694, sem testamento. O padre chama-lhe «mulher de João Fernandes, de Paredes».",
     "Do lugar de Paredes, em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 06/09/1672 e 20/11/1681, Arquivo Distrital do Porto; Óbitos de Beiriz, 28/05/1694, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4522": {
@@ -15782,7 +15790,7 @@ const DADOS = {
   {
    "titulo": "O irmão que naufragou ao voltar da Índia",
    "grau": "Documentado",
-   "texto": "Em novembro de 1696, o abade de Beiriz recebeu uma carta. Joaquim, solteiro, filho de Pedro Fernandes e Francisca Martins, da aldeia de Fraião, vinha da Índia no ano anterior, na nau Nossa Senhora da Conceição, quando ela se afundou junto ao cabo Delgado, em Moçambique. Toda a gente se salvou. Joaquim ficou lá a trabalhar e lá morreu; muitos outros ficaram no hospital da terra. Ao mesmo tempo chegou uma certidão do Brasil: o irmão Domingos, carpinteiro, tinha morrido a 11 de outubro de 1695 no hospital da Baía. Em abril de 1697 morreu outro irmão, Pedro, em casa, e em maio soube-se que António morrera também na Baía. Eram irmãos do nosso Manuel João. A ligação confirma-se em Amorim: em 1685, uma filha de Pedro Fernandes, de Fraião, foi madrinha da filha de outro irmão, Bento.",
+   "texto": "Em novembro de 1696, o abade de Beiriz recebeu uma carta. Joaquim, solteiro, filho de Pedro Fernandes e Francisca Martins, da aldeia de Fraião, vinha da Índia no ano anterior, na nau Nossa Senhora da Conceição, quando ela se afundou junto ao cabo Delgado, em Moçambique. Toda a gente se salvou. Joaquim, que teria 24 anos, ficou lá a trabalhar e lá morreu; muitos outros ficaram no hospital da terra. Ao mesmo tempo chegou uma certidão do Brasil: o irmão Domingos, carpinteiro, tinha morrido a 11 de outubro de 1695 no hospital da Baía, com 21 anos. Em abril de 1697 morreu outro irmão, Pedro, em casa, com 29, e em maio soube-se que António, nascido em 1664, morrera também na Baía. As idades vêm dos batismos. Eram irmãos do nosso Manuel João. A ligação confirma-se em Amorim: em 1685, uma filha de Pedro Fernandes, de Fraião, foi madrinha da filha de outro irmão, Bento.",
    "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7677f811590b421fa8f3a2b9100a30fc"
   },
