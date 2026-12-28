@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: o casamento de Fernando Ferreira da Costa, em 1752, dá mais oito antepassados, de Rio Tinto e de Várzea do Douro.",
   "Bisavó Adelina: em Ermesinde, dois casamentos de 1709 e 1712 dão oito antepassados novos.",
   "Bisavó Adelina: o casamento de José Fernandes Camarão, em 1769, dá mais oito antepassados, de Rio Tinto, Ermesinde e Valongo.",
   "Bisavó Adelina: apareceu o casamento de Manuel Ferreira com Maria Francisca, em 1816, e com ele doze antepassados novos de Rio Tinto, Ermesinde e Bem-Viver.",
@@ -2376,21 +2377,25 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "304": {
-   "nome": "Fernando Ferreira",
+   "nome": "Fernando Ferreira da Costa",
+   "datas": "c. 27/09/1752",
    "notas": [
-    "Vivia na Lourinha, em Rio Tinto, Gondomar. Os pais eram do concelho de Bem-Viver.",
+    "Casou com a Maria em Rio Tinto, a 27/09/1752.",
+    "Vivia na Lourinha, em Rio Tinto, Gondomar. Nasceu em São Martinho de Várzea do Douro, hoje no Marco de Canaveses, e passou por São Cosme de Gondomar antes de casar.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "305": {
    "nome": "Maria da Silva",
+   "datas": "c. 27/09/1752",
    "notas": [
+    "Casou com o Fernando em Rio Tinto, a 27/09/1752.",
     "Vivia na Lourinha, em Rio Tinto. Num batismo de 1796 aparece como Maria Ferreira.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "306": {
@@ -3769,19 +3774,19 @@ const DADOS = {
   "608": {
    "nome": "Francisco Gomes",
    "notas": [
-    "Era de Vitetos, no concelho de Bem-Viver. O nome da freguesia lê-se «Barge» e está por identificar.",
+    "Era de Bitetos, em São Martinho de Várzea do Douro, hoje no Marco de Canaveses.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "609": {
    "nome": "Sebastiana da Costa",
    "notas": [
-    "Era de Vitetos, no concelho de Bem-Viver.",
+    "Era de Bitetos, em São Martinho de Várzea do Douro.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "610": {
@@ -3790,16 +3795,17 @@ const DADOS = {
     "Do lugar da Lourinha, em Rio Tinto.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "611": {
-   "nome": "Ana de Jesus",
+   "nome": "Ana Maria",
    "notas": [
+    "Num casamento de 1793 aparece como Ana de Jesus.",
     "Do lugar da Lourinha, em Rio Tinto.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "612": {
@@ -5964,6 +5970,78 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1216": {
+   "nome": "Manuel Rodrigues",
+   "notas": [
+    "Avô paterno de Fernando, que nasceu em São Martinho de Várzea do Douro.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
+  "1217": {
+   "nome": "Paula Barbosa",
+   "notas": [
+    "Avó paterna de Fernando, que nasceu em São Martinho de Várzea do Douro.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
+  "1218": {
+   "nome": "Martinho da Fonseca",
+   "notas": [
+    "Avô materno de Fernando, que nasceu em São Martinho de Várzea do Douro.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
+  "1219": {
+   "nome": "Ana da Costa",
+   "notas": [
+    "Avó materna de Fernando. O apelido Costa dele vem deste lado.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
+  "1220": {
+   "nome": "João André",
+   "notas": [
+    "De Rio Tinto, Gondomar.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
+  "1221": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "De Rio Tinto, Gondomar.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
+  "1222": {
+   "nome": "Domingos António",
+   "notas": [
+    "De Rio Tinto, Gondomar.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
+  "1223": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "De Rio Tinto, Gondomar.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1224": {
    "nome": "António Fernandes Camarão",
@@ -14968,6 +15046,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "De Várzea do Douro para Rio Tinto",
+   "grau": "Muito provável",
+   "texto": "Fernando Ferreira da Costa nasceu em Várzea do Douro, numa família do lugar de Bitetos. Passou por São Cosme de Gondomar e casou em Rio Tinto em 1752, com uma rapariga da Lourinha. Por ter vivido em três terras, o casamento foi anunciado nas três. Os netos ficaram em Rio Tinto.",
+   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
+  },
   {
    "titulo": "Os irmãos Camarão",
    "grau": "Muito provável",
