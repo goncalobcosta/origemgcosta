@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: em 1594, dois irmãos casaram com dois irmãos «por troco», em Terroso. Entram mais quatro antepassados.",
   "Ramo do bisavô Joaquim: mais quatro casamentos em Terroso e Rio Mau. O mais antigo é de 5 de novembro de 1584.",
   "Ramo do bisavô Joaquim: mais três casamentos de Beiriz, de 1656, 1658 e 1683, e um casal de Terroso que entra na árvore por dois filhos.",
   "Ramo do bisavô Joaquim: os Azevedo de Terroso recuam até 1598, com o casamento de André João, de Bagunte, com Maria Álvares, de Sejães.",
@@ -14777,20 +14778,20 @@ const DADOS = {
   },
   "8378": {
    "nome": "Francisco Enes",
-   "datas": "c. 22/12/1620",
+   "datas": "bat. 20/05/1599; c. 22/12/1620",
    "notas": [
     "Viveu no lugar das Pouças, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 20/05/1599 (imagem 19); Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8379": {
    "nome": "Catarina Martins",
-   "datas": "c. 22/12/1620",
+   "datas": "bat. 15/10/1595; c. 22/12/1620",
    "notas": [
     "Do lugar das Pouças, em Terroso. O pai já tinha morrido quando ela casou."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 15/10/1595 (imagem 15); Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8380": {
@@ -16494,34 +16495,40 @@ const DADOS = {
   },
   "16754": {
    "nome": "Pedro Enes",
+   "datas": "c. 03/05/1594",
    "notas": [
     "Do lugar do Vilar, em Terroso. Casou duas filhas no mesmo dia, a 7/11/1629."
    ],
-   "fonte": "Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6); Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16755": {
    "nome": "Beatriz Fernandes",
+   "datas": "c. 03/05/1594",
    "notas": [
-    "Do lugar do Vilar, em Terroso. O padre escreve «Briatis»."
+    "Era do lugar de Mourilhe, em Amorim, e foi viver para o Vilar, em Terroso. Teve uma filha, Isabel, batizada a 27/12/1606. O padre escreve «Briatis»."
    ],
-   "fonte": "Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6); Batismos de Terroso, 27/12/1606 (imagem 28); Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16756": {
    "nome": "Gonçalo Enes",
+   "datas": "c. 10/07/1596",
    "notas": [
-    "De Terroso."
+    "Do lugar das Pouças, em Terroso. Chamavam-lhe «o novo», porque havia outro com o mesmo nome no lugar.",
+    "Os noivos eram parentes e precisaram de dispensa vinda de Roma."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 10/07/1596 (imagem 5); Batismos de Terroso, 20/05/1599 (imagem 19); Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16757": {
-   "nome": "Maria Gonçalves",
+   "nome": "Catarina Gonçalves (ou Maria Gonçalves)",
+   "datas": "c. 10/07/1596",
    "notas": [
-    "De Terroso."
+    "Do lugar das Pouças, em Terroso.",
+    "No casamento, em 1596, e no batismo do filho, em 1599, chama-se Catarina. Em 1608 e 1620, o padre chama Maria à mulher de Gonçalo Enes. Pode ser engano, ou ele ter casado outra vez."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 10/07/1596 (imagem 5); Batismos de Terroso, 20/05/1599 (imagem 19) e 16/11/1608 (imagem 30); Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16758": {
@@ -17330,6 +17337,39 @@ const DADOS = {
    "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
+  "33508": {
+   "nome": "Pedro Enes",
+   "notas": [
+    "Do lugar do Vilar, em Terroso. O filho tinha o mesmo nome."
+   ],
+   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
+  "33509": {
+   "nome": "Catarina André",
+   "notas": [
+    "Do lugar do Vilar, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
+  "33510": {
+   "nome": "Pedro Fernandes",
+   "datas": "† antes de 03/05/1594",
+   "notas": [
+    "Do lugar de Mourilhe, em Amorim."
+   ],
+   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
+  "33511": {
+   "nome": "Madalena Pires",
+   "notas": [
+    "Do lugar de Mourilhe, em Amorim."
+   ],
+   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
   "39305": {
    "nome": "Catarina Anes",
    "datas": "m. 05/08/1624",
@@ -17720,6 +17760,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Uma dispensa vinda de Roma",
+   "grau": "Provado",
+   "texto": "Gonçalo Enes e Catarina Gonçalves, do lugar das Pouças, em Terroso, eram parentes. Para casarem, a 10/07/1596, tiveram de pedir uma dispensa a Roma. O padre deixou isso escrito no assento.",
+   "fonte": "Casamentos de Terroso, 10/07/1596 (imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
+  {
+   "titulo": "Casaram a troco",
+   "grau": "Provado",
+   "texto": "A 3/05/1594, em Terroso, Pedro Enes, do Vilar, casou com Beatriz Fernandes, de Mourilhe. Na mesma cerimónia, a irmã dele, Ana, casou com o irmão dela, Pedro. O padre escreveu que «casaram por troco». Trinta e cinco anos depois, Pedro e Beatriz também casaram duas filhas no mesmo dia.",
+   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6) e 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
   {
    "titulo": "Duas irmãs do Vilar no mesmo dia",
    "grau": "Provado",
