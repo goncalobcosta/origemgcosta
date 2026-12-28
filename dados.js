@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: o casal de Real, em Folgosa, já tem os quatro pais, com filhos batizados desde 1604.",
   "Ramo da bisavó Adelina: os Paiva recuam a João de Paiva, de Alfena, que casou em 1609 e em 1620, e aos pais dele.",
   "Ramo da bisavó Adelina: mais quatro antepassados da aldeia de Real, em Folgosa, com um casamento de 1639. E o casamento de Catarina de Paiva, em Alfena: 22 de dezembro de 1643.",
   "Ramo da bisavó Adelina: António Domingues nasceu a 9 de setembro de 1672, em Baguim, Alfena, e está confirmado o casamento dos pais, em 1669.",
@@ -13368,7 +13369,7 @@ const DADOS = {
    "nome": "António João",
    "datas": "c. 08/06/1639",
    "notas": [
-    "Da aldeia de Real, em Folgosa. Teve pelo menos Maria (1641), Isabel (1643), Ângela e António.",
+    "Da aldeia de Real, em Folgosa. Teve pelo menos Maria (1641), Isabel (1643), Sabina (1646), António (1648), Ângela (1651), Manuel (1653) e Catarina (1656). Pode ser o António que foi batizado a 19 de outubro de 1608.",
     "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
    ],
    "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
@@ -13376,12 +13377,12 @@ const DADOS = {
   },
   "4747": {
    "nome": "Isabel Gonçalves",
-   "datas": "c. 08/06/1639",
+   "datas": "bat. 06/02/1622, c. 08/06/1639",
    "notas": [
-    "Da aldeia de Real, em Folgosa. O casamento só diz o nome da mãe.",
+    "Da aldeia de Real, em Folgosa. Casou com 17 anos. O casamento só diz o nome da mãe, mas o batismo diz os dois pais.",
     "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
    ],
-   "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Folgosa, 6/02/1622, Arquivo Distrital do Porto; Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "4752": {
@@ -15710,20 +15711,42 @@ const DADOS = {
   },
   "9492": {
    "nome": "António Gonçalves",
+   "datas": "filhos de 1604 a 1620",
    "notas": [
-    "Da aldeia de Real, em Folgosa.",
+    "Da aldeia de Real, em Folgosa. Era casado com Maria Gonçalves.",
     "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
    ],
    "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
-  "9495": {
-   "nome": "Isabel Francisca",
+  "9493": {
+   "nome": "Maria Gonçalves",
+   "datas": "filhos de 1604 a 1620",
    "notas": [
-    "Da aldeia de Real, em Folgosa.",
+    "Da aldeia de Real, em Folgosa. O casamento do filho António, em 1639, só diz o pai, mas ela é a única mulher de António Gonçalves, de Real, que aparece nos livros. A filha Isabel casou em 1620.",
     "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
    ],
-   "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Folgosa, 20/09/1616 e Casamentos de Folgosa, 25/02/1620, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b0d818d2f6734295947fba5b998ca208"
+  },
+  "9494": {
+   "nome": "Gonçalo Moreira",
+   "datas": "filhos de 1610 a 1624",
+   "notas": [
+    "Da aldeia de Real, em Folgosa. Teve pelo menos Francisco (1610), Marcos (1612), Gonçalo (1616), Isabel (1622) e Sabina (1624).",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Batismos de Folgosa, 3/10/1610, 23/10/1616, 6/02/1622 e 9/06/1624, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b0d818d2f6734295947fba5b998ca208"
+  },
+  "9495": {
+   "nome": "Isabel Francisca",
+   "datas": "viva em 1648",
+   "notas": [
+    "Da aldeia de Real, em Folgosa. Em abril de 1648 batizou em casa um neto que nasceu em perigo de vida.",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Batismos de Folgosa, 13/04/1648, Arquivo Distrital do Porto; Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "9532": {
@@ -18525,6 +18548,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A avó que batizou o neto em casa",
+   "grau": "Provado",
+   "texto": "A 10 de abril de 1648, na aldeia de Real, em Folgosa, nasceu Manuel, filho de Francisco Moreira. Temeram que não vivesse e não houve tempo de chamar o padre. Quem o batizou, em casa, foi a avó, Isabel Francisca. Três dias depois, o abade completou a cerimónia na igreja e deixou escrito o nome dela. Francisco era irmão de Isabel Gonçalves, que muito provavelmente é nossa antepassada.",
+   "fonte": "Batismos de Folgosa, 13/04/1648, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b0d818d2f6734295947fba5b998ca208"
+  },
   {
    "titulo": "De onde vêm os Moreira de Paiva",
    "grau": "Provado",
