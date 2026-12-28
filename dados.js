@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Avó Arminda: oito antepassados novos em Telões, Amarante. São os pais de João Mendes, Belchior Mendes e Francisca da Fonseca, e mais duas gerações. Ligação muito provável. O lugar que líamos «Grã» chama-se afinal Era.",
   "Ramo da bisavó Adelina: Afonso Anes e Sabina Moreira, de Real, em Folgosa, na Maia, muito provavelmente os pais de Gonçalo Moreira.",
   "Nova história: o dia de 1587 em que o bispo do Porto foi crismar a Rio Tinto.",
   "Ramo da bisavó Adelina: mais quatro pessoas em Gondivai, Leça do Balio. Um casamento de 1627 dá os pais de Gonçalo Gonçalves e os da primeira mulher, Justa.",
@@ -231,7 +232,7 @@ const DADOS = {
   "Avó Arminda: a morte de cinco antepassados em Telões, Amarante, entre 1627 e 1654, e a história de uma queda de uma árvore em 1639.",
   "Outro livro de óbitos de Novelas, Penafiel, dá a morte de treze antepassados do avô António, entre 1644 e 1722, e a história de um filho que morreu no Brasil.",
   "O livro de óbitos de Novelas, Penafiel, dá a morte de cinco antepassados do avô António, entre 1612 e 1641, e um nome novo: João Martins, que morreu em 1612 e deixou testamento.",
-  "O apelido Fonseca da avó Arminda recua mais uma geração, até Pedro da Fonseca e Inês Gomes, do lugar da Grã, em Telões. Vem de um casamento de 3 de agosto de 1639.",
+  "O apelido Fonseca da avó Arminda recua mais uma geração, até Pedro da Fonseca e Inês Gomes, do lugar da Era, em Telões. Vem de um casamento de 3 de agosto de 1639.",
   "Cinco batismos em Novelas, de 1620 a 1670, dão datas de nascimento a antepassados do avô António e confirmam ligações. O apelido Rangel recua até à Madalena, em Paredes.",
   "Mais quatro antepassados da avó Arminda em Telões, Amarante: os pais de um casal que casou a 19 de agosto de 1657. O apelido Fonseca recua mais uma geração.",
   "Mais 44 antepassados do avô António em Novelas, Penafiel: oito casamentos, de 1627 a 1778.",
@@ -12569,11 +12570,12 @@ const DADOS = {
   "3804": {
    "nome": "João Mendes",
    "notas": [
+    "Muito provável: é o João batizado a 21 de fevereiro de 1666, filho de Belchior Mendes e de Francisca da Fonseca. Casou aos 27 anos.",
     "Do lugar do Assento, em Telões, Amarante. Casou lá a 29/03/1693 com Maria Carvalha.",
     "Teve pelo menos quatro filhos: Francisco (1695), Maria (1700), Rosa (1702) e António (1704).",
     "Sabia assinar."
    ],
-   "fonte": "casamento de João Mendes e Maria Carvalha, 29/03/1693, Telões, Amarante (casamentos 1681–1729, imagem 12), Arquivo Distrital do Porto; casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; batismo de Francisco, 7/10/1695, Telões, Amarante (batismos 1680–1710, imagem 67), Arquivo Distrital do Porto; casamento de Luís Monteiro de Medeiros e Rosa Mendes de Carvalho, 27/08/1731, Telões, Amarante (casamentos 1729–1765, imagem 11), Arquivo Distrital do Porto",
+   "fonte": "batismo de João, 21/02/1666, Telões, Amarante (batismos de 1652 a 1679, imagem 64), Arquivo Distrital do Porto; casamento de João Mendes e Maria Carvalha, 29/03/1693, Telões, Amarante (casamentos 1681–1729, imagem 12), Arquivo Distrital do Porto; casamento de António Mendes e Rosa Maria, 11/01/1728, Telões, Amarante (casamentos 1681–1729, imagem 82), Arquivo Distrital do Porto; batismo de Francisco, 7/10/1695, Telões, Amarante (batismos 1680–1710, imagem 67), Arquivo Distrital do Porto; casamento de Luís Monteiro de Medeiros e Rosa Mendes de Carvalho, 27/08/1731, Telões, Amarante (casamentos 1729–1765, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/3d66749c49b8407783e5b38b5fb3c3ca"
   },
   "3805": {
@@ -15052,8 +15054,8 @@ const DADOS = {
   "7567": {
    "nome": "Isabel de Afonseca",
    "notas": [
-    "Por provar: uma Isabel de Afonseca, viúva, morreu em Telões a 15 de maio de 1710, num lugar que parece ser a Grã, e deixou filhos e um genro. Pode ser ela, mas o registo não diz o nome do marido.",
-    "Casou a 19/08/1657. Antes de casar vivia no lugar da Grã, em Telões. O apelido já vinha da mãe.",
+    "Por provar: uma Isabel de Afonseca, viúva, morreu em Telões a 15 de maio de 1710, num lugar que parece ser a Era, e deixou filhos e um genro. Pode ser ela, mas o registo não diz o nome do marido.",
+    "Casou a 19/08/1657. Antes de casar vivia no lugar da Era, em Telões. O apelido já vinha da mãe.",
     "Vivia em Covelas de Cima, Telões, Amarante. É dela que vem o apelido Fonseca."
    ],
    "fonte": "óbito de Isabel de Afonseca, 15/05/1710, Telões, Amarante (óbitos de 1699 a 1729, imagem 31), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto; casamento de Domingos Fernandes e Domingas de Afonseca, 29/07/1697, Telões, Amarante (imagem 17)",
@@ -15134,6 +15136,26 @@ const DADOS = {
    ],
    "fonte": "casamento de António Gonçalves e Maria Gonçalves, 26/07/1673, Aboim, Amarante (casamentos 1658–1699, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e8c8e4d815c4845ac0e00930da70717"
+  },
+  "7608": {
+   "nome": "Belchior Mendes",
+   "notas": [
+    "Muito provável, não certo: é a única família Mendes que encontrei no lugar do Assento entre 1652 e 1679.",
+    "Vivia no lugar do Assento, em Telões, Amarante. O pároco abrevia o nome próprio.",
+    "Teve pelo menos três filhos: João (1666), Manuel (1670) e António, que foi padrinho em 1679 e outra vez em 1704, de um sobrinho."
+   ],
+   "fonte": "Batismos de João, 21/02/1666, e de Manuel, 21/01/1670, Telões, Amarante (batismos de 1652 a 1679, imagens 64 e 88), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1287fc9ff0494c7e85d52429e4f18006"
+  },
+  "7609": {
+   "nome": "Francisca da Fonseca",
+   "datas": "bat. 9/03/1636",
+   "notas": [
+    "Muito provável, não certo: é a única Francisca que encontrei em Telões, entre 1625 e 1648, numa família Fonseca. Foram duas mulheres do lugar da Era, Paula e Maria da Fonseca, as madrinhas dos filhos dela.",
+    "Casada, vivia no lugar do Assento."
+   ],
+   "fonte": "Batismo em Telões, Amarante, 9/03/1636 (batismos de 1620 a 1653, imagem 64), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6597323ccaf9407b8f440311eeaca796"
   },
   "7640": {
    "nome": "Domingos Lopes",
@@ -17087,7 +17109,7 @@ const DADOS = {
     "Ficou viúvo a 21 de março de 1644 e herdou os bens da mulher.",
     "Casou a 3/08/1639, em Telões. O registo dá os pais dele e os da noiva.",
     "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
-    "Do lugar da Grã, em Telões, Amarante."
+    "Do lugar da Era, em Telões, Amarante."
    ],
    "fonte": "óbito de Paula da Fonseca, 21/03/1644, Telões, Amarante (óbitos de 1616 a 1658, imagem 40), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
@@ -17098,7 +17120,7 @@ const DADOS = {
     "Morreu de repente a 21 de março de 1644, sem tempo para os sacramentos. Estava casada há menos de cinco anos.",
     "Casou a 3/08/1639. A filha Paula foi batizada menos de três meses depois, a 24 de outubro.",
     "Muito provável: vem do casamento de 1657. A folha está rasgada e falta o nome próprio do noivo, mas batem o apelido dele, o nome da noiva e o lugar de Covelas.",
-    "Do lugar da Grã, em Telões, Amarante. No registo de 1657 o apelido está cortado, mas o casamento de 1639 confirma-o."
+    "Do lugar da Era, em Telões, Amarante. No registo de 1657 o apelido está cortado, mas o casamento de 1639 confirma-o."
    ],
    "fonte": "óbito de Paula da Fonseca, 21/03/1644, Telões, Amarante (óbitos de 1616 a 1658, imagem 40), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento em Telões, Amarante, 19/08/1657 (casamentos de 1622 a 1669, imagem 40), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
@@ -17123,6 +17145,26 @@ const DADOS = {
    ],
    "fonte": "óbito de Maria João, 15/01/1664, Aboim, Amarante (óbitos 1657–1773, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2b4f40b4c3d746ba97da434d88735a17"
+  },
+  "15218": {
+   "nome": "Pedro Duarte",
+   "notas": [
+    "Casou a 12/01/1631, em Telões.",
+    "Muito provável, não certo: depende do batismo de Francisca, de 1636.",
+    "Vivia no lugar da Era, em Telões, Amarante. Teve pelo menos cinco filhos: Paula, António, Maria, Francisca e Pedro."
+   ],
+   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "15219": {
+   "nome": "Maria da Fonseca",
+   "notas": [
+    "Casou a 12/01/1631, em Telões.",
+    "Muito provável, não certo: depende do batismo de Francisca, de 1636.",
+    "Era do lugar da Era, em Telões, Amarante, e ficou lá a viver depois de casar."
+   ],
+   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "16388": {
    "nome": "Manuel Gonçalves",
@@ -18098,7 +18140,7 @@ const DADOS = {
   "30268": {
    "nome": "Domingos Fernandes",
    "notas": [
-    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã."
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Era."
    ],
    "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
@@ -18106,7 +18148,7 @@ const DADOS = {
   "30269": {
    "nome": "Maria (apelido por confirmar)",
    "notas": [
-    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Era.",
     "O apelido está abreviado e não se lê bem."
    ],
    "fonte": "casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto",
@@ -18116,8 +18158,8 @@ const DADOS = {
    "nome": "Pedro da Fonseca",
    "notas": [
     "Já tinha morrido em julho de 1645, quando morreu a mulher.",
-    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
-    "Vivia no lugar da Grã, em Telões, Amarante. Teve pelo menos mais dois filhos, André, que casou em maio de 1639, e António, que casou em 1647."
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Era.",
+    "Vivia no lugar da Era, em Telões, Amarante. Teve pelo menos mais dois filhos, André, que casou em maio de 1639, e António, que casou em 1647."
    ],
    "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
@@ -18126,10 +18168,47 @@ const DADOS = {
    "nome": "Inês Gomes",
    "notas": [
     "Morreu a 6 de julho de 1645, já viúva (o mês também se pode ler junho). O filho António herdou os bens e ficou obrigado às missas.",
-    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Grã.",
-    "Vivia no lugar da Grã, em Telões, Amarante."
+    "Muito provável: vem do casamento de 1639. Batem os nomes do casal e o lugar da Era.",
+    "Vivia no lugar da Era, em Telões, Amarante."
    ],
    "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30436": {
+   "nome": "Isidro Duarte",
+   "notas": [
+    "Vivia no lugar do Casal, em Telões, Amarante.",
+    "Muito provável, não certo: depende do batismo de Francisca, de 1636."
+   ],
+   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30437": {
+   "nome": "Francisca Dias",
+   "notas": [
+    "Vivia no lugar do Casal, em Telões, Amarante.",
+    "Muito provável, não certo: depende do batismo de Francisca, de 1636."
+   ],
+   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30438": {
+   "nome": "Domingos da Fonseca",
+   "notas": [
+    "Vivia no lugar da Era, em Telões, Amarante.",
+    "Muito provável, não certo: depende do batismo de Francisca, de 1636.",
+    "No mesmo lugar vivia Pedro da Fonseca, que também está na árvore. Podem ser parentes, mas nada o prova."
+   ],
+   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "30439": {
+   "nome": "Inácia Gomes",
+   "notas": [
+    "Vivia no lugar da Era, em Telões, Amarante.",
+    "Muito provável, não certo: depende do batismo de Francisca, de 1636."
+   ],
+   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "33441": {
