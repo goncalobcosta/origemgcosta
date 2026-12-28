@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavô Joaquim: em Terroso, dois casamentos de 1693 e 1698 dão oito antepassados novos.",
   "Bisavô Joaquim: apareceram dois casamentos procurados há muito, em Amorim (1733) e em Terroso (1708), e com eles seis antepassados novos.",
   "Bisavô Joaquim: mais 14 antepassados em Beiriz e Rates, com casamentos de 1675, 1697 e 1699. Uma das linhas veio de Rio Mau e outra de Apúlia.",
   "Encontrado o casamento de José Francisco com Teresa Fernandes, em Rates, a 16 de setembro de 1754. Traz os oito avós dos dois; um deles veio de Apúlia.",
@@ -5690,18 +5691,22 @@ const DADOS = {
   },
   "1046": {
    "nome": "Manuel António",
+   "datas": "c. 13/01/1698",
    "notas": [
+    "Casou com a Maria em Terroso, a 13/01/1698.",
     "Do lugar de Mourilhe, em Amorim. Em 1736 foi testemunha no batismo de uma neta, em Beiriz."
    ],
-   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1047": {
    "nome": "Maria Manuel",
+   "datas": "c. 13/01/1698",
    "notas": [
+    "Casou com o Manuel em Terroso, a 13/01/1698. Os pais eram de Terroso.",
     "Do lugar de Mourilhe, em Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1052": {
@@ -9000,6 +9005,38 @@ const DADOS = {
    "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
+  "2092": {
+   "nome": "Domingos André",
+   "notas": [
+    "Vivia no lugar de Mourilhe, em Amorim."
+   ],
+   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "2093": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Vivia no lugar de Mourilhe, em Amorim."
+   ],
+   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "2094": {
+   "nome": "Manuel Francisco",
+   "notas": [
+    "Era de Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "2095": {
+   "nome": "Francisca Antónia",
+   "notas": [
+    "Era de Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
   "2104": {
    "nome": "António Gonçalves Loureiro",
    "notas": [
@@ -9095,20 +9132,24 @@ const DADOS = {
   },
   "2146": {
    "nome": "António Gonçalves",
+   "datas": "c. 22/11/1693",
    "notas": [
+    "Casou com a Domingas em Terroso, a 22/11/1693. A primeira mulher tinha sido Custódia Manuel, com quem casou a 05/02/1679.",
     "Do lugar de Sejães, em Terroso. Casou duas vezes. Já tinha morrido em agosto de 1708.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto; Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "2147": {
    "nome": "Domingas João",
+   "datas": "c. 22/11/1693",
    "notas": [
+    "Casou com o António em Terroso, a 22/11/1693. Os pais eram do lugar do Vilar.",
     "Do lugar de Sejães, em Terroso. Foi a segunda mulher de António Gonçalves. A filha tinha o mesmo nome.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto; Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "2148": {
@@ -12405,6 +12446,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4292": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Vivia no lugar de Chamozinhos, em Terroso.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4293": {
+   "nome": "Isabel Martins",
+   "notas": [
+    "Vivia no lugar de Chamozinhos, em Terroso.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4294": {
+   "nome": "João Gonçalves",
+   "notas": [
+    "Vivia no lugar do Vilar, em Terroso. Tinha uma alcunha que se lê mal: «Pio» ou «Rio».",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4295": {
+   "nome": "Domingas Gonçalves",
+   "notas": [
+    "Vivia no lugar do Vilar, em Terroso.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4296": {
    "nome": "Pedro Manuel",
