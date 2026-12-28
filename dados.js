@@ -10562,7 +10562,7 @@ const DADOS = {
   "4158": {
    "nome": "Manuel Fernandes",
    "notas": [
-    "Do lugar de Paredes, em Beiriz. Tinha uma alcunha que se lê «Carrizino». Ainda era vivo em 1673."
+    "Do lugar de Paredes, em Beiriz. Tinha a alcunha «Carrizino», que outro Manuel Fernandes já usava em Beiriz em 1624. Já tinha morrido em agosto de 1673."
    ],
    "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
