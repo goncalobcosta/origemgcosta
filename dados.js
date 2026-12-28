@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "A família Cascão, da linha Costa, aparece também do lado da mulher: Pedro Manuel, de Beiriz, é muito provavelmente filho de Manuel Gonçalves Cascão e Isabel Luís.",
   "Ramo do bisavô Joaquim: mais 30 lugares. Em Rates, a família do Calvário; em Beiriz, duas linhas que se juntam no mesmo casal, Pedro Fernandes e Francisca Martins.",
   "Ramo do bisavô Joaquim: mais 32 lugares em Beiriz, com casamentos de 1722 a 1775. Duas irmãs, Perpétua e Teresa Manuel, são ambas nossas avós.",
   "Ramo do bisavô Joaquim: quatro casamentos de Beiriz (1776 a 1814) dão mais seis antepassados. Uma delas, a Romásia, foi deixada em bebé na Roda do Porto.",
@@ -5683,11 +5684,12 @@ const DADOS = {
   },
   "1055": {
    "nome": "Teresa Manuel",
-   "datas": "c. 08/08/1724",
+   "datas": "n. 29/11/1703; c. 08/08/1724",
    "notas": [
+    "Nasceu no lugar de Beiriz a 29/11/1703.",
     "Casou em Beiriz a 08/08/1724. Era irmã da Perpétua Manuel, que também está nesta árvore."
    ],
-   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 02/12/1703 (no início do livro de casamentos de 1655, imagem 2), Arquivo Distrital do Porto; Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1072": {
@@ -8959,12 +8961,13 @@ const DADOS = {
   },
   "2107": {
    "nome": "Ângela Francisca",
-   "datas": "c. 15/09/1687",
+   "datas": "bat. 12/05/1669; c. 15/09/1687",
    "notas": [
+    "Foi batizada a 12/05/1669. A madrinha foi a Sabina, criada do padre.",
     "Casou em Beiriz a 15/09/1687.",
     "De Fraião."
    ],
-   "fonte": "Casamentos de Beiriz, 15/09/1687 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 12/05/1669 (imagem 20), Arquivo Distrital do Porto; Casamentos de Beiriz, 15/09/1687 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2108": {
@@ -8985,11 +8988,13 @@ const DADOS = {
   },
   "2110": {
    "nome": "Pedro Manuel",
+   "datas": "bat. 17/01/1666",
    "notas": [
+    "Foi batizado a 17/01/1666.",
     "Casou a primeira vez a 16/11/1694, com Custódia João. Viúvo, voltou a casar com Maria Gonçalves.",
     "Do lugar de Beiriz. Casou duas vezes. Duas filhas do segundo casamento são nossas avós, por isso entra na árvore duas vezes."
    ],
-   "fonte": "Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2111": {
@@ -9014,23 +9019,26 @@ const DADOS = {
   },
   "2149": {
    "nome": "Ana Lopes",
-   "datas": "c. 02/08/1696",
+   "datas": "bat. 23/07/1662; c. 02/08/1696",
    "notas": [
+    "Foi batizada a 23/07/1662, na aldeia de Fraião.",
     "Casou em Beiriz a 02/08/1696.",
     "De Fraião.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 02/08/1696 (imagem 19), Arquivo Distrital do Porto; Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 23/07/1662 (imagem 11), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/08/1696 (imagem 19), Arquivo Distrital do Porto; Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2150": {
    "nome": "Pedro Manuel",
+   "datas": "bat. 17/01/1666",
    "notas": [
+    "Foi batizado a 17/01/1666.",
     "Casou a primeira vez a 16/11/1694, com Custódia João. Viúvo, voltou a casar com Maria Gonçalves.",
     "Do lugar de Beiriz. Casou duas vezes. É o mesmo Pedro Manuel que aparece noutro ponto da árvore.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2151": {
@@ -12155,18 +12163,22 @@ const DADOS = {
   },
   "4220": {
    "nome": "Pedro Manuel",
+   "datas": "† antes de 16/11/1694",
    "notas": [
+    "Muito provável: é o Pedro batizado a 17/03/1630, filho de Manuel Gonçalves Cascão e Isabel Luís. Casou primeiro com Ana Manuel, a 25/08/1655. Em janeiro de 1666 já batizava um filho da segunda mulher, Domingas Gonçalves.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694."
    ],
-   "fonte": "Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 25/08/1655 (imagem 2), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4221": {
    "nome": "Domingas Gonçalves",
+   "datas": "† antes de 16/11/1694",
    "notas": [
+    "Foi a segunda mulher de Pedro Manuel.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694."
    ],
-   "fonte": "Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4296": {
@@ -12208,20 +12220,24 @@ const DADOS = {
   },
   "4300": {
    "nome": "Pedro Manuel",
+   "datas": "† antes de 16/11/1694",
    "notas": [
+    "Muito provável: é o Pedro batizado a 17/03/1630, filho de Manuel Gonçalves Cascão e Isabel Luís. Casou primeiro com Ana Manuel, a 25/08/1655. Em janeiro de 1666 já batizava um filho da segunda mulher, Domingas Gonçalves.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 25/08/1655 (imagem 2), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4301": {
    "nome": "Domingas Gonçalves",
+   "datas": "† antes de 16/11/1694",
    "notas": [
+    "Foi a segunda mulher de Pedro Manuel.",
     "Do lugar de Beiriz. Já tinha morrido em novembro de 1694.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4522": {
@@ -14118,6 +14134,46 @@ const DADOS = {
    "fonte": "Óbitos de Beiriz, 19/01/1658, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
+  "8440": {
+   "nome": "Manuel Gonçalves Cascão",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "Casou a 21 de julho de 1624. A alcunha «Cascão» aparece no casamento da filha.",
+    "A ligação entre os dois registos assenta nos nomes do casal e nas datas: é muito provável."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8441": {
+   "nome": "Isabel Luís",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Casou a 21 de julho de 1624.",
+    "A 17 de março de 1630 batizou um filho, Pedro, em Beiriz."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8600": {
+   "nome": "Manuel Gonçalves Cascão",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "Casou a 21 de julho de 1624. A alcunha «Cascão» aparece no casamento da filha.",
+    "A ligação entre os dois registos assenta nos nomes do casal e nas datas: é muito provável."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8601": {
+   "nome": "Isabel Luís",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Casou a 21 de julho de 1624.",
+    "A 17 de março de 1630 batizou um filho, Pedro, em Beiriz."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
   "9192": {
    "nome": "António Francisco",
    "notas": [
@@ -15606,6 +15662,80 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "16880": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Tinha um filho em idade de casar em 1624, por isso deve ter nascido no século XVI."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "16881": {
+   "nome": "Andresa Martins",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "16882": {
+   "nome": "Amador Luís",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Tinha uma filha em idade de casar em 1624, por isso deve ter nascido no século XVI.",
+    "A 15 de julho de 1613 batizou outra filha, Maria."
+   ],
+   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
+  },
+  "16883": {
+   "nome": "Isabel Antónia",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Teve uma filha, Maria, em 1613."
+   ],
+   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
+  },
+  "17200": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Tinha um filho em idade de casar em 1624, por isso deve ter nascido no século XVI."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "17201": {
+   "nome": "Andresa Martins",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz."
+   ],
+   "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "17202": {
+   "nome": "Amador Luís",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Tinha uma filha em idade de casar em 1624, por isso deve ter nascido no século XVI.",
+    "A 15 de julho de 1613 batizou outra filha, Maria."
+   ],
+   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
+  },
+  "17203": {
+   "nome": "Isabel Antónia",
+   "notas": [
+    "Entra mais do que uma vez na árvore. Aqui é antepassado pelo filho Pedro Manuel: ligação muito provável.",
+    "De Beiriz. Teve uma filha, Maria, em 1613."
+   ],
+   "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
+   "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
   "19534": {
    "nome": "João Miguel",
