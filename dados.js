@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: o casamento de Manuel António com a viúva Isabel Antónia, a 29/05/1633, dá mais 4 antepassados de Amorim.",
   "Ramo do bisavô Joaquim: mais 2 antepassados do lugar de Amorim, Manuel António e Isabel Antónia, que batizaram filhos entre 1638 e 1646.",
   "Ramo do bisavô Joaquim: encontrados em Amorim os batismos de Luís João (1667) e, muito provavelmente, de Maria Francisca (1675).",
   "Ramo do bisavô Joaquim: a Maria Antónia, da Fontainha, em Amorim, terá sido batizada a 27/05/1649. Casou com 31 anos, com um rapaz de 20.",
@@ -11544,20 +11545,24 @@ const DADOS = {
   },
   "4152": {
    "nome": "Manuel António",
+   "datas": "c. 29/05/1633",
    "notas": [
+    "Casou a 29/05/1633, em Amorim, com uma viúva do mesmo lugar.",
     "Do lugar de Amorim. Batizou a Isabel (21/09/1638), a Domingas (08/11/1643) e o Manuel (13/05/1646).",
     "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
    ],
-   "fonte": "Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto; Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e34ae36e814940a194cdedd091f5a0e8"
   },
   "4153": {
    "nome": "Isabel Antónia",
+   "datas": "c. 29/05/1633",
    "notas": [
+    "Era viúva de João Gonçalves quando casou com Manuel António, a 29/05/1633.",
     "Do lugar de Amorim. A filha Isabel casou a 30/01/1663 e o filho Gonçalo foi testemunha.",
     "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
    ],
-   "fonte": "Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto; Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e34ae36e814940a194cdedd091f5a0e8"
   },
   "4158": {
@@ -13388,6 +13393,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8304": {
+   "nome": "Pedro Gonçalves",
+   "notas": [
+    "Do lugar de Amorim, na Póvoa de Varzim.",
+    "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
+   ],
+   "fonte": "Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/da3cb0ed4ab34c6b831d7d3eff5d3cd3"
+  },
+  "8305": {
+   "nome": "Antónia Gonçalves",
+   "notas": [
+    "Do lugar de Amorim, na Póvoa de Varzim.",
+    "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
+   ],
+   "fonte": "Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/da3cb0ed4ab34c6b831d7d3eff5d3cd3"
+  },
+  "8306": {
+   "nome": "António João",
+   "notas": [
+    "Do lugar de Amorim, na Póvoa de Varzim.",
+    "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
+   ],
+   "fonte": "Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/da3cb0ed4ab34c6b831d7d3eff5d3cd3"
+  },
+  "8307": {
+   "nome": "Isabel Francisca",
+   "notas": [
+    "Do lugar de Amorim. Já tinha morrido em maio de 1633.",
+    "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
+   ],
+   "fonte": "Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/da3cb0ed4ab34c6b831d7d3eff5d3cd3"
   },
   "9192": {
    "nome": "António Francisco",
