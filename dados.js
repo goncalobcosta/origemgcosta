@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais 32 lugares em Beiriz, com casamentos de 1722 a 1775. Duas irmãs, Perpétua e Teresa Manuel, são ambas nossas avós.",
   "Ramo do bisavô Joaquim: quatro casamentos de Beiriz (1776 a 1814) dão mais seis antepassados. Uma delas, a Romásia, foi deixada em bebé na Roda do Porto.",
   "Ramo do bisavô Joaquim: José Luís, de Beiriz, casou em 1814 com Maria Teresa, da vila de Rates. Aparecem os pais dos dois.",
   "Ramo do bisavô Joaquim: em Amorim, Pedro Gonçalves e Antónia Gonçalves batizaram quatro irmãos de Manuel António entre 1610 e 1626.",
@@ -1448,13 +1449,14 @@ const DADOS = {
   },
   "131": {
    "nome": "Maria Luísa (ou Maria Teresa Martins)",
-   "datas": "c. 15/01/1814",
+   "datas": "n. 22/05/1794; c. 15/01/1814",
    "notas": [
+    "Nasceu no Outeiro a 22/05/1794. Os padrinhos foram dois tios, de Fraião. Já tinha havido uma irmã Maria, de 1781, que morreu criança.",
     "Casou em Beiriz a 15/01/1814.",
     "Os registos dão-lhe três nomes: Maria Luísa, Maria Teresa e Maria Martins. Em 1819 teve gémeos, Custódio e Marcelina.",
     "Os pais eram do Outeiro, em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 15/01/1814 (imagem 44), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "fonte": "Batismos de Beiriz, 22/05/1794 (imagem 9), Arquivo Distrital do Porto; Casamentos de Beiriz, 15/01/1814 (imagem 44), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "132": {
@@ -1475,13 +1477,14 @@ const DADOS = {
   },
   "134": {
    "nome": "José Luís",
-   "datas": "c. 16/04/1814; † antes de 13/04/1844",
+   "datas": "n. 12/07/1780; c. 16/04/1814; † antes de 13/04/1844",
    "notas": [
+    "Nasceu a 12/07/1780, em Paredes. O padre escreveu que a mãe tinha sido exposta.",
     "Já tinha morrido quando o filho António casou, a 13/04/1844. Uma das testemunhas chamava-se João Lopes, muito provavelmente o genro.",
     "Do lugar de Paredes. Casou em Beiriz a 16/04/1814.",
     "De Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 13/04/1844 (imagem 94), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Batismos de Beiriz, 17/07/1780 (imagem 134), Arquivo Distrital do Porto; Casamentos de Beiriz, 13/04/1844 (imagem 94), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "135": {
@@ -2176,18 +2179,22 @@ const DADOS = {
   },
   "262": {
    "nome": "António Martins",
+   "datas": "c. 12/11/1775",
    "notas": [
+    "Casou em Beiriz a 12/11/1775. Era do lugar de Amorim.",
     "Do lugar do Outeiro, em Beiriz."
    ],
-   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 12/11/1775 (imagem 7), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
   },
   "263": {
    "nome": "Teresa Maria",
+   "datas": "c. 12/11/1775",
    "notas": [
+    "Casou em Beiriz a 12/11/1775. Era de Fraião.",
     "Do lugar do Outeiro, em Beiriz."
    ],
-   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 12/11/1775 (imagem 7), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
   },
   "268": {
@@ -3456,18 +3463,22 @@ const DADOS = {
   },
   "520": {
    "nome": "Luís António",
+   "datas": "c. 24/06/1762",
    "notas": [
+    "Casou em Beiriz a 24/06/1762.",
     "Do lugar de Vila Verde, em Touguinhó."
    ],
-   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 24/06/1762 (imagem 24), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "521": {
    "nome": "Antónia Fernandes",
+   "datas": "c. 24/06/1762",
    "notas": [
+    "Casou em Beiriz a 24/06/1762. Era de Beiriz.",
     "Do lugar de Vila Verde, em Touguinhó."
    ],
-   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 24/06/1762 (imagem 24), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "522": {
@@ -3486,22 +3497,60 @@ const DADOS = {
    "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
+  "524": {
+   "nome": "João Martins",
+   "notas": [
+    "Do lugar de Amorim."
+   ],
+   "fonte": "Casamentos de Beiriz, 12/11/1775 (imagem 7); Batismos de Beiriz, 05/05/1781 (imagem 135), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
+  "525": {
+   "nome": "Vitória Gomes",
+   "notas": [
+    "Do lugar de Amorim."
+   ],
+   "fonte": "Casamentos de Beiriz, 12/11/1775 (imagem 7); Batismos de Beiriz, 05/05/1781 (imagem 135), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
+  "526": {
+   "nome": "Pedro Gonçalves Loureiro",
+   "datas": "c. 21/11/1756",
+   "notas": [
+    "Casou em Beiriz a 21/11/1756. Viveu em Fraião."
+   ],
+   "fonte": "Casamentos de Beiriz, 21/11/1756 (imagem 13); Batismos de Beiriz, 02/12/1770 (imagem 97), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
+  "527": {
+   "nome": "Maria Teresa",
+   "datas": "c. 21/11/1756; † antes de 22/05/1794",
+   "notas": [
+    "Casou em Beiriz a 21/11/1756. Era do Outeiro. Já tinha morrido em maio de 1794."
+   ],
+   "fonte": "Casamentos de Beiriz, 21/11/1756 (imagem 13); Batismos de Beiriz, 02/12/1770 (imagem 97), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
   "536": {
    "nome": "Manuel Luís",
+   "datas": "c. 07/05/1752; † antes de 24/06/1779",
    "notas": [
+    "Casou em Beiriz a 07/05/1752. Dois irmãos dele casaram com dois irmãos dela.",
     "Do lugar de Paredes, em Beiriz. Já tinha morrido a 24/06/1779, quando a filha Ana casou.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da bisneta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "537": {
    "nome": "Maria Martins",
+   "datas": "c. 07/05/1752",
    "notas": [
+    "Casou em Beiriz a 07/05/1752. Era de Fraião.",
     "Do lugar de Paredes, em Beiriz.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da bisneta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "560": {
@@ -5529,6 +5578,115 @@ const DADOS = {
    ],
    "fonte": "Batismos de Beiriz, 06/01/1676, Arquivo Distrital do Porto; Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "1040": {
+   "nome": "Miguel Pires",
+   "notas": [
+    "De Vila Verde, em Touguinhó. Casou duas vezes."
+   ],
+   "fonte": "Casamentos de Beiriz, 24/06/1762 (imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
+  "1041": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "De Vila Verde, em Touguinhó. Foi a segunda mulher de Miguel Pires."
+   ],
+   "fonte": "Casamentos de Beiriz, 24/06/1762 (imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
+  "1042": {
+   "nome": "Gonçalo de Azevedo",
+   "datas": "c. 23/12/1722; † antes de 24/06/1762",
+   "notas": [
+    "Casou em Beiriz a 23/12/1722. Já tinha morrido em junho de 1762."
+   ],
+   "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "1043": {
+   "nome": "Domingas Fernandes",
+   "datas": "c. 23/12/1722",
+   "notas": [
+    "Casou em Beiriz a 23/12/1722. Era viúva em junho de 1762."
+   ],
+   "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "1052": {
+   "nome": "João Gonçalves Loureiro",
+   "datas": "c. 26/12/1729",
+   "notas": [
+    "Casou em Beiriz a 26/12/1729. Viveu em Fraião. Era viúvo em novembro de 1756."
+   ],
+   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "1053": {
+   "nome": "Antónia Dias",
+   "datas": "c. 26/12/1729; † antes de 21/11/1756",
+   "notas": [
+    "Casou em Beiriz a 26/12/1729. Era de Fraião."
+   ],
+   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "1054": {
+   "nome": "André Gonçalves de Miranda",
+   "datas": "c. 08/08/1724",
+   "notas": [
+    "Casou em Beiriz a 08/08/1724. Veio de Laúndos e viveu no Outeiro."
+   ],
+   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "1055": {
+   "nome": "Teresa Manuel",
+   "datas": "c. 08/08/1724",
+   "notas": [
+    "Casou em Beiriz a 08/08/1724. Era irmã da Perpétua Manuel, que também está nesta árvore."
+   ],
+   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "1072": {
+   "nome": "Estêvão Luís",
+   "datas": "† antes de 07/05/1752",
+   "notas": [
+    "De Paredes, em Beiriz. Já tinha morrido em maio de 1752.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
+  "1073": {
+   "nome": "Domingas João",
+   "notas": [
+    "De Paredes, em Beiriz. Era viúva em maio de 1752.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
+  "1074": {
+   "nome": "Manuel Martins",
+   "datas": "c. 06/03/1723",
+   "notas": [
+    "Casou em Beiriz a 06/03/1723. Era de Fraião.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "1075": {
+   "nome": "Perpétua Manuel",
+   "datas": "c. 06/03/1723",
+   "notas": [
+    "Casou em Beiriz a 06/03/1723. Era irmã da Teresa Manuel, que também está nesta árvore.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1120": {
    "nome": "António Ferreira",
@@ -8627,6 +8785,140 @@ const DADOS = {
    ],
    "fonte": "Batismos de Beiriz, 02/05/1688, Arquivo Distrital do Porto; Batismos de Beiriz, 1664 a 1685, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2084": {
+   "nome": "Pedro de Azevedo",
+   "notas": [
+    "Do lugar de Beiriz. Foi testemunha no casamento do filho, em 1722."
+   ],
+   "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2085": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Do lugar de Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2086": {
+   "nome": "João Fernandes",
+   "notas": [
+    "Do lugar de Beiriz. Já tinha morrido em dezembro de 1722."
+   ],
+   "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2087": {
+   "nome": "Francisca Gonçalves",
+   "notas": [
+    "Do lugar de Beiriz. Era viúva em dezembro de 1722."
+   ],
+   "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2104": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Do lugar de Beiriz. Casou duas vezes."
+   ],
+   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2105": {
+   "nome": "Ângela",
+   "notas": [
+    "Do lugar de Beiriz. Foi a segunda mulher de António Gonçalves. No registo, o padre riscou-lhe o apelido."
+   ],
+   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2106": {
+   "nome": "Manuel Dias",
+   "notas": [
+    "De Fraião. Já tinha morrido em dezembro de 1729."
+   ],
+   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2107": {
+   "nome": "Ângela Francisca",
+   "notas": [
+    "De Fraião."
+   ],
+   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2108": {
+   "nome": "Manuel de Miranda",
+   "notas": [
+    "De Laúndos."
+   ],
+   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2109": {
+   "nome": "Ana de Azevedo",
+   "notas": [
+    "De Laúndos."
+   ],
+   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2110": {
+   "nome": "Pedro Manuel",
+   "notas": [
+    "Do lugar de Beiriz. Casou duas vezes. Duas filhas do segundo casamento são nossas avós, por isso entra na árvore duas vezes."
+   ],
+   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2111": {
+   "nome": "Maria Gonçalves",
+   "datas": "† antes de 08/08/1724",
+   "notas": [
+    "Do lugar de Beiriz. Foi a segunda mulher de Pedro Manuel. Já tinha morrido em agosto de 1724."
+   ],
+   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2148": {
+   "nome": "Manuel da Costa",
+   "notas": [
+    "De Fraião. Em março de 1723, quando o filho casou, estava «ausente».",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2149": {
+   "nome": "Ana Lopes",
+   "notas": [
+    "De Fraião.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2150": {
+   "nome": "Pedro Manuel",
+   "notas": [
+    "Do lugar de Beiriz. Casou duas vezes. É o mesmo Pedro Manuel que aparece noutro ponto da árvore.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2151": {
+   "nome": "Maria Gonçalves",
+   "datas": "† antes de 08/08/1724",
+   "notas": [
+    "Do lugar de Beiriz. Foi a segunda mulher de Pedro Manuel. É a mesma que aparece noutro ponto da árvore.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2244": {
    "nome": "Domingos Martins",
@@ -16005,6 +16297,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Três irmãos casaram com três irmãos",
+   "grau": "Provado",
+   "texto": "A 06/05/1752, em Beiriz, Manuel Martins casou com Antónia Luís. No dia seguinte, a irmã dele, Maria, casou com o irmão dela, Manuel Luís. Em 1759 foi a vez de João Luís e Antónia Martins, das mesmas duas famílias. Maria e Manuel Luís são muito provavelmente nossos avós.",
+   "fonte": "Casamentos de Beiriz, 06/05/1752, 07/05/1752 e 04/04/1759 (imagens 8 e 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
+  },
   {
    "titulo": "A bebé da Roda do Porto",
    "grau": "Muito provável",
