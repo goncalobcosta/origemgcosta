@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavó Adelina: mais vinte antepassados em Custóias e Ramalde, até aos anos de 1630. Um deles era do Telheiro, a terra onde nasceu o avô António.",
   "Bisavó Adelina: entraram os pais de várias pessoas de São Mamede de Infesta, já nascidas antes de 1700. Um dos antepassados esteve quase a ser padre.",
   "Ramo do bisavô Joaquim: em 1594, dois irmãos casaram com dois irmãos «por troco», em Terroso. Entram mais quatro antepassados.",
   "Ramo do bisavô Joaquim: mais quatro casamentos em Terroso e Rio Mau. O mais antigo é de 5 de novembro de 1584.",
@@ -3965,13 +3966,13 @@ const DADOS = {
   },
   "594": {
    "nome": "António José",
-   "datas": "c. 1728",
+   "datas": "n. 11/10/1700 (muito provável); c. 1728",
    "notas": [
     "Era viúvo de outra Josefa Maria, também de Aldoar, com quem casara a 23 de maio de 1723.",
     "Casou a 24 de outubro de 1728, em Aldoar.",
     "Natural do lugar da Aldeia, em Custóias."
    ],
-   "fonte": "Casamentos de Aldoar, 23/05/1723, Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 17/10/1700, Arquivo Distrital do Porto; Casamentos de Aldoar, 23/05/1723, Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "595": {
@@ -4025,23 +4026,24 @@ const DADOS = {
   },
   "600": {
    "nome": "Manuel Domingues",
-   "datas": "c. 1703",
+   "datas": "n. 12/02/1678; c. 04/10/1703",
    "notas": [
     "Casou a 4 de outubro de 1703, em Custóias.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 12/02/1678, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "601": {
    "nome": "Ana Barbosa de Jesus",
    "datas": "c. 1703",
    "notas": [
+    "O casal batizou uma Ana nascida a 15/02/1691. Se for ela, casou aos 12 anos. Pode ter havido outra mais velha.",
     "Morreu antes de maio de 1735, quando casou o filho João.",
     "Casou a 4 de outubro de 1703, em Custóias.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 12/05/1735, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 15/02/1691, Arquivo Distrital do Porto; Casamentos de Custóias, 12/05/1735, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "602": {
@@ -6400,15 +6402,18 @@ const DADOS = {
   },
   "1188": {
    "nome": "Manuel João",
+   "datas": "n. 21/01/1661",
    "notas": [
+    "Nasceu em Custóias, filho de Mateus João e Maria João.",
     "De Custóias. Confirmado pelos casamentos de três netos, em 1772, 1777 e 1778."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 23/01/1661, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1189": {
    "nome": "Maria Antónia",
    "notas": [
+    "O batismo de uma filha, em 1695, diz que os pais dela eram de Gatões, em Guifões.",
     "Morreu antes de outubro de 1728.",
     "O casamento de um neto, em 1778, diz que era de Santa Cruz do Bispo."
    ],
@@ -6532,10 +6537,11 @@ const DADOS = {
   },
   "1202": {
    "nome": "Domingos Afonso",
+   "datas": "bat. 16/02/1649",
    "notas": [
     "Vivia no lugar da Fonte, em Custóias. Esteve no casamento da filha, em 1703."
    ],
-   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 16/02/1649 e 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1203": {
@@ -6543,7 +6549,7 @@ const DADOS = {
    "notas": [
     "Vivia no lugar da Fonte, em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Custóias, 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1204": {
@@ -9835,6 +9841,41 @@ const DADOS = {
    "fonte": "Batismos de São Mamede de Infesta, 1/05/1703; Casamentos de São Mamede de Infesta, 15/07/1713, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
   },
+  "2376": {
+   "nome": "Mateus João",
+   "datas": "bat. 26/09/1632; c. 18/10/1656",
+   "notas": [
+    "Foi o primeiro batizado do livro mais antigo de Custóias. O padre começou-o com ele.",
+    "Casou aos 24 anos, em Custóias."
+   ],
+   "fonte": "Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656; Batismos de Custóias, 1/04/1695 (batismo da neta Maria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "2377": {
+   "nome": "Maria João",
+   "datas": "c. 18/10/1656",
+   "notas": [
+    "Em 1661, o padrinho do filho Manuel foi o irmão dela, Marcos, ainda solteiro."
+   ],
+   "fonte": "Casamentos de Custóias, 18/10/1656; Batismos de Custóias, 23/01/1661; Batismos de Custóias, 1/04/1695 (batismo da neta Maria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "2378": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Era de Gatões, em Guifões."
+   ],
+   "fonte": "Batismos de Custóias, 1/04/1695 (batismo da neta Maria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2cdff562bd6649fabe05083c026140bc"
+  },
+  "2379": {
+   "nome": "Inácia Francisca",
+   "notas": [
+    "Era de Gatões, em Guifões."
+   ],
+   "fonte": "Batismos de Custóias, 1/04/1695 (batismo da neta Maria), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2cdff562bd6649fabe05083c026140bc"
+  },
   "2381": {
    "nome": "Margarida",
    "notas": [
@@ -9935,6 +9976,43 @@ const DADOS = {
    ],
    "fonte": "Batismos de São Mamede de Infesta, 27/03/1679, 20/06/1688 e 14/12/1704; Casamentos de São Mamede de Infesta, 24/01/1709, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "2404": {
+   "nome": "João Gonçalves, «da Fonte»",
+   "datas": "c. 14/02/1646",
+   "notas": [
+    "O padre chamava-lhe «João Gonçalves da Fonte», pelo lugar onde vivia, em Custóias.",
+    "Era do Telheiro, em São Mamede de Infesta, e casou em Ramalde. Muito provável: os nomes e a terra batem certo, e uma Catarina André, de Ramalde, foi madrinha de uma filha do casal em 1659."
+   ],
+   "fonte": "Batismos de Custóias, 16/02/1649; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel); Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "2405": {
+   "nome": "Isabel André",
+   "datas": "c. 14/02/1646",
+   "notas": [
+    "Era de Ramalde. Quando casou, os pais já tinham morrido. Muito provável: os nomes e a terra batem certo, e uma Catarina André, de Ramalde, foi madrinha de uma filha do casal em 1659."
+   ],
+   "fonte": "Batismos de Custóias, 16/02/1649; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel); Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "2406": {
+   "nome": "António Camelo",
+   "datas": "c. 16/02/1659",
+   "notas": [
+    "Tinha o nome do pai. O apelido Barbosa da filha vem da mãe dele."
+   ],
+   "fonte": "Casamentos de Custóias, 16/02/1659; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "2407": {
+   "nome": "Maria Antónia",
+   "datas": "bat. 31/10/1638; c. 16/02/1659",
+   "notas": [
+    "De Esposade, em Custóias. Casou aos 20 anos, já sem mãe."
+   ],
+   "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "2440": {
    "nome": "Domingos João",
@@ -13072,6 +13150,38 @@ const DADOS = {
    "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
+  "4752": {
+   "nome": "João Afonso",
+   "notas": [
+    "Vivia em Custóias. Batizou Mateus em 1632 e Margarida em 1636."
+   ],
+   "fonte": "Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "4753": {
+   "nome": "Ana Francisca",
+   "notas": [
+    "Vivia em Custóias."
+   ],
+   "fonte": "Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "4754": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Vivia em Custóias. Batizou Manuel em 1635 e Marcos em 1641."
+   ],
+   "fonte": "Casamentos de Custóias, 18/10/1656; Batismos de Custóias, 25/04/1641, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "4755": {
+   "nome": "Margarida João",
+   "notas": [
+    "Vivia em Custóias."
+   ],
+   "fonte": "Casamentos de Custóias, 18/10/1656; Batismos de Custóias, 25/04/1641, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
   "4764": {
    "nome": "Domingos Gonçalves",
    "notas": [
@@ -13141,6 +13251,70 @@ const DADOS = {
    ],
    "fonte": "Batismos de São Mamede de Infesta, agosto de 1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/be53b49b22104439978379e96efd5fe0"
+  },
+  "4808": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Do Telheiro, em São Mamede de Infesta. Já tinha morrido em 1646. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
+   ],
+   "fonte": "Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "4809": {
+   "nome": "Maria (apelido cortado na margem)",
+   "notas": [
+    "Do Telheiro, em São Mamede de Infesta. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
+   ],
+   "fonte": "Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "4810": {
+   "nome": "André Afonso",
+   "notas": [
+    "De Ramalde. Já tinha morrido em fevereiro de 1644, quando casou outra filha. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
+   ],
+   "fonte": "Casamentos de Ramalde, 9/02/1644; Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "4811": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "De Ramalde. Morreu antes de fevereiro de 1646. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
+   ],
+   "fonte": "Casamentos de Ramalde, 9/02/1644; Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
+  },
+  "4812": {
+   "nome": "António Camelo",
+   "notas": [
+    "Já tinha morrido em 1659, quando casou o filho."
+   ],
+   "fonte": "Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "4813": {
+   "nome": "Maria Barbosa",
+   "notas": [
+    "O apelido passou para a neta Marcelina e para a bisneta Ana."
+   ],
+   "fonte": "Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "4814": {
+   "nome": "Domingos Gonçalves, «o Milheiro»",
+   "notas": [
+    "«Milheiro» era a alcunha. Vivia em Esposade e teve pelo menos Bento (1633), António (1636) e Maria (1638)."
+   ],
+   "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "4815": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Vivia em Esposade. Morreu antes de 1659."
+   ],
+   "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "4880": {
    "nome": "Salvador João",
@@ -17933,6 +18107,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O primeiro nome do livro",
+   "grau": "Provado",
+   "texto": "O livro mais antigo de Custóias começa em 1632, com uma cruz de Malta desenhada na capa. O primeiro batizado é Mateus, a 26 de setembro, filho de João Afonso e Ana Francisca. É antepassado da bisavó Adelina. Casou ali em 1656.",
+   "fonte": "Batismos de Custóias, 26/09/1632, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
   {
    "titulo": "Estava a caminho de ser padre",
    "grau": "Provado",
