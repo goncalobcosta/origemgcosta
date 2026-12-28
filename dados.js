@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: mais quatro antepassados da aldeia de Real, em Folgosa, com um casamento de 1639. E o casamento de Catarina de Paiva, em Alfena: 22 de dezembro de 1643.",
   "Ramo da bisavó Adelina: António Domingues nasceu a 9 de setembro de 1672, em Baguim, Alfena, e está confirmado o casamento dos pais, em 1669.",
   "Ramo da bisavó Adelina: mais quatro antepassados, de Folgosa e Alfena. António Domingues enviuvou e voltou a casar em 1714; os pais dele devem ter casado em 1669.",
   "Ramo da bisavó Adelina: mais dez antepassados em São Pedro Fins e Alfena. O apelido Paiva veio de uma mulher, Catarina de Paiva.",
@@ -9917,12 +9918,13 @@ const DADOS = {
   },
   "2373": {
    "nome": "Maria Antónia",
-   "datas": "c. 16/09/1669",
+   "datas": "bat. 29/12/1641; c. 16/09/1669",
    "notas": [
+    "O batismo de 1641 é muito provável: é a Maria, filha de António João, que nasceu na aldeia de Real.",
     "Do lugar de Real, em Folgosa.",
     "Um ano depois do casamento, em setembro de 1670, já batizavam o primeiro filho, Domingos, em Alfena. Seguiram-se António (1672), Ângela (1675) e Catarina (1677)."
    ],
-   "fonte": "Batismos de Alfena, 18/09/1670, Arquivo Distrital do Porto; Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Folgosa, 29/12/1641, Arquivo Distrital do Porto; Batismos de Alfena, 18/09/1670, Arquivo Distrital do Porto; Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "2374": {
@@ -13327,18 +13329,22 @@ const DADOS = {
   },
   "4740": {
    "nome": "Domingos Pedro",
+   "datas": "c. 22/12/1643",
    "notas": [
+    "Vivia em Baguim, Alfena. Teve pelo menos Maria (1648), Isabel (1649), João (1651), Manuel (1654), Catarina (1655) e Domingos.",
     "De Alfena, em Valongo. Morreu antes de agosto de 1693."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Alfena, 22/12/1643, Arquivo Distrital do Porto; Batismos de Alfena, 1648 a 1655, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
   },
   "4741": {
    "nome": "Catarina de Paiva",
+   "datas": "c. 22/12/1643",
    "notas": [
+    "Do lugar de Baguim, em Alfena.",
     "De Alfena, em Valongo. Morreu antes de agosto de 1693. O apelido «Paiva», que a família guardou até ao século XIX, veio dela: o filho não usou o nome do pai."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Alfena, 22/12/1643, Arquivo Distrital do Porto; Batismos de Alfena, 1648 a 1655, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
   },
   "4742": {
@@ -13356,6 +13362,26 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Pedro Fins, 19/08/1693; Batismos de São Pedro Fins, 13/01/1686, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
+  },
+  "4746": {
+   "nome": "António João",
+   "datas": "c. 08/06/1639",
+   "notas": [
+    "Da aldeia de Real, em Folgosa. Teve pelo menos Maria (1641), Isabel (1643), Ângela e António.",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
+  },
+  "4747": {
+   "nome": "Isabel Gonçalves",
+   "datas": "c. 08/06/1639",
+   "notas": [
+    "Da aldeia de Real, em Folgosa. O casamento só diz o nome da mãe.",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "4752": {
    "nome": "João Afonso",
@@ -15660,6 +15686,24 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Pedro Fins, 1673; Batismos de São Pedro Fins, 2/07/1653, 24/02/1655 e junho de 1663, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0be3196edb994ea8a2d54ce2503f4659"
+  },
+  "9492": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Da aldeia de Real, em Folgosa.",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
+  },
+  "9495": {
+   "nome": "Isabel Francisca",
+   "notas": [
+    "Da aldeia de Real, em Folgosa.",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "9532": {
    "nome": "Gabriel Gonçalves",
