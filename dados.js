@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "História nova: em 1688 nasceu em Beiriz a Antónia, quatro meses depois de o pai, Domingos Fernandes, morrer.",
   "Ramo do bisavô Joaquim: Maria Martins nasceu em Beiriz a 4 de janeiro de 1676. E já se sabem as idades dos irmãos que morreram longe: o Domingos, carpinteiro na Baía, tinha 21 anos.",
   "Bisavô Joaquim: Manuel João, de Fraião, em Beiriz, foi batizado a 9 de janeiro de 1661.",
   "Bisavô Joaquim: apareceu o batismo de Manuel João, em Amorim, a 15 de fevereiro de 1683. A família de Fraião, em Beiriz, fica confirmada.",
@@ -8488,10 +8489,10 @@ const DADOS = {
   },
   "2078": {
    "nome": "Domingos Fernandes, o Novo",
-   "datas": "c. 01/08/1673",
+   "datas": "c. 01/08/1673; † 21/12/1687",
    "notas": [
-    "Batizou em Beiriz o Manuel (10/06/1673), o Domingos (1674), a Maria (1676), o Sebastião (1678), o João (1681) e o Luís (1685).",
-    "Muito provável: morreu a 21/12/1687. O padre chama-lhe «Domingos Fernandes o novo, de Paredes», como no casamento.",
+    "Batizou em Beiriz pelo menos oito filhos: Manuel (1673), Domingos (1674), Maria (1676), Sebastião (1678), João (1681), António (1684), Luís (1685) e Antónia (1688).",
+    "Morreu a 21/12/1687. O batismo da última filha, em maio de 1688, confirma-o: o padre já diz «que Deus tem».",
     "Do lugar de Paredes, em Beiriz. Casou na missa da paróquia, a 1 de agosto de 1673. Já tinha morrido em janeiro de 1699."
    ],
    "fonte": "Batismos de Beiriz, 1664 a 1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
@@ -8501,10 +8502,11 @@ const DADOS = {
    "nome": "Domingas Martins",
    "datas": "c. 01/08/1673",
    "notas": [
+    "Ficou viúva em dezembro de 1687, grávida: a filha Antónia nasceu a 29 de abril de 1688. Foi depois madrinha de várias crianças da freguesia.",
     "O primeiro filho de Domingos, Manuel, foi batizado sete semanas antes do casamento. O registo não diz quem era a mãe; a madrinha foi Maria André, mãe da Domingas.",
     "Do lugar de Paredes, em Beiriz. Em 1712, já viúva, mandou uma filha ser madrinha da neta Petronila."
    ],
-   "fonte": "Batismos de Beiriz, 1664 a 1685, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 02/05/1688, Arquivo Distrital do Porto; Batismos de Beiriz, 1664 a 1685, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2244": {
@@ -15787,6 +15789,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A filha que nasceu depois de o pai morrer",
+   "grau": "Documentado",
+   "texto": "Domingos Fernandes, «o Novo», da aldeia de Paredes, em Beiriz, morreu quatro dias antes do Natal de 1687. A mulher, Domingas Martins, estava grávida. Antónia nasceu a 29 de abril de 1688, e o padre escreveu que era filha de Domingos Fernandes, «que Deus tem». Era a mais nova de pelo menos oito irmãos; a nossa Maria tinha 12 anos. Em 1712, já avó, Domingas ainda vivia em Paredes.",
+   "fonte": "Batismos de Beiriz, 02/05/1688, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6ddd2ff89cfe40359f0929a7181ddd2c"
+  },
   {
    "titulo": "O irmão que naufragou ao voltar da Índia",
    "grau": "Documentado",
