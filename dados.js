@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: António Domingues nasceu a 9 de setembro de 1672, em Baguim, Alfena, e está confirmado o casamento dos pais, em 1669.",
   "Ramo da bisavó Adelina: mais quatro antepassados, de Folgosa e Alfena. António Domingues enviuvou e voltou a casar em 1714; os pais dele devem ter casado em 1669.",
   "Ramo da bisavó Adelina: mais dez antepassados em São Pedro Fins e Alfena. O apelido Paiva veio de uma mulher, Catarina de Paiva.",
   "Ramo da bisavó Adelina: descobriu-se de onde vem o apelido Moreira de Paiva, com dois casamentos na Maia, em 1722 e 1748.",
@@ -6399,13 +6400,14 @@ const DADOS = {
   },
   "1186": {
    "nome": "António Domingues",
-   "datas": "c. 1.º 29/07/1700; c. 2.º 10/11/1714",
+   "datas": "n. 09/09/1672; c. 1.º 29/07/1700; c. 2.º 10/11/1714",
    "notas": [
+    "Nasceu em Baguim, Alfena. Tinha 42 anos quando casou pela segunda vez.",
     "Era viúvo de Isabel André, de Arcos, quando casou em Folgosa com Isabel da Silva. Precisaram de dispensa da Igreja, porque ela era parente da primeira mulher.",
     "Em 1748, a família vivia no lugar de Arcos, em São Pedro Fins.",
     "Natural de São Vicente de Alfena, em Valongo. O segundo casamento do neto, em 1780, dá outro nome a este avô: Manuel da Silva."
    ],
-   "fonte": "Casamentos de Folgosa, 10/11/1714, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 29/07/1700, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Alfena, 14/09/1672, Arquivo Distrital do Porto; Casamentos de Folgosa, 10/11/1714, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 29/07/1700, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1187": {
@@ -9908,9 +9910,9 @@ const DADOS = {
    "datas": "c. 16/09/1669",
    "notas": [
     "De Alfena, em Valongo. Em 1700 a família era da aldeia de Baguim, em Alfena.",
-    "A data do casamento é muito provável: os nomes e as terras batem certo, mas o assento não diz os pais dos noivos."
+    "Um ano depois do casamento, em setembro de 1670, já batizavam o primeiro filho, Domingos, em Alfena. Seguiram-se António (1672), Ângela (1675) e Catarina (1677)."
    ],
-   "fonte": "Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Alfena, 18/09/1670, Arquivo Distrital do Porto; Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "2373": {
@@ -9918,9 +9920,9 @@ const DADOS = {
    "datas": "c. 16/09/1669",
    "notas": [
     "Do lugar de Real, em Folgosa.",
-    "A data do casamento é muito provável: os nomes e as terras batem certo, mas o assento não diz os pais dos noivos."
+    "Um ano depois do casamento, em setembro de 1670, já batizavam o primeiro filho, Domingos, em Alfena. Seguiram-se António (1672), Ângela (1675) e Catarina (1677)."
    ],
-   "fonte": "Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Alfena, 18/09/1670, Arquivo Distrital do Porto; Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "2374": {
