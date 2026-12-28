@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: mais oito antepassados em Leça do Balio e Águas Santas, e a origem do nome Marcelina Barbosa.",
   "Ramo da bisavó Adelina: quatro antepassados novos em Leça do Balio, achados num casamento duplo de 1692.",
   "Bisavó Adelina: mais vinte antepassados em Custóias e Ramalde, até aos anos de 1630. Um deles era do Telheiro, a terra onde nasceu o avô António.",
   "Bisavó Adelina: entraram os pais de várias pessoas de São Mamede de Infesta, já nascidas antes de 1700. Um dos antepassados esteve quase a ser padre.",
@@ -10039,19 +10040,23 @@ const DADOS = {
   },
   "2414": {
    "nome": "João Francisco",
+   "datas": "c. fim de 1648 (muito provável)",
    "notas": [
+    "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
     "Vivia no lugar de Araújo, em Leça do Balio.",
     "No mesmo dia casaram dois filhos: Maria da Silva e Domingos de Seabra."
    ],
-   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2415": {
    "nome": "Benta André",
+   "datas": "c. fim de 1648 (muito provável)",
    "notas": [
+    "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2440": {
@@ -13326,18 +13331,21 @@ const DADOS = {
   },
   "4812": {
    "nome": "António Camelo",
+   "datas": "c. 14/04/1630",
    "notas": [
-    "Já tinha morrido em 1659, quando casou o filho."
+    "Era da aldeia de Santeiro, em Leça do Balio. Morreu antes de março de 1642."
    ],
-   "fonte": "Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "4813": {
    "nome": "Maria Barbosa",
+   "datas": "c. 14/04/1630",
    "notas": [
+    "Era de Águas Santas, na Maia. Enviuvou e voltou a casar a 20 de março de 1642, em Leça do Balio, com Bartolomeu Duarte, de Real.",
     "O apelido passou para a neta Marcelina e para a bisneta Ana."
    ],
-   "fonte": "Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "4814": {
@@ -13355,6 +13363,42 @@ const DADOS = {
    ],
    "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "4828": {
+   "nome": "Gaspar Francisco",
+   "notas": [
+    "Vivia no Outeiro de Real, em Leça do Balio.",
+    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "4829": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Vivia no Outeiro de Real, em Leça do Balio.",
+    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "4830": {
+   "nome": "André Afonso",
+   "notas": [
+    "Vivia em Recarei de Baixo, em Leça do Balio.",
+    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "4831": {
+   "nome": "Catarina Antónia",
+   "notas": [
+    "Vivia em Recarei de Baixo, em Leça do Balio.",
+    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4880": {
    "nome": "Salvador João",
@@ -15451,6 +15495,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Nevogilde, 14/01/1618, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
+  },
+  "9624": {
+   "nome": "Sebastião Camelo",
+   "notas": [
+    "Vivia na aldeia de Santeiro, em Leça do Balio. Morreu antes de março de 1642."
+   ],
+   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
+  },
+  "9625": {
+   "nome": "Margarida Francisca",
+   "notas": [
+    "Vivia na aldeia de Santeiro, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
+  },
+  "9626": {
+   "nome": "Domingos João",
+   "notas": [
+    "O padre chama-lhe «mestre»: tinha um ofício, mas o livro não diz qual. Vivia em Águas Santas, na Maia."
+   ],
+   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
+  },
+  "9627": {
+   "nome": "Marcelina Barbosa",
+   "notas": [
+    "Vivia em Águas Santas, na Maia. O nome dela voltou inteiro numa bisneta, em Custóias."
+   ],
+   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
   },
   "9761": {
    "nome": "Catarina Anes",
@@ -18147,6 +18223,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O nome que saltou três gerações",
+   "grau": "Provado",
+   "texto": "Marcelina Barbosa vivia em Águas Santas em 1630, quando a filha Maria casou com António Camelo. António morreu cedo e Maria voltou a casar em 1642. O nome da avó não se perdeu: a neta de Maria, em Custóias, chamou-se outra vez Marcelina Barbosa.",
+   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
+  },
   {
    "titulo": "Dois irmãos casam com dois irmãos",
    "grau": "Provado",
