@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: António Jorge e Maria Manuel, de Ardegães, casaram em Águas Santas em novembro de 1614.",
   "Ramo da bisavó Adelina: Maria João foi batizada em Águas Santas a 3 de novembro de 1650, filha de dois solteiros. O registo dá também o avô, António Jorge, de Ardegães.",
   "Ramo da bisavó Adelina: o casal de Real, em Folgosa, já tem os quatro pais, com filhos batizados desde 1604.",
   "Ramo da bisavó Adelina: os Paiva recuam a João de Paiva, de Alfena, que casou em 1609 e em 1620, e aos pais dele.",
@@ -10357,11 +10358,13 @@ const DADOS = {
   },
   "2483": {
    "nome": "Maria",
+   "datas": "n. 1625 ou 1629",
    "notas": [
+    "Os pais tiveram duas filhas chamadas Maria, batizadas a 6 de março de 1625 e a 14 de fevereiro de 1629. Não se sabe qual delas é esta.",
     "Da aldeia de Ardegães, em Águas Santas, na Maia. Era solteira quando teve a filha Maria, em 1650. O registo do casamento da filha, de tinta muito sumida, não lhe dá apelido: diz «solteira», que antes parecia «Vieira».",
     "Ligação muito provável: entre 1639 e 1655, é a única Maria de Ardegães que encontrei com mãe solteira chamada Maria e pai chamado Pedro."
    ],
-   "fonte": "Batismos de Águas Santas, 03/11/1650, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Águas Santas, 06/03/1625 e 14/02/1629, Arquivo Distrital do Porto; Batismos de Águas Santas, 03/11/1650, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
   },
   "2484": {
@@ -13755,13 +13758,24 @@ const DADOS = {
   },
   "4966": {
    "nome": "António Jorge",
-   "datas": "vivo em 1650",
+   "datas": "c. 11/1614",
    "notas": [
+    "Casou em novembro de 1614 com Maria Manuel. Foi testemunha um cunhado dele, da freguesia de Nogueira. Tiveram pelo menos Isabel (1622), Maria (1625), António (1627) e outra Maria (1629).",
     "Da aldeia de Ardegães, em Águas Santas, na Maia. O batismo da neta Maria, em 1650, diz que era o pai da mãe dela.",
     "Ligação muito provável: entre 1639 e 1655, é a única Maria de Ardegães que encontrei com mãe solteira chamada Maria e pai chamado Pedro."
    ],
-   "fonte": "Batismos de Águas Santas, 03/11/1650, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Águas Santas, 11/1614, Arquivo Distrital do Porto; Batismos de Águas Santas, 03/11/1650, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/faa8ac1c412f479c8de1c5ee0ed49404"
+  },
+  "4967": {
+   "nome": "Maria Manuel",
+   "datas": "c. 11/1614",
+   "notas": [
+    "Da aldeia de Ardegães, em Águas Santas, na Maia. Casou em novembro de 1614 e teve filhos pelo menos até 1629.",
+    "Ligação muito provável: entre 1639 e 1655, é a única Maria de Ardegães que encontrei com mãe solteira chamada Maria e pai chamado Pedro."
+   ],
+   "fonte": "Casamentos de Águas Santas, 11/1614, Arquivo Distrital do Porto; Batismos de Águas Santas, 06/03/1625 e 14/02/1629, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
   },
   "5124": {
    "nome": "António Pinto",
