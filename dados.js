@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: mais dez antepassados em São Pedro Fins e Alfena. O apelido Paiva veio de uma mulher, Catarina de Paiva.",
+  "Ramo da bisavó Adelina: descobriu-se de onde vem o apelido Moreira de Paiva, com dois casamentos na Maia, em 1722 e 1748.",
   "Ramo da bisavó Adelina: mais oito antepassados em Leça do Balio e Águas Santas, e a origem do nome Marcelina Barbosa.",
   "Ramo da bisavó Adelina: quatro antepassados novos em Leça do Balio, achados num casamento duplo de 1692.",
   "Bisavó Adelina: mais vinte antepassados em Custóias e Ramalde, até aos anos de 1630. Um deles era do Telheiro, a terra onde nasceu o avô António.",
@@ -3952,18 +3954,22 @@ const DADOS = {
   },
   "592": {
    "nome": "Manuel Moreira",
+   "datas": "c. 30/06/1748",
    "notas": [
+    "No casamento aparece como Manuel de Paiva, do lugar do Ribeiro. Ele e a noiva eram parentes em 4.º grau, e foi preciso dispensa.",
     "Natural do lugar dos Arcos, em São Pedro Fins, na Maia."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "593": {
    "nome": "Isabel da Silva",
+   "datas": "c. 30/06/1748",
    "notas": [
+    "No casamento, a família dela é do lugar de Arcos.",
     "Natural do lugar do Outeiro, em São Pedro Fins, na Maia."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "594": {
@@ -6372,26 +6378,31 @@ const DADOS = {
   },
   "1184": {
    "nome": "Manuel Moreira",
+   "datas": "c. 18/05/1722",
    "notas": [
+    "Vivia no lugar do Ribeiro.",
     "De São Pedro Fins, na Maia."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 18/05/1722 e 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1185": {
    "nome": "Maria Moreira",
+   "datas": "c. 18/05/1722",
    "notas": [
+    "Vivia no lugar do Ribeiro.",
     "De São Pedro Fins, na Maia. O segundo casamento do neto, em 1780, chama-lhe Maria do Sacramento."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 18/05/1722 e 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1186": {
    "nome": "António Domingues",
    "notas": [
+    "Em 1748, a família vivia no lugar de Arcos, em São Pedro Fins.",
     "Natural de São Vicente de Alfena, em Valongo. O segundo casamento do neto, em 1780, dá outro nome a este avô: Manuel da Silva."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1187": {
@@ -6399,7 +6410,7 @@ const DADOS = {
    "notas": [
     "Da freguesia do Salvador de Folgosa, na Maia."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1188": {
@@ -9848,6 +9859,45 @@ const DADOS = {
    "fonte": "Batismos de São Mamede de Infesta, 1/05/1703; Casamentos de São Mamede de Infesta, 15/07/1713, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1f6248e5a1474f4298eb89169eedbe98"
   },
+  "2368": {
+   "nome": "António Moreira",
+   "datas": "bat. 29/05/1678; c. 25/08/1697",
+   "notas": [
+    "O padrinho de batismo foi João André, do Ribeiro.",
+    "De São Pedro Fins, na Maia. Ainda aparece como pai da noiva ou do noivo em casamentos de 1722."
+   ],
+   "fonte": "Batismos de São Pedro Fins, 29/05/1678, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 25/08/1697, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 18/05/1722, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
+  },
+  "2369": {
+   "nome": "Isabel João",
+   "datas": "bat. 21/10/1672; c. 25/08/1697",
+   "notas": [
+    "Do lugar do Ribeiro. O mês do batismo é difícil de ler: parece outubro.",
+    "De São Pedro Fins, na Maia. Morreu antes de janeiro de 1722."
+   ],
+   "fonte": "Batismos de São Pedro Fins, 21/10/1672, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 25/08/1697, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 18/05/1722, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
+  },
+  "2370": {
+   "nome": "Domingos de Paiva",
+   "datas": "c. 19/08/1693",
+   "notas": [
+    "Natural de Alfena, em Valongo. Casou e viveu em São Pedro Fins, na Maia. É dele que vem o apelido «Paiva», que os Moreira usaram durante mais de cem anos."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 18/05/1722, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
+  },
+  "2371": {
+   "nome": "Maria Antónia",
+   "datas": "c. 19/08/1693",
+   "notas": [
+    "Já era nascida em janeiro de 1686, quando foi madrinha de uma criança.",
+    "De São Pedro Fins, na Maia. Morreu antes de maio de 1722."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 18/05/1722, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
+  },
   "2376": {
    "nome": "Mateus João",
    "datas": "bat. 26/09/1632; c. 18/10/1656",
@@ -13198,6 +13248,72 @@ const DADOS = {
    "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
+  "4736": {
+   "nome": "António Francisco",
+   "datas": "c. 1673",
+   "notas": [
+    "Do lugar do Gestal, em São Pedro Fins. Era viúvo quando casou com Maria Gonçalves, no dia 26 de um mês difícil de ler (setembro ou outubro) de 1673. Foi testemunha no casamento do filho, em 1697."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 1673 e 25/08/1697, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0be3196edb994ea8a2d54ce2503f4659"
+  },
+  "4737": {
+   "nome": "Maria Gonçalves",
+   "datas": "c. 1673",
+   "notas": [
+    "De São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 1673 e 25/08/1697, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0be3196edb994ea8a2d54ce2503f4659"
+  },
+  "4738": {
+   "nome": "Pedro João",
+   "notas": [
+    "Do lugar do Ribeiro, em São Pedro Fins. Teve pelo menos cinco filhos, batizados entre 1659 e 1672. Foi testemunha no casamento da filha, em 1697. Um irmão chamava-se Adriano João."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 25/08/1697; Batismos de São Pedro Fins, 1659 a 1672, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
+  },
+  "4739": {
+   "nome": "Domingas João",
+   "notas": [
+    "Do lugar do Ribeiro, em São Pedro Fins. Morreu antes de agosto de 1697. Um irmão chamava-se Manuel João."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 25/08/1697; Batismos de São Pedro Fins, 1659 a 1672, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
+  },
+  "4740": {
+   "nome": "Domingos Pedro",
+   "notas": [
+    "De Alfena, em Valongo. Morreu antes de agosto de 1693."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
+  },
+  "4741": {
+   "nome": "Catarina de Paiva",
+   "notas": [
+    "De Alfena, em Valongo. Morreu antes de agosto de 1693. O apelido «Paiva», que a família guardou até ao século XIX, veio dela: o filho não usou o nome do pai."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
+  },
+  "4742": {
+   "nome": "António Francisco",
+   "notas": [
+    "Do lugar do Casal, em São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 19/08/1693; Batismos de São Pedro Fins, 13/01/1686, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
+  },
+  "4743": {
+   "nome": "Ângela João",
+   "notas": [
+    "Do lugar do Casal, em São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 19/08/1693; Batismos de São Pedro Fins, 13/01/1686, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
+  },
   "4752": {
    "nome": "João Afonso",
    "notas": [
@@ -13345,10 +13461,11 @@ const DADOS = {
    "nome": "Maria Barbosa",
    "datas": "c. 14/04/1630",
    "notas": [
+    "O casal batizou duas Marias: uma a 7 de dezembro de 1608 e outra a 18 de dezembro de 1616. Não se sabe qual delas casou em 1630. Em 1608, o padrinho foi o tio Brás Barbosa, irmão da mãe.",
     "Era de Águas Santas, na Maia. Enviuvou e voltou a casar a 20 de março de 1642, em Leça do Balio, com Bartolomeu Duarte, de Real.",
     "O apelido passou para a neta Marcelina e para a bisneta Ana."
    ],
-   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Águas Santas, 7/12/1608 e 18/12/1616, Arquivo Distrital do Porto; Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "4814": {
@@ -15485,6 +15602,22 @@ const DADOS = {
    "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
+  "9474": {
+   "nome": "Gonçalo André",
+   "notas": [
+    "Vivia em Quintela em 1653 e no Ribeiro em 1655, dois lugares de São Pedro Fins."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 1673; Batismos de São Pedro Fins, 2/07/1653, 24/02/1655 e junho de 1663, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0be3196edb994ea8a2d54ce2503f4659"
+  },
+  "9475": {
+   "nome": "Catarina Gonçalves",
+   "notas": [
+    "De São Pedro Fins, na Maia."
+   ],
+   "fonte": "Casamentos de São Pedro Fins, 1673; Batismos de São Pedro Fins, 2/07/1653, 24/02/1655 e junho de 1663, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0be3196edb994ea8a2d54ce2503f4659"
+  },
   "9532": {
    "nome": "Gabriel Gonçalves",
    "notas": [
@@ -15538,15 +15671,15 @@ const DADOS = {
    "notas": [
     "O padre chama-lhe «mestre»: tinha um ofício, mas o livro não diz qual. Vivia em Águas Santas, na Maia."
    ],
-   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Águas Santas, 7/12/1608 e 18/12/1616, Arquivo Distrital do Porto; Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
   },
   "9627": {
    "nome": "Marcelina Barbosa",
    "notas": [
-    "Vivia em Águas Santas, na Maia. O nome dela voltou inteiro numa bisneta, em Custóias."
+    "Tinha um irmão, Brás Barbosa, que vivia em Pedrouços e foi padrinho da sobrinha Maria em 1608. Vivia em Águas Santas, na Maia. O nome dela voltou inteiro numa bisneta, em Custóias."
    ],
-   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Águas Santas, 7/12/1608 e 18/12/1616, Arquivo Distrital do Porto; Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
   },
   "9761": {
@@ -18244,6 +18377,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "De onde vêm os Moreira de Paiva",
+   "grau": "Provado",
+   "texto": "O nome veio de uma mulher: Catarina de Paiva, de Alfena. O filho Domingos ficou com o apelido dela, e não com o do pai. Em 1722, em São Pedro Fins, na Maia, a neta Maria Moreira casou com Manuel Moreira. O filho deles casou em 1748 e usou só o apelido do avô materno: Manuel de Paiva. O neto juntou os dois e ficou Manuel Moreira de Paiva. O nome chegou assim a Francisco Moreira de Paiva, mestre ferreiro em Custóias em 1822.",
+   "fonte": "Casamentos de São Pedro Fins, 18/05/1722 e 30/06/1748; Casamentos de Custóias, 1/03/1772 e 2/05/1822, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
+  },
   {
    "titulo": "O nome que saltou três gerações",
    "grau": "Provado",
