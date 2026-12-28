@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís, Raimonda: a data da morte de 17 antepassados, entre 1673 e 1853, e quatro histórias. Entre elas, a Casa da Velha, um casal com mais de 60 anos de casados e uma herança esperada do Brasil.",
   "Ramo do bisavô Luís: a morte de Tomé Pereira, em 1669, e as notícias do Brasil que chegavam a Lustosa.",
   "Ramo do bisavô Luís: mais 8 mortes em Lustosa, entre 1696 e 1707, a doença que calou os sinos em 1698 e os soldados que não voltaram em 1704.",
   "Ramo do bisavô Luís: as mortes de José Pereira de Castro (1894) e de Maria Joaquina Camelo (1896), avós da trisavó Blandina.",
@@ -2022,13 +2023,15 @@ const DADOS = {
   },
   "202": {
    "nome": "Anacleto José Álvares Pinheiro",
+   "datas": "† 20/12/1853",
    "notas": [
+    "Morreu em Rosende, a 20 de dezembro de 1853, ao fim de 56 anos de casado. Deixou testamento.",
     "Casou em Raimonda a 1 de fevereiro de 1797. Os pais dos dois noivos foram testemunhas e assinaram.",
     "Vivia no lugar de Rosende, em Raimonda, Paços de Ferreira.",
     "Foi padrinho do neto Luís, em 1844, com a mulher como madrinha.",
     "Um filho era o padre Paulino."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 20/12/1853 (óbitos de 1852 a 1859, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 11/10/1841 (casamentos de 1827 a 1859, imagem 23), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/159a98f4dc6d43799ed240d93f57af65"
   },
   "203": {
@@ -3091,38 +3094,46 @@ const DADOS = {
   },
   "404": {
    "nome": "José Álvares Pinheiro",
+   "datas": "† 3/01/1823",
    "notas": [
+    "Morreu a 3 de janeiro de 1823, sem testamento, depois de mais de 60 anos de casado.",
     "Casou em Raimonda a 4 de maio de 1762. Era de Carvalhosa, Paços de Ferreira.",
     "Vivia no lugar de Parada. Sabia assinar."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 3/01/1823 (óbitos de 1799 a 1852, imagem 40), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "405": {
    "nome": "Maria Martins",
+   "datas": "† 10/08/1824",
    "notas": [
+    "Morreu a 10 de agosto de 1824, um ano e meio depois do marido. Deixou testamento.",
     "O registo de casamento chama-lhe Maria Martins de Leão.",
     "Vivia no lugar de Parada."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 10/08/1824 (óbitos de 1799 a 1852, imagem 46), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "406": {
    "nome": "José Álvares Coelho",
+   "datas": "† 12/02/1809",
    "notas": [
+    "Morreu a 12 de fevereiro de 1809. O registo diz que era da Casa da Velha, em Rosende. Deixou testamento.",
     "Casou em Raimonda a 30 de agosto de 1772. Era de Figueiró, Paços de Ferreira.",
     "Vivia no lugar de Rosende, em Raimonda. Sabia assinar."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 12/02/1809 (óbitos de 1799 a 1852, imagem 21), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "407": {
    "nome": "Eugénia Rosa Rodrigues Camelo",
+   "datas": "† 9/09/1816",
    "notas": [
+    "Morreu a 9 de setembro de 1816, viúva, na Casa da Velha, em Rosende. Tinha feito testamento.",
     "Em 1798, um padre foi marcar à margem dos livros antigos os casamentos dos pais e dos avós dela.",
     "Vivia em Rosende, em Raimonda. Um registo chama-lhe Eugénia Rosa e o do casamento de outra filha, Eugénia Rodrigues Camelo."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 9/09/1816 (óbitos de 1799 a 1852, imagem 32), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 30/08/1772 (casamentos de 1734 a 1827, imagens 34 e 35), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1/02/1797 (casamentos de 1734 a 1827, imagens 58 e 59), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "408": {
@@ -3998,7 +4009,7 @@ const DADOS = {
   },
   "574": {
    "nome": "José Francisco da Silva",
-   "datas": "c. 14/02/1763; m. 16/11/1799",
+   "datas": "c. 14/02/1763; † 16/11/1799",
    "notas": [
     "Casou a 14/02/1763.",
     "Morreu a 16/11/1799. Dez padres acompanharam o enterro, e ele tinha encarregado o filho Manuel de mandar rezar três ofícios de oito padres cada.",
@@ -5006,10 +5017,12 @@ const DADOS = {
   },
   "815": {
    "nome": "Maria Rodrigues Camelo",
+   "datas": "† 24/08/1756",
    "notas": [
+    "Morreu a 24 de agosto de 1756. Teve no enterro 56 padres e música.",
     "Era do lugar de Rosende. No casamento aparece só como Maria Rodrigues."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 3/03/1715 (casamentos de 1651 a 1733, imagem 36), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 24/08/1756 (óbitos de 1654 a 1759, imagem 84), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 3/03/1715 (casamentos de 1651 a 1733, imagem 36), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "816": {
@@ -7995,18 +8008,22 @@ const DADOS = {
   },
   "1620": {
    "nome": "Manuel Martins",
+   "datas": "† 7/05/1738",
    "notas": [
+    "Morreu a 7 de maio de 1738. O registo chama-lhe Manuel Martins Souto. Um filho dele tinha morrido no Brasil.",
     "Casou em Raimonda a 22 de agosto de 1697. Era do lugar de Parada."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 7/05/1738 (óbitos de 1654 a 1759, imagem 67 e 68), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "1621": {
    "nome": "Sebastiana Ferreira Leão",
+   "datas": "† 4/12/1745",
    "notas": [
+    "Morreu viúva, a 4 de dezembro de 1745, com testamento. O registo dá os filhos Gualter, Mariana e Maria, e a irmã Catarina de Leão.",
     "Era do lugar de Rosende. O apelido Leão vem da mãe."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 4/12/1745 (óbitos de 1654 a 1759, imagem 74), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "1622": {
@@ -8019,11 +8036,13 @@ const DADOS = {
   },
   "1623": {
    "nome": "Ana Duarte",
+   "datas": "† 21/01/1746",
    "notas": [
+    "Morreu a 21 de janeiro de 1746, pobre. Vivia então no lugar da Igreja. Foram os genros que lhe mandaram fazer o ofício.",
     "Foi batizada em Codessos a 23/07/1679. Casou com 26 anos.",
     "Vivia no lugar de Rosende. Os pais eram de São João dos Codeços."
    ],
-   "fonte": "Batismos de Codessos, Paços de Ferreira, 1644–1702, imagens 16 a 19 (Ana: 23/07/1679), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 21/01/1746 (óbitos de 1654 a 1759, imagem 74), Arquivo Distrital do Porto; Batismos de Codessos, Paços de Ferreira, 1644–1702, imagens 16 a 19 (Ana: 23/07/1679), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 13/12/1705 (casamentos de 1651 a 1733, imagem 30), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "1628": {
@@ -8044,18 +8063,22 @@ const DADOS = {
   },
   "1630": {
    "nome": "Francisco Rodrigues",
+   "datas": "† 22/11/1715",
    "notas": [
+    "Morreu a 22 de novembro de 1715. O registo diz que o genro era Domingos Dinis, o que confirma a ligação.",
     "Casou em Raimonda no início de 1684. Vivia no lugar de Rosende."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 1684 (casamentos de 1651 a 1733, imagem 23), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 22/11/1715 (óbitos de 1654 a 1759, imagem 53), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1684 (casamentos de 1651 a 1733, imagem 23), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "1631": {
    "nome": "Maria António",
+   "datas": "† 10/11/1722",
    "notas": [
+    "Morreu viúva, a 10 de novembro de 1722. O filho António já usava o apelido Rodrigues Camelo.",
     "Uma nota de 1798 à margem do casamento confirma que era avó da Eugénia Camelo."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 1684 (casamentos de 1651 a 1733, imagem 23), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 10/11/1722 (óbitos de 1654 a 1759, imagem 56), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 1684 (casamentos de 1651 a 1733, imagem 23), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "1632": {
@@ -11991,34 +12014,42 @@ const DADOS = {
   },
   "3240": {
    "nome": "João Martins",
+   "datas": "† 15/10/1712",
    "notas": [
+    "Morreu viúvo, a 15 de outubro de 1712. O filho Manuel Martins tratou do enterro.",
     "Vivia no lugar de Parada, em Raimonda."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 15/10/1712 (óbitos de 1654 a 1759, imagem 51), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "3241": {
    "nome": "Maria Antónia",
+   "datas": "† 6/11/1701",
    "notas": [
+    "Morreu a 6 de novembro de 1701. Deixou dinheiro a três confrarias.",
     "Vivia no lugar de Parada, em Raimonda."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 6/11/1701 (óbitos de 1654 a 1759, imagem 43), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "3242": {
    "nome": "Gualter Ferreira",
+   "datas": "† 31/12/1701",
    "notas": [
+    "Morreu viúvo, no último dia de 1701. Antes de morrer, disse diante de muitas pessoas que deixava vinte ofícios de dez padres pela alma.",
     "Vivia no lugar de Rosende, em Raimonda. O neto Gualter ficou com o nome dele."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 31/12/1701 (óbitos de 1654 a 1759, imagem 43), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "3243": {
    "nome": "Maria de Leão",
+   "datas": "† 29/03/1673",
    "notas": [
+    "Morreu a 29 de março de 1673. O marido viveu mais 28 anos.",
     "Já tinha morrido em 1697. É a Leão mais antiga que se conhece na família."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 29/03/1673 (óbitos de 1654 a 1759, imagem 23), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 22/08/1697 (casamentos de 1651 a 1733, imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   "3244": {
@@ -13109,7 +13140,7 @@ const DADOS = {
   },
   "3516": {
    "nome": "António Freire",
-   "datas": "m. 27/02/1679",
+   "datas": "† 27/02/1679",
    "notas": [
     "Morreu a 27 de fevereiro de 1679, em Gilhe. No dia seguinte morreu a irmã, Maria. O filho Manuel tinha 7 anos.",
     "Em março de 1669 já tinha batizado uma filha, Maria. Havia então em Ferreira outro António Freire, casado com outra mulher.",
@@ -13131,7 +13162,7 @@ const DADOS = {
   },
   "3518": {
    "nome": "Manuel Velho",
-   "datas": "m. 17/08/1687",
+   "datas": "† 17/08/1687",
    "notas": [
     "Morreu a 17 de agosto de 1687, em Ferreiró, sem testamento. No ano anterior tinha perdido a filha Ana.",
     "Muito provável. Casou a 3 de março de 1669, em Ferreira, com Serafina da Costa."
@@ -13141,7 +13172,7 @@ const DADOS = {
   },
   "3519": {
    "nome": "Serafina da Costa",
-   "datas": "m. 26/03/1723",
+   "datas": "† 26/03/1723",
    "notas": [
     "Morreu a 26 de março de 1723, em Ferreiró, 54 anos depois de casar. Esteve viúva mais de 35 anos.",
     "Casou a 3 de março de 1669 com Manuel Velho. Em 1673 nasceu outra filha, Ana, já no lugar de Ferreiró.",
@@ -14732,7 +14763,7 @@ const DADOS = {
   },
   "4880": {
    "nome": "Salvador João",
-   "datas": "c. 15/05/1621; m. 12/1640",
+   "datas": "c. 15/05/1621; † 12/1640",
    "notas": [
     "Morreu em dezembro de 1640 nos arrabaldes do Porto, na freguesia de Santo Ildefonso.",
     "Em 1614 foi padrinho duas vezes. O padre diz sempre: «filho de Catarina Anes, viúva, do Forno».",
@@ -15581,19 +15612,23 @@ const DADOS = {
   },
   "6494": {
    "nome": "Matias Duarte",
+   "datas": "† 13/04/1677",
    "notas": [
+    "Morreu a 13 de abril de 1677, dois meses depois de casar a filha Catarina. Deixou testamento. O filho Matias tinha morrido solteiro, em 1664.",
     "Vivia em Raimonda. Teve pelo menos dois filhos: Catarina, em 1646, e Matias, em 1648.",
     "Aparece numa lista do padre com os que «não têm casal» e pagavam primícias, a parte das colheitas devida à igreja. Pagava meia rasa."
    ],
-   "fonte": "Batismo em Raimonda, 23/09/1646 (batismos de 1605 a 1647, imagem 36), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, 13/04/1677 (óbitos de 1654 a 1759, imagem 25), Arquivo Distrital do Porto; Batismo em Raimonda, 23/09/1646 (batismos de 1605 a 1647, imagem 36), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2921fdf3fac84de282e4b0d7918ab251"
   },
   "6495": {
    "nome": "Ambrósia (apelido por confirmar)",
+   "datas": "† agosto de 1690",
    "notas": [
+    "Morreu em agosto de 1690, em Rosende. O padre chama-lhe só «Ambrósia velha». Quem tratou do enterro foi a filha Maria Duarte.",
     "Mulher de Matias Duarte e mãe de Catarina. O apelido aparece abreviado em 1646 e escrito de outra forma em 1648."
    ],
-   "fonte": "Batismo em Raimonda, 23/09/1646 (batismos de 1605 a 1647, imagem 36), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Raimonda, Paços de Ferreira, agosto de 1690 (óbitos de 1654 a 1759, imagem 34), Arquivo Distrital do Porto; Batismo em Raimonda, 23/09/1646 (batismos de 1605 a 1647, imagem 36), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2921fdf3fac84de282e4b0d7918ab251"
   },
   "6540": {
@@ -17389,7 +17424,7 @@ const DADOS = {
   },
   "9761": {
    "nome": "Catarina Anes",
-   "datas": "m. 05/08/1624",
+   "datas": "† 05/08/1624",
    "notas": [
     "Morreu a 05/08/1624, sem testamento. Os herdeiros mandaram dizer cinco missas.",
     "Viúva em 1614. Vivia no Forno, em São Pedro Fins, na Maia.",
@@ -19331,7 +19366,7 @@ const DADOS = {
   },
   "19652": {
    "nome": "Salvador João",
-   "datas": "c. 15/05/1621; m. 12/1640",
+   "datas": "c. 15/05/1621; † 12/1640",
    "notas": [
     "Morreu em dezembro de 1640 nos arrabaldes do Porto, na freguesia de Santo Ildefonso.",
     "Em 1614 foi padrinho duas vezes. O padre diz sempre: «filho de Catarina Anes, viúva, do Forno».",
@@ -20085,7 +20120,7 @@ const DADOS = {
   },
   "39305": {
    "nome": "Catarina Anes",
-   "datas": "m. 05/08/1624",
+   "datas": "† 05/08/1624",
    "notas": [
     "Morreu a 05/08/1624, sem testamento. Os herdeiros mandaram dizer cinco missas.",
     "Viúva em 1614. Vivia no Forno, em São Pedro Fins, na Maia.",
@@ -20542,6 +20577,34 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "À espera da herança do Brasil",
+   "grau": "Provado",
+   "texto": "Quando Manuel Martins Souto morreu em Raimonda, em maio de 1738, o padre deixou uma nota sobre a herança de um filho morto no Brasil. Se ela viesse, cumpria-se o que o pai deixara escrito nuns apontamentos. O registo não diz o nome do filho nem se o dinheiro chegou.",
+   "fonte": "óbitos de Raimonda, Paços de Ferreira, 7/05/1738 (imagens 67 e 68), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45be97e4e9ac491a8b4e2561a25b43fe"
+  },
+  {
+   "titulo": "Sessenta anos casados",
+   "grau": "Provado",
+   "texto": "José Álvares Pinheiro e Maria Martins de Leão casaram em Raimonda a 4 de maio de 1762. Ele morreu em janeiro de 1823: foram 60 anos e oito meses juntos. O filho Anacleto quase os igualou, com 56 anos de casado, de 1797 a 1853.",
+   "fonte": "casamento de 4/05/1762 e óbitos de Raimonda, Paços de Ferreira, 3/01/1823, e 20/12/1853, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e61c171f12954f7eaf42805b8ed4c819"
+  },
+  {
+   "titulo": "A Casa da Velha",
+   "grau": "Provado",
+   "texto": "Os Camelo de Raimonda viviam no lugar de Rosende. Quando Maria Rodrigues Camelo morreu, em 1756, foram 56 padres ao enterro, com música. Em 1809, a casa da filha Eugénia já tinha nome nos registos: Casa da Velha. A própria Eugénia morreu lá em 1816. O padre escreveu que há muito tempo já não estava no seu juízo.",
+   "fonte": "óbitos de Raimonda, Paços de Ferreira, 24/08/1756, 12/02/1809 e 9/09/1816, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e61c171f12954f7eaf42805b8ed4c819"
+  },
+  {
+   "titulo": "Duas avós, dois enterros",
+   "grau": "Provado",
+   "texto": "Sebastiana Ferreira de Leão e Ana Duarte tinham os filhos casados um com o outro, em Raimonda. Morreram com sete semanas de diferença. Sebastiana, em dezembro de 1745, tinha testamento, foi enterrada com o hábito de São Francisco e teve 22 padres. Ana, em janeiro de 1746, era pobre e foi num lençol: os genros mandaram fazer o ofício e os padres da terra foram de graça.",
+   "fonte": "óbitos de Raimonda, Paços de Ferreira, 4/12/1745 e 21/01/1746 (imagem 74), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/45be97e4e9ac491a8b4e2561a25b43fe"
+  },
   {
    "titulo": "Notícias do Brasil",
    "grau": "Documentado",
@@ -22193,8 +22256,8 @@ const DADOS = {
   {
    "titulo": "O padre que já tinha feito esta árvore em 1798",
    "grau": "Documentado",
-   "texto": "Em 1798, alguém pediu certidões sobre a família de Eugénia Rodrigues Camelo, de Raimonda. O padre foi aos livros antigos e escreveu o nome dela à margem dos casamentos certos: o dos pais, de 1715, e o dos avós, de 1684. Foram essas notas que confirmaram a ligação, mais de duzentos anos depois. Ainda não se sabe para que eram as certidões.",
-   "fonte": "notas à margem dos casamentos de 1684 e 1715, Raimonda (imagens 23 e 36)",
+   "texto": "Em 1798, alguém pediu certidões sobre a família de Eugénia Rodrigues Camelo, de Raimonda. O padre foi aos livros antigos e escreveu o nome dela à margem dos casamentos certos: o dos pais, de 1715, e o dos avós, de 1684. Fez o mesmo no registo da morte da mãe, de 1756. Foram essas notas que confirmaram a ligação, mais de duzentos anos depois. Ainda não se sabe para que eram as certidões.",
+   "fonte": "notas à margem dos casamentos de 1684 e 1715, Raimonda (imagens 23 e 36), e do óbito de 24/08/1756",
    "url": "https://digitarq.arquivos.pt/documentDetails/457aee534e864591944e10e18512ab05"
   },
   {
