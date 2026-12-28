@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: Afonso Anes e Sabina Moreira, de Real, em Folgosa, na Maia, muito provavelmente os pais de Gonçalo Moreira.",
+  "Nova história: o dia de 1587 em que o bispo do Porto foi crismar a Rio Tinto.",
   "Ramo da bisavó Adelina: mais quatro pessoas em Gondivai, Leça do Balio. Um casamento de 1627 dá os pais de Gonçalo Gonçalves e os da primeira mulher, Justa.",
   "Ramo da bisavó Adelina: António Jorge e Maria Manuel, de Ardegães, casaram em Águas Santas em novembro de 1614.",
   "Ramo da bisavó Adelina: Maria João foi batizada em Águas Santas a 3 de novembro de 1650, filha de dois solteiros. O registo dá também o avô, António Jorge, de Ardegães.",
@@ -13652,12 +13654,13 @@ const DADOS = {
    "nome": "André Miguéis",
    "datas": "c. 16/06/1612",
    "notas": [
+    "Provavelmente é o André, filho de André Miguel, que o bispo do Porto crismou em Rio Tinto a 14 de julho de 1587. Nesse registo a mãe chama-se Francisca Jorge, e no casamento Francisca André.",
     "Casou com a Maria em Rio Tinto, a 16/06/1612. Era da aldeia do Ameal e já não tinha pai.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Crismados de Rio Tinto, 14/07/1587, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4883": {
@@ -15744,12 +15747,13 @@ const DADOS = {
   },
   "9492": {
    "nome": "António Gonçalves",
-   "datas": "filhos de 1604 a 1620",
+   "datas": "filhos de 1594 a 1620",
    "notas": [
+    "Já batizava filhos em Real antes: Maria (22/09/1594), Isabel (7/06/1598) e Pedro (fevereiro de 1600). Nesses anos o padre não escreveu o nome da mulher.",
     "Da aldeia de Real, em Folgosa. Era casado com Maria Gonçalves.",
     "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
    ],
-   "fonte": "Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Folgosa, 22/09/1594, 7/06/1598 e fevereiro de 1600, Arquivo Distrital do Porto; Casamentos de Folgosa, 8/06/1639, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
   },
   "9493": {
@@ -15766,10 +15770,11 @@ const DADOS = {
    "nome": "Gonçalo Moreira",
    "datas": "filhos de 1610 a 1624",
    "notas": [
+    "Muito provável: é o Gonçalo, filho de Afonso Anes, de Real, que foi padrinho em fevereiro de 1600. A mãe chamava-se Sabina Moreira, e ele deu o nome Sabina a uma filha.",
     "Da aldeia de Real, em Folgosa. Teve pelo menos Francisco (1610), Marcos (1612), Gonçalo (1616), Isabel (1622) e Sabina (1624).",
     "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
    ],
-   "fonte": "Batismos de Folgosa, 3/10/1610, 23/10/1616, 6/02/1622 e 9/06/1624, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Folgosa, fevereiro e 24/09/1600, Arquivo Distrital do Porto; Batismos de Folgosa, 3/10/1610, 23/10/1616, 6/02/1622 e 9/06/1624, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b0d818d2f6734295947fba5b998ca208"
   },
   "9495": {
@@ -17499,6 +17504,28 @@ const DADOS = {
    "fonte": "Casamentos de Alfena, 21/09/1620, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d42fbb9d6a834be28ace79c7369123ae"
   },
+  "18988": {
+   "nome": "Afonso Anes",
+   "datas": "vivo em 1600",
+   "notas": [
+    "Da aldeia de Real, em Folgosa. O filho Gonçalo já foi padrinho em fevereiro de 1600.",
+    "Muito provável: tinha um filho Gonçalo, da mesma aldeia, e Gonçalo Moreira usava o apelido de Sabina e deu esse nome a uma filha.",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Batismos de Folgosa, fevereiro e 24/09/1600, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b0d818d2f6734295947fba5b998ca208"
+  },
+  "18989": {
+   "nome": "Sabina Moreira",
+   "datas": "viva em 1600",
+   "notas": [
+    "Da aldeia de Real, em Folgosa. Foi madrinha em 1598 e batizou a filha Sabina a 24/09/1600.",
+    "Muito provável: tinha um filho Gonçalo, da mesma aldeia, e Gonçalo Moreira usava o apelido de Sabina e deu esse nome a uma filha.",
+    "Ligação muito provável: os filhos de António João, de Real, foram padrinhos dos filhos de Maria Antónia, em Alfena."
+   ],
+   "fonte": "Batismos de Folgosa, 7/06/1598 e 24/09/1600, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b0d818d2f6734295947fba5b998ca208"
+  },
   "19534": {
    "nome": "João Miguel",
    "notas": [
@@ -18623,6 +18650,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O dia em que o bispo foi a Rio Tinto",
+   "grau": "Provável",
+   "texto": "A 14 de julho de 1587, o bispo do Porto, D. Frei Marcos de Lisboa, foi crismar à igreja de Rio Tinto. O primeiro nome da lista é André, filho de André Miguel. Deve ser o nosso André Miguéis, que casou em 1612. Só há uma dúvida: a mãe aparece como Francisca Jorge na crisma e como Francisca André no casamento.",
+   "fonte": "Crismados de Rio Tinto, 14/07/1587, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
+  },
   {
    "titulo": "A avó que batizou o neto em casa",
    "grau": "Provado",
