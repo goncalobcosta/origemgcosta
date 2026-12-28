@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais três casamentos de Beiriz, de 1656, 1658 e 1683, e um casal de Terroso que entra na árvore por dois filhos.",
   "Ramo do bisavô Joaquim: os Azevedo de Terroso recuam até 1598, com o casamento de André João, de Bagunte, com Maria Álvares, de Sejães.",
   "Ramo do bisavô Joaquim: descobri de onde vem o apelido Azevedo, em Terroso. Vem de Isabel de Azevedo, que casou em 1630. Mais seis antepassados.",
   "Ramo do bisavô Joaquim: mais oito antepassados, em Terroso (casamento de 1653) e em Bagunte (casamento de 1670). Ana Fernandes casou com 15 anos.",
@@ -9106,18 +9107,21 @@ const DADOS = {
   },
   "2094": {
    "nome": "Manuel Francisco",
+   "datas": "bat. 12/09/1660; c. 27/09/1683",
    "notas": [
+    "Nasceu no lugar de Paranho, em Terroso. Casou primeiro com Ana Francisca, a 11/06/1679, e enviuvou.",
     "Era de Fraião, em Beiriz. Foi testemunha no casamento da filha, em 1728."
    ],
-   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 12/09/1660 (imagem 56); Casamentos de Beiriz, 11/06/1679 (imagem 10) e 27/09/1683 (imagem 12); Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2095": {
    "nome": "Maria João",
+   "datas": "c. 27/09/1683",
    "notas": [
     "Vivia em Fraião, em Beiriz. Foi a segunda mulher de Manuel Francisco."
    ],
-   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 27/09/1683 (imagem 12); Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2104": {
@@ -12484,19 +12488,57 @@ const DADOS = {
   },
   "4186": {
    "nome": "Manuel João",
+   "datas": "bat. 08/02/1637; c. 03/05/1658",
    "notas": [
-    "De Fraião, em Beiriz. Casou pelo menos três filhas: Maria em 1687, Francisca e Catarina em 1696."
+    "Nasceu em Terroso e era irmão de Mateus João, que também é antepassado. De Fraião, em Beiriz. Casou pelo menos três filhas: Maria em 1687, Francisca e Catarina em 1696."
    ],
-   "fonte": "Casamentos de Beiriz, 11/05/1687 (imagem 14), 16/05/1696 (imagem 18) e 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 08/02/1637 (imagem 27); Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4); Casamentos de Beiriz, 11/05/1687 (imagem 14), 16/05/1696 (imagem 18) e 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4187": {
    "nome": "Maria Francisca",
-   "datas": "† antes de 17/05/1696",
+   "datas": "c. 03/05/1658; † antes de 17/05/1696",
    "notas": [
     "De Fraião, em Beiriz. Já tinha morrido quando casou a filha Catarina."
    ],
-   "fonte": "Casamentos de Beiriz, 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4); Casamentos de Beiriz, 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4188": {
+   "nome": "Manuel Álvares",
+   "notas": [
+    "Do lugar de Paranho, em Terroso."
+   ],
+   "fonte": "Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4189": {
+   "nome": "Catarina Francisca",
+   "notas": [
+    "Do lugar de Paranho, em Terroso."
+   ],
+   "fonte": "Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4190": {
+   "nome": "Sebastião João",
+   "datas": "c. 15/10/1656; † antes de 27/09/1683",
+   "notas": [
+    "Veio de Amorim e ficou a viver em Fraião, em Beiriz, terra da mulher.",
+    "Já tinha morrido quando casou a filha Maria.",
+    "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
+   ],
+   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3); Casamentos de Beiriz, 27/09/1683 (imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4191": {
+   "nome": "Maria João",
+   "datas": "c. 15/10/1656",
+   "notas": [
+    "De Fraião, em Beiriz. A filha tinha o mesmo nome.",
+    "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
+   ],
+   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3); Casamentos de Beiriz, 27/09/1683 (imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4212": {
@@ -14673,6 +14715,72 @@ const DADOS = {
    "fonte": "Casamentos de Bagunte, 16/08/1670 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/166b3e3f01e04372a5960293d0bea763"
   },
+  "8372": {
+   "nome": "João Martins",
+   "datas": "c. 15/10/1630",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "Veio de São Cristóvão de Rio Mau, em Vila do Conde, e ficou a viver em Sejães, terra da mulher."
+   ],
+   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8373": {
+   "nome": "Isabel de Azevedo",
+   "datas": "bat. 08/04/1614; c. 15/10/1630",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "Foi batizada em Terroso a 8/04/1614 e casou com 16 anos.",
+    "Do lugar de Sejães, em Terroso. É dela que vem o apelido Azevedo deste lado da família."
+   ],
+   "fonte": "Batismos de Terroso, 08/04/1614 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8374": {
+   "nome": "Gonçalo Fernandes",
+   "notas": [
+    "De Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8375": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "De Beiriz.",
+    "O apelido está abreviado e gasto: Francisca é a leitura mais provável."
+   ],
+   "fonte": "Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8380": {
+   "nome": "Pedro Gonçalves",
+   "notas": [
+    "De Santiago de Amorim. O padre não escreveu o nome da mulher.",
+    "O nome próprio está abreviado: Pedro é a leitura mais provável.",
+    "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
+   ],
+   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8382": {
+   "nome": "Domingos João",
+   "notas": [
+    "Morador em Fraião, em Beiriz.",
+    "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
+   ],
+   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8383": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Moradora em Fraião, em Beiriz.",
+    "Muito provável: é o único casal de Fraião com estes nomes que apareceu nos casamentos de Beiriz entre 1655 e 1686."
+   ],
+   "fonte": "Casamentos de Beiriz, 15/10/1656 (imagem 3), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
   "8428": {
    "nome": "Pedro Fernandes",
    "datas": "c. 10/06/1621; † 20/10/1668",
@@ -16299,6 +16407,45 @@ const DADOS = {
    "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
+  "16744": {
+   "nome": "Pedro Martins",
+   "datas": "† antes de 15/10/1630",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "De São Cristóvão de Rio Mau, em Vila do Conde."
+   ],
+   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16745": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "De São Cristóvão de Rio Mau, em Vila do Conde."
+   ],
+   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16746": {
+   "nome": "André João",
+   "datas": "c. 27/09/1598; † antes de 15/10/1630",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "Veio de Bagunte, em Vila do Conde, e ficou a viver em Sejães, terra da mulher. Tiveram pelo menos oito filhos, entre 1599 e 1614."
+   ],
+   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16747": {
+   "nome": "Maria Álvares",
+   "datas": "c. 27/09/1598",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "Do lugar de Sejães, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
   "16858": {
    "nome": "Manuel Pires",
    "notas": [
@@ -17011,6 +17158,26 @@ const DADOS = {
    "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
+  "33494": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "Do lugar de Sejães, em Terroso.",
+    "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
+   ],
+   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
+  "33495": {
+   "nome": "Maria Álvares",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "Do lugar de Sejães, em Terroso. A filha tinha o mesmo nome.",
+    "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
+   ],
+   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
   "39305": {
    "nome": "Catarina Anes",
    "datas": "m. 05/08/1624",
@@ -17401,6 +17568,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Casaram dois Azevedos, e eram primos",
+   "grau": "Provado",
+   "texto": "João de Azevedo e Antónia de Azevedo casaram em Beiriz a 8/06/1752. Os dois descendem de João Martins e Isabel de Azevedo, que casaram em Terroso em 1630: ele pelo filho Mateus, ela pelo filho Manuel. Por isso este casal aparece duas vezes na árvore.",
+   "fonte": "Casamentos de Beiriz, 03/05/1658 (imagem 3), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
   {
    "titulo": "O mesmo dia, 43 anos antes",
    "grau": "Provado",
