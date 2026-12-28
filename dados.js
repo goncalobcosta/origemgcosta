@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: Francisca Martins terá sido batizada em Beiriz a 13 de maio de 1635. É a mãe dos quatro irmãos que morreram entre 1695 e 1697.",
   "História nova: em 1688 nasceu em Beiriz a Antónia, quatro meses depois de o pai, Domingos Fernandes, morrer.",
   "Ramo do bisavô Joaquim: Maria Martins nasceu em Beiriz a 4 de janeiro de 1676. E já se sabem as idades dos irmãos que morreram longe: o Domingos, carpinteiro na Baía, tinha 21 anos.",
   "Bisavô Joaquim: Manuel João, de Fraião, em Beiriz, foi batizado a 9 de janeiro de 1661.",
@@ -11461,14 +11462,15 @@ const DADOS = {
   },
   "4137": {
    "nome": "Francisca Martins",
-   "datas": "c. 01/07/1657",
+   "datas": "bat. 13/05/1635; c. 01/07/1657",
    "notas": [
+    "Muito provável: foi batizada a 13/05/1635, filha de João Martins e Maria Gonçalves, da aldeia de Fraião. No casamento, o padre chama Maria Fernandes à mãe, mas escreveu o «Maria» por cima da linha, depois de se ter esquecido dele.",
     "Teve pelo menos onze filhos, batizados em Beiriz entre 1659 e 1678: Maria, Manuel, Bento, António, Domingas, Pedro, Ângela, Joaquim, Águeda, Domingos e Luís.",
     "Batizou em Beiriz a Maria (1659), o Manuel (1661) e o Bento (1662).",
     "Vivia na aldeia de Fraião, em Beiriz. Perdeu quatro filhos entre 1695 e 1697.",
     "Vivia em Beiriz."
    ],
-   "fonte": "Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 13/05/1635, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4138": {
@@ -13266,18 +13268,22 @@ const DADOS = {
   },
   "8274": {
    "nome": "João Martins",
+   "datas": "† 16/07/1663",
    "notas": [
+    "Muito provável: era da aldeia de Fraião e morreu a 16/07/1663, sem testamento.",
     "Muito provável. De Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 16/07/1663, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8275": {
-   "nome": "Maria Fernandes",
+   "nome": "Maria Gonçalves (ou Fernandes)",
+   "datas": "† 19/01/1658",
    "notas": [
+    "Muito provável: era da aldeia de Fraião e morreu a 19/01/1658, seis meses depois do casamento da filha Francisca. No batismo da filha e no óbito chamam-lhe Maria Gonçalves; no casamento, Maria Fernandes.",
     "Muito provável. De Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 19/01/1658, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8277": {
