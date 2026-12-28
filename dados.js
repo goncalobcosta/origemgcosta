@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Adelina: apareceu o batismo de Sebastião José, de 1735. A mãe era solteira, o pai «incerto», e o suposto avô era o padrinho.",
   "Adelina: um batismo de 1767 põe em dúvida quem eram os pais de Sebastião José da Costa. As duas versões estão no site.",
   "Bisavó Adelina: três batismos em Espargo (1772 a 1777) confirmam os pais de Sebastião José e de Eufrásia e dizem onde viviam.",
   "Bisavó Adelina: em 1775 deixaram uma bebé à porta de Sebastião José, em Espargo. Ele foi o padrinho.",
@@ -2362,13 +2363,15 @@ const DADOS = {
   },
   "308": {
    "nome": "Sebastião José da Costa",
+   "datas": "n. 17/10/1735",
    "notas": [
-    "Em janeiro de 1767 batizou outra filha, Custódia. Esse registo dá-lhe outros pais: Francisco, de São Jorge, e Maria, da Vila da Feira, ambos solteiros. Os quatro registos seguintes dizem Sebastião da Silva e Joana Maria. Falta perceber porquê.",
+    "Muito provável: nasceu na Vila da Feira a 17/10/1735 e foi batizado no dia 25. Era filho de Joana, solteira, do lugar da Portela, e «de pai incerto». O padrinho foi Sebastião da Silva, do lugar dos Matos. É o único Sebastião batizado na freguesia entre 1730 e meados de 1745.",
+    "Em janeiro de 1767 batizou outra filha, Custódia. Esse registo dá-lhe outros pais: Francisco, de São Jorge, e Maria, da Vila da Feira, ambos solteiros. Os quatro registos seguintes dizem Sebastião da Silva e Joana Maria. Sebastião da Silva era, afinal, o padrinho.",
     "Batizou três filhas em Espargo: Maria (1772), Ana (1774) e Micaela (1777).",
     "Em 1775 vivia no lugar do Caniço, em Espargo. Não sabia escrever: em 1776 foi testemunha de um casamento e assinou de cruz.",
     "De Espargo, na Feira. Pai de Manuel e de Francisco José dos Santos, que foram ambos viver para Lamas, em Paranhos."
    ],
-   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos da Vila da Feira, 25/10/1735, Arquivo Distrital de Aveiro; Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "309": {
@@ -3710,23 +3713,23 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "616": {
-   "nome": "Sebastião da Silva",
+   "nome": "Francisco, de São Jorge",
    "notas": [
-    "Por confirmar: o batismo de uma neta, em 1767, dá outro avô, Francisco, solteiro, de São Jorge. O nome de Sebastião da Silva vem de três batismos posteriores e do casamento de 1797.",
-    "Vivia no lugar dos Matos, na Vila da Feira, segundo o batismo de uma neta em 1772. Os batismos de 1774 e 1777 dizem lugar da Portela.",
-    "Da freguesia da Vila da Feira."
+    "Por confirmar. O batismo do filho, em 1735, diz «de pai incerto». Só o batismo de uma neta, em 1767, lhe dá um nome: Francisco, solteiro, de São Jorge, que tinha morado em Pardilhó.",
+    "Quatro registos posteriores põem no lugar dele Sebastião da Silva. Mas esse era o padrinho, e em 1738 estava casado com outra mulher, Maria Francisca."
    ],
-   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos da Vila da Feira, 25/10/1735 e Batismos da Vila da Feira, 09/03/1738, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9cedae4b9cd84f11a445b9d5177dba72"
   },
   "617": {
    "nome": "Joana Maria",
    "notas": [
-    "Por confirmar: o batismo de uma neta, em 1767, chama à avó apenas Maria, solteira, natural da Vila da Feira.",
-    "Vivia com o marido no lugar dos Matos, na Vila da Feira. Num dos registos aparece como Joana Francisca.",
+    "Pode ser a Joana, filha de Domingos da Silva, da Portela, que foi madrinha em 1739. Falta a prova.",
+    "Vivia no lugar da Portela, na Vila da Feira, e era solteira. Teve pelo menos três filhos: Luísa, em 1732, de Francisco, criado em Ovar; Sebastião, em 1735, de pai incerto; e Teresa, em 1741, de Domingos Martins, que vivia no castelo da Feira.",
+    "O batismo de uma neta, em 1767, chama-lhe apenas Maria, solteira. Outro chama-lhe Joana Francisca.",
     "Da freguesia da Vila da Feira."
    ],
-   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos da Vila da Feira, 25/10/1735; Batismos da Vila da Feira, 23/05/1732, 05/03/1739 e 20/08/1741, Arquivo Distrital de Aveiro; Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "618": {
@@ -14347,11 +14350,11 @@ const DADOS = {
  },
  "pistas": [
   {
-   "titulo": "Quem eram os pais de Sebastião José da Costa?",
+   "titulo": "Quem era o pai de Sebastião José da Costa?",
    "grau": "Por confirmar",
-   "texto": "Quatro registos, de 1772 a 1797, dizem que era filho de Sebastião da Silva e Joana Maria, da Vila da Feira. Mas o mais antigo, o batismo da filha Custódia em janeiro de 1767, diz que era filho de Francisco, de São Jorge, que tinha morado em Pardilhó, e de Maria, da Vila da Feira, os dois solteiros. Pode ter nascido fora do casamento e sido criado por outro casal, ou um dos padres enganou-se. O batismo dele na Vila da Feira deve resolver a dúvida.",
-   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro",
-   "url": "https://digitarq.arquivos.pt/documentDetails/889a25a4ba1b49f086cebb90fcfcaac7"
+   "texto": "A mãe já se sabe: Joana, solteira, da Portela, na Vila da Feira. O pai, não. O batismo, em 1735, diz «de pai incerto». Em 1767, um padre de Espargo escreveu que era Francisco, solteiro, de São Jorge, que tinha morado em Pardilhó. Três anos antes de Sebastião nascer, Joana tinha tido uma filha de outro ou do mesmo Francisco, criado em Ovar.",
+   "fonte": "Batismos da Vila da Feira, 25/10/1735, Arquivo Distrital de Aveiro; Batismos da Vila da Feira, 23/05/1732, Arquivo Distrital de Aveiro; Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9cedae4b9cd84f11a445b9d5177dba72"
   },
   {
    "titulo": "O outro António Francisco de Mirões",
@@ -14607,6 +14610,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O padrinho que passou a pai",
+   "grau": "Muito provável",
+   "texto": "Sebastião nasceu na Vila da Feira em outubro de 1735, filho de Joana, solteira, e «de pai incerto». O padrinho chamava-se Sebastião da Silva e era casado com outra mulher. Quando Sebastião batizou os próprios filhos, em Espargo, os padres começaram a escrever que era filho do padrinho e de Joana. Não se sabe se foi engano ou se quis esconder a origem. A versão manteve-se até ao casamento do filho dele no Porto, em 1797. Só um batismo de 1767 diz que os pais eram solteiros. Já adulto, foi ele o padrinho de dois bebés abandonados.",
+   "fonte": "Batismos da Vila da Feira, 25/10/1735 e Batismos da Vila da Feira, 09/03/1738, Arquivo Distrital de Aveiro; Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9cedae4b9cd84f11a445b9d5177dba72"
+  },
   {
    "titulo": "Deixaram-lhe uma menina à porta",
    "grau": "Muito provável",
