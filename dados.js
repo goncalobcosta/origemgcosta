@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: mais quatro pessoas em Gondivai, Leça do Balio. Um casamento de 1627 dá os pais de Gonçalo Gonçalves e os da primeira mulher, Justa.",
   "Ramo da bisavó Adelina: António Jorge e Maria Manuel, de Ardegães, casaram em Águas Santas em novembro de 1614.",
   "Ramo da bisavó Adelina: Maria João foi batizada em Águas Santas a 3 de novembro de 1650, filha de dois solteiros. O registo dá também o avô, António Jorge, de Ardegães.",
   "Ramo da bisavó Adelina: o casal de Real, em Folgosa, já tem os quatro pais, com filhos batizados desde 1604.",
@@ -10146,20 +10147,22 @@ const DADOS = {
    "datas": "n. 18/11/1626; c. 07/12/1648",
    "notas": [
     "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
+    "Viveu primeiro em Real, onde nasceram Manuel (outubro de 1649), Margarida (26/12/1652) e Domingos (30/11/1655).",
     "Vivia no lugar de Araújo, em Leça do Balio, onde lhe nasceram filhos entre 1657 e 1664.",
     "No mesmo dia casaram dois filhos: Maria da Silva e Domingos de Seabra."
    ],
-   "fonte": "Batismos de Leça do Balio, 22/11/1626, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 31/10/1649, 1/01/1653 e 7/12/1655, Arquivo Distrital do Porto; Batismos de Leça do Balio, 22/11/1626, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2415": {
    "nome": "Benta André",
    "datas": "c. 07/12/1648",
    "notas": [
+    "No batismo do filho Manuel, em 1649, o padrinho foi o irmão dela, André, filho de André Afonso.",
     "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 31/10/1649, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2440": {
@@ -13565,19 +13568,21 @@ const DADOS = {
   "4824": {
    "nome": "Gonçalo Gonçalves",
    "notas": [
+    "Ficou viúvo e voltou a casar a 15 de abril de 1627, com Maria Antónia, filha de António André e de Maria Lopes.",
     "Vivia em Gondivai, em Leça do Balio. O filho tinha o nome dele.",
     "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
    ],
-   "fonte": "Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto; Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
   },
   "4825": {
    "nome": "Justa Gonçalves",
    "notas": [
+    "Morreu entre abril de 1624, quando batizou o filho, e abril de 1627, quando o marido voltou a casar.",
     "Vivia em Gondivai, em Leça do Balio.",
     "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
    ],
-   "fonte": "Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto; Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
   },
   "4828": {
@@ -15841,6 +15846,43 @@ const DADOS = {
    "fonte": "Batismos de Águas Santas, 7/12/1608 e 18/12/1616, Arquivo Distrital do Porto; Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
   },
+  "9648": {
+   "nome": "Domingos Anes",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio.",
+    "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "9649": {
+   "nome": "Isabel Gonçalves",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio.",
+    "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "9650": {
+   "nome": "João Gonçalves",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio.",
+    "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "9651": {
+   "nome": "Domingas Gonçalves",
+   "notas": [
+    "O nome próprio está abreviado no registo e lê-se com alguma dúvida.",
+    "Vivia em Gondivai, em Leça do Balio.",
+    "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   "9761": {
    "nome": "Catarina Anes",
    "datas": "m. 05/08/1624",
@@ -15972,22 +16014,23 @@ const DADOS = {
    "datas": "c. 12/08/1601",
    "notas": [
     "Casou com a Maria em Rio Tinto, a 12/08/1601. Nasceu em Santegãos e já não tinha pai.",
-    "Muito provável que seja este casal: em 1602 já lhe chamam «Domingos Jorge, de Medancelhe».",
+    "No batismo da filha Maria, a 13/02/1605, a madrinha foi a irmã dele, Isabel, filha de Maria Anes, de Santegãos.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 13/02/1605, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9835": {
    "nome": "Maria Anes",
    "datas": "c. 12/08/1601",
    "notas": [
+    "Batizou a filha Maria a 13/02/1605.",
     "Casou com o Domingos em Rio Tinto, a 12/08/1601. Já não tinha mãe.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 13/02/1605, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9836": {
@@ -17585,38 +17628,42 @@ const DADOS = {
   "19666": {
    "nome": "Domingos João",
    "notas": [
+    "Batizou Catarina a 30/03/1597, Domingos a 11/05/1600 e Madalena a 28/11/1604.",
     "Da aldeia da Lourinha, em Rio Tinto. Já tinha morrido em abril de 1614.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/04/1614, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 30/03/1597, 11/05/1600 e 28/11/1604, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/04/1614, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
   },
   "19667": {
    "nome": "Isabel Antónia",
    "notas": [
+    "Batizou Catarina a 30/03/1597, Domingos a 11/05/1600 e Madalena a 28/11/1604.",
     "Da aldeia da Lourinha, em Rio Tinto. Ainda era viva, e viúva, em 1616.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/04/1614; Batismos de Rio Tinto, 10/07/1616, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 30/03/1597, 11/05/1600 e 28/11/1604, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/04/1614; Batismos de Rio Tinto, 10/07/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
   },
   "19668": {
    "nome": "Paulo Jorge",
    "notas": [
+    "Batizou Jorge a 10/05/1591 e Catarina a 11/03/1596.",
     "Já tinha morrido em 1601.",
     "Da aldeia de Santegãos, em Rio Tinto. O padre escreve «Palos».",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 10/05/1591 e 11/03/1596, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "19669": {
    "nome": "Maria Anes",
    "notas": [
+    "Batizou Jorge a 10/05/1591 e Catarina a 11/03/1596.",
     "Da aldeia de Santegãos, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 10/05/1591 e 11/03/1596, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "19670": {
