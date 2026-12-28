@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavó Adelina: mais três mortes em Custóias (1755, 1780 e 1787) e a história de seis gerações no lugar da Fonte.",
   "Bisavó Adelina: quatro mortes em Custóias, entre 1769 e 1792, e duas histórias novas.",
   "Ramo da bisavó Adelina: mais três pessoas em Custóias e Leça do Balio. António Domingues, nascido em 1666, casou em 1689 e mudou-se para a terra da mulher.",
   "Ramo da bisavó Adelina: José da Silva e Mariana da Silva casaram a 14 de abril de 1711, em Leça do Balio. O registo dá os pais dos dois, quatro pessoas novas.",
@@ -4106,21 +4107,23 @@ const DADOS = {
    "nome": "António José",
    "datas": "n. 11/10/1700 (muito provável); c. 1728",
    "notas": [
+    "Muito provável: morreu a 6 de setembro de 1780, na aldeia da Igreja, em Custóias, com 79 anos. Fez testamento, foi enterrado com o hábito de São Francisco e teve dez padres no enterro.",
     "Era viúvo de outra Josefa Maria, também de Aldoar, com quem casara a 23 de maio de 1723.",
     "Casou a 24 de outubro de 1728, em Aldoar.",
     "Natural do lugar da Aldeia, em Custóias."
    ],
-   "fonte": "Batismos de Custóias, 17/10/1700, Arquivo Distrital do Porto; Casamentos de Aldoar, 23/05/1723, Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 6/09/1780 (imagens 26 e 27), Arquivo Distrital do Porto; Batismos de Custóias, 17/10/1700, Arquivo Distrital do Porto; Casamentos de Aldoar, 23/05/1723, Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "595": {
    "nome": "Josefa Maria",
    "datas": "c. 1728",
    "notas": [
+    "Muito provável: morreu a 5 de maio de 1787, viúva, na aldeia da Igreja, em Custóias. Fez testamento e foi enterrada com o hábito do Carmo.",
     "Casou a 24 de outubro de 1728, em Aldoar.",
     "Natural do lugar de Passos, em São Martinho de Aldoar."
    ],
-   "fonte": "Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 5/05/1787 (imagem 41), Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "596": {
@@ -4166,10 +4169,11 @@ const DADOS = {
    "nome": "Manuel Domingues",
    "datas": "n. 12/02/1678; c. 04/10/1703",
    "notas": [
+    "Muito provável: morreu a 11 de julho de 1755, viúvo, no lugar da Fonte, em Custóias, com 77 anos. Fez testamento.",
     "Casou a 4 de outubro de 1703, em Custóias.",
     "De Custóias."
    ],
-   "fonte": "Batismos de Custóias, 12/02/1678, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 11/07/1755 (imagem 27), Arquivo Distrital do Porto; Batismos de Custóias, 12/02/1678, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "601": {
@@ -19789,6 +19793,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Seis gerações no lugar da Fonte",
+   "grau": "Muito provável",
+   "texto": "A família de Margarida Rosa, bisavó da bisavó Adelina, viveu no mesmo lugar de Custóias, a Fonte, durante quase 170 anos. Em 1653, no batismo de um filho, o padre já chamava ao pai «João Gonçalves da Fonte», e em 1822 a família ainda lá estava. Seguiram-se Domingos Afonso, Ana Barbosa e o marido Manuel Domingues, que morreu em 1755, Manuel Domingues de Jesus, que morreu em 1769, e José Domingues, pai da Margarida.",
+   "fonte": "Batismos de Custóias, fevereiro de 1653 (imagem 20); Casamentos de Custóias, 4/10/1703 e 2/05/1822; Óbitos de Custóias, 11/07/1755 e 1/01/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d79f6a2f289f4054a3dd358eaa4b3506"
+  },
   {
    "titulo": "O escravo de Esposade de Cima",
    "grau": "Documentado",
