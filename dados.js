@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavô Joaquim: as mortes de 15 antepassados em Terroso, entre 1688 e 1733, e duas histórias: a filha que morreu cinco dias depois do pai e o Manuel Álvares, que foi encomendar as próprias missas.",
   "Bisavô Joaquim: Manuel Alves da Fonte, lavrador de Terroso, morreu a 20 de fevereiro de 1853.",
   "Bisavó Adelina: mais seis mortes em Custóias, de 1657 a 1686, e duas histórias: o casal que morreu com três dias de diferença e o Mateus João, que perdeu dois filhos num verão.",
   "Bisavó Adelina: as mortes de mais oito antepassados em Custóias, entre 1704 e 1738, e a história da Marcelina, que morreu em casa da mãe.",
@@ -5970,12 +5971,13 @@ const DADOS = {
   },
   "1044": {
    "nome": "Domingos João Ribeiro",
-   "datas": "c. 13/09/1722; † antes de 08/06/1752",
+   "datas": "c. 13/09/1722; † 23/06/1733",
    "notas": [
+    "Morreu na Ordem a 23/06/1733. Fez testamento de viva voz. Um ano antes tinha perdido o filho Manuel, de 7 anos.",
     "Casou em Terroso a 13/09/1722. Vinha de uma freguesia de São Tiago, no arcebispado de Braga, ainda por identificar.",
     "Viveu no lugar da Ordem, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13); Casamentos de Beiriz, 08/06/1752 (imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 23/06/1733 (imagem 49), Arquivo Distrital do Porto; Casamentos de Terroso, 13/09/1722 (imagem 13); Casamentos de Beiriz, 08/06/1752 (imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "1045": {
@@ -9477,13 +9479,14 @@ const DADOS = {
   },
   "2072": {
    "nome": "André João",
-   "datas": "c. 8/07/1675",
+   "datas": "c. 8/07/1675; † 04/09/1732",
    "notas": [
+    "Morreu em São Lourenço a 4/09/1732 e foi sepultado na igreja no dia seguinte. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Vivia em São Lourenço, em Terroso, na Póvoa de Varzim.",
     "Casou no mesmo dia que a irmã, que casou com o irmão da mulher dele.",
     "Em novembro de 1709 foi testemunha no batismo do neto Manuel. Assinou com uma cruz."
    ],
-   "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 04/09/1732 (imagem 48), Arquivo Distrital do Porto; Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "2073": {
@@ -9604,20 +9607,22 @@ const DADOS = {
   },
   "2090": {
    "nome": "Domingos de Azevedo",
-   "datas": "bat. 19/05/1669; c. 15/09/1686",
+   "datas": "bat. 19/05/1669; c. 15/09/1686; † 16/02/1729",
    "notas": [
+    "Morreu viúvo, na Ordem, com 59 anos. A filha Ana morreu cinco dias depois.",
     "Do lugar da Ordem, em Terroso, onde casou a 15/09/1686, com 17 anos."
    ],
-   "fonte": "Batismos de Terroso, 19/05/1669 (imagem 10); Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 16/02/1729 (imagem 37), Arquivo Distrital do Porto; Batismos de Terroso, 19/05/1669 (imagem 10); Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "2091": {
    "nome": "Ana Fernandes",
-   "datas": "bat. 13/04/1671; c. 15/09/1686",
+   "datas": "bat. 13/04/1671; c. 15/09/1686; † 04/04/1724",
    "notas": [
+    "Morreu na Ordem a 4/04/1724, com 52 anos. Fez testamento de viva voz.",
     "Foi batizada em Bagunte, em Vila do Conde, a 13/04/1671. Casou com 15 anos e viveu no lugar da Ordem, em Terroso."
    ],
-   "fonte": "Batismos de Bagunte, 13/04/1671 (imagem 17); Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 04/04/1724 (imagem 23), Arquivo Distrital do Porto; Batismos de Bagunte, 13/04/1671 (imagem 17); Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "2092": {
@@ -9752,25 +9757,27 @@ const DADOS = {
   },
   "2146": {
    "nome": "António Gonçalves",
-   "datas": "bat. 17/08/1659; c. 22/11/1693",
+   "datas": "bat. 17/08/1659; c. 22/11/1693; † 03/10/1707",
    "notas": [
+    "Morreu em Sejães a 3/10/1707, com 48 anos. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Foi batizado em Terroso a 17/08/1659. Os pais eram de Chamozinhos.",
     "Casou com a Domingas em Terroso, a 22/11/1693. A primeira mulher tinha sido Custódia Manuel, com quem casou a 05/02/1679.",
     "Do lugar de Sejães, em Terroso. Casou duas vezes. Já tinha morrido em agosto de 1708.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Batismos de Terroso, 17/08/1659 (imagem 55); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto; Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 03/10/1707 (imagem 38), Arquivo Distrital do Porto; Batismos de Terroso, 17/08/1659 (imagem 55); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto; Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "2147": {
    "nome": "Domingas João",
-   "datas": "c. 22/11/1693",
+   "datas": "c. 22/11/1693; † 12/1711",
    "notas": [
+    "Morreu viúva, em Sejães, em dezembro de 1711. O dia lê-se mal. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Casou com o António em Terroso, a 22/11/1693. Os pais eram do lugar do Vilar.",
     "Do lugar de Sejães, em Terroso. Foi a segunda mulher de António Gonçalves. A filha tinha o mesmo nome.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto; Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 12/1711 (imagem 4), Arquivo Distrital do Porto; Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto; Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "2148": {
@@ -13378,12 +13385,13 @@ const DADOS = {
   },
   "4144": {
    "nome": "Francisco Eanes",
-   "datas": "c. 25/08/1647",
+   "datas": "c. 25/08/1647; † 06/12/1690",
    "notas": [
+    "Morreu viúvo, em São Lourenço, a 6/12/1690. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Era de Navais e foi viver para São Lourenço, em Terroso.",
     "Casou no mesmo dia que o irmão Domingos, com duas irmãs."
    ],
-   "fonte": "Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 06/12/1690 (imagem 21), Arquivo Distrital do Porto; Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "4145": {
@@ -13397,10 +13405,12 @@ const DADOS = {
   },
   "4146": {
    "nome": "Gaspar Gonçalves",
+   "datas": "† 15/01/1689",
    "notas": [
+    "Morreu no Paço a 15/01/1689. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Vivia no Paço, em Terroso. Casou dois filhos no mesmo dia, em 1675."
    ],
-   "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 15/01/1689 (imagem 20), Arquivo Distrital do Porto; Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4147": {
@@ -13457,20 +13467,23 @@ const DADOS = {
   },
   "4180": {
    "nome": "Mateus João",
-   "datas": "bat. 01/10/1645",
+   "datas": "bat. 01/10/1645; † 16/07/1726",
    "notas": [
+    "Morreu viúvo, na Ordem, com 80 anos. Deixou testamento escrito.",
     "Nasceu em Sejães, em Terroso, e foi batizado a 01/10/1645. A mãe era Isabel de Azevedo, e o apelido dela passou para o neto Domingos.",
     "Vivia no lugar da Ordem, onde batizou Manuel (1666), Domingos (1669) e Maria (1671). A madrinha de Domingos foi a mulher de Marcos João, irmão de Mateus."
    ],
-   "fonte": "Batismos de Terroso, 01/10/1645 (imagem 38) e 13/06/1666 e 19/05/1669 (livro seguinte, imagens 5 e 10); Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 16/07/1726 (imagem 27), Arquivo Distrital do Porto; Batismos de Terroso, 01/10/1645 (imagem 38) e 13/06/1666 e 19/05/1669 (livro seguinte, imagens 5 e 10); Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4181": {
    "nome": "Isabel Gonçalves",
+   "datas": "† 02/02/1715",
    "notas": [
+    "Morreu de repente na Ordem, a 2/02/1715.",
     "Do lugar da Ordem, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 02/02/1715 (imagem 9), Arquivo Distrital do Porto; Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4182": {
@@ -13528,20 +13541,22 @@ const DADOS = {
   },
   "4188": {
    "nome": "Manuel Álvares",
-   "datas": "bat. 26/11/1634; c. 07/10/1657",
+   "datas": "bat. 26/11/1634; c. 07/10/1657; † 01/12/1716",
    "notas": [
+    "Morreu viúvo, em Paranho, com 82 anos. Meses antes foi a casa do padre deixar encomendadas as missas pela sua alma.",
     "Do lugar de Paranho, em Terroso."
    ],
-   "fonte": "Batismos de Terroso, 26/11/1634 (imagem 25); Casamentos de Terroso, 07/10/1657 (imagem 20); Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 01/12/1716 (imagem 12), Arquivo Distrital do Porto; Batismos de Terroso, 26/11/1634 (imagem 25); Casamentos de Terroso, 07/10/1657 (imagem 20); Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4189": {
    "nome": "Catarina Francisca",
-   "datas": "bat. 10/08/1632; c. 07/10/1657",
+   "datas": "bat. 10/08/1632; c. 07/10/1657; † 13/03/1707",
    "notas": [
+    "Morreu em Paranho a 13/03/1707, com 74 anos. Fez testamento de viva voz.",
     "Nasceu no lugar das Pouças, em Terroso, e foi viver para Paranho."
    ],
-   "fonte": "Batismos de Terroso, 10/08/1632 (imagem 23); Casamentos de Terroso, 07/10/1657 (imagem 20); Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 13/03/1707 (imagem 38), Arquivo Distrital do Porto; Batismos de Terroso, 10/08/1632 (imagem 23); Casamentos de Terroso, 07/10/1657 (imagem 20); Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4190": {
@@ -13669,24 +13684,26 @@ const DADOS = {
   },
   "4292": {
    "nome": "Domingos Gonçalves",
-   "datas": "bat. 09/06/1630; c. 27/04/1653",
+   "datas": "bat. 09/06/1630; c. 27/04/1653; † 07/07/1708",
    "notas": [
+    "Morreu em Chamozinhos com 78 anos. O padre escreveu a alcunha: «o Molho». O mês lê-se mal, mas parece julho. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Casaram em Terroso a 27/04/1653. No mesmo dia, o irmão dele, Manuel, casou com a irmã dela, Domingas.",
     "Vivia no lugar de Chamozinhos, em Terroso.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Batismos de Terroso, 09/06/1630 (imagem 22); Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 07/07/1708 (imagem 39), Arquivo Distrital do Porto; Batismos de Terroso, 09/06/1630 (imagem 22); Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4293": {
    "nome": "Isabel Martins",
-   "datas": "bat. 20/10/1630; c. 27/04/1653",
+   "datas": "bat. 20/10/1630; c. 27/04/1653; † 12/02/1705",
    "notas": [
+    "Morreu em Chamozinhos a 12/02/1705, com 74 anos. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Casaram em Terroso a 27/04/1653. No mesmo dia, o irmão dele, Manuel, casou com a irmã dela, Domingas.",
     "Vivia no lugar de Chamozinhos, em Terroso.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Batismos de Terroso, 20/10/1630 (imagem 22); Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 12/02/1705 (imagem 35), Arquivo Distrital do Porto; Batismos de Terroso, 20/10/1630 (imagem 22); Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4294": {
@@ -16203,12 +16220,13 @@ const DADOS = {
   },
   "8361": {
    "nome": "Isabel de Azevedo",
-   "datas": "bat. 08/04/1614; c. 15/10/1630",
+   "datas": "bat. 08/04/1614; c. 15/10/1630; † 10/04/1688",
    "notas": [
+    "Morreu viúva, em Sejães, com cerca de 74 anos. Ainda se confessou, mas não houve tempo para os outros sacramentos. O filho João Martins deu as ofertas.",
     "Foi batizada em Terroso a 8/04/1614 e casou com 16 anos.",
     "Do lugar de Sejães, em Terroso. É dela que vem o apelido Azevedo deste lado da família."
    ],
-   "fonte": "Batismos de Terroso, 08/04/1614 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 10/04/1688 (imagem 18), Arquivo Distrital do Porto; Batismos de Terroso, 08/04/1614 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8364": {
@@ -16255,13 +16273,14 @@ const DADOS = {
   },
   "8373": {
    "nome": "Isabel de Azevedo",
-   "datas": "bat. 08/04/1614; c. 15/10/1630",
+   "datas": "bat. 08/04/1614; c. 15/10/1630; † 10/04/1688",
    "notas": [
+    "Morreu viúva, em Sejães, com cerca de 74 anos. Ainda se confessou, mas não houve tempo para os outros sacramentos. O filho João Martins deu as ofertas.",
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
     "Foi batizada em Terroso a 8/04/1614 e casou com 16 anos.",
     "Do lugar de Sejães, em Terroso. É dela que vem o apelido Azevedo deste lado da família."
    ],
-   "fonte": "Batismos de Terroso, 08/04/1614 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 10/04/1688 (imagem 18), Arquivo Distrital do Porto; Batismos de Terroso, 08/04/1614 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8374": {
@@ -19810,6 +19829,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Foi encomendar as próprias missas",
+   "grau": "Provado",
+   "texto": "Em 1716, com 82 anos, Manuel Álvares foi a casa do padre de Terroso. Disse-lhe que obrigava os filhos a mandar dizer trinta missas pela sua alma. Morreu poucos meses depois, a 1 de dezembro. O primeiro ofício teve dez padres e foi pago pelo genro.",
+   "fonte": "Óbitos de Terroso, 01/12/1716 (imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ccb5834a363642b5b2caf29d0194d403"
+  },
+  {
+   "titulo": "Cinco dias depois do pai",
+   "grau": "Provado",
+   "texto": "Domingos de Azevedo vivia no lugar da Ordem, em Terroso. Casou aos 17 anos com Ana Fernandes, que tinha 15. Perdeu um filho de 15 anos em 1716 e a mulher em 1724. Morreu a 16 de fevereiro de 1729. A filha Ana, solteira, morreu cinco dias depois.",
+   "fonte": "Óbitos de Terroso, 1716, 1724 e 1729 (imagens 11, 23, 37 e 38), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ccb5834a363642b5b2caf29d0194d403"
+  },
   {
    "titulo": "Dois filhos num verão",
    "grau": "Muito provável",
