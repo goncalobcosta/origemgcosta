@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Quatro histórias novas dos trisavós: sessenta anos casados, seis gerações no Outeirinho, só no registo civil e noiva aos 17 anos.",
   "Começaram as histórias geração a geração. Quatro novas dos bisavós: Pedro e Fernanda, Adelina, Luís e Emília, e Maria Amélia.",
   "Ramo do bisavô Luís: mais uma geração em Carvalhosa, com o casamento de Gonçalo Francisco e Marta Gonçalves, a 10 de maio de 1625.",
   "Ramo do bisavô Luís: encontrado o casamento de João Barbosa e Domingas Francisca, a 23 de dezembro de 1657, com os quatro pais.",
@@ -19357,6 +19358,34 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Sessenta anos casados",
+   "grau": "Provado",
+   "texto": "Manuel Gonçalves da Costa, pedreiro, e Polónia Ferreira, jornaleira, casaram em Paranhos a 23 de maio de 1896. Ela morreu a 9 de janeiro de 1957, depois de 60 anos de casamento. Ele morreu em fevereiro de 1958, treze meses depois. Tinha 87 anos.",
+   "fonte": "casamento de 1896 e batismo de 26/04/1874, Paranhos, Arquivo Distrital do Porto; batismo de Manuel, 1871, Beiriz",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
+  },
+  {
+   "titulo": "Seis gerações no Outeirinho",
+   "grau": "Muito provável",
+   "texto": "O bisavô Adriano viveu no lugar do Outeirinho, em Moreira do Castelo. O pai dele, António, nasceu lá em 1893, e a avó, Albina, em 1853. Antes deles já lá viviam Maria, a mãe de Albina, e os pais dela, João e Tomásia. Em 1796 já lá estavam os pais de Tomásia, Manuel José e Maria Luísa. De 1853 para cá está provado. Mais para trás é muito provável.",
+   "fonte": "batismos e casamentos de Moreira do Castelo, 1784 a 1893, Arquivo Distrital de Braga",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013469"
+  },
+  {
+   "titulo": "Só no registo civil",
+   "grau": "Documentado",
+   "texto": "Joaquim Cardoso Pinto da Cunha tinha um irmão padre e uma irmã freira. Mas o casamento que está anotado no batismo dele é o civil: casou com Cândida na conservatória de Penafiel, a 2 de fevereiro de 1915. O registo civil era obrigatório desde 1911. Se também casaram na igreja, ainda não encontrei o registo.",
+   "fonte": "batismo de Joaquim, 1887, Aveleda, com a nota do casamento, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a93d71362b184edeb522bf9c99a97845"
+  },
+  {
+   "titulo": "Noiva aos 17 anos",
+   "grau": "Provado",
+   "texto": "Blandina, de quem vem o apelido Bessa, casou em outubro de 1904, com 17 anos. Domingos tinha 21. Tiveram pelo menos dez filhos. Ele morreu em 1948 e ela viveu mais vinte anos: morreu na Ordem, em Lousada, em 1968, com 80 anos.",
+   "fonte": "batismo de Blandina, Figueiras, 13/08/1887, com notas à margem, Arquivo Distrital do Porto; árvore da família, escrita à mão",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
+  },
   {
    "titulo": "A rua do serralheiro e da conserveira",
    "grau": "Documentado",
