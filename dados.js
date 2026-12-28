@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais 2 antepassados do lugar de Amorim, Manuel António e Isabel Antónia, que batizaram filhos entre 1638 e 1646.",
   "Ramo do bisavô Joaquim: encontrados em Amorim os batismos de Luís João (1667) e, muito provavelmente, de Maria Francisca (1675).",
   "Ramo do bisavô Joaquim: a Maria Antónia, da Fontainha, em Amorim, terá sido batizada a 27/05/1649. Casou com 31 anos, com um rapaz de 20.",
   "Ramo do bisavô Joaquim: mais dois lugares em Beiriz, Manuel Pires e Catarina Pires, que em 1621 casaram três filhos em dois meses.",
@@ -8483,10 +8484,11 @@ const DADOS = {
   "2076": {
    "nome": "Gonçalo João",
    "notas": [
+    "Muito provável: filho de Manuel António e Isabel Antónia. Em fevereiro de 1665 foi testemunha de um casamento, como «Gonçalo João, filho de Manuel António», do lugar de Amorim.",
     "Vivia no lugar de Amorim. Batizou o Luís (1667), a Joana (1674) e a Francisca (1676). Tinha uma irmã, Domingas.",
     "Vivia em Amorim, na Póvoa de Varzim."
    ],
-   "fonte": "Batismos de Amorim, 1667 a 1676, Arquivo Distrital do Porto; Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 1663 e 1665, Arquivo Distrital do Porto; Batismos de Amorim, 1667 a 1676, Arquivo Distrital do Porto; Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2077": {
@@ -11488,10 +11490,11 @@ const DADOS = {
    "nome": "Domingos António",
    "datas": "c. 10/03/1649",
    "notas": [
+    "Foi testemunha no casamento da cunhada Ana, a 06/02/1661.",
     "Vivia na Fontainha. Batizou a Maria (27/05/1649), a Isabel (18/01/1654) e a Francisca (20/06/1655).",
     "Filho de Ana Pires. No casamento, o padre deixou em branco o nome do pai, um homem de Formariz. Morreu antes de março de 1681."
    ],
-   "fonte": "Batismos de Amorim, 1649 a 1655, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 06/02/1661, Arquivo Distrital do Porto; Batismos de Amorim, 1649 a 1655, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
   },
   "4139": {
@@ -11538,6 +11541,24 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4152": {
+   "nome": "Manuel António",
+   "notas": [
+    "Do lugar de Amorim. Batizou a Isabel (21/09/1638), a Domingas (08/11/1643) e o Manuel (13/05/1646).",
+    "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
+   ],
+   "fonte": "Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e34ae36e814940a194cdedd091f5a0e8"
+  },
+  "4153": {
+   "nome": "Isabel Antónia",
+   "notas": [
+    "Do lugar de Amorim. A filha Isabel casou a 30/01/1663 e o filho Gonçalo foi testemunha.",
+    "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
+   ],
+   "fonte": "Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e34ae36e814940a194cdedd091f5a0e8"
   },
   "4158": {
    "nome": "Manuel Fernandes",
@@ -13314,18 +13335,20 @@ const DADOS = {
   "8278": {
    "nome": "Pedro Pires",
    "notas": [
+    "A filha Ana casou a 06/02/1661, em Amorim. Nessa altura ele já tinha morrido.",
     "Outra filha, a Ana, foi crismada em outubro de 1631, quando o arcebispo de Braga visitou Vila do Conde.",
     "Da Fontainha, em Amorim."
    ],
-   "fonte": "Crismados de Amorim, 22/10/1631, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 06/02/1661, Arquivo Distrital do Porto; Crismados de Amorim, 22/10/1631, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
   },
   "8279": {
    "nome": "Maria Pires",
    "notas": [
+    "Já tinha morrido em fevereiro de 1661, quando a filha Ana casou.",
     "Da Fontainha, em Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 06/02/1661, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
   },
   "8288": {
