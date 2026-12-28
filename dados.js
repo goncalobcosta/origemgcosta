@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "João dos Santos, avô materno do bisavô Joaquim, nasceu no Porto a 11/02/1849. O batismo dá os quatro avós dele: dois de Beduído e dois de Campelo.",
   "Bisavô Joaquim: em Terroso, dois casamentos de 1693 e 1698 dão oito antepassados novos.",
   "Bisavô Joaquim: apareceram dois casamentos procurados há muito, em Amorim (1733) e em Terroso (1708), e com eles seis antepassados novos.",
   "Bisavô Joaquim: mais 14 antepassados em Beiriz e Rates, com casamentos de 1675, 1697 e 1699. Uma das linhas veio de Rio Mau e outra de Apúlia.",
@@ -762,11 +763,13 @@ const DADOS = {
   },
   "34": {
    "nome": "João dos Santos",
+   "datas": "n. 11/02/1849",
    "notas": [
+    "Nasceu a 11/02/1849, na Travessa de Germalde, no Porto, e foi batizado a 18/02 em Santo Ildefonso.",
     "Casou em Paranhos a 10/04/1871, com 22 anos. Era criado de lavoura e assinou com uma cruz. Em 1874 já era caseiro de terras.",
     "De Santo Ildefonso, no Porto."
    ],
-   "fonte": "Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto; casamento de 1896, Paranhos (imagem 38)",
+   "fonte": "Batismos de Santo Ildefonso, Porto, 18/02/1849 (imagem 279), Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto; casamento de 1896, Paranhos (imagem 38)",
    "url": "https://digitarq.arquivos.pt/documentDetails/cfc15717f68444d6a5a4688552c63ef1"
   },
   "35": {
@@ -1030,19 +1033,21 @@ const DADOS = {
   "68": {
    "nome": "João dos Santos",
    "notas": [
+    "Em 1849 morava com Ana Rita na Travessa de Germalde, no Porto.",
     "De São Tiago de Beduído, em Estarreja.",
     "Avô paterno de Polónia."
    ],
-   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Santo Ildefonso, Porto, 18/02/1849 (imagem 279), Arquivo Distrital do Porto; Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
   },
   "69": {
    "nome": "Ana Rita",
    "notas": [
+    "Os pais dela eram de Campelo.",
     "De São Tiago de Beduído, em Estarreja.",
     "Avó paterna de Polónia."
    ],
-   "fonte": "Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Santo Ildefonso, Porto, 18/02/1849 (imagem 279), Arquivo Distrital do Porto; Casamentos de Paranhos, 10/04/1871, Arquivo Distrital do Porto; Batismos de Paranhos, 26/04/1874, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9f99e011eb1c4f59be3409bd567cfd95"
   },
   "70": {
@@ -1501,6 +1506,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
+  },
+  "136": {
+   "nome": "António Marques",
+   "notas": [
+    "De Beduído, em Estarreja."
+   ],
+   "fonte": "Batismos de Santo Ildefonso, Porto, 18/02/1849 (imagem 279), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0bbe230613fc492f947b3bcf61f0a31e"
+  },
+  "137": {
+   "nome": "Joana Rosa",
+   "notas": [
+    "De Beduído, em Estarreja."
+   ],
+   "fonte": "Batismos de Santo Ildefonso, Porto, 18/02/1849 (imagem 279), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0bbe230613fc492f947b3bcf61f0a31e"
+  },
+  "138": {
+   "nome": "António Ribeiro Pinto",
+   "notas": [
+    "De Campelo."
+   ],
+   "fonte": "Batismos de Santo Ildefonso, Porto, 18/02/1849 (imagem 279), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0bbe230613fc492f947b3bcf61f0a31e"
+  },
+  "139": {
+   "nome": "Josefa Maria",
+   "notas": [
+    "De Campelo."
+   ],
+   "fonte": "Batismos de Santo Ildefonso, Porto, 18/02/1849 (imagem 279), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/0bbe230613fc492f947b3bcf61f0a31e"
   },
   "140": {
    "nome": "Manuel Ferreira Gomes",
