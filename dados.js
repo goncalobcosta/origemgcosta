@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Silvares, Lousada: datas de morte de seis antepassados do bisavô Luís, de 1747 a 1840, e duas histórias da casa da Barrada.",
   "Penamaior, Paços de Ferreira: datas de morte de quatro antepassados da família Coelho Torres, de 1786 a 1811, o apelido de Maria Gonçalves, que faltava, e duas histórias.",
   "Figueiras, Lousada, a terra dos Beça: datas de morte de 11 antepassados do bisavô Luís, de 1700 a 1900, e três histórias da Casa da Quintã e do Moinho.",
   "Ramo do bisavô Luís, Raimonda: a data da morte de 17 antepassados, entre 1673 e 1853, e quatro histórias. Entre elas, a Casa da Velha, um casal com mais de 60 anos de casados e uma herança esperada do Brasil.",
@@ -1972,23 +1973,27 @@ const DADOS = {
   },
   "196": {
    "nome": "António José de Sampaio",
+   "datas": "† 13/02/1825",
    "notas": [
+    "Morreu a 13 de fevereiro de 1825, na Barrada, com cerca de 73 anos, e deixou testamento. Foi enterrado dentro da igreja, com o hábito de São Bento. O filho Domingos casou dois anos depois.",
     "Deve ser o António nascido a 1 de novembro de 1751, no lugar do Monte, em Moure. Antes dele os pais tiveram gémeos, António e Francisco, nascidos a 9 de agosto de 1748. O nome foi repetido, por isso o primeiro António deve ter morrido em criança.",
     "Casou a 15 de janeiro de 1787, em Silvares. Vinha do lugar do Monte, em Moure, Felgueiras.",
     "Era do lugar da Barrada, em Silvares.",
     "Vivia em Silvares, Lousada."
    ],
-   "fonte": "batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Silvares, Lousada, 13/02/1825 (óbitos de 1823–1859, imagem 5), Arquivo Distrital do Porto; batismos de António, filho de Francisco de Sampaio e Antónia Ferreira, 12/08/1748 e 2/11/1751, Moure, Felgueiras (imagens 65 e 80), Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "197": {
    "nome": "Josefa Maria",
+   "datas": "† 03/09/1840",
    "notas": [
+    "Morreu a 3 de setembro de 1840, na Barrada, de uma apoplexia «que a privou de todos os sentidos». Era viúva e deixou testamento.",
     "Casou a 15 de janeiro de 1787, em Silvares. Era filha de um capitão.",
     "Em 1827 chamam-lhe Josefa Maria de Sousa. Era do lugar da Barrada, em Silvares.",
     "Vivia em Silvares, Lousada."
    ],
-   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Silvares, Lousada, 03/09/1840 (óbitos de 1823–1859, imagem 31 e 32), Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "198": {
@@ -3013,21 +3018,25 @@ const DADOS = {
   },
   "394": {
    "nome": "António Pinto de Sousa",
+   "datas": "† 18/10/1806",
    "notas": [
+    "Morreu a 18 de outubro de 1806, na Barrada, de uma apoplexia. Era viúvo e deixou testamento.",
     "O pai já vivia no mesmo lugar da Barrada.",
     "Era capitão e vivia no lugar da Barrada, em Silvares. Sabia escrever: assinou como testemunha em vários casamentos da freguesia, já como capitão em 1764.",
     "Avô materno de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Silvares, Lousada, 18/10/1806 (óbitos de 1746–1823, imagem 162), Arquivo Distrital do Porto; batismo de Gertrudes, irmã de Josefa Maria de Sousa, 30/05/1756, Silvares, Lousada, Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "395": {
    "nome": "Josefa Maria",
+   "datas": "† 06/12/1798",
    "notas": [
+    "Morreu a 6 de dezembro de 1798, quase de repente: a doença tirou-lhe logo a fala. O registo chama-lhe Josefa Maria Soares.",
     "No casamento da filha chamam-lhe Josefa Maria Pereira Soares.",
     "Avó materna de Domingos José de Sampaio, de Silvares, Lousada."
    ],
-   "fonte": "casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Silvares, Lousada, 06/12/1798 (óbitos de 1746–1823, imagem 146), Arquivo Distrital do Porto; casamento de António José de Sampaio e Josefa Maria de Sousa, 15/01/1787, Silvares, Lousada, Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "396": {
@@ -4794,15 +4803,18 @@ const DADOS = {
   },
   "772": {
    "nome": "Manuel Borges",
+   "datas": "† 03/11/1761",
    "notas": [
+    "Deve ser o Manuel Borges, viúvo, da Fonte, que morreu a 3 de novembro de 1761. O nome e o lugar são os mesmos. A mulher, Maria Monteira, tinha morrido em julho de 1753.",
     "Vivia no lugar da Fonte, em Silvares, Lousada. Não era casado com a mãe do filho Francisco, mas o padre escreveu o nome dele."
    ],
-   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
+   "fonte": "Óbito em Silvares, Lousada, 03/11/1761 (óbitos de 1746–1823, imagem 52), Arquivo Distrital do Porto; casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5a0de82c46614e4db62672a3766dbfad"
   },
   "773": {
    "nome": "Mariana",
    "notas": [
+    "Pode ser a Mariana Nunes, solteira, da Fonte, que morreu em outubro de 1754. O enterro foi mandado por um filho que vivia na Ordem, mas o registo chama-lhe Manuel Freire, e não Francisco. Não está provado.",
     "Vivia no lugar da Fonte, em Silvares, Lousada. O registo do casamento do filho não diz o apelido dela."
    ],
    "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto",
@@ -4863,6 +4875,7 @@ const DADOS = {
   "788": {
    "nome": "António Pinto",
    "notas": [
+    "Morreu antes de março de 1747: nessa altura a mulher já era viúva.",
     "Casou a 14 de agosto de 1732, em Sousela, com Catarina Ribeira de Sousa. No registo chamam-lhe António Pinto Nunes.",
     "Era natural do lugar da Barrada, em Silvares, Lousada. É o pai do capitão António Pinto de Sousa."
    ],
@@ -4872,6 +4885,7 @@ const DADOS = {
   "789": {
    "nome": "Catarina Ribeira",
    "notas": [
+    "Em março de 1747 já era viúva.",
     "Casou a 14 de agosto de 1732, na sua freguesia. No registo chamam-lhe Catarina Ribeira de Sousa: é dela que vem o apelido Sousa do filho capitão.",
     "Nasceu no lugar do Ribeiro, em Sousela, Lousada."
    ],
@@ -7803,15 +7817,18 @@ const DADOS = {
   },
   "1576": {
    "nome": "André Fernandes",
+   "datas": "† 02/03/1747",
    "notas": [
+    "Morreu a 2 de março de 1747, na Barrada, já viúvo. Foi a nora Catarina, também viúva, quem mandou a oferta do enterro: pão, vinho e carneiro.",
     "Vivia no lugar da Barrada, em Silvares, Lousada. É avô do capitão António Pinto de Sousa."
    ],
-   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Silvares, Lousada, 02/03/1747 (óbitos de 1746–1823, imagem 7), Arquivo Distrital do Porto; Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
   },
   "1577": {
    "nome": "Isabel Gomes Pinta",
    "notas": [
+    "Morreu antes de março de 1747: nessa altura o marido já era viúvo.",
     "Vivia na Barrada, em Silvares, Lousada. O apelido Pinto do neto capitão vem dela."
    ],
    "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
@@ -20608,6 +20625,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Pão, vinho e um carneiro",
+   "grau": "Provado",
+   "texto": "Quando André Fernandes morreu na Barrada, em março de 1747, o filho António já tinha morrido. Foi a nora, a viúva Catarina Ribeira, quem mandou a oferta do enterro: pão, vinho e um carneiro. O filho dela veio a ser o capitão António Pinto de Sousa.",
+   "fonte": "Óbito de André Fernandes, Silvares, Lousada, 2/03/1747 (óbitos de 1746–1823, imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8a69427fa98a43619617a42efef79090"
+  },
+  {
+   "titulo": "A apoplexia na casa da Barrada",
+   "grau": "Provado",
+   "texto": "Na Barrada, em Silvares (Lousada), pai, mãe e filha morreram de repente. Josefa Maria Soares perdeu a fala e morreu em 1798. O marido, o capitão António Pinto de Sousa, morreu de apoplexia em 1806. A filha, Josefa Maria, morreu do mesmo em 1840. Apoplexia era o nome que se dava ao que hoje chamamos AVC.",
+   "fonte": "Óbitos de Silvares, Lousada, 6/12/1798 e 18/10/1806 (óbitos de 1746–1823, imagens 146 e 162) e 3/09/1840 (óbitos de 1823–1859, imagens 31 e 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8a69427fa98a43619617a42efef79090"
+  },
   {
    "titulo": "O sargento-mor e a filha herdeira",
    "grau": "Provado",
