@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: datas de nascimento de 1619 a 1642, mais uma antepassada, Ana Manuel, e a história da noiva nove anos mais velha.",
   "Ramo do bisavô Luís: mais 7 antepassados de Duas Igrejas e Lordelo, Paredes, e a história de Gonçalo, batizado duas vezes.",
   "Ramo do bisavô Luís: mais 5 antepassados e uma história, a do pai e do filho que casaram com duas irmãs.",
   "Ramo do bisavô Luís: mais 7 antepassados em Rebordosa, até meados do século XVII.",
@@ -7256,12 +7257,13 @@ const DADOS = {
   },
   "1539": {
    "nome": "Maria Manuel",
+   "datas": "n. 27/05/1642",
    "notas": [
     "Era do lugar de Cerqueda, em Lordelo, Paredes. Casou a 18 de maio de 1670.",
     "Já tinha morrido em abril de 1698.",
     "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes."
    ],
-   "fonte": "Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Maria, Lordelo, Paredes, 01/06/1642 (batismos 1593–1671, imagem 85), Arquivo Distrital do Porto; Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1540": {
@@ -11063,20 +11065,22 @@ const DADOS = {
   },
   "3076": {
    "nome": "Domingos de Sousa",
+   "datas": "n. 14/12/1619",
    "notas": [
     "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes.",
     "Casou a 29 de abril de 1647, em Duas Igrejas."
    ],
-   "fonte": "Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto; Batismo de Gonçalo, Duas Igrejas, Paredes, 02/02/1652 (batismos 1639–1743, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Domingos, Duas Igrejas, Paredes, 18/12/1619 (batismos 1588–1676, imagem 26), Arquivo Distrital do Porto; Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto; Batismo de Gonçalo, Duas Igrejas, Paredes, 02/02/1652 (batismos 1639–1743, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ee23b16044c64c358d23ff1db5db29a2"
   },
   "3077": {
    "nome": "Catarina Dias",
+   "datas": "b. 15/03/1624",
    "notas": [
     "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes.",
     "Casou a 29 de abril de 1647, em Duas Igrejas."
    ],
-   "fonte": "Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto; Batismo de Gonçalo, Duas Igrejas, Paredes, 02/02/1652 (batismos 1639–1743, imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Catarina, Duas Igrejas, Paredes, 15/03/1624 (batismos 1588–1676, imagem 29), Arquivo Distrital do Porto; Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto; Batismo de Gonçalo, Duas Igrejas, Paredes, 02/02/1652 (batismos 1639–1743, imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ee23b16044c64c358d23ff1db5db29a2"
   },
   "3078": {
@@ -11084,7 +11088,7 @@ const DADOS = {
    "notas": [
     "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Os filhos dele foram padrinhos de vários netos."
    ],
-   "fonte": "Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Maria, Lordelo, Paredes, 01/06/1642 (batismos 1593–1671, imagem 85), Arquivo Distrital do Porto; Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
   "3079": {
@@ -11092,7 +11096,7 @@ const DADOS = {
    "notas": [
     "Vivia no lugar de Cerqueda, em Lordelo, Paredes."
    ],
-   "fonte": "Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Maria, Lordelo, Paredes, 01/06/1642 (batismos 1593–1671, imagem 85), Arquivo Distrital do Porto; Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
   "3084": {
@@ -14367,26 +14371,34 @@ const DADOS = {
   "6152": {
    "nome": "André Fernandes",
    "notas": [
-    "Era de Duas Igrejas, Paredes."
+    "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes, em 1619."
    ],
-   "fonte": "Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Domingos, Duas Igrejas, Paredes, 18/12/1619 (batismos 1588–1676, imagem 26), Arquivo Distrital do Porto; Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ee23b16044c64c358d23ff1db5db29a2"
   },
   "6153": {
    "nome": "Maria de Sousa",
    "notas": [
-    "Era de Duas Igrejas, Paredes."
+    "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes, em 1619."
    ],
-   "fonte": "Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Domingos, Duas Igrejas, Paredes, 18/12/1619 (batismos 1588–1676, imagem 26), Arquivo Distrital do Porto; Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ee23b16044c64c358d23ff1db5db29a2"
   },
   "6154": {
    "nome": "Gaspar Dias",
    "notas": [
-    "Era de Duas Igrejas, Paredes. O registo não diz o nome da mulher."
+    "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes, em 1617."
    ],
-   "fonte": "Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Catarina, Duas Igrejas, Paredes, 15/03/1624 (batismos 1588–1676, imagem 29), Arquivo Distrital do Porto; Batismo de Gaspar, irmão de Catarina, Duas Igrejas, Paredes, 18/03/1617 (batismos 1588–1676, imagem 25), Arquivo Distrital do Porto; Casamento de Domingos de Sousa e Catarina Dias, Duas Igrejas, Paredes, 29/04/1647 (casamentos 1589–1683, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ee23b16044c64c358d23ff1db5db29a2"
+  },
+  "6155": {
+   "nome": "Ana Manuel",
+   "notas": [
+    "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes, em 1617."
+   ],
+   "fonte": "Batismo de Catarina, Duas Igrejas, Paredes, 15/03/1624 (batismos 1588–1676, imagem 29), Arquivo Distrital do Porto; Batismo de Gaspar, irmão de Catarina, Duas Igrejas, Paredes, 18/03/1617 (batismos 1588–1676, imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/689d3ed5cfb048f6851edb502c92eb8e"
   },
   "6168": {
    "nome": "Sebastião Dias",
@@ -19095,6 +19107,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A noiva tinha 27 anos e o noivo 18",
+   "grau": "Provado",
+   "texto": "Maria Manuel nasceu em maio de 1642 e Gonçalo de Sousa em janeiro de 1652. Casaram em Lordelo a 18 de maio de 1670: ela com 27 anos, ele com 18. Encontrei quatro filhos, todos nascidos nas Quintãs entre 1673 e 1678.",
+   "fonte": "Batismo de Maria, Lordelo, Paredes, 01/06/1642 (batismos 1593–1671, imagem 85), Arquivo Distrital do Porto; Batismo de Gonçalo, Duas Igrejas, Paredes, 02/02/1652 (batismos 1639–1743, imagem 9), Arquivo Distrital do Porto; Casamento em Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9b7f36cdacd849e780d1048a56256ddc"
+  },
   {
    "titulo": "Batizado duas vezes",
    "grau": "Provado",
