@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: os Azevedo de Terroso recuam até 1598, com o casamento de André João, de Bagunte, com Maria Álvares, de Sejães.",
   "Ramo do bisavô Joaquim: descobri de onde vem o apelido Azevedo, em Terroso. Vem de Isabel de Azevedo, que casou em 1630. Mais seis antepassados.",
   "Ramo do bisavô Joaquim: mais oito antepassados, em Terroso (casamento de 1653) e em Bagunte (casamento de 1670). Ana Fernandes casou com 15 anos.",
   "Ramo do bisavô Joaquim: mais oito antepassados, de Terroso, Bagunte, Regufe e Fraião. E a história de dois irmãos que casaram com duas irmãs em dois dias seguidos, em 1696.",
@@ -9069,11 +9070,11 @@ const DADOS = {
   },
   "2090": {
    "nome": "Domingos de Azevedo",
-   "datas": "c. 15/09/1686",
+   "datas": "bat. 19/05/1669; c. 15/09/1686",
    "notas": [
-    "Do lugar da Ordem, em Terroso, onde casou a 15/09/1686."
+    "Do lugar da Ordem, em Terroso, onde casou a 15/09/1686, com 17 anos."
    ],
-   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 19/05/1669 (imagem 10); Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "2091": {
@@ -12432,10 +12433,10 @@ const DADOS = {
    "nome": "Mateus João",
    "datas": "bat. 01/10/1645",
    "notas": [
-    "Muito provável: nasceu em Sejães, em Terroso, e foi batizado a 01/10/1645. A mãe era Isabel de Azevedo, e o apelido dela passou para o neto Domingos.",
-    "Vivia no lugar da Ordem, onde batizou um filho, Manuel, em junho de 1666."
+    "Nasceu em Sejães, em Terroso, e foi batizado a 01/10/1645. A mãe era Isabel de Azevedo, e o apelido dela passou para o neto Domingos.",
+    "Vivia no lugar da Ordem, onde batizou Manuel (1666), Domingos (1669) e Maria (1671). A madrinha de Domingos foi a mulher de Marcos João, irmão de Mateus."
    ],
-   "fonte": "Batismos de Terroso, 01/10/1645 (imagem 38) e 13/06/1666 (livro seguinte, imagem 5); Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 01/10/1645 (imagem 38) e 13/06/1666 e 19/05/1669 (livro seguinte, imagens 5 e 10); Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4181": {
@@ -14625,20 +14626,19 @@ const DADOS = {
    "nome": "João Martins",
    "datas": "c. 15/10/1630",
    "notas": [
-    "Veio de São Cristóvão de Rio Mau, em Vila do Conde, e ficou a viver em Sejães, terra da mulher.",
-    "Muito provável: o padrinho de um neto, em 1666, foi João Martins «o novo», de Sejães."
+    "Veio de São Cristóvão de Rio Mau, em Vila do Conde, e ficou a viver em Sejães, terra da mulher."
    ],
    "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8361": {
    "nome": "Isabel de Azevedo",
-   "datas": "c. 15/10/1630",
+   "datas": "bat. 08/04/1614; c. 15/10/1630",
    "notas": [
-    "Do lugar de Sejães, em Terroso. É dela que vem o apelido Azevedo deste lado da família.",
-    "Muito provável: o padrinho de um neto, em 1666, foi João Martins «o novo», de Sejães."
+    "Foi batizada em Terroso a 8/04/1614 e casou com 16 anos.",
+    "Do lugar de Sejães, em Terroso. É dela que vem o apelido Azevedo deste lado da família."
    ],
-   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 08/04/1614 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8364": {
@@ -16268,8 +16268,7 @@ const DADOS = {
    "nome": "Pedro Martins",
    "datas": "† antes de 15/10/1630",
    "notas": [
-    "De São Cristóvão de Rio Mau, em Vila do Conde.",
-    "Muito provável: o padrinho de um neto, em 1666, foi João Martins «o novo», de Sejães."
+    "De São Cristóvão de Rio Mau, em Vila do Conde."
    ],
    "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
@@ -16277,29 +16276,27 @@ const DADOS = {
   "16721": {
    "nome": "Maria Pires",
    "notas": [
-    "De São Cristóvão de Rio Mau, em Vila do Conde.",
-    "Muito provável: o padrinho de um neto, em 1666, foi João Martins «o novo», de Sejães."
+    "De São Cristóvão de Rio Mau, em Vila do Conde."
    ],
    "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16722": {
    "nome": "André João",
-   "datas": "† antes de 15/10/1630",
+   "datas": "c. 27/09/1598; † antes de 15/10/1630",
    "notas": [
-    "Do lugar de Sejães, em Terroso.",
-    "Muito provável: o padrinho de um neto, em 1666, foi João Martins «o novo», de Sejães."
+    "Veio de Bagunte, em Vila do Conde, e ficou a viver em Sejães, terra da mulher. Tiveram pelo menos oito filhos, entre 1599 e 1614."
    ],
-   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16723": {
    "nome": "Maria Álvares",
+   "datas": "c. 27/09/1598",
    "notas": [
-    "Do lugar de Sejães, em Terroso.",
-    "Muito provável: o padrinho de um neto, em 1666, foi João Martins «o novo», de Sejães."
+    "Do lugar de Sejães, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16858": {
@@ -16995,6 +16992,24 @@ const DADOS = {
    ],
    "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
+  },
+  "33446": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Do lugar de Sejães, em Terroso.",
+    "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
+   ],
+   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
+  "33447": {
+   "nome": "Maria Álvares",
+   "notas": [
+    "Do lugar de Sejães, em Terroso. A filha tinha o mesmo nome.",
+    "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
+   ],
+   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
   "39305": {
    "nome": "Catarina Anes",
