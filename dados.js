@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: três casamentos em Paranhos, de 1675 a 1721, e oito antepassados novos. Um deles tinha a alcunha «o Gato».",
   "Adelina: apareceu o batismo de Sebastião José, de 1735. A mãe era solteira, o pai «incerto», e o suposto avô era o padrinho.",
   "Adelina: um batismo de 1767 põe em dúvida quem eram os pais de Sebastião José da Costa. As duas versões estão no site.",
   "Bisavó Adelina: três batismos em Espargo (1772 a 1777) confirmam os pais de Sebastião José e de Eufrásia e dizem onde viviam.",
@@ -3754,20 +3755,24 @@ const DADOS = {
   },
   "620": {
    "nome": "Pedro João",
+   "datas": "c. 17/10/1721",
    "notas": [
+    "Quando casou, o pai já tinha morrido.",
     "O filho António João casou a 13 de janeiro de 1757, e esse registo diz quem eram os pais de Pedro.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 17/10/1721, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "621": {
    "nome": "Maria Francisca",
+   "datas": "c. 17/10/1721",
    "notas": [
+    "Quando casou, a mãe já tinha morrido.",
     "O casamento do filho António, em 1757, dá os pais dela.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 17/10/1721, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "622": {
@@ -5835,34 +5840,42 @@ const DADOS = {
   },
   "1240": {
    "nome": "Manuel Jorge",
+   "datas": "c. 29/01/1675",
    "notas": [
+    "Teve pelo menos três filhos: Maria, casada em 1699, Isabel, casada em 1705, e Pedro. Morreu antes de outubro de 1721.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
   },
   "1241": {
    "nome": "Maria João",
+   "datas": "c. 29/01/1675",
    "notas": [
+    "O pai era de Lamas e a mãe de Ardegães, em Águas Santas. O registo não diz que fossem casados.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
   },
   "1242": {
    "nome": "António João",
+   "datas": "c. 25/01/1696",
    "notas": [
+    "Era da aldeia do Casal, em Rio Tinto, e tinha a alcunha «o Gato». Em 1721 estava viúvo e vivia em Lamas.",
     "De Rio Tinto, Gondomar."
    ],
-   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 25/01/1696, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
   },
   "1243": {
    "nome": "Margarida Francisca",
+   "datas": "c. 25/01/1696",
    "notas": [
+    "Tinha pelo menos três irmãos: Ângela, casada em 1682, e António e Faustina, casados em 1688. Morreu antes de outubro de 1721.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 25/01/1696, Arquivo Distrital do Porto; Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
   },
   "1280": {
@@ -8587,6 +8600,72 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Mamede de Infesta, 17/04/1701 e 25/09/1726, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7cc6b14442b14230a8195a8cbd33378b"
+  },
+  "2480": {
+   "nome": "Gonçalo Jorge",
+   "datas": "c. 30/09/1645",
+   "notas": [
+    "Da aldeia de Lamas, em Paranhos. Morreu antes de janeiro de 1675."
+   ],
+   "fonte": "Casamentos de Paranhos, 30/09/1645, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
+  "2481": {
+   "nome": "Isabel Fernandes",
+   "datas": "c. 30/09/1645",
+   "notas": [
+    "Da aldeia da Bouça, em Paranhos. O registo do casamento, de 1645, não diz quem eram os pais dos noivos."
+   ],
+   "fonte": "Casamentos de Paranhos, 30/09/1645, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
+  "2482": {
+   "nome": "Pedro João",
+   "notas": [
+    "Vivia na aldeia de Lamas, em Paranhos. Pode ser o Pedro João de Rio Tinto que casou em 1659 com Inácia Gonçalves, de Lamas; falta a prova."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
+  "2483": {
+   "nome": "Maria Vieira",
+   "notas": [
+    "Da aldeia de Ardegães, em Águas Santas, na Maia. O apelido lê-se mal no registo."
+   ],
+   "fonte": "Casamentos de Paranhos, 29/01/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
+  "2484": {
+   "nome": "António João",
+   "notas": [
+    "Da aldeia do Casal, em Rio Tinto, Gondomar. Morreu antes de janeiro de 1696."
+   ],
+   "fonte": "Casamentos de Paranhos, 25/01/1696, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
+  "2485": {
+   "nome": "Domingas João",
+   "notas": [
+    "Da aldeia do Casal, em Rio Tinto, Gondomar."
+   ],
+   "fonte": "Casamentos de Paranhos, 25/01/1696, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
+  "2486": {
+   "nome": "Francisco Martins",
+   "notas": [
+    "Da aldeia de Lamas, em Paranhos."
+   ],
+   "fonte": "Casamentos de Paranhos, 25/01/1696, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
+  "2487": {
+   "nome": "Domingas Manuel",
+   "notas": [
+    "Da aldeia de Lamas, em Paranhos. Teve pelo menos quatro filhos: Ângela, António, Faustina e Margarida."
+   ],
+   "fonte": "Casamentos de Paranhos, 25/01/1696, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
   },
   "2560": {
    "nome": "António Francisco",
@@ -14610,6 +14689,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "António João, «o Gato»",
+   "grau": "Provado",
+   "texto": "António João saiu da aldeia do Casal, em Rio Tinto, e casou em Paranhos em janeiro de 1696 com Margarida Francisca, da aldeia de Lamas. Quando a filha Maria casou, em 1721, o padre escreveu a alcunha dele no registo: «António João, o Gato», viúvo.",
+   "fonte": "Casamentos de Paranhos, 25/01/1696 e 17/10/1721, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f7bfd133f8f149579d758c7821d0b4ec"
+  },
   {
    "titulo": "O padrinho que passou a pai",
    "grau": "Muito provável",
