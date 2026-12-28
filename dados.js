@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Correção: a mulher do escrivão Manuel de Sousa chamava-se Catarina Pereira, e não Ferreira. Quatro batismos de filhos, de 1624 a 1628, e uma história nova.",
   "Avó Maria: mais uma geração dos Seabra, de Requarém de Baixo, com um escrivão dos impostos da Maia e um padre que casou a irmã. A árvore passa a 2010 lugares.",
   "Avós paternos: nove mortes novas em Leça do Balio, de 1626 a 1654, e três histórias. Um pai e um filho Camelo morreram com doze dias de diferença.",
   "Avó Maria: as mortes de cinco antepassados de Leça do Balio, entre 1796 e 1831, e quatro histórias novas: a morte repentina no campo, os cinco filhos perdidos, o filho que foi para o Brasil e os 34 mortos de 1809.",
@@ -14991,11 +14992,12 @@ const DADOS = {
    "nome": "Isabel de Sousa",
    "datas": "c. 21/08/1652; † 17/05/1696",
    "notas": [
+    "Muito provável: em dezembro de 1639 foi madrinha de Basílio, do Araújo. O registo chama-lhe «filha de Manuel de Sousa, de Real».",
     "Entra duas vezes na árvore: João de Seabra e Isabel de Sousa devem ser dois filhos deste casal (ligação muito provável).",
     "Morreu viúva e deixou testamento. O testamenteiro foi o filho Francisco de Seabra.",
     "Era irmã do padre Damião de Sousa, que a casou e foi padrinho do filho João."
    ],
-   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 26/12/1639 (imagem 37), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "5540": {
@@ -15090,11 +15092,12 @@ const DADOS = {
    "nome": "Isabel de Sousa",
    "datas": "c. 21/08/1652; † 17/05/1696",
    "notas": [
+    "Muito provável: em dezembro de 1639 foi madrinha de Basílio, do Araújo. O registo chama-lhe «filha de Manuel de Sousa, de Real».",
     "Entra duas vezes na árvore: João de Seabra e Isabel de Sousa devem ser dois filhos deste casal (ligação muito provável).",
     "Morreu viúva e deixou testamento. O testamenteiro foi o filho Francisco de Seabra.",
     "Era irmã do padre Damião de Sousa, que a casou e foi padrinho do filho João."
    ],
-   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 26/12/1639 (imagem 37), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "5552": {
@@ -17573,21 +17576,23 @@ const DADOS = {
    "nome": "Manuel de Sousa",
    "datas": "† 5/11/1642 (muito provável)",
    "notas": [
+    "Muito provável: antes do Araújo, viveu na aldeia de Real, onde batizou João (1624), Paula (1625), Inácio (1627) e outra Paula (1628).",
     "Entra duas vezes na árvore (ligação muito provável).",
     "Muito provável: era o escrivão das sisas do concelho da Maia, os impostos sobre as compras e vendas. Teve 24 padres no enterro.",
     "Já tinha morrido em janeiro de 1647, quando casou a filha Antónia. Vivia no Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 5/11/1642 (imagem 18), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1624 a 1628 (imagens 6, 9, 12 e 19), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 5/11/1642 (imagem 18), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11075": {
-   "nome": "Catarina Ferreira",
+   "nome": "Catarina Pereira",
    "notas": [
+    "Muito provável: antes do Araújo, viveu na aldeia de Real, em Leça do Balio.",
     "Entra duas vezes na árvore (ligação muito provável).",
-    "O apelido está abreviado no registo; a leitura mais provável é Ferreira.",
+    "O apelido vem por extenso nos batismos dos filhos Paula (1625) e Inácio (1627). Corrige a leitura anterior, «Ferreira».",
     "Vivia no Araújo, em Leça do Balio. Teve um filho padre, Damião de Sousa."
    ],
-   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1624 a 1628 (imagens 6, 9, 12 e 19), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11082": {
@@ -17667,21 +17672,23 @@ const DADOS = {
    "nome": "Manuel de Sousa",
    "datas": "† 5/11/1642 (muito provável)",
    "notas": [
+    "Muito provável: antes do Araújo, viveu na aldeia de Real, onde batizou João (1624), Paula (1625), Inácio (1627) e outra Paula (1628).",
     "Entra duas vezes na árvore (ligação muito provável).",
     "Muito provável: era o escrivão das sisas do concelho da Maia, os impostos sobre as compras e vendas. Teve 24 padres no enterro.",
     "Já tinha morrido em janeiro de 1647, quando casou a filha Antónia. Vivia no Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 5/11/1642 (imagem 18), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1624 a 1628 (imagens 6, 9, 12 e 19), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 5/11/1642 (imagem 18), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11103": {
-   "nome": "Catarina Ferreira",
+   "nome": "Catarina Pereira",
    "notas": [
+    "Muito provável: antes do Araújo, viveu na aldeia de Real, em Leça do Balio.",
     "Entra duas vezes na árvore (ligação muito provável).",
-    "O apelido está abreviado no registo; a leitura mais provável é Ferreira.",
+    "O apelido vem por extenso nos batismos dos filhos Paula (1625) e Inácio (1627). Corrige a leitura anterior, «Ferreira».",
     "Vivia no Araújo, em Leça do Balio. Teve um filho padre, Damião de Sousa."
    ],
-   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1624 a 1628 (imagens 6, 9, 12 e 19), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11108": {
@@ -20280,6 +20287,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O padrinho escrivão",
+   "grau": "Muito provável",
+   "texto": "Manuel de Sousa e Catarina Pereira batizaram pelo menos quatro filhos em Leça do Balio, entre 1624 e 1628. O padrinho da segunda Paula, em 1628, era escrivão na cidade do Porto, e a madrinha era filha de outro escrivão. Manuel de Sousa deve ser o escrivão das sisas da Maia: os colegas de ofício entravam na família.",
+   "fonte": "Batismos de Leça do Balio, 1624 a 1628 (imagens 6, 9, 12 e 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
+  },
   {
    "titulo": "Porque é que eram parentes",
    "grau": "Muito provável",
