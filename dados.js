@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: Manuel João, de Fraião, em Beiriz, foi batizado a 9 de janeiro de 1661.",
   "Bisavô Joaquim: apareceu o batismo de Manuel João, em Amorim, a 15 de fevereiro de 1683. A família de Fraião, em Beiriz, fica confirmada.",
   "Bisavô Joaquim: quatro irmãos de um antepassado de Beiriz morreram entre 1695 e 1697, um deles em Moçambique, depois de a nau em que voltava da Índia naufragar.",
   "Bisavô Joaquim: Maria Antónia, da Fontainha, ficou viúva poucos anos depois de casar e voltou a casar em 1686.",
@@ -8389,14 +8390,15 @@ const DADOS = {
   },
   "2068": {
    "nome": "Manuel João",
-   "datas": "c. 06/03/1681",
+   "datas": "bat. 09/01/1661; c. 06/03/1681",
    "notas": [
+    "Nasceu na aldeia de Fraião, em Beiriz, e foi batizado a 09/01/1661. Casou com 20 anos.",
     "Tinha quatro irmãos solteiros que morreram entre 1695 e 1697: Joaquim, ao voltar da Índia; Domingos, carpinteiro, e António, na Baía; e Pedro, em Beiriz.",
     "Morreu novo: em abril de 1686, cinco anos depois do casamento, a mulher já era viúva.",
     "Era de Beiriz e foi viver para a terra da mulher. Casou em Amorim a 6 de março de 1681; no mesmo dia, o irmão Bento casou com uma irmã da noiva.",
     "Da Fontainha, em Cadilhe, Amorim."
    ],
-   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 09/01/1661, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2069": {
@@ -11441,22 +11443,24 @@ const DADOS = {
    "nome": "Pedro Fernandes",
    "datas": "c. 01/07/1657",
    "notas": [
+    "Batizou em Beiriz a Maria (1659), o Manuel (1661) e o Bento (1662).",
     "Em 1685, uma filha dele, de Fraião, foi madrinha de uma filha de Bento João, em Amorim. É o que liga esta família à de Fraião.",
     "Vivia na aldeia de Fraião, em Beiriz. Muito provável: morreu a 06/09/1703, sem testamento, e foi enterrado no adro da igreja.",
     "Entre 1695 e 1697 chegou-lhe a notícia da morte de quatro filhos: um em Moçambique, dois na Baía, no Brasil, e um em casa.",
     "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
    ],
-   "fonte": "Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4137": {
    "nome": "Francisca Martins",
    "datas": "c. 01/07/1657",
    "notas": [
+    "Batizou em Beiriz a Maria (1659), o Manuel (1661) e o Bento (1662).",
     "Vivia na aldeia de Fraião, em Beiriz. Teve pelo menos seis filhos; perdeu quatro entre 1695 e 1697.",
     "Vivia em Beiriz."
    ],
-   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4138": {
@@ -11516,7 +11520,7 @@ const DADOS = {
    "nome": "Manuel Fernandes",
    "notas": [
     "Em 1652 batizou com Maria André outra filha, Maria.",
-    "Do lugar de Paredes, em Beiriz. Tinha a alcunha «Carrizino», que outro Manuel Fernandes já usava em Beiriz em 1624. Já tinha morrido em agosto de 1673."
+    "Do lugar de Paredes, em Beiriz. Tinha a alcunha «Carragino», que outro Manuel Fernandes já usava em Beiriz em 1624. Já tinha morrido em agosto de 1673."
    ],
    "fonte": "Batismos de Beiriz, 16/01/1652, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
