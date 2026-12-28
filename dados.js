@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: mais 12 antepassados em Rebordosa e Duas Igrejas, Paredes, com os apelidos Coelho, Silva, Almeida, Rebelo e Moreira.",
   "Ramo do bisavô Adriano: em Telões, a 3/11/1590, morreram no mesmo dia João Gonçalves e Isabel Pires. Dez semanas depois as duas famílias juntaram-se em dois casamentos. Há também as mortes de Francisca Dias (1642) e de Inácia Gomes (1643).",
   "Avó Arminda: a 15 de janeiro de 1591, em Telões, Amarante, pai e filho casaram no mesmo dia com duas irmãs, e descendemos dos dois casais. São mais seis lugares na árvore, e os batismos de Maria (1604) e de Paula da Fonseca (1601).",
   "Avó Arminda: oito antepassados novos em Telões, Amarante. São os pais de João Mendes, Belchior Mendes e Francisca da Fonseca, e mais duas gerações. Ligação muito provável. O lugar que líamos «Grã» chama-se afinal Era.",
@@ -1826,17 +1827,18 @@ const DADOS = {
   },
   "192": {
    "nome": "José Coelho da Silva",
+   "datas": "1759 – antes de 1821",
    "notas": [
     "Vivia no lugar do Vale. Já tinha morrido em dezembro de 1821.",
-    "Era da Ordem, Lousada."
+    "Nasceu a 14 de setembro de 1759, no lugar de Fijó, em Rebordosa, Paredes, e foi viver para a Ordem, Lousada."
    ],
-   "fonte": "casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto; Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, 16/09/1759 (batismos 1743–1774, imagem 82), Arquivo Distrital do Porto; Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto; Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "193": {
    "nome": "Maria de Meireles",
    "notas": [
-    "Vivia no lugar do Vale. Já tinha morrido em dezembro de 1821. No casamento do filho, em 1834, chamam-lhe Maria Gonçalves, o apelido da mãe dela.",
+    "Vivia no lugar do Vale. Já tinha morrido em dezembro de 1821. Os batismos dos filhos chamam-lhe Maria Gonçalves de Meireles.",
     "Era da Ordem, Lousada."
    ],
    "fonte": "casamento de Manuel de Meireles Coelho da Silva e Floriana de Bessa, 25/05/1834, Ordem, Lousada (casamentos 1812–1843, imagem 12), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto; Batismo de João em Silvares, Lousada, 28/01/1835 (batismos de 1824 a 1852, imagem 63), Arquivo Distrital do Porto",
@@ -2777,41 +2779,40 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
   },
   "384": {
-   "nome": "Manuel Coelho",
+   "nome": "Manuel Coelho da Silva",
    "notas": [
     "Era de Rebordosa, Paredes.",
-    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+    "Vivia no lugar de Fijó. Era viúvo de Ana Ribeira, de Gandra, quando casou com Custódia Moreira, a 17 de junho de 1754."
    ],
-   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto; Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "385": {
-   "nome": "Custódia Nunes",
+   "nome": "Custódia Moreira",
    "notas": [
     "Era de Rebordosa, Paredes.",
-    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+    "Vivia no lugar de Fijó. Casou a 17 de junho de 1754 com um viúvo do mesmo lugar.",
+    "Os casamentos de duas netas, em 1816 e 1821, chamam-lhe Custódia Nunes. Foi engano: o casamento dela e os batismos de três netos dizem Moreira."
    ],
-   "fonte": "casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto; Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "386": {
    "nome": "Francisco Borges",
    "notas": [
     "Casou a 23 de junho de 1754, na Ordem. Vinha do lugar da Fonte, em Silvares, e era filho de pais que não eram casados.",
-    "Era da Ordem, Lousada.",
-    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+    "Era da Ordem, Lousada."
    ],
-   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "387": {
    "nome": "Águeda Gonçalves de Meireles",
    "notas": [
     "Casou a 23 de junho de 1754, na Ordem. Os pais, do lugar da Quebrada, já tinham morrido.",
-    "Era da Ordem, Lousada. É dela que vem o apelido Meireles.",
-    "Muito provável: é o registo do casamento da neta Ana, em 1821, que dá o nome. Os pais dela têm os mesmos nomes e viviam no mesmo lugar do Vale que os do Manuel de Meireles."
+    "Era da Ordem, Lousada. É dela que vem o apelido Meireles."
    ],
-   "fonte": "casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Francisco Borges e Águeda Gonçalves de Meireles, 23/06/1754, Ordem, Lousada, Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "392": {
@@ -4465,6 +4466,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 1749, 12 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "768": {
+   "nome": "João Coelho",
+   "notas": [
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "769": {
+   "nome": "Catarina da Silva",
+   "notas": [
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "770": {
+   "nome": "João de Almeida",
+   "notas": [
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "771": {
+   "nome": "Maria Moreira",
+   "notas": [
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "772": {
    "nome": "Manuel Borges",
@@ -7181,6 +7214,70 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
+  },
+  "1536": {
+   "nome": "Domingos Coelho",
+   "notas": [
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "1537": {
+   "nome": "Maria Dias",
+   "notas": [
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "1538": {
+   "nome": "Manuel da Silva",
+   "notas": [
+    "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "1539": {
+   "nome": "Maria Manuel",
+   "notas": [
+    "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "1540": {
+   "nome": "Cosme Rebelo",
+   "notas": [
+    "Era de Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "1541": {
+   "nome": "Joana de Almeida",
+   "notas": [
+    "Era de Rebordosa, Paredes. O filho João ficou com o apelido dela."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "1542": {
+   "nome": "Manuel Moreira",
+   "notas": [
+    "Vivia no lugar de Cortegada, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
+  },
+  "1543": {
+   "nome": "Maria Gaspar",
+   "notas": [
+    "Vivia no lugar de Cortegada, em Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1568": {
    "nome": "João de Sampaio",
@@ -18816,6 +18913,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O engano do padre que escondeu doze antepassados",
+   "grau": "Provado",
+   "texto": "Nos casamentos de duas netas, em 1816 e 1821, o padre da Ordem escreveu que a avó se chamava Custódia Nunes. Em Rebordosa não havia nenhum casal com esse nome. Os batismos de três outros netos, entre 1787 e 1791, dizem Custódia Moreira. Com o apelido certo apareceu o casamento dela, em 1754, que diz os nomes dos pais e dos avós dos noivos.",
+   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto; Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a74c902f5c4d4cd5a543071487e62955"
+  },
   {
    "titulo": "Duas mortes no mesmo dia, dois casamentos dez semanas depois",
    "grau": "Muito provável",
