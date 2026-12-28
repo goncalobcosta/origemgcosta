@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: Maria Antónia, da Fontainha, ficou viúva poucos anos depois de casar e voltou a casar em 1686.",
   "Bisavô Joaquim: Maria Antónia nasceu na Aguçadoura, em Navais, a 11 de janeiro de 1689. O nome da aldeia estava mal lido no site e ficou corrigido.",
   "Bisavô Joaquim: duas pistas novas, em Amorim (1622) e em Beiriz (1621).",
   "Bisavó Adelina: o batismo de Maria Antónia, em 1649, diz onde vivia o pai: na rua das Flores, no Porto. Mais quatro lugares novos, de um casamento de 1614.",
@@ -5353,9 +5354,10 @@ const DADOS = {
    "nome": "Manuel João",
    "datas": "c. 13/02/1710",
    "notas": [
+    "Perdeu o pai muito pequeno, antes de abril de 1686, e teve padrasto.",
     "Da Fontainha, em Cadilhe, Amorim. Antes de casar esteve oito meses fora, em Santa Susana, no bispado de Coimbra, e teve de trazer papéis de lá."
    ],
-   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "1035": {
@@ -8386,29 +8388,32 @@ const DADOS = {
    "nome": "Manuel João",
    "datas": "c. 06/03/1681",
    "notas": [
+    "Morreu novo: em abril de 1686, cinco anos depois do casamento, a mulher já era viúva.",
     "Era de Beiriz e foi viver para a terra da mulher. Casou em Amorim a 6 de março de 1681; no mesmo dia, o irmão Bento casou com uma irmã da noiva.",
     "Da Fontainha, em Cadilhe, Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2069": {
    "nome": "Maria Antónia",
    "datas": "c. 06/03/1681",
    "notas": [
+    "Enviuvou cedo e voltou a casar a 10/04/1686, com Manuel Gonçalves, da aldeia do Paço, em Terroso.",
     "Quando casou, em 1681, o pai já tinha morrido.",
     "Da Fontainha, em Cadilhe, Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2070": {
    "nome": "Manuel Gonçalves",
    "notas": [
+    "Em fevereiro de 1690 batizou outro filho, Manuel. Nesse registo o padre dá-lhe uma alcunha, que parece «Trassada».",
     "Batizou a filha Maria em Navais, a 13/01/1689.",
     "Do lugar da Aguçadoura, em Navais, na Póvoa de Varzim."
    ],
-   "fonte": "Batismos de Navais, 13/01/1689, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Navais, 02/02/1690, Arquivo Distrital do Porto; Batismos de Navais, 13/01/1689, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2071": {
