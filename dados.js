@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Descobertas cinco mortes em Beiriz, no ramo do bisavô Joaquim, entre 1876 e 1908. E um ofício novo na família: armador.",
   "Descobertas as mortes de duas irmãs bebés da bisavó Adelina e de um tio pedreiro. Seis histórias novas dos trisavós e tetravós.",
   "Encontradas as mortes das duas avós da bisavó Adelina: Rosa, em 1900, e Felizarda, em 1906.",
   "Quatro histórias novas de tetravós: a tropa, o padrinho viúvo, o casamento aos 38 e o jornaleiro que passou a carpinteiro.",
@@ -792,19 +793,21 @@ const DADOS = {
    "nome": "Custódio Gonçalves da Costa",
    "datas": "n. 14/07/1844",
    "notas": [
+    "Em janeiro de 1908 ainda era vivo: a mulher morreu casada com ele. Não aparece nos óbitos de Beiriz até março de 1911.",
     "Pedreiro, do lugar da Quintã, em Beiriz.",
     "Casou a 4 de setembro de 1869, com 25 anos, e assinou o nome."
    ],
-   "fonte": "batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "fonte": "Óbitos de Beiriz, 1908, n.º 1, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "33": {
    "nome": "Maria Teresa de Jesus",
-   "datas": "n. 20/01/1846",
+   "datas": "20/01/1846 a 5/01/1908",
    "notas": [
+    "Morreu de repente a 5 de janeiro de 1908, às oito da manhã, na sua casa de Paredes, com 61 anos. Era jornaleira.",
     "Do lugar de Paredes, em Beiriz. A avó materna foi a madrinha."
    ],
-   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Óbitos de Beiriz, 1908, n.º 1, Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "34": {
@@ -1045,38 +1048,42 @@ const DADOS = {
   },
   "64": {
    "nome": "António Gonçalves da Costa",
-   "datas": "n. 7/11/1815",
+   "datas": "7/11/1815 a 4/01/1889",
    "notas": [
+    "Armador, tal como o pai. Morreu de repente a 4 de janeiro de 1889, às cinco da tarde, na Quintã, com 73 anos. Já era viúvo e ficou em jazigo de família.",
     "Do lugar da Quintã, em Beiriz. Casou a 21 de maio de 1836, com 20 anos.",
     "Em 1869 o padre chama-lhe «proprietário»."
    ],
-   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "fonte": "Óbitos de Beiriz, 1889, n.º 2 (imagens 157 e 158), Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "65": {
    "nome": "Ana Luísa",
-   "datas": "n. 14/09/1816",
+   "datas": "14/09/1816 a 10/12/1880",
    "notas": [
+    "Morreu a 10 de dezembro de 1880, às onze e meia da noite, na Quintã, com 64 anos. O registo chama-lhe «armadeira». Fez testamento.",
     "Do lugar de Vila Verde. Casou com 19 anos.",
     "De Touguinhó, Vila do Conde."
    ],
-   "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; casamento de 1836, Beiriz (imagens 72 e 73)",
+   "fonte": "Óbitos de Beiriz, 1880, n.º 21 (imagens 87 e 88), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; casamento de 1836, Beiriz (imagens 72 e 73)",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "66": {
    "nome": "João Lopes",
    "notas": [
+    "O nome completo era João Lopes da Fonte. Morreu a 12 de março de 1877, em Paredes, Beiriz, com 60 anos, viúvo havia menos de sete meses.",
     "Lavrador, de Terroso, Póvoa de Varzim."
    ],
-   "fonte": "casamento da filha, 1869, Beiriz (imagem 15)",
+   "fonte": "Óbitos de Beiriz, 1877, n.º 3 (imagem 54), Arquivo Distrital do Porto; casamento da filha, 1869, Beiriz (imagem 15)",
    "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
   },
   "67": {
    "nome": "Maria Teresa",
    "notas": [
+    "Morreu a 24 de agosto de 1876, às seis da manhã, em Paredes, com 59 anos. O padre escreveu a causa: «apoplexia fulminante».",
     "Lavradora, de Beiriz."
    ],
-   "fonte": "casamento da filha, 1869, Beiriz (imagem 15)",
+   "fonte": "Óbitos de Beiriz, 1876, n.º 23 (imagens 47 e 48), Arquivo Distrital do Porto; casamento da filha, 1869, Beiriz (imagem 15)",
    "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
   },
   "68": {
@@ -1482,19 +1489,21 @@ const DADOS = {
    "nome": "Manuel Gonçalves da Costa",
    "datas": "n. 31/07/1782",
    "notas": [
+    "Era armador, segundo o registo de óbito do filho António.",
     "Do lugar da Quintã, em Beiriz."
    ],
-   "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
+   "fonte": "Óbitos de Beiriz, 1889, n.º 2, Arquivo Distrital do Porto; batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
   "129": {
    "nome": "Maria Teresa",
    "datas": "n. 13/03/1785",
    "notas": [
+    "O registo de óbito do filho António chama-lhe «armadora».",
     "Muito provável: nasceu a 13/03/1785, em Amorim. O registo dá os mesmos avós do casamento dos pais, em 1780.",
     "De Amorim, Póvoa de Varzim."
    ],
-   "fonte": "Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
+   "fonte": "Óbitos de Beiriz, 1889, n.º 2, Arquivo Distrital do Porto; Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "130": {
@@ -1524,9 +1533,10 @@ const DADOS = {
   "132": {
    "nome": "Manuel Alves",
    "notas": [
+    "O registo de óbito do filho João dá-lhe o nome completo: Manuel Alves da Fonte, lavrador.",
     "Do lugar de Paçô, em Terroso. Casaram lá três filhos: Manuel (2/07/1826), José (30/08/1827) e Francisco (4/02/1834)."
    ],
-   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Óbitos de Beiriz, 1877, n.º 3, Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "133": {
@@ -19365,6 +19375,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Uma família de armadores",
+   "grau": "Provado",
+   "texto": "Antes dos pedreiros houve armadores. António Gonçalves da Costa, da Quintã, em Beiriz, era armador, e o pai, Manuel, também. As mulheres dos dois, Ana Luísa e Maria Teresa, tinham o mesmo ofício. Os armadores costumavam decorar igrejas, festas e funerais, mas o registo não explica o que eles faziam. O filho Custódio já foi pedreiro.",
+   "fonte": "Óbitos de Beiriz, 1880, n.º 21, e 1889, n.º 2, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/91dc32e61d5d4d2a96edaeda4a505e74"
+  },
+  {
+   "titulo": "Mãe e filha morreram de repente",
+   "grau": "Provado",
+   "texto": "Maria Teresa, lavradora de Paredes, em Beiriz, morreu a 24 de agosto de 1876, às seis da manhã, de uma «apoplexia fulminante». O marido, João Lopes da Fonte, morreu menos de sete meses depois. A filha, Maria Teresa de Jesus, avó paterna do bisavô Joaquim, também morreu de repente em Paredes, a 5 de janeiro de 1908.",
+   "fonte": "Óbitos de Beiriz, 1876, n.º 23, 1877, n.º 3, e 1908, n.º 1, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/68d3c7722d5a4dfb94d23cf2dcda6608"
+  },
   {
    "titulo": "Cinco bebés em sete anos",
    "grau": "Provado",
