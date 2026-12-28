@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: três datas de morte em Lustosa, entre 1861 e 1873, e a história de quatro irmãos que nunca casaram.",
   "Ramo do bisavô Luís, Lustosa: a data da morte de 17 antepassados, entre 1771 e 1844, e três histórias. Domingos Monteiro morreu dez dias depois de casar pela segunda vez, o funeral de Domingos António Camelo teve 97 padres, e os franceses passaram por lá em 1809.",
   "Ramo do Luís, em Carvalhosa: mais 7 pessoas, entre elas um reitor, Brás Ferreira, e o filho mercador. Quatro histórias novas dos anos de 1665 a 1706.",
   "Bisavô Luís, em Carvalhosa: as mortes de Diogo Pinheiro (1722) e de Catarina João (1724), um casamento que precisou de licença do Papa e a história de Isabel, escrava no Moinho Velho.",
@@ -1371,10 +1372,11 @@ const DADOS = {
   "103": {
    "nome": "Maria Joaquina Camelo",
    "notas": [
+    "Teve pelo menos quatro irmãos que nunca casaram: Teotónio, Bernardina, Joaquina e Ermelinda.",
     "Casou a 23 de janeiro de 1845, em Lustosa. Era do lugar de Sequeiros.",
     "Era de Lustosa."
    ],
-   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "óbitos de Lustosa, Lousada, de 1860 (imagem 10), 1885 (imagem 7), 1886 (imagem 4) e 1888 (imagem 2), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "104": {
@@ -2032,20 +2034,24 @@ const DADOS = {
   },
   "204": {
    "nome": "José Pereira de Castro",
+   "datas": "† 28/04/1866",
    "notas": [
+    "Morreu no Pinheiro. O registo dá-lhe 82 anos e chama-lhe lavrador. Deixou testamento e filhos, e foi sepultado na igreja.",
     "Casou a 23 de janeiro de 1812, em Lustosa. Os noivos eram parentes em quarto grau e precisaram de licença da Igreja.",
     "Era do lugar do Pinheiro, em Lustosa, Lousada. O filho tinha o mesmo nome."
    ],
-   "fonte": "casamento de José Pereira de Castro e Joaquina Monteiro, 23/01/1812, Lustosa, Lousada (casamentos 1802–1818, imagem 32), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "óbito de José Pereira de Castro, 28/04/1866, Lustosa, Lousada (óbitos de 1866, imagens 3 e 4), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Joaquina Monteiro, 23/01/1812, Lustosa, Lousada (casamentos 1802–1818, imagem 32), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
   },
   "205": {
    "nome": "Joaquina Monteiro",
+   "datas": "† 5/08/1873",
    "notas": [
+    "Morreu viúva, no Pinheiro, e deixou testamento. O registo dá-lhe 73 anos, mas devia ter mais: casou em 1812.",
     "Casou a 23 de janeiro de 1812, em Lustosa. Os noivos eram parentes em quarto grau e precisaram de licença da Igreja.",
     "Era do lugar do Pinheiro, em Lustosa, Lousada."
    ],
-   "fonte": "casamento de José Pereira de Castro e Joaquina Monteiro, 23/01/1812, Lustosa, Lousada (casamentos 1802–1818, imagem 32), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "óbito de Joaquina Monteiro, 5/08/1873, Lustosa, Lousada (óbitos de 1873, imagem 5), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Joaquina Monteiro, 23/01/1812, Lustosa, Lousada (casamentos 1802–1818, imagem 32), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
   },
   "206": {
@@ -2061,11 +2067,13 @@ const DADOS = {
   },
   "207": {
    "nome": "Maria Pereira",
+   "datas": "† 4/04/1861",
    "notas": [
+    "Morreu viúva, em Sequeiros, e deixou testamento. O registo dá-lhe 85 anos e diz os pais.",
     "Era do lugar da Bouça. Casou a 12 de outubro de 1801, em Lustosa.",
     "Era do lugar de Sequeiros, em Lustosa, Lousada."
    ],
-   "fonte": "casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Pereira, 4/04/1861, Lustosa, Lousada (óbitos de 1861, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
   },
   "208": {
@@ -20418,6 +20426,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Quatro irmãos que nunca casaram",
+   "grau": "Provado",
+   "texto": "Maria Joaquina Camelo casou em 1845, mas quatro irmãos ficaram solteiros até ao fim. Teotónio morreu em 1860, Bernardina em 1885 e Joaquina em 1886, todos em Sequeiros, o lugar da família. Ermelinda morreu em 1888, no lugar dos Casais. O registo dá-lhe 90 anos e diz que deixou filhos. O de Teotónio dá também os nomes dos quatro avós.",
+   "fonte": "óbitos de Lustosa, Lousada, de 1860 (imagem 10), 1885 (imagem 7), 1886 (imagem 4) e 1888 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/eec9ad093e274d5cb1251b6a3ac75b86"
+  },
   {
    "titulo": "Os franceses chegam a Lustosa",
    "grau": "Documentado",
