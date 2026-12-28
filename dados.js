@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais oito antepassados, em Terroso (casamento de 1653) e em Bagunte (casamento de 1670). Ana Fernandes casou com 15 anos.",
   "Ramo do bisavô Joaquim: mais oito antepassados, de Terroso, Bagunte, Regufe e Fraião. E a história de dois irmãos que casaram com duas irmãs em dois dias seguidos, em 1696.",
   "Correção no ramo do bisavô Joaquim: havia dois Joões de Azevedo em Fraião e estava na árvore o errado. Entram os avós do lugar da Ordem, em Terroso, e saem os de Mourilhe.",
   "João dos Santos, avô materno do bisavô Joaquim, nasceu no Porto a 11/02/1849. O batismo dá os quatro avós dele: dois de Beduído e dois de Campelo.",
@@ -9076,11 +9077,11 @@ const DADOS = {
   },
   "2091": {
    "nome": "Ana Fernandes",
-   "datas": "c. 15/09/1686",
+   "datas": "bat. 13/04/1671; c. 15/09/1686",
    "notas": [
-    "Veio de Santa Maria de Bagunte, em Vila do Conde, e viveu no lugar da Ordem, em Terroso."
+    "Foi batizada em Bagunte, em Vila do Conde, a 13/04/1671. Casou com 15 anos e viveu no lugar da Ordem, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Bagunte, 13/04/1671 (imagem 17); Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "2092": {
@@ -12443,18 +12444,20 @@ const DADOS = {
   },
   "4182": {
    "nome": "António Fernandes",
+   "datas": "c. 16/08/1670",
    "notas": [
-    "De Santa Maria de Bagunte, em Vila do Conde."
+    "Era de Terroso. Casou em Bagunte, terra da mulher, e viveram na aldeia de Cacavelos."
    ],
-   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Bagunte, 16/08/1670 (imagem 8); Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4183": {
    "nome": "Maria Manuel",
+   "datas": "c. 16/08/1670",
    "notas": [
-    "De Santa Maria de Bagunte, em Vila do Conde."
+    "Da aldeia de Cacavelos, em Bagunte, Vila do Conde."
    ],
-   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Bagunte, 16/08/1670 (imagem 8); Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4184": {
@@ -12594,20 +12597,24 @@ const DADOS = {
   },
   "4292": {
    "nome": "Domingos Gonçalves",
+   "datas": "c. 27/04/1653",
    "notas": [
+    "Casaram em Terroso a 27/04/1653. No mesmo dia, o irmão dele, Manuel, casou com a irmã dela, Domingas.",
     "Vivia no lugar de Chamozinhos, em Terroso.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4293": {
    "nome": "Isabel Martins",
+   "datas": "c. 27/04/1653",
    "notas": [
+    "Casaram em Terroso a 27/04/1653. No mesmo dia, o irmão dele, Manuel, casou com a irmã dela, Domingas.",
     "Vivia no lugar de Chamozinhos, em Terroso.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4294": {
@@ -14609,6 +14616,38 @@ const DADOS = {
    "fonte": "Batismos de Amorim, 1612 a 1620, Arquivo Distrital do Porto; Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/da3cb0ed4ab34c6b831d7d3eff5d3cd3"
   },
+  "8364": {
+   "nome": "Francisco Gonçalves",
+   "notas": [
+    "De Terroso. O apelido está abreviado e é a leitura mais provável."
+   ],
+   "fonte": "Casamentos de Bagunte, 16/08/1670 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/166b3e3f01e04372a5960293d0bea763"
+  },
+  "8365": {
+   "nome": "Isabel Fernandes",
+   "notas": [
+    "De Terroso. Era viúva em agosto de 1670."
+   ],
+   "fonte": "Casamentos de Bagunte, 16/08/1670 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/166b3e3f01e04372a5960293d0bea763"
+  },
+  "8366": {
+   "nome": "Manuel Jorge",
+   "notas": [
+    "Da aldeia de Cacavelos, em Bagunte, Vila do Conde."
+   ],
+   "fonte": "Casamentos de Bagunte, 16/08/1670 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/166b3e3f01e04372a5960293d0bea763"
+  },
+  "8367": {
+   "nome": "Maria Domingues",
+   "notas": [
+    "Da aldeia de Cacavelos, em Bagunte, Vila do Conde."
+   ],
+   "fonte": "Casamentos de Bagunte, 16/08/1670 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/166b3e3f01e04372a5960293d0bea763"
+  },
   "8428": {
    "nome": "Pedro Fernandes",
    "datas": "c. 10/06/1621; † 20/10/1668",
@@ -14672,6 +14711,42 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8584": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Do lugar de Chamozinhos, em Terroso. Casou dois filhos no mesmo dia, com duas irmãs.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8585": {
+   "nome": "Joana Francisca",
+   "notas": [
+    "Do lugar de Chamozinhos, em Terroso.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8586": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Do lugar das Pouzas, em Terroso. Casou duas filhas no mesmo dia, com dois irmãos.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8587": {
+   "nome": "Francisca Martins",
+   "notas": [
+    "Do lugar das Pouzas, em Terroso.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8600": {
    "nome": "Manuel Gonçalves Cascão",
@@ -17248,6 +17323,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O mesmo dia, 43 anos antes",
+   "grau": "Provado",
+   "texto": "Também em Terroso houve um casamento a dobrar: a 27 de abril de 1653, os irmãos Domingos e Manuel Gonçalves casaram com as irmãs Isabel e Domingas. O Gonçalo descende, muito provavelmente, de Domingos e Isabel.",
+   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
   {
    "titulo": "Dois irmãos, duas irmãs, dois dias",
    "grau": "Provado",
