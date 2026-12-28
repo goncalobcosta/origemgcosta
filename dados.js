@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: apareceu o casamento de Manuel Ferreira com Maria Francisca, em 1816, e com ele doze antepassados novos de Rio Tinto, Ermesinde e Bem-Viver.",
   "Bisavó Adelina: três casamentos em Paranhos, de 1675 a 1721, e oito antepassados novos. Um deles tinha a alcunha «o Gato».",
   "Adelina: apareceu o batismo de Sebastião José, de 1735. A mãe era solteira, o pai «incerto», e o suposto avô era o padrinho.",
   "Adelina: um batismo de 1767 põe em dúvida quem eram os pais de Sebastião José da Costa. As duas versões estão no site.",
@@ -1071,20 +1072,26 @@ const DADOS = {
   },
   "76": {
    "nome": "Manuel Ferreira dos Santos",
+   "datas": "n. 10/01/1796; c. 29/05/1816",
    "notas": [
+    "Os padrinhos de batismo foram dois tios solteiros, António e Teresa.",
+    "Era de Rio Tinto e foi viver para Paranhos. Casou aos 20 anos com Maria Francisca, do lugar de Lamas.",
+    "O nascimento em Campainha, Rio Tinto, é muito provável: dos três casais com os nomes dos pais dele que casaram em Rio Tinto entre 1789 e 1801, só este tinha um filho Manuel com idade para casar em 1816.",
     "Pedreiro, do lugar de Lamas, em Paranhos.",
     "Avô paterno de Ana, segundo o batismo de 1862."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 13/01/1796, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/05/1816, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "77": {
    "nome": "Maria Francisca",
+   "datas": "c. 29/05/1816",
    "notas": [
+    "Casou com Manuel em Paranhos. A irmã Antónia casou em 1834 com Justino, muito provavelmente irmão de Manuel.",
     "Do lugar de Lamas, em Paranhos.",
     "Avó paterna de Ana, segundo o batismo de 1862."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 29/05/1816, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "78": {
@@ -1563,18 +1570,22 @@ const DADOS = {
   },
   "152": {
    "nome": "José Ferreira",
+   "datas": "c. 21/11/1793",
    "notas": [
+    "Era da Lourinha, em Rio Tinto, e foi viver com a mulher para o lugar de Campainha. Já tinha morrido em 1836. Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796.",
     "De Rio Tinto, Gondomar."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "153": {
    "nome": "Maria de Jesus",
+   "datas": "c. 21/11/1793",
    "notas": [
+    "Era de Medancelhe, em Rio Tinto. Já tinha morrido em janeiro de 1838. Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796.",
     "De Rio Tinto, Gondomar."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "154": {
@@ -2361,6 +2372,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
+  },
+  "304": {
+   "nome": "Fernando Ferreira",
+   "notas": [
+    "Vivia na Lourinha, em Rio Tinto, Gondomar. Os pais eram do concelho de Bem-Viver.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "305": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "Vivia na Lourinha, em Rio Tinto. Num batismo de 1796 aparece como Maria Ferreira.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "306": {
+   "nome": "José Fernandes",
+   "notas": [
+    "Vivia em Medancelhe, em Rio Tinto. Os pais eram da Ermida, em São Lourenço de Asmes.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "307": {
+   "nome": "Ana Francisca",
+   "notas": [
+    "Vivia em Medancelhe, em Rio Tinto. Num batismo de 1796 aparece como Ana Ferreira.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "308": {
    "nome": "Sebastião José da Costa",
@@ -3712,6 +3759,78 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "608": {
+   "nome": "Francisco Gomes",
+   "notas": [
+    "Era de Vitetos, no concelho de Bem-Viver. O nome da freguesia lê-se «Barge» e está por identificar.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "609": {
+   "nome": "Sebastiana da Costa",
+   "notas": [
+    "Era de Vitetos, no concelho de Bem-Viver.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "610": {
+   "nome": "José André",
+   "notas": [
+    "Do lugar da Lourinha, em Rio Tinto.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "611": {
+   "nome": "Ana de Jesus",
+   "notas": [
+    "Do lugar da Lourinha, em Rio Tinto.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "612": {
+   "nome": "António Fernandes",
+   "notas": [
+    "Da Ermida, em São Lourenço de Asmes, hoje Ermesinde.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "613": {
+   "nome": "Teresa Fernandes",
+   "notas": [
+    "Da Ermida, em São Lourenço de Asmes, hoje Ermesinde.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "614": {
+   "nome": "Manuel Ferreira dos Santos",
+   "notas": [
+    "De Medancelhe, em Rio Tinto. O bisneto Manuel usou o mesmo nome completo.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
+  },
+  "615": {
+   "nome": "Maria da Trindade",
+   "notas": [
+    "De Medancelhe, em Rio Tinto.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "616": {
    "nome": "Francisco, de São Jorge",
@@ -14689,6 +14808,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois pedreiros de Rio Tinto e duas irmãs de Lamas",
+   "grau": "Muito provável",
+   "texto": "Manuel Ferreira saiu de Rio Tinto e casou em Paranhos em 1816 com Maria Francisca, do lugar de Lamas. Dezoito anos depois, Justino Ferreira, também de Rio Tinto e com pais dos mesmos nomes, casou com Antónia, irmã dela. Os dois homens eram pedreiros e viviam em Lamas. Em 1838, a mulher de Justino aparece como lavadeira.",
+   "fonte": "Casamentos de Paranhos, 29/05/1816 e 21/07/1834; Batismos de Paranhos, janeiro de 1838, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5d1a6e18eac849efada4ae75b7d58e58"
+  },
   {
    "titulo": "António João, «o Gato»",
    "grau": "Provado",
