@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "O casamento de Manuel Francisco e Maria Francisca, da Baganha, a 14 de setembro de 1784, com mais dois antepassados.",
   "Ramo do bisavô Joaquim: entraram mais 11 antepassados de Fajões, de quatro casamentos entre 1789 e 1797, e corrigiu-se um nome que o padre tinha trocado.",
   "Ramo do bisavô Joaquim: mais oito antepassados, quatro de Fajões (provados) e quatro de Amorim (muito prováveis).",
   "Ramo do bisavô Joaquim: mais uma geração em Fajões, com um casamento de 1808. Entraram sete antepassados, dois deles de Carregosa.",
@@ -2164,19 +2165,21 @@ const DADOS = {
   "286": {
    "nome": "Manuel Francisco",
    "notas": [
+    "Casou a 14/09/1784. Nesse registo chama-se Manuel Pereira; os pais e avós são os mesmos, por isso é a mesma pessoa.",
     "Filho de Maria Correia, do lugar da Torre. Os casamentos de duas filhas, em 1805 e em 1808, dizem «avô incerto»: não se sabe quem era o pai dele.",
     "Do lugar da Baganha."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "287": {
    "nome": "Maria Francisca",
    "notas": [
+    "Casou a 14/09/1784. O registo confirma os pais e os quatro avós.",
     "Os pais também eram da Baganha.",
     "Do lugar da Baganha."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "288": {
@@ -3317,9 +3320,10 @@ const DADOS = {
   "573": {
    "nome": "Maria Correia",
    "notas": [
+    "Era do lugar da Lavandeira, segundo o casamento do filho.",
     "Do lugar da Torre, em Fajões. Teve o filho Manuel; os registos não dizem quem era o pai."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
   },
   "574": {
@@ -5010,6 +5014,22 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Fajões, 11/09/1797, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
+  },
+  "1146": {
+   "nome": "Manuel Gomes",
+   "notas": [
+    "De Fajões. Não era casado com Maria Correia, mas o registo diz que era o pai da filha dela."
+   ],
+   "fonte": "Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/082ec79f84884953aa66b5facded023f"
+  },
+  "1147": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Do lugar da Lavandeira, em Fajões. Era solteira, tal como a filha viria a ser."
+   ],
+   "fonte": "Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/082ec79f84884953aa66b5facded023f"
   },
   "1148": {
    "nome": "João da Silva",
