@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: em Amorim, na Póvoa de Varzim, um casamento no último dia de 1733 dá mais quatro antepassados.",
   "Ramo do bisavô Joaquim: mais cinco antepassados de Cesar, dos anos 1630 a 1660, e a história da madrinha que veio a ser sogra.",
   "Dois batismos de 1731, em Carregosa, deram os nomes de mais 8 antepassados do bisavô Joaquim.",
   "Os livros de Cesar e de Carregosa deram 14 antepassados novos no ramo do bisavô Joaquim, com casamentos de 1677, 1680, 1694, 1705 e 1743.",
@@ -3234,21 +3235,25 @@ const DADOS = {
   },
   "518": {
    "nome": "Manuel João Furtado",
+   "datas": "c. 31/12/1733",
    "notas": [
+    "Casaram em Amorim no último dia de 1733.",
     "Em 1781 vivia em Mandim e foi padrinho do neto Manuel. Assinou o registo.",
     "Do lugar de Travassos, em Amorim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Batismos de Amorim, 6/05/1781, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Batismos de Amorim, 6/05/1781, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "519": {
    "nome": "Petronila Martins",
+   "datas": "c. 31/12/1733",
    "notas": [
+    "Casaram em Amorim no último dia de 1733.",
     "Do lugar de Travassos, em Amorim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "560": {
@@ -5039,6 +5044,38 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1036": {
+   "nome": "Manuel João",
+   "notas": [
+    "Do lugar de Travassos, em Amorim."
+   ],
+   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "1037": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Do lugar de Travassos, em Amorim."
+   ],
+   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "1038": {
+   "nome": "Luís João",
+   "notas": [
+    "Do lugar de Amorim. Já tinha morrido em setembro de 1729, quando casou outra filha."
+   ],
+   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "1039": {
+   "nome": "Maria Martins",
+   "notas": [
+    "Do lugar de Amorim. Casou três filhas: Maria em 1729, Petronila em 1733 e Teresa em 1737."
+   ],
+   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1120": {
    "nome": "António Ferreira",
