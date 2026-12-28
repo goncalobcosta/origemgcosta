@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: José Luís, de Beiriz, casou em 1814 com Maria Teresa, da vila de Rates. Aparecem os pais dos dois.",
   "Ramo do bisavô Joaquim: em Amorim, Pedro Gonçalves e Antónia Gonçalves batizaram quatro irmãos de Manuel António entre 1610 e 1626.",
   "Ramo do bisavô Joaquim: o casamento de Manuel António com a viúva Isabel Antónia, a 29/05/1633, dá mais 4 antepassados de Amorim.",
   "Ramo do bisavô Joaquim: mais 2 antepassados do lugar de Amorim, Manuel António e Isabel Antónia, que batizaram filhos entre 1638 e 1646.",
@@ -1469,18 +1470,22 @@ const DADOS = {
   },
   "134": {
    "nome": "José Luís",
+   "datas": "c. 16/04/1814; † antes de 13/04/1844",
    "notas": [
+    "Já tinha morrido quando o filho António casou, a 13/04/1844. Uma das testemunhas chamava-se João Lopes, muito provavelmente o genro.",
+    "Do lugar de Paredes. Casou em Beiriz a 16/04/1814.",
     "De Beiriz."
    ],
-   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Casamentos de Beiriz, 13/04/1844 (imagem 94), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "135": {
    "nome": "Maria Teresa",
    "notas": [
-    "De Beiriz. Foi madrinha da neta em 1846."
+    "Era do lugar do Calvário, na vila de Rates, e casou em Beiriz a 16/04/1814.",
+    "Foi madrinha da neta em 1846."
    ],
-   "fonte": "batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "140": {
@@ -2175,6 +2180,42 @@ const DADOS = {
    ],
    "fonte": "Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
+  },
+  "268": {
+   "nome": "Manuel Luís",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz. Uma filha, Maria Teresa Luísa, casou a 26/02/1805 com Manuel Fernandes, de Touguinhó.",
+    "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "269": {
+   "nome": "Romásia Joaquina",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz.",
+    "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "270": {
+   "nome": "José António",
+   "notas": [
+    "Do lugar do Calvário, na vila de Rates.",
+    "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+  },
+  "271": {
+   "nome": "Teresa Maria",
+   "notas": [
+    "Do lugar do Calvário, na vila de Rates.",
+    "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "280": {
    "nome": "Manuel Ferreira",
@@ -11548,12 +11589,13 @@ const DADOS = {
    "nome": "Manuel António",
    "datas": "c. 29/05/1633",
    "notas": [
+    "Já tinha morrido a 11/01/1671, quando a filha Domingas tratava dos papéis para casar com um viúvo de Navais.",
     "Casou a 29/05/1633, em Amorim, com uma viúva do mesmo lugar.",
     "A primeira filha, Maria, foi batizada a 20/03/1634, dez meses depois do casamento.",
     "Do lugar de Amorim. Batizou a Isabel (21/09/1638), a Domingas (08/11/1643) e o Manuel (13/05/1646).",
     "Ligação muito provável: assenta em Gonçalo João ser o filho de Manuel António que foi testemunha em 1665."
    ],
-   "fonte": "Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto; Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Navais, 11/01/1671 (imagem 7), Arquivo Distrital do Porto; Casamentos de Amorim, 29/05/1633, Arquivo Distrital do Porto; Batismos de Amorim, 1638 a 1646; casamentos de Amorim, 30/01/1663 e 10/02/1665, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e34ae36e814940a194cdedd091f5a0e8"
   },
   "4153": {
