@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: as mortes de José Pereira de Castro (1894) e de Maria Joaquina Camelo (1896), avós da trisavó Blandina.",
   "Ramo do bisavô Luís: as datas de morte de 28 antepassados de Lustosa, entre 1712 e 1771, uma antepassada nova, Maria Monteira, e três histórias.",
   "Ramo do bisavô Luís: três datas de morte em Lustosa, entre 1861 e 1873, e a história de quatro irmãos que nunca casaram.",
   "Ramo do bisavô Luís, Lustosa: a data da morte de 17 antepassados, entre 1771 e 1844, e três histórias. Domingos Monteiro morreu dez dias depois de casar pela segunda vez, o funeral de Domingos António Camelo teve 97 padres, e os franceses passaram por lá em 1809.",
@@ -1363,21 +1364,25 @@ const DADOS = {
   },
   "102": {
    "nome": "José Pereira de Castro",
+   "datas": "† 31/01/1894",
    "notas": [
+    "Morreu no Pinheiro, com 81 anos, segundo o registo. Era lavrador e deixou testamento e filhos. O padre escreveu «Ferreira de Castro», mas a mulher, a mãe e o lugar são os dele.",
     "Casou a 23 de janeiro de 1845, em Lustosa. Era do lugar do Pinheiro.",
     "Lavrador, de Lustosa. O batismo da neta chama-lhe «José de Castro Pinheiro»."
    ],
-   "fonte": "casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "óbito de José Ferreira de Castro, 31/01/1894, Lustosa, Lousada (óbitos de 1894, imagem 3), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "103": {
    "nome": "Maria Joaquina Camelo",
+   "datas": "† 25/10/1896",
    "notas": [
+    "Morreu viúva, no Pinheiro, com 84 anos, segundo o registo. Deixou testamento e filhos. O padre chamou ao pai dela «Manuel Pereira Barbosa», mas no casamento de 1845 está Manuel José Camelo.",
     "Teve pelo menos quatro irmãos que nunca casaram: Teotónio, Bernardina, Joaquina e Ermelinda.",
     "Casou a 23 de janeiro de 1845, em Lustosa. Era do lugar de Sequeiros.",
     "Era de Lustosa."
    ],
-   "fonte": "óbitos de Lustosa, Lousada, de 1860 (imagem 10), 1885 (imagem 7), 1886 (imagem 4) e 1888 (imagem 2), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Joaquina Pereira Camelo, 25/10/1896, Lustosa, Lousada (óbitos de 1896, imagem 10), Arquivo Distrital do Porto; óbitos de Lustosa, Lousada, de 1860 (imagem 10), 1885 (imagem 7), 1886 (imagem 4) e 1888 (imagem 2), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "104": {
