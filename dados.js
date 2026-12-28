@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: o casamento de José Fernandes Camarão, em 1769, dá mais oito antepassados, de Rio Tinto, Ermesinde e Valongo.",
   "Bisavó Adelina: apareceu o casamento de Manuel Ferreira com Maria Francisca, em 1816, e com ele doze antepassados novos de Rio Tinto, Ermesinde e Bem-Viver.",
   "Bisavó Adelina: três casamentos em Paranhos, de 1675 a 1721, e oito antepassados novos. Um deles tinha a alcunha «o Gato».",
   "Adelina: apareceu o batismo de Sebastião José, de 1735. A mãe era solteira, o pai «incerto», e o suposto avô era o padrinho.",
@@ -2392,21 +2393,25 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "306": {
-   "nome": "José Fernandes",
+   "nome": "José Fernandes Camarão",
+   "datas": "c. 08/02/1769",
    "notas": [
+    "Era da aldeia da Ermida, em São Lourenço de Asmes. No casamento tem o apelido Camarão, que já vinha do avô.",
     "Vivia em Medancelhe, em Rio Tinto. Os pais eram da Ermida, em São Lourenço de Asmes.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "307": {
    "nome": "Ana Francisca",
+   "datas": "c. 08/02/1769",
    "notas": [
+    "Era de Medancelhe. No casamento, em 1769, chama-se Ana Ferreira de Jesus.",
     "Vivia em Medancelhe, em Rio Tinto. Num batismo de 1796 aparece como Ana Ferreira.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "308": {
@@ -3797,21 +3802,23 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "612": {
-   "nome": "António Fernandes",
+   "nome": "António Fernandes Camarão",
    "notas": [
+    "O irmão Manuel Fernandes Camarão casou com Maria, irmã da mulher dele.",
     "Da Ermida, em São Lourenço de Asmes, hoje Ermesinde.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "613": {
    "nome": "Teresa Fernandes",
    "notas": [
+    "Era filha de um casal da Cancela, em São Lourenço de Asmes.",
     "Da Ermida, em São Lourenço de Asmes, hoje Ermesinde.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "614": {
@@ -5956,6 +5963,78 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1224": {
+   "nome": "António Fernandes Camarão",
+   "notas": [
+    "Os registos põem-no ora em Rebordãos, em Rio Tinto, ora na Ermida, em São Lourenço de Asmes. Já tinha morrido em 1758.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
+  "1225": {
+   "nome": "Luzia Antónia",
+   "notas": [
+    "Os registos põem-na ora em Rebordãos, em Rio Tinto, ora na Ermida, em São Lourenço de Asmes.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
+  "1226": {
+   "nome": "Manuel Fernandes Castelhano",
+   "notas": [
+    "Do lugar da Cancela, em São Lourenço de Asmes, hoje Ermesinde. Os registos não dizem de onde vem a alcunha «Castelhano».",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
+  "1227": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Do lugar da Cancela, em São Lourenço de Asmes. No casamento de um neto, em 1757, aparece como Maria Lourença.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
+  "1228": {
+   "nome": "Manuel Jorge",
+   "notas": [
+    "De Medancelhe, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
+  "1229": {
+   "nome": "Josefa Ferreira",
+   "notas": [
+    "De Medancelhe, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
+  "1230": {
+   "nome": "Dionísio de Aguiar",
+   "notas": [
+    "De Susão, em Valongo.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
+  "1231": {
+   "nome": "Catarina André",
+   "notas": [
+    "De Susão, em Valongo.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1240": {
    "nome": "Manuel Jorge",
@@ -14808,6 +14887,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Os irmãos Camarão",
+   "grau": "Muito provável",
+   "texto": "António e Manuel Fernandes Camarão eram irmãos e casaram com duas irmãs, Teresa e Maria Fernandes, do lugar da Cancela, hoje em Ermesinde. O pai delas tinha outra alcunha: Manuel Fernandes Castelhano. O nome Camarão passou pelo menos por três gerações.",
+   "fonte": "Casamentos de Rio Tinto, 18/08/1757 e 08/02/1769, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
+  },
   {
    "titulo": "Dois pedreiros de Rio Tinto e duas irmãs de Lamas",
    "grau": "Muito provável",
