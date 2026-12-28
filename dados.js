@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Encontrado o casamento de José Francisco com Teresa Fernandes, em Rates, a 16 de setembro de 1754. Traz os oito avós dos dois; um deles veio de Apúlia.",
   "A família Cascão, da linha Costa, aparece também do lado da mulher: Pedro Manuel, de Beiriz, é muito provavelmente filho de Manuel Gonçalves Cascão e Isabel Luís.",
   "Ramo do bisavô Joaquim: mais 30 lugares. Em Rates, a família do Calvário; em Beiriz, duas linhas que se juntam no mesmo casal, Pedro Fernandes e Francisca Martins.",
   "Ramo do bisavô Joaquim: mais 32 lugares em Beiriz, com casamentos de 1722 a 1775. Duas irmãs, Perpétua e Teresa Manuel, são ambas nossas avós.",
@@ -3561,20 +3562,24 @@ const DADOS = {
   },
   "540": {
    "nome": "José Francisco",
+   "datas": "c. 16/09/1754",
    "notas": [
+    "Casou em Rates a 16/09/1754.",
     "De Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto; Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c617b6e61442409eb9c621daaf967bfc"
   },
   "541": {
    "nome": "Teresa Fernandes",
+   "datas": "c. 16/09/1754",
    "notas": [
+    "Casou em Rates a 16/09/1754. Os pais viviam então no lugar do Outeiro.",
     "De Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto; Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c617b6e61442409eb9c621daaf967bfc"
   },
   "542": {
@@ -9050,6 +9055,78 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
+  },
+  "2160": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "De Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "2161": {
+   "nome": "Maria Manuel",
+   "notas": [
+    "De Touguinhó.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "2162": {
+   "nome": "António Francisco",
+   "notas": [
+    "De Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "2163": {
+   "nome": "Maria Gomes",
+   "notas": [
+    "De Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "2164": {
+   "nome": "João Domingues",
+   "notas": [
+    "De Apúlia, no concelho de Esposende.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "2165": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "De Rates. No casamento de outra neta, em 1757, o padre chamou-lhe Maria Francisca.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "2166": {
+   "nome": "Manuel Fernandes",
+   "notas": [
+    "De Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "2167": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "De Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "2244": {
    "nome": "Domingos Martins",
