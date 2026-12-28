@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: quatro antepassados novos em Leça do Balio, achados num casamento duplo de 1692.",
   "Bisavó Adelina: mais vinte antepassados em Custóias e Ramalde, até aos anos de 1630. Um deles era do Telheiro, a terra onde nasceu o avô António.",
   "Bisavó Adelina: entraram os pais de várias pessoas de São Mamede de Infesta, já nascidas antes de 1700. Um dos antepassados esteve quase a ser padre.",
   "Ramo do bisavô Joaquim: em 1594, dois irmãos casaram com dois irmãos «por troco», em Terroso. Entram mais quatro antepassados.",
@@ -6570,37 +6571,41 @@ const DADOS = {
   },
   "1206": {
    "nome": "Domingos Gonçalves",
+   "datas": "c. 02/05/1692",
    "notas": [
     "Vivia em Gondivai, em Leça do Balio. Casou duas vezes."
    ],
-   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1207": {
    "nome": "Maria da Silva",
+   "datas": "c. 02/05/1692",
    "notas": [
-    "Vivia em Gondivai, em Leça do Balio. Foi a primeira mulher de Domingos Gonçalves e morreu antes de março de 1718."
+    "Era do lugar de Araújo. Vivia em Gondivai, em Leça do Balio. Foi a primeira mulher de Domingos Gonçalves e morreu antes de março de 1718."
    ],
-   "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1216": {
    "nome": "Manuel Rodrigues",
+   "datas": "c. novembro de 1671",
    "notas": [
     "Avô paterno de Fernando, que nasceu em São Martinho de Várzea do Douro.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Martinho de Várzea do Douro, novembro de 1671, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1217": {
    "nome": "Paula Barbosa",
+   "datas": "c. novembro de 1671",
    "notas": [
     "Viu casar pelo menos mais quatro filhos entre cerca de 1699 e 1715: Maria, Isabel, Bernarda e Domingos.",
     "Avó paterna de Fernando, que nasceu em São Martinho de Várzea do Douro.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de São Martinho de Várzea do Douro, 1699 a 1715, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Martinho de Várzea do Douro, novembro de 1671, Arquivo Distrital do Porto; Casamentos de São Martinho de Várzea do Douro, 1699 a 1715, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1218": {
@@ -9989,11 +9994,12 @@ const DADOS = {
   },
   "2405": {
    "nome": "Isabel André",
-   "datas": "c. 14/02/1646",
+   "datas": "bat. 01/11/1626 (muito provável); c. 14/02/1646",
    "notas": [
+    "No batismo, o padre escreveu «Isabelinha».",
     "Era de Ramalde. Quando casou, os pais já tinham morrido. Muito provável: os nomes e a terra batem certo, e uma Catarina André, de Ramalde, foi madrinha de uma filha do casal em 1659."
    ],
-   "fonte": "Batismos de Custóias, 16/02/1649; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel); Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Ramalde, 1/11/1626; Batismos de Custóias, 16/02/1649; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel); Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
   "2406": {
@@ -10013,6 +10019,40 @@ const DADOS = {
    ],
    "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "2412": {
+   "nome": "Gonçalo Gonçalves",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio. O primeiro nome está abreviado no livro.",
+    "No mesmo dia casaram dois filhos: Domingos e Domingas de Sousa."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "2413": {
+   "nome": "Madalena Francisca",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "2414": {
+   "nome": "João Francisco",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio.",
+    "No mesmo dia casaram dois filhos: Maria da Silva e Domingos de Seabra."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "2415": {
+   "nome": "Benta André",
+   "notas": [
+    "Vivia no lugar de Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2440": {
    "nome": "Domingos João",
@@ -13271,17 +13311,17 @@ const DADOS = {
   "4810": {
    "nome": "André Afonso",
    "notas": [
-    "De Ramalde. Já tinha morrido em fevereiro de 1644, quando casou outra filha. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
+    "De Ramalde de Cima. Batizou três filhos entre 1625 e 1628: Manuel, Isabel e Catarina. Já tinha morrido em fevereiro de 1644, quando casou outra filha. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
    ],
-   "fonte": "Casamentos de Ramalde, 9/02/1644; Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Ramalde, 1625 a 1628; Casamentos de Ramalde, 9/02/1644; Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
   "4811": {
    "nome": "Maria Gonçalves",
    "notas": [
-    "De Ramalde. Morreu antes de fevereiro de 1646. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
+    "De Ramalde de Cima. Nos batismos dos filhos, de 1625 a 1628, aparece como Maria Nova. Morreu antes de fevereiro de 1646. Ligação muito provável: assenta em o casal de Ramalde ser o mesmo que viveu na Fonte, em Custóias."
    ],
-   "fonte": "Casamentos de Ramalde, 9/02/1644; Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Ramalde, 1625 a 1628; Casamentos de Ramalde, 9/02/1644; Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
   "4812": {
@@ -18107,6 +18147,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos casam com dois irmãos",
+   "grau": "Provado",
+   "texto": "A 2 de maio de 1692, em Leça do Balio, duas famílias casaram os filhos a dobrar. Domingos Gonçalves, de Gondivai, casou com Maria da Silva, do lugar de Araújo. No mesmo assento, a irmã dele, Domingas de Sousa, casou com o irmão dela, Domingos de Seabra.",
+   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
   {
    "titulo": "O primeiro nome do livro",
    "grau": "Provado",
