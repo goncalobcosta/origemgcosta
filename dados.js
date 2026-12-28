@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavô Joaquim: mais 14 antepassados em Beiriz e Rates, com casamentos de 1675, 1697 e 1699. Uma das linhas veio de Rio Mau e outra de Apúlia.",
   "Encontrado o casamento de José Francisco com Teresa Fernandes, em Rates, a 16 de setembro de 1754. Traz os oito avós dos dois; um deles veio de Apúlia.",
   "A família Cascão, da linha Costa, aparece também do lado da mulher: Pedro Manuel, de Beiriz, é muito provavelmente filho de Manuel Gonçalves Cascão e Isabel Luís.",
   "Ramo do bisavô Joaquim: mais 30 lugares. Em Rates, a família do Calvário; em Beiriz, duas linhas que se juntam no mesmo casal, Pedro Fernandes e Francisca Martins.",
@@ -3540,24 +3541,26 @@ const DADOS = {
   },
   "536": {
    "nome": "Manuel Luís",
-   "datas": "c. 07/05/1752; † antes de 24/06/1779",
+   "datas": "n. set. 1719; c. 07/05/1752; † antes de 24/06/1779",
    "notas": [
+    "Foi batizado em Beiriz a 21/09/1719. Muito provável: é o terceiro filho a quem os pais chamaram Manuel. O de 1718 morreu no dia em que nasceu, e o de 1714 já devia ter morrido.",
     "Casou em Beiriz a 07/05/1752. Dois irmãos dele casaram com dois irmãos dela.",
     "Do lugar de Paredes, em Beiriz. Já tinha morrido a 24/06/1779, quando a filha Ana casou.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da bisneta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 21/09/1719 (imagem 40), Arquivo Distrital do Porto; Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "537": {
    "nome": "Maria Martins",
-   "datas": "c. 07/05/1752",
+   "datas": "n. 27/08/1726; c. 07/05/1752",
    "notas": [
+    "Nasceu no lugar da Pedreira, em Fraião, a 27/08/1726. O avô Pedro Manuel foi testemunha do batismo.",
     "Casou em Beiriz a 07/05/1752. Era de Fraião.",
     "Do lugar de Paredes, em Beiriz.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da bisneta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 29/08/1726 (imagem 59), Arquivo Distrital do Porto; Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "540": {
@@ -5644,11 +5647,12 @@ const DADOS = {
   },
   "1042": {
    "nome": "Gonçalo de Azevedo",
-   "datas": "c. 23/12/1722; † antes de 24/06/1762",
+   "datas": "n. 10/01/1685; c. 23/12/1722; † antes de 24/06/1762",
    "notas": [
+    "Nasceu em Beiriz a 10/01/1685 e foi batizado a 14.",
     "Casou em Beiriz a 23/12/1722. Já tinha morrido em junho de 1762."
    ],
-   "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 14/01/1685 (imagem 42), Arquivo Distrital do Porto; Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1043": {
@@ -5662,29 +5666,33 @@ const DADOS = {
   },
   "1052": {
    "nome": "João Gonçalves Loureiro",
-   "datas": "c. 26/12/1729",
+   "datas": "n. 17/01/1701; c. 26/12/1729",
    "notas": [
+    "Era carpinteiro.",
+    "Nasceu em Beiriz a 17/01/1701 e foi batizado a 23.",
     "Casou em Beiriz a 26/12/1729. Viveu em Fraião. Era viúvo em novembro de 1756."
    ],
-   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 29/08/1726 (imagem 59), Arquivo Distrital do Porto; Batismos de Beiriz, 23/01/1701 (imagem 72), Arquivo Distrital do Porto; Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1053": {
    "nome": "Antónia Dias",
-   "datas": "c. 26/12/1729; † antes de 21/11/1756",
+   "datas": "n. 04/04/1704; c. 26/12/1729; † antes de 21/11/1756",
    "notas": [
+    "Nasceu em Beiriz a 04/04/1704 e foi batizada a 6.",
     "Casou em Beiriz a 26/12/1729. Era de Fraião."
    ],
-   "fonte": "Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 06/04/1704 (imagem 3), Arquivo Distrital do Porto; Casamentos de Beiriz, 26/12/1729 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1054": {
    "nome": "André Gonçalves de Miranda",
    "datas": "c. 08/08/1724",
    "notas": [
+    "Era alfaiate e sabia escrever: em 1725 assinou o nome completo no batismo do filho Manuel. O padrinho e o sogro só fizeram uma cruz.",
     "Casou em Beiriz a 08/08/1724. Veio de Laúndos e viveu no Outeiro."
    ],
-   "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 27/06/1725 (imagem 55), Arquivo Distrital do Porto; Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1055": {
@@ -5699,12 +5707,13 @@ const DADOS = {
   },
   "1072": {
    "nome": "Estêvão Luís",
-   "datas": "† antes de 07/05/1752",
+   "datas": "n. 04/08/1683; † antes de 07/05/1752",
    "notas": [
+    "Nasceu em Beiriz a 04/08/1683 e foi batizado a 7. Em 1709 foi padrinho de um menino de Fraião, e o padre escreveu de quem ele era filho.",
     "De Paredes, em Beiriz. Já tinha morrido em maio de 1752.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 07/08/1683 (imagem 40); Batismos de Beiriz, 21/04/1709 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
   },
   "1073": {
@@ -5718,58 +5727,68 @@ const DADOS = {
   },
   "1074": {
    "nome": "Manuel Martins",
-   "datas": "c. 06/03/1723",
+   "datas": "n. 26/09/1700; c. 06/03/1723",
    "notas": [
+    "Nasceu em Beiriz a 26/09/1700 e foi batizado a 29.",
     "Casou em Beiriz a 06/03/1723. Era de Fraião.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 29/09/1700 (imagem 72), Arquivo Distrital do Porto; Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1075": {
    "nome": "Perpétua Manuel",
-   "datas": "c. 06/03/1723",
+   "datas": "n. 07/02/1698; c. 06/03/1723",
    "notas": [
+    "Nasceu em Beiriz a 07/02/1698 e foi batizada a 11.",
     "Casou em Beiriz a 06/03/1723. Era irmã da Teresa Manuel, que também está nesta árvore.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 11/02/1698 (imagem 68), Arquivo Distrital do Porto; Casamentos de Beiriz, 06/03/1723 (imagem 7), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1080": {
    "nome": "Francisco Gonçalves",
+   "datas": "c. 24/11/1726",
    "notas": [
+    "Casou em Rates a 24/11/1726. O registo confirma os pais dos dois.",
     "Do lugar da Granja, em Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 24/11/1726 (imagem 58), Arquivo Distrital do Porto; Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c617b6e61442409eb9c621daaf967bfc"
   },
   "1081": {
    "nome": "Maria Gomes",
+   "datas": "c. 24/11/1726",
    "notas": [
+    "Casou em Rates a 24/11/1726. O registo confirma os pais dos dois.",
     "Do lugar da Granja, em Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 24/11/1726 (imagem 58), Arquivo Distrital do Porto; Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c617b6e61442409eb9c621daaf967bfc"
   },
   "1082": {
    "nome": "Miguel João",
+   "datas": "c. 23/08/1725",
    "notas": [
+    "Casou em Rates a 23/08/1725. O registo confirma os pais dos dois.",
     "Do lugar do Calvário, em Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 23/08/1725 (imagem 57), Arquivo Distrital do Porto; Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c617b6e61442409eb9c621daaf967bfc"
   },
   "1083": {
    "nome": "Maria Fernandes",
+   "datas": "c. 23/08/1725",
    "notas": [
+    "Casou em Rates a 23/08/1725. O registo confirma os pais dos dois.",
     "Do lugar do Calvário, em Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 23/08/1725 (imagem 57), Arquivo Distrital do Porto; Casamentos de Rates, 26/07/1783 (imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c617b6e61442409eb9c621daaf967bfc"
   },
   "1084": {
@@ -9011,6 +9030,26 @@ const DADOS = {
    "fonte": "Casamentos de Beiriz, 08/08/1724 (imagem 9), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
+  "2144": {
+   "nome": "Manuel Luís",
+   "datas": "c. 14/01/1675",
+   "notas": [
+    "Casou em Beiriz a 14/01/1675. Veio de São Cristóvão de Rio Mau e ficou a viver em Paredes.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2145": {
+   "nome": "Maria Fernandes",
+   "datas": "c. 14/01/1675",
+   "notas": [
+    "Casou em Beiriz a 14/01/1675. Era de Paredes. Teve pelo menos seis filhos, entre 1681 e 1693.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
   "2148": {
    "nome": "Manuel da Costa",
    "datas": "c. 02/08/1696",
@@ -9076,56 +9115,68 @@ const DADOS = {
   },
   "2162": {
    "nome": "António Francisco",
+   "datas": "c. fim de 1697",
    "notas": [
+    "Casou em Rates no fim de 1697. O registo está muito apagado e o dia não se lê.",
+    "Da Fonte da Granja, em Rates.",
     "De Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, fim de 1697 (imagem 25), Arquivo Distrital do Porto; Casamentos de Rates, 24/11/1726 (imagem 58), Arquivo Distrital do Porto; Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "2163": {
    "nome": "Maria Gomes",
+   "datas": "c. fim de 1697",
    "notas": [
+    "Casou em Rates no fim de 1697. O registo está muito apagado e o dia não se lê.",
+    "Da Fonte da Granja, em Rates.",
     "De Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, fim de 1697 (imagem 25), Arquivo Distrital do Porto; Casamentos de Rates, 24/11/1726 (imagem 58), Arquivo Distrital do Porto; Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "2164": {
    "nome": "João Domingues",
+   "datas": "c. 14/05/1699",
    "notas": [
+    "Casou em Rates a 14/05/1699. Veio de Apúlia.",
     "De Apúlia, no concelho de Esposende.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 14/05/1699 (imagem 26), Arquivo Distrital do Porto; Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "2165": {
    "nome": "Maria Antónia",
+   "datas": "c. 14/05/1699",
    "notas": [
+    "Casou em Rates a 14/05/1699.",
     "De Rates. No casamento de outra neta, em 1757, o padre chamou-lhe Maria Francisca.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 14/05/1699 (imagem 26), Arquivo Distrital do Porto; Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "2166": {
    "nome": "Manuel Fernandes",
    "notas": [
+    "Morava junto ao padrão da vila de Rates.",
     "De Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 23/08/1725 (imagem 57), Arquivo Distrital do Porto; Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "2167": {
    "nome": "Maria Fernandes",
    "notas": [
+    "Morava junto ao padrão da vila de Rates.",
     "De Rates.",
     "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
    ],
-   "fonte": "Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rates, 23/08/1725 (imagem 57), Arquivo Distrital do Porto; Casamentos de Rates, 16/09/1754 (imagem 96), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "2244": {
@@ -12258,6 +12309,42 @@ const DADOS = {
    "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
+  "4288": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Da aldeia do Seixo, em São Cristóvão de Rio Mau, Vila do Conde.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4289": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Da aldeia do Seixo, em São Cristóvão de Rio Mau, Vila do Conde.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4290": {
+   "nome": "Domingos Fernandes",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4291": {
+   "nome": "Maria Gomes",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz. Morreu antes de janeiro de 1675.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
   "4296": {
    "nome": "Pedro Manuel",
    "notas": [
@@ -12316,6 +12403,78 @@ const DADOS = {
    ],
    "fonte": "Batismos de Beiriz, 17/01/1666 (imagem 15), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/11/1694 (imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4324": {
+   "nome": "Manuel Francisco",
+   "notas": [
+    "Do lugar da Granja, em Rates. O apelido está apagado no registo: a leitura é provável, não certa.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, fim de 1697 (imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "4325": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Do lugar da Granja, em Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, fim de 1697 (imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "4326": {
+   "nome": "António Francisco",
+   "notas": [
+    "Do lugar da Vergonha, em Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, fim de 1697 (imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "4327": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Do lugar da Vergonha, em Rates.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, fim de 1697 (imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "4328": {
+   "nome": "António Domingues",
+   "notas": [
+    "De São Miguel da Apúlia, em Esposende.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 14/05/1699 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "4329": {
+   "nome": "Luísa Domingues",
+   "notas": [
+    "De São Miguel da Apúlia, em Esposende.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 14/05/1699 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "4330": {
+   "nome": "António João",
+   "notas": [
+    "De Rates. Já tinha morrido em maio de 1699.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 14/05/1699 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
+  },
+  "4331": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "De Rates. A filha tinha o mesmo nome.",
+    "Ligação muito provável: entre 1768 e 1798, este é o único casal de Rates com estes nomes e família no Calvário."
+   ],
+   "fonte": "Casamentos de Rates, 14/05/1699 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38b2505d53d6414bac21a12d8797cc04"
   },
   "4522": {
    "nome": "Pedro João",
@@ -16532,6 +16691,13 @@ const DADOS = {
  },
  "pistas": [
   {
+   "titulo": "João de Azevedo, de Fraião, terá nascido em 1709",
+   "grau": "Provável",
+   "texto": "A 15/04/1709 nasceu em Fraião um João, filho de Manuel João e de Catarina de Azevedo. O nome e o lugar batem certo com o nosso João de Azevedo, mas falta o primeiro casamento dele para o provar.",
+   "fonte": "Batismos de Beiriz, 21/04/1709 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c029de0d008d4ba8bd9c89452475391a"
+  },
+  {
    "titulo": "Dois irmãos com dois irmãos, em Beiriz",
    "grau": "Por confirmar",
    "texto": "A 10 de junho de 1621, Pedro e Antónia Fernandes, que devem ser irmãos, casaram com Ana e António, filhos de Manuel Pires, de Paredes. Pedro e Ana tiveram um filho Pedro em 1631. Pode ser o nosso Pedro Fernandes, que casou em 1657. Mas nesse casamento o padre chamou Maria à mãe dele, e não Ana.",
@@ -16806,6 +16972,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O alfaiate que assinava o nome",
+   "grau": "Provado",
+   "texto": "Em 1725, no batismo de um filho em Beiriz, André Gonçalves de Miranda, alfaiate, assinou o nome por extenso. O cunhado Manuel Martins e o sogro Pedro Manuel, também nossos antepassados, fizeram uma cruz.",
+   "fonte": "Batismos de Beiriz, 27/06/1725 (imagem 55), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c029de0d008d4ba8bd9c89452475391a"
+  },
+  {
+   "titulo": "A casa de Paredes que recolhia quem passava",
+   "grau": "Provado",
+   "texto": "Em Beiriz, no lugar de Paredes, João Francisco abria a porta a quem andava de terra em terra. A 04/05/1707 nasceu lá o filho de um casal galego, batizado à pressa por outro hóspede. A 11/03/1709 nasceu lá o filho de «uns tendeiros vagos», que ele «costuma recolher em sua casa». A madrinha foi uma galega de Pontevedra, também hóspede. Em janeiro de 1714 o casal galego, «vagos e mendicantes», voltou a ter lá um filho, o Amaro. João Francisco não é nosso antepassado. Era vizinho dos nossos, no mesmo lugar.",
+   "fonte": "Batismos de Beiriz, 1707 (imagem 11), 12/03/1709 (imagem 16) e janeiro de 1714 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c029de0d008d4ba8bd9c89452475391a"
+  },
   {
    "titulo": "Dois casamentos em dois dias",
    "grau": "Provado",
