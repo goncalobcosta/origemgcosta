@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Dois batismos de 1731, em Carregosa, deram os nomes de mais 8 antepassados do bisavô Joaquim.",
   "Os livros de Cesar e de Carregosa deram 14 antepassados novos no ramo do bisavô Joaquim, com casamentos de 1677, 1680, 1694, 1705 e 1743.",
   "O padre deixou em branco o nome de uma mãe, em 1696. Um batismo de 1671 diz quem era, muito provavelmente: Domingas Francisca, de Fajões.",
   "O ramo do bisavô Joaquim chega a 1660 em Fajões: mais 26 lugares e oito casamentos encontrados.",
@@ -5192,42 +5193,50 @@ const DADOS = {
   },
   "1136": {
    "nome": "António Vaz",
+   "datas": "c. 1714 ou 1715",
    "notas": [
+    "Casou em Carregosa no inverno de 1714 para 1715. O registo só diz «dia três» e o mês não se lê bem.",
     "O filho Pedro casou a 8/08/1743.",
     "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa."
    ],
-   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 1714 ou 1715, Arquivo Distrital de Aveiro; Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1137": {
    "nome": "Maria Tavares",
+   "datas": "c. 1714 ou 1715",
    "notas": [
+    "Casou em Carregosa no inverno de 1714 para 1715. O registo só diz «dia três» e o mês não se lê bem.",
     "O filho Pedro casou a 8/08/1743.",
     "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa."
    ],
-   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 1714 ou 1715, Arquivo Distrital de Aveiro; Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1138": {
    "nome": "Francisco António",
+   "datas": "c. 24/10/1708",
    "notas": [
+    "Casou a 24/10/1708, em Carregosa.",
     "Do lugar das Fontainhas. A filha Mariana casou a 8/08/1743; outros dois filhos casaram em 1743 e 1747.",
     "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa."
    ],
-   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 24/10/1708, Arquivo Distrital de Aveiro; Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1139": {
    "nome": "Domingas de Bastos",
+   "datas": "c. 24/10/1708",
    "notas": [
+    "Casou a 24/10/1708, em Carregosa.",
     "Do lugar das Fontainhas. No casamento da filha, em 1743, o padre chamou-lhe Maria; nos de outros dois filhos é Domingas.",
     "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa. O apelido Bastos terá vindo dela."
    ],
-   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 24/10/1708, Arquivo Distrital de Aveiro; Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1140": {
@@ -7869,6 +7878,70 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Fajões, 14/10/1703, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/0277a5e5c04f4f60b1ca482ebd72d5f0"
+  },
+  "2272": {
+   "nome": "Simão Alves",
+   "notas": [
+    "De Carregosa. Já tinha morrido em 1731. O filho ficou com o apelido da mãe, Vaz."
+   ],
+   "fonte": "Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
+  },
+  "2273": {
+   "nome": "Maria Vaz",
+   "notas": [
+    "De Carregosa. É dela que vem o apelido Vaz."
+   ],
+   "fonte": "Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
+  },
+  "2274": {
+   "nome": "Manuel Tavares",
+   "notas": [
+    "De Carregosa."
+   ],
+   "fonte": "Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
+  },
+  "2275": {
+   "nome": "Domingas Francisca",
+   "notas": [
+    "De Carregosa."
+   ],
+   "fonte": "Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
+  },
+  "2276": {
+   "nome": "António Luís",
+   "notas": [
+    "De Carregosa. Já tinha morrido em 1733."
+   ],
+   "fonte": "Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
+  },
+  "2277": {
+   "nome": "Francisca Antónia",
+   "notas": [
+    "De Carregosa. Já tinha morrido em 1733."
+   ],
+   "fonte": "Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
+  },
+  "2278": {
+   "nome": "André Tavares",
+   "notas": [
+    "De Carregosa."
+   ],
+   "fonte": "Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
+  },
+  "2279": {
+   "nome": "Catarina Tavares",
+   "notas": [
+    "De Carregosa. A filha usou outro apelido, Bastos."
+   ],
+   "fonte": "Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
   },
   "2280": {
    "nome": "Domingos Correia",
