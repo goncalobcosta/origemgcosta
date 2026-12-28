@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: um antepassado de Nevogilde, Gonçalo André, morreu na Baía, no Brasil, por volta de 1648.",
   "Bisavó Adelina: Joana da Costa, de Nevogilde, casou em 1698 e outra vez em 1702. Os pais dela casaram em 1654.",
   "Bisavó Adelina: três casamentos de 1703, 1718 e 1728 trouxeram mais oito antepassados, de Custóias, Guifões e Leça do Balio.",
   "Bisavô Joaquim: mais 11 antepassados em Beiriz e Amorim, com casamentos de 1681, 1657 e 1649, e a história de um pai com o nome em branco.",
@@ -5563,13 +5564,14 @@ const DADOS = {
   },
   "1191": {
    "nome": "Joana da Costa",
-   "datas": "c. 1702",
+   "datas": "n. 1670; c. 1702",
    "notas": [
+    "Nasceu a 20 de março de 1670, em Nevogilde, no Porto. A madrinha foi a tia Isabel, de Lordelo.",
     "Era viúva de Gonçalo João, de Aldoar, com quem casara a 21 de setembro de 1698, em Nevogilde, no Porto.",
     "Casou a 22 de janeiro de 1702, em Aldoar.",
     "De São Martinho de Aldoar."
    ],
-   "fonte": "Casamentos de Nevogilde, 21/09/1698, Arquivo Distrital do Porto; Casamentos de Aldoar, 22/01/1702, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Nevogilde, 26/03/1670, Arquivo Distrital do Porto; Casamentos de Nevogilde, 21/09/1698, Arquivo Distrital do Porto; Casamentos de Aldoar, 22/01/1702, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1192": {
@@ -8389,12 +8391,13 @@ const DADOS = {
   },
   "2383": {
    "nome": "Maria André",
-   "datas": "c. 1654",
+   "datas": "n. 1625; c. 1654",
    "notas": [
+    "Muito provável: nasceu a 4 de maio de 1625 e casou primeiro, em 1645, com Domingos Gonçalves, de Santa Cruz do Bispo. Ele morreu no início de 1654 e ela voltou a casar em maio. O registo desse ano não lhe chama viúva.",
     "Casou em maio de 1654. Era de Nevogilde, no Porto.",
     "Morreu antes de setembro de 1698."
    ],
-   "fonte": "Casamentos de Nevogilde, maio de 1654 e 21/09/1698, Arquivo Distrital do Porto",
+   "fonte": "Batismos, casamentos e óbitos de Nevogilde, 1625, 1645 e 1654, Arquivo Distrital do Porto; Casamentos de Nevogilde, maio de 1654 e 21/09/1698, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
   },
   "2384": {
@@ -10909,6 +10912,34 @@ const DADOS = {
    "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
+  "4764": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Muito provável: era de Lordelo do Ouro, no Porto. O batismo da neta Joana, em 1670, chama tia da menina a uma filha dele, Isabel, também de Lordelo."
+   ],
+   "fonte": "Batismos de Nevogilde, 26/03/1670, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/13676d574eac46f4a10ef5a04946208d"
+  },
+  "4766": {
+   "nome": "Gonçalo André",
+   "datas": "c. 1618",
+   "notas": [
+    "Casou a 14 de janeiro de 1618, em Nevogilde, no Porto.",
+    "Morreu na Baía, no Brasil. A notícia chegou à freguesia no fim de maio de 1648."
+   ],
+   "fonte": "Casamentos de Nevogilde, 14/01/1618; óbitos de Nevogilde, 1648 e 1650, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/440573f6dcea4120a98d91e7b1bf6187"
+  },
+  "4767": {
+   "nome": "Maria João",
+   "datas": "c. 1618",
+   "notas": [
+    "Casou a 14 de janeiro de 1618. Era de Aldoar.",
+    "Morreu a 12 de setembro de 1650 e foi enterrada no adro de Nevogilde."
+   ],
+   "fonte": "Casamentos de Nevogilde, 14/01/1618; óbitos de Nevogilde, 1648 e 1650, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/440573f6dcea4120a98d91e7b1bf6187"
+  },
   "5124": {
    "nome": "António Pinto",
    "notas": [
@@ -12507,6 +12538,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "9532": {
+   "nome": "Gabriel Gonçalves",
+   "notas": [
+    "Era de Nevogilde, no Porto. Já tinha morrido em janeiro de 1618."
+   ],
+   "fonte": "Casamentos de Nevogilde, 14/01/1618, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
+  },
+  "9533": {
+   "nome": "Andresa Afonso",
+   "notas": [
+    "Era de Nevogilde e morreu viúva, a 6 de novembro de 1638. O herdeiro foi o filho Gonçalo."
+   ],
+   "fonte": "Casamentos de Nevogilde, 14/01/1618; óbitos de Nevogilde, 06/11/1638, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/440573f6dcea4120a98d91e7b1bf6187"
+  },
+  "9534": {
+   "nome": "Gaspar João",
+   "notas": [
+    "Era de Aldoar. Dois filhos casaram no mesmo dia, em 1618."
+   ],
+   "fonte": "Casamentos de Nevogilde, 14/01/1618, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
+  },
+  "9535": {
+   "nome": "Catarina Gonçalves",
+   "notas": [
+    "Era de Aldoar. Dois filhos casaram no mesmo dia, em 1618."
+   ],
+   "fonte": "Casamentos de Nevogilde, 14/01/1618, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
   },
   "10248": {
    "nome": "Fernão Gonçalves",
@@ -14384,6 +14447,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Morreu na Baía, e a notícia veio de barco",
+   "grau": "Muito provável",
+   "texto": "Gonçalo André, de Nevogilde, morreu na Baía de Todos os Santos, no Brasil. O padre só soube em maio de 1648. Trinta anos antes, a 14 de janeiro de 1618, ele e a irmã tinham casado no mesmo dia com dois irmãos de Aldoar. As mortes e os casamentos estão provados. O que é muito provável é a ligação à família, pela filha Maria André.",
+   "fonte": "Casamentos de Nevogilde, 14/01/1618, e óbitos de Nevogilde, 1648, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/440573f6dcea4120a98d91e7b1bf6187"
+  },
   {
    "titulo": "Duas Josefas Marias",
    "grau": "Provado",
