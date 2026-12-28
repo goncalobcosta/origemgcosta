@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais oito antepassados, quatro de Fajões (provados) e quatro de Amorim (muito prováveis).",
   "Ramo do bisavô Joaquim: mais uma geração em Fajões, com um casamento de 1808. Entraram sete antepassados, dois deles de Carregosa.",
   "Ramo do bisavô Joaquim: a família da bisavó dele, Ana Ferreira, era toda de Fajões, em Oliveira de Azeméis. Entraram 12 antepassados novos.",
   "Bisavô Joaquim: apareceram o casamento dos pais da Polónia, em 1871, e o batismo de Ana Luísa, em Touguinhó, em 1816.",
@@ -2059,17 +2060,19 @@ const DADOS = {
   "258": {
    "nome": "Manuel Gonçalves Agra",
    "notas": [
+    "Muito provável: casou a 3/04/1780, em Amorim. Pediu licença a Braga por ter andado fora da comarca.",
     "De Amorim, Póvoa de Varzim."
    ],
-   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "259": {
    "nome": "Mariana Martins",
    "notas": [
+    "Muito provável: era do lugar de Travassos e casou a 3/04/1780, em Amorim.",
     "De Amorim, Póvoa de Varzim."
    ],
-   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "260": {
@@ -3181,6 +3184,42 @@ const DADOS = {
    "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
+  "516": {
+   "nome": "Miguel Gonçalves",
+   "notas": [
+    "Do lugar de Amorim, na Póvoa de Varzim.",
+    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+   ],
+   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "517": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Do lugar de Amorim, na Póvoa de Varzim.",
+    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+   ],
+   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "518": {
+   "nome": "Manuel João Furtado",
+   "notas": [
+    "Do lugar de Travassos, em Amorim.",
+    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+   ],
+   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "519": {
+   "nome": "Petronila Martins",
+   "notas": [
+    "Do lugar de Travassos, em Amorim.",
+    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+   ],
+   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
   "568": {
    "nome": "Pedro Vaz",
    "notas": [
@@ -3224,9 +3263,10 @@ const DADOS = {
   "574": {
    "nome": "José Francisco",
    "notas": [
+    "Uma filha, Caetana, casou a 3/11/1793. Esse registo dá os avós dela.",
     "Do lugar da Baganha, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 3/11/1793, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
   },
   "575": {
@@ -4874,6 +4914,38 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1148": {
+   "nome": "João da Silva",
+   "notas": [
+    "Do lugar da Baganha, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 3/11/1793, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
+  },
+  "1149": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Do lugar da Baganha, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 3/11/1793, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
+  },
+  "1150": {
+   "nome": "Alexandre de Almeida",
+   "notas": [
+    "De Fajões. O apelido Almeida passou dele para a filha."
+   ],
+   "fonte": "Casamentos de Fajões, 3/11/1793, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
+  },
+  "1151": {
+   "nome": "Francisca de Pinho",
+   "notas": [
+    "De Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 3/11/1793, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
   },
   "1156": {
    "nome": "Duarte Nogueira",
