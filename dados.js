@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Cristelos, Lousada: os pais de André Fernandes e de Isabel Gomes Pinta, a morte dela em 1742 e duas histórias da casa da Barrada.",
   "Silvares, Lousada: datas de morte de seis antepassados do bisavô Luís, de 1747 a 1840, e duas histórias da casa da Barrada.",
   "Penamaior, Paços de Ferreira: datas de morte de quatro antepassados da família Coelho Torres, de 1786 a 1811, o apelido de Maria Gonçalves, que faltava, e duas histórias.",
   "Figueiras, Lousada, a terra dos Beça: datas de morte de 11 antepassados do bisavô Luís, de 1700 a 1900, e três histórias da Casa da Quintã e do Moinho.",
@@ -528,6 +529,19 @@ const DADOS = {
    "José",
    "Inácia, freira",
    "Abílio, padre do Bonfim"
+  ],
+  "98": [
+   "Padre Manuel de Sampaio (morreu a 23/03/1864, com 78 anos)"
+  ],
+  "1576": [
+   "Maria Nunes, casada em 1699",
+   "Antónia Nunes, casada em 1708"
+  ],
+  "1577": [
+   "Maria (10/12/1662)",
+   "Gonçalo (23/07/1667)",
+   "Catarina (1676)",
+   "Josefa (08/05/1679)"
   ]
  },
  "pessoas": {
@@ -7819,19 +7833,23 @@ const DADOS = {
    "nome": "André Fernandes",
    "datas": "† 02/03/1747",
    "notas": [
+    "Casou a 20 de abril de 1704, em Cristelos, Lousada, com Isabel Gomes Pinta.",
     "Morreu a 2 de março de 1747, na Barrada, já viúvo. Foi a nora Catarina, também viúva, quem mandou a oferta do enterro: pão, vinho e carneiro.",
     "Vivia no lugar da Barrada, em Silvares, Lousada. É avô do capitão António Pinto de Sousa."
    ],
-   "fonte": "Óbito em Silvares, Lousada, 02/03/1747 (óbitos de 1746–1823, imagem 7), Arquivo Distrital do Porto; Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; Óbito em Silvares, Lousada, 02/03/1747 (óbitos de 1746–1823, imagem 7), Arquivo Distrital do Porto; Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
   },
   "1577": {
    "nome": "Isabel Gomes Pinta",
+   "datas": "10/10/1668 † 11/10/1742",
    "notas": [
-    "Morreu antes de março de 1747: nessa altura o marido já era viúvo.",
+    "Morreu a 11 de outubro de 1742, em Cristelos, a terra onde nasceu, e lá foi enterrada, dentro da igreja. Teve ofício de dez padres e deixou testamento.",
+    "Casou a 20 de abril de 1704, com 35 anos.",
+    "Nasceu a 10 de outubro de 1668, em Cristelos, Lousada. O padrinho foi o padre André Pinto.",
     "Vivia na Barrada, em Silvares, Lousada. O apelido Pinto do neto capitão vem dela."
    ],
-   "fonte": "Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Cristelos, Lousada, 10/1668 (batismos de 1579–1714, imagem 62), Arquivo Distrital do Porto; Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; Óbito em Silvares, Lousada, 11/10/1742 (óbitos de 1710–1745, imagem 74), Arquivo Distrital do Porto; Casamento em Sousela, Lousada, 14/08/1732 (casamentos de 1652 a 1751, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d5c070fae8dc450c8316adcfdae69f07"
   },
   "1578": {
@@ -11859,6 +11877,42 @@ const DADOS = {
    ],
    "fonte": "Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
+  "3152": {
+   "nome": "André Fernandes",
+   "datas": "† 13/04/1707",
+   "notas": [
+    "Morreu a 13 de abril de 1707, já viúvo. Foi o filho André quem mandou a oferta do enterro.",
+    "Vivia no lugar da Barrada, em Silvares, Lousada."
+   ],
+   "fonte": "Óbito em Silvares, Lousada, 13/04/1707 (óbitos de 1666–1709, imagens 49 e 50), Arquivo Distrital do Porto; Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/168761ed512e43679864904ea1cf9f73"
+  },
+  "3153": {
+   "nome": "Maria Nunes",
+   "datas": "† antes de fevereiro de 1699",
+   "notas": [
+    "Muito provável: no casamento do filho André, o padre deixou em branco o nome da mãe. Os casamentos de duas filhas do mesmo André Fernandes, da Barrada, em 1699 e 1708, dizem que a mulher dele era Maria Nunes.",
+    "Já tinha morrido em fevereiro de 1699."
+   ],
+   "fonte": "Casamentos em Silvares, Lousada, 26/02/1699 e 30/01/1708 (casamentos de 1667–1715, imagens 21 e 28), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/021414df2fac411c9446726341dee2e2"
+  },
+  "3154": {
+   "nome": "Gonçalo Gomes",
+   "notas": [
+    "Vivia no lugar de Madrelhe, em Cristelos, Lousada. Teve pelo menos cinco filhos, entre 1662 e 1679."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; batismos de 1579–1714, imagens 61 a 69, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  "3155": {
+   "nome": "Catarina Pinta",
+   "notas": [
+    "Vivia no lugar de Madrelhe, em Cristelos, Lousada. É a pessoa mais antiga que se conhece neste ramo com o apelido Pinto."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; batismos de 1579–1714, imagens 61 a 69, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
   },
   "3164": {
    "nome": "Francisco Soares",
@@ -20625,6 +20679,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O nome que o padre deixou em branco",
+   "grau": "Provado",
+   "texto": "Quando André Fernandes casou com Isabel Gomes Pinta, em Cristelos, a 20 de abril de 1704, o padre escreveu «filho legítimo de André Fernandes e de sua mulher» e deixou um espaço vazio no lugar do nome dela. Nunca o preencheu. Foram os casamentos de duas filhas da mesma casa que deram a resposta mais provável: Maria Nunes, que já tinha morrido.",
+   "fonte": "Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  {
+   "titulo": "O padre que morreu na casa da Barrada",
+   "grau": "Provado",
+   "texto": "O padre Manuel de Sampaio morreu às duas da manhã de 23 de março de 1864, na casa da Barrada, em Silvares, Lousada. O registo dá-lhe 78 anos. Era filho de António José de Sampaio e de Josefa Maria, antepassados do bisavô Luís, e não deixou testamento. Foi enterrado na igreja.",
+   "fonte": "Óbito em Silvares, Lousada, 23/03/1864 (óbitos de 1860–1883, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a9e38e4b834b4976b58be1dde023b371"
+  },
   {
    "titulo": "Pão, vinho e um carneiro",
    "grau": "Provado",
