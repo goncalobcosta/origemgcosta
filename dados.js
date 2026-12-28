@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Rebordosa, Paredes: mais sete antepassados. Um deles, António Rebelo, veio da zona de Chaves e casou aqui em 1647.",
   "Rebordosa, Paredes: nove mortes entre 1687 e 1742, e um antepassado muito provável que terá chegado aos 105 anos.",
   "Rebordosa, Paredes, e Ordem, Lousada: encontradas as mortes de nove antepassados do bisavô Luís, entre 1744 e 1797, e dois testamentos com história.",
   "Casais, Lousada: Damião Gomes foi batizado a 4 de abril de 1604 e teve pelo menos oito irmãos.",
@@ -552,9 +553,14 @@ const DADOS = {
    "Maria († 10/09/1782)"
   ],
   "1537": [
-   "Catarina (solteira, † fevereiro de 1688)",
-   "Isabel Dias († junho de 1698)",
-   "João Dias"
+   "Francisco (n. 1/03/1661)",
+   "Catarina (n. 1/01/1665, solteira, † fevereiro de 1688)",
+   "João Dias (n. 18/09/1668)",
+   "Isabel Dias († junho de 1698)"
+  ],
+  "1540": [
+   "Domingos (n. 24/01/1652)",
+   "António (n. 22/01/1654)"
   ],
   "1576": [
    "Maria Nunes, casada em 1699",
@@ -565,6 +571,13 @@ const DADOS = {
    "Gonçalo (23/07/1667)",
    "Catarina (1676)",
    "Josefa (08/05/1679)"
+  ],
+  "3074": [
+   "João (n. 20/03/1621)",
+   "Francisco (n. 7/01/1623)",
+   "Maria (n. 30/01/1625)",
+   "José (n. 1633)",
+   "Simão (n. 28/10/1638)"
   ],
   "3155": [
    "Maria (17/01/1635)",
@@ -7796,13 +7809,14 @@ const DADOS = {
   },
   "1536": {
    "nome": "Domingos Coelho",
-   "datas": "† 4/06/1724",
+   "datas": "n. 26/06/1661 † 4/06/1724",
    "notas": [
+    "Nasceu a 26 de junho de 1661, em Fijó, e foi batizado a 3 de julho.",
     "Morreu de repente a 4 de junho de 1724.",
     "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
     "Casou a 17 de maio de 1686, em Rebordosa. Ficou viúvo e casou de novo a 28 de abril de 1698, em Duas Igrejas, com Sebastiana de Sousa."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 4/06/1724 (óbitos de 1678 a 1743, imagem 72), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 26/06/1661 (batismos de 1586 a 1679, imagem 141), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 4/06/1724 (óbitos de 1678 a 1743, imagem 72), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1537": {
@@ -7841,14 +7855,16 @@ const DADOS = {
   },
   "1540": {
    "nome": "Cosme Rebelo",
-   "datas": "† 19/04/1728",
+   "datas": "n. 25/06/1649 † 19/04/1728",
    "notas": [
+    "Tudo indica que casou três vezes. Maria João morreu a 6 de julho de 1669 e Ana André em dezembro de 1676. Joana de Almeida foi a terceira.",
+    "Nasceu a 25 de junho de 1649, em Fijó. É muito provável que seja ele: tem o mesmo nome e vivia no mesmo lugar.",
     "Morreu a 19 de abril de 1728, já viúvo. Fez testamento.",
     "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
     "Sabia escrever: assinou como testemunha num casamento, em setembro de 1694.",
     "Teve pelo menos mais três filhas que casaram em Rebordosa: Maria em 1710, Josefa em 1718 e Joana em 1725."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 19/04/1728 (óbitos de 1678 a 1743, imagem 79), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; casamentos de Rebordosa de 1694, 1710, 1718 e 1725 (casamentos 1678–1743, imagens 19, 43, 54 e 63), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Rebordosa, Paredes, 1669 e 1676 (óbitos de 1588 a 1676, imagem 54 e 64), Arquivo Distrital do Porto; Batismo em Rebordosa, Paredes, 25/06/1649 (batismos de 1586 a 1679, imagem 113), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 19/04/1728 (óbitos de 1678 a 1743, imagem 79), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; casamentos de Rebordosa de 1694, 1710, 1718 e 1725 (casamentos 1678–1743, imagens 19, 43, 54 e 63), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1541": {
@@ -7874,13 +7890,14 @@ const DADOS = {
   },
   "1543": {
    "nome": "Isabel João",
-   "datas": "† 20/04/1742",
+   "datas": "n. 03/1665 † 20/04/1742",
    "notas": [
+    "Nasceu em março de 1665, em Cortegada, e foi batizada a 22. O batismo diz que a mãe era Maria João.",
     "Morreu a 20 de abril de 1742. O registo chama-lhe Isabel Gaspar e ao marido Manuel Moreira Ivo.",
     "Casou em janeiro de 1701. No casamento da filha, em 1733, chamam-lhe Isabel Gaspar, porque o pai era Domingos Gaspar. No da neta, em 1754, trocaram o nome para Maria.",
     "Vivia no lugar de Cortegada, em Rebordosa, Paredes."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 20/04/1742 (óbitos de 1678 a 1743, imagem 112), Arquivo Distrital do Porto; Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 03/1665 (batismos de 1586 a 1679, imagem 149), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 20/04/1742 (óbitos de 1678 a 1743, imagem 112), Arquivo Distrital do Porto; Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1568": {
@@ -11858,14 +11875,16 @@ const DADOS = {
   "3072": {
    "nome": "Domingos Coelho",
    "notas": [
+    "Vivia em Fijó. Ficou viúvo e casou de novo com Domingas André: em fevereiro de 1667 já tinham uma filha.",
     "Era de Rebordosa, Paredes. O filho tem o mesmo nome."
    ],
-   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 1661 e 1667 (batismos de 1586 a 1679, imagem 141 e 154), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
   },
   "3073": {
    "nome": "Maria João",
    "notas": [
+    "Morreu entre julho de 1661 e o início de 1667, porque nessa altura o marido já tinha outra mulher.",
     "Era de Rebordosa, Paredes. Já tinha morrido em maio de 1686."
    ],
    "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
@@ -11873,12 +11892,13 @@ const DADOS = {
   },
   "3074": {
    "nome": "Sebastião Dias",
-   "datas": "† 13/09/1711",
+   "datas": "n. 20/01/1636 † 13/09/1711",
    "notas": [
+    "Nasceu a 20 de janeiro de 1636, no lugar de Santiago. É muito provável que seja ele: tem o mesmo nome, o mesmo lugar e um pai chamado Francisco Dias.",
     "Morreu a 13 de setembro de 1711. Vivia no lugar de Santiago. O filho João tratou do enterro, com quinze padres.",
     "Era de Rebordosa, Paredes."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 13/09/1711 (óbitos de 1678 a 1743, imagem 46), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 20/01/1636 (batismos de 1586 a 1679, imagem 74), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 13/09/1711 (óbitos de 1678 a 1743, imagem 46), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
   },
   "3075": {
@@ -11929,21 +11949,45 @@ const DADOS = {
    "fonte": "Batismo de Maria, Lordelo, Paredes, 01/06/1642 (batismos 1593–1671, imagem 85), Arquivo Distrital do Porto; Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
+  "3080": {
+   "nome": "António Rebelo",
+   "datas": "† 28/06/1660",
+   "notas": [
+    "Morreu a 28 de junho de 1660, em Fijó. O filho Cosme tinha acabado de fazer 11 anos.",
+    "Veio de longe: era de Santa Marta de Pinho, na comarca de Chaves. Deve ser a atual Pinho, em Boticas.",
+    "Casou a 9 de maio de 1647, em Rebordosa.",
+    "Muito provável, como o filho Cosme."
+   ],
+   "fonte": "Casamento de António Rebelo e Isabel Gonçalves, Rebordosa, Paredes, 9/05/1647 (casamentos de 1587 a 1679, imagem 29), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 28/06/1660 (óbitos de 1588 a 1676, imagem 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "3081": {
+   "nome": "Isabel Gonçalves",
+   "datas": "n. 10/03/1628",
+   "notas": [
+    "Nasceu a 10 de março de 1628, em Fijó. A mãe era solteira e disse ao padre que o pai era Gonçalo do Rego, um homem casado.",
+    "Quando casou, em 1647, o registo já deu os nomes dos dois pais.",
+    "Muito provável, como o filho Cosme."
+   ],
+   "fonte": "Casamento de António Rebelo e Isabel Gonçalves, Rebordosa, Paredes, 9/05/1647 (casamentos de 1587 a 1679, imagem 29), Arquivo Distrital do Porto; Batismo em Rebordosa, Paredes, 12/03/1628 (batismos de 1586 a 1679, imagem 61), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
   "3084": {
    "nome": "Ivo Moreira",
    "notas": [
+    "Em janeiro de 1679 vivia com a mulher no sítio da Mouta, onde batizaram o filho Gonçalo.",
     "Vivia no lugar de Cortegada, em Rebordosa, Paredes.",
     "O filho Manuel ficou conhecido por Manuel Moreira Ivo.",
     "Casou em maio de 1673. Os pais dele não eram casados."
    ],
-   "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto; Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 15/01/1679 (batismos de 1586 a 1679, imagem 194), Arquivo Distrital do Porto; Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto; Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
   },
   "3085": {
    "nome": "Catarina João",
    "datas": "† 5/05/1715",
    "notas": [
-    "Morreu a 5 de maio de 1715, viúva, no sítio da Mouta, em Cortegada. É muito provável que seja ela: a família do marido, os «Ivos», vivia nesse sítio.",
+    "Morreu a 5 de maio de 1715, viúva, no sítio da Mouta, em Cortegada. O casal já lá vivia em 1679.",
     "Casou em maio de 1673, em Rebordosa. Os pais já tinham morrido.",
     "Muito provável: não encontrei outro Ivo Moreira em Rebordosa, mas o casamento do filho não diz o nome da mãe."
    ],
@@ -11959,11 +12003,11 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
   },
   "3087": {
-   "nome": "Isabel João",
+   "nome": "Maria João",
    "notas": [
-    "Era de Rebordosa, Paredes. A filha tinha o mesmo nome."
+    "Era de Rebordosa, Paredes. O batismo da filha, em 1665, chama-lhe Maria João. O casamento, em 1701, chama-lhe Isabel João, mas deve ser engano do padre, que repetiu o nome da noiva."
    ],
-   "fonte": "Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, março de 1665 (batismos de 1586 a 1679, imagem 149), Arquivo Distrital do Porto; Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
   },
   "3152": {
@@ -15530,11 +15574,22 @@ const DADOS = {
    "nome": "Francisco Dias",
    "datas": "† 17/08/1694",
    "notas": [
+    "Já tinha filhos em março de 1621, por isso viveu mesmo muitos anos. A idade certa não está provada: não encontrei o batismo dele.",
     "Morreu a 17 de agosto de 1694, no lugar de Santiago, em Rebordosa, Paredes. O padre escreveu que tinha 105 anos.",
     "Muito provável: o registo diz que o filho se chamava Sebastião Dias, e o nosso vivia no mesmo lugar."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 17/08/1694 (óbitos de 1678 a 1743, imagem 20), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 1621 a 1638 (batismos de 1586 a 1679, imagem 54, 55, 57, 74 e 79), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 17/08/1694 (óbitos de 1678 a 1743, imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8ed09030f78d40f7a761da8f363c3dfd"
+  },
+  "6149": {
+   "nome": "Maria João",
+   "notas": [
+    "Vivia no lugar de Santiago, em Rebordosa, Paredes.",
+    "Teve filhos entre 1621 e 1638.",
+    "Muito provável, como o filho Sebastião."
+   ],
+   "fonte": "Batismo em Rebordosa, Paredes, janeiro de 1636 (batismos de 1586 a 1679, imagem 74), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c35457e08d304f0587f8983e6be346b1"
   },
   "6152": {
    "nome": "André Fernandes",
@@ -15586,6 +15641,38 @@ const DADOS = {
    ],
    "fonte": "Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto; Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Casamento de Pedro Belchior e Antónia Manuel, Lordelo, Paredes, 1657 (casamentos 1594–1670, imagem 41), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9b7f36cdacd849e780d1048a56256ddc"
+  },
+  "6160": {
+   "nome": "Gonçalo Machado",
+   "notas": [
+    "Era de Santa Marta de Pinho, na comarca de Chaves."
+   ],
+   "fonte": "Casamento de António Rebelo e Isabel Gonçalves, Rebordosa, Paredes, 9/05/1647 (casamentos de 1587 a 1679, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "6161": {
+   "nome": "Úrsula Rodrigues",
+   "notas": [
+    "Era de Santa Marta de Pinho, na comarca de Chaves."
+   ],
+   "fonte": "Casamento de António Rebelo e Isabel Gonçalves, Rebordosa, Paredes, 9/05/1647 (casamentos de 1587 a 1679, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "6162": {
+   "nome": "Gonçalo do Rego",
+   "notas": [
+    "Era de Rebordosa, Paredes, e casado com Maria Antónia. Teve a filha Isabel fora do casamento."
+   ],
+   "fonte": "Casamento de António Rebelo e Isabel Gonçalves, Rebordosa, Paredes, 9/05/1647 (casamentos de 1587 a 1679, imagem 29), Arquivo Distrital do Porto; Batismo em Rebordosa, Paredes, janeiro e março de 1628 (batismos de 1586 a 1679, imagem 61), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "6163": {
+   "nome": "Ana Gonçalves",
+   "notas": [
+    "Vivia em Fijó, em Rebordosa, Paredes. Era solteira quando teve a filha Isabel."
+   ],
+   "fonte": "Casamento de António Rebelo e Isabel Gonçalves, Rebordosa, Paredes, 9/05/1647 (casamentos de 1587 a 1679, imagem 29), Arquivo Distrital do Porto; Batismo em Rebordosa, Paredes, 12/03/1628 (batismos de 1586 a 1679, imagem 61), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
   },
   "6168": {
    "nome": "Sebastião Dias",
@@ -20892,6 +20979,20 @@ const DADOS = {
  ],
  "historias": [
   {
+   "titulo": "Nasceu a filha e morreu a mãe",
+   "grau": "Muito provável",
+   "texto": "A 6 de julho de 1669 nasceu em Fijó uma filha de Cosme Rebelo. A mãe, Maria João, morreu no mesmo dia. Cosme tinha 20 anos. Casou de novo e voltou a enviuvar em dezembro de 1676. Da terceira mulher, Joana de Almeida, descende a família.",
+   "fonte": "Batismo em Rebordosa, Paredes, 1649 e 1669 (batismos de 1586 a 1679, imagem 113 e 163), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 1669 e 1676 (óbitos de 1588 a 1676, imagem 54 e 64), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/188039f62bf6415f83602c5be943d714"
+  },
+  {
+   "titulo": "Dois filhos em dois meses",
+   "grau": "Provado",
+   "texto": "A 8 de janeiro de 1628 nasceu em Rebordosa um filho de Gonçalo do Rego e da mulher, Maria Antónia. Dois meses depois, Ana, solteira, de Fijó, teve uma filha, Isabel, e disse ao padre quem era o pai: o mesmo Gonçalo do Rego. O padre escreveu os dois batismos na mesma página. Isabel casou em 1647, e nessa altura o pai já aparece no registo.",
+   "fonte": "Batismo em Rebordosa, Paredes, 1628 (batismos de 1586 a 1679, imagem 61), Arquivo Distrital do Porto; Casamento de António Rebelo e Isabel Gonçalves, Rebordosa, Paredes, 9/05/1647 (casamentos de 1587 a 1679, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c35457e08d304f0587f8983e6be346b1"
+  },
+  {
    "titulo": "A tia que também era madrasta do pai",
    "grau": "Provado",
    "texto": "Domingos Coelho e o filho João, de Fijó, em Rebordosa, casaram com duas irmãs: Sebastiana e Catarina. Quando Sebastiana morreu, a 5 de abril de 1739, foi o sobrinho Manuel Coelho, filho de Catarina, quem lhe tratou do enterro. Estava obrigado a isso por escritura.",
@@ -20901,7 +21002,7 @@ const DADOS = {
   {
    "titulo": "Morreu com 105 anos",
    "grau": "Muito provável",
-   "texto": "Francisco Dias, do lugar de Santiago, em Rebordosa, morreu a 17 de agosto de 1694. O padre escreveu que tinha 105 anos. As idades eram muitas vezes dadas a olho, por isso pode haver exagero. O filho Sebastião tratou do enterro. É muito provável que seja antepassado do bisavô Luís.",
+   "texto": "Francisco Dias, do lugar de Santiago, em Rebordosa, morreu a 17 de agosto de 1694. O padre escreveu que tinha 105 anos. Pode haver exagero, mas não andaria muito longe: já tinha um filho em março de 1621, 73 anos antes. O filho Sebastião tratou do enterro. É muito provável que seja antepassado do bisavô Luís.",
    "fonte": "Óbito em Rebordosa, Paredes, 17/08/1694 (óbitos de 1678 a 1743, imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8ed09030f78d40f7a761da8f363c3dfd"
   },
