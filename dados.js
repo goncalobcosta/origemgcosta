@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais dois lugares em Beiriz, Manuel Pires e Catarina Pires, que em 1621 casaram três filhos em dois meses.",
   "Ramo do bisavô Joaquim: Francisca Martins terá sido batizada em Beiriz a 13 de maio de 1635. É a mãe dos quatro irmãos que morreram entre 1695 e 1697.",
   "História nova: em 1688 nasceu em Beiriz a Antónia, quatro meses depois de o pai, Domingos Fernandes, morrer.",
   "Ramo do bisavô Joaquim: Maria Martins nasceu em Beiriz a 4 de janeiro de 1676. E já se sabem as idades dos irmãos que morreram longe: o Domingos, carpinteiro na Baía, tinha 21 anos.",
@@ -11448,8 +11449,9 @@ const DADOS = {
   },
   "4136": {
    "nome": "Pedro Fernandes",
-   "datas": "c. 01/07/1657",
+   "datas": "bat. 18/05/1631; c. 01/07/1657",
    "notas": [
+    "Muito provável: foi batizado a 18/05/1631, filho de Pedro Fernandes e Ana Fernandes, da aldeia de Paredes. No casamento, o padre chama Maria à mãe, mas nos batismos de 1623 a 1650 só aparece este casal em Paredes.",
     "Teve pelo menos onze filhos, batizados em Beiriz entre 1659 e 1678: Maria, Manuel, Bento, António, Domingas, Pedro, Ângela, Joaquim, Águeda, Domingos e Luís.",
     "Batizou em Beiriz a Maria (1659), o Manuel (1661) e o Bento (1662).",
     "Em 1685, uma filha dele, de Fraião, foi madrinha de uma filha de Bento João, em Amorim. É o que liga esta família à de Fraião.",
@@ -11457,7 +11459,7 @@ const DADOS = {
     "Entre 1695 e 1697 chegou-lhe a notícia da morte de quatro filhos: um em Moçambique, dois na Baía, no Brasil, e um em casa.",
     "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
    ],
-   "fonte": "Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 18/05/1631, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1678, Arquivo Distrital do Porto; Batismos de Beiriz, 1659 a 1662, Arquivo Distrital do Porto; Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4137": {
@@ -13252,18 +13254,22 @@ const DADOS = {
   },
   "8272": {
    "nome": "Pedro Fernandes",
+   "datas": "c. 10/06/1621; † 20/10/1668",
    "notas": [
+    "Muito provável: casou a 10/06/1621 com Ana Fernandes e morreu a 20/10/1668. O padre abreviou tanto o nome do pai dele que não se consegue ler.",
     "Muito provável. Do lugar de Paredes, em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8273": {
-   "nome": "Maria Fernandes",
+   "nome": "Ana Fernandes (ou Maria)",
+   "datas": "c. 10/06/1621",
    "notas": [
+    "Muito provável: filha de Manuel Pires e Catarina Pires, de Paredes. Nos batismos dos filhos chama-se Ana; só o casamento do filho Pedro, em 1657, lhe chama Maria. O batismo dela não aparece em Beiriz entre 1591 e 1610.",
     "Muito provável. Do lugar de Paredes, em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "8274": {
@@ -14739,6 +14745,22 @@ const DADOS = {
    "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
+  "16546": {
+   "nome": "Manuel Pires",
+   "notas": [
+    "Muito provável. Da aldeia de Paredes, em Beiriz. Batizou a Francisca (25/10/1592), o António (13/12/1594) e o João (25/07/1597). Em 1621 casou três filhos em dois meses."
+   ],
+   "fonte": "Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "16547": {
+   "nome": "Catarina Pires",
+   "notas": [
+    "Muito provável. Da aldeia de Paredes, em Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 10/06/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
   "16576": {
    "nome": "João Eanes",
    "notas": [
@@ -15795,6 +15817,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Três casamentos em dois meses",
+   "grau": "Muito provável",
+   "texto": "Em 1621, Manuel Pires e Catarina Pires, da aldeia de Paredes, em Beiriz, casaram três filhos: a Francisca a 14 de abril e, a 10 de junho, no mesmo dia, a Ana e o António. A Ana é a nossa antepassada.",
+   "fonte": "Casamentos de Beiriz, 14/04 e 10/06/1621, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
   {
    "titulo": "A filha que nasceu depois de o pai morrer",
    "grau": "Documentado",
