@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: em Ermesinde, dois casamentos de 1709 e 1712 dão oito antepassados novos.",
   "Bisavó Adelina: o casamento de José Fernandes Camarão, em 1769, dá mais oito antepassados, de Rio Tinto, Ermesinde e Valongo.",
   "Bisavó Adelina: apareceu o casamento de Manuel Ferreira com Maria Francisca, em 1816, e com ele doze antepassados novos de Rio Tinto, Ermesinde e Bem-Viver.",
   "Bisavó Adelina: três casamentos em Paranhos, de 1675 a 1721, e oito antepassados novos. Um deles tinha a alcunha «o Gato».",
@@ -5966,38 +5967,46 @@ const DADOS = {
   },
   "1224": {
    "nome": "António Fernandes Camarão",
+   "datas": "c. 18/01/1712",
    "notas": [
-    "Os registos põem-no ora em Rebordãos, em Rio Tinto, ora na Ermida, em São Lourenço de Asmes. Já tinha morrido em 1758.",
+    "Casou com a Luzia em São Lourenço de Asmes, hoje Ermesinde, a 18/01/1712. Era de Rio Tinto.",
+    "Os registos põem-no ora em Rebordãos, em Rio Tinto, ora na Ermida, em São Lourenço de Asmes. Já tinha morrido em abril de 1733.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1225": {
    "nome": "Luzia Antónia",
+   "datas": "c. 18/01/1712",
    "notas": [
+    "Casou com o António em São Lourenço de Asmes, a 18/01/1712.",
     "Os registos põem-na ora em Rebordãos, em Rio Tinto, ora na Ermida, em São Lourenço de Asmes.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1226": {
    "nome": "Manuel Fernandes Castelhano",
+   "datas": "c. 30/06/1709",
    "notas": [
+    "Casou com a Maria em São Lourenço de Asmes, a 30/06/1709.",
     "Do lugar da Cancela, em São Lourenço de Asmes, hoje Ermesinde. Os registos não dizem de onde vem a alcunha «Castelhano».",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1227": {
    "nome": "Maria Fernandes",
+   "datas": "c. 30/06/1709",
    "notas": [
-    "Do lugar da Cancela, em São Lourenço de Asmes. No casamento de um neto, em 1757, aparece como Maria Lourença.",
+    "Casou com o Manuel em São Lourenço de Asmes, a 30/06/1709.",
+    "Do lugar da Cancela, em São Lourenço de Asmes. Na maioria dos registos chama-se Maria Lourença.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1228": {
@@ -8798,6 +8807,78 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Mamede de Infesta, 17/04/1701 e 25/09/1726, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7cc6b14442b14230a8195a8cbd33378b"
+  },
+  "2448": {
+   "nome": "Sebastião Fernandes",
+   "notas": [
+    "De Rio Tinto. Já tinha morrido em janeiro de 1712.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2449": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "De Rio Tinto. Já tinha morrido em janeiro de 1712.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2450": {
+   "nome": "Pedro João",
+   "notas": [
+    "Da Ermida, em São Lourenço de Asmes, hoje Ermesinde. Já tinha morrido em janeiro de 1712.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2451": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Da Ermida, em São Lourenço de Asmes, hoje Ermesinde.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2452": {
+   "nome": "Brás Fernandes",
+   "notas": [
+    "Da aldeia da Cancela, em São Lourenço de Asmes, hoje Ermesinde. Já tinha morrido em junho de 1709.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2453": {
+   "nome": "Maria João",
+   "notas": [
+    "Da aldeia da Cancela, em São Lourenço de Asmes. Já tinha morrido em junho de 1709.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2454": {
+   "nome": "Manuel João",
+   "notas": [
+    "Da aldeia de São Paio, em São Lourenço de Asmes, hoje Ermesinde.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2455": {
+   "nome": "Isabel João",
+   "notas": [
+    "Da aldeia de São Paio, em São Lourenço de Asmes, hoje Ermesinde.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
   },
   "2480": {
    "nome": "Gonçalo Jorge",
