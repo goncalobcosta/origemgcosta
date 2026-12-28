@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: mais 4 antepassados de Lordelo, já falecidos ou viúvos por volta de 1606 e 1612, e a história de um casamento com dispensa do Papa.",
   "Ramo do bisavô Luís: mais 3 antepassados de Lordelo e Duas Igrejas, e a história de Tomé, batizado no dia de Natal.",
   "Ramo do bisavô Luís: datas de nascimento de 1619 a 1642, mais uma antepassada, Ana Manuel, e a história da noiva nove anos mais velha.",
   "Ramo do bisavô Luís: mais 7 antepassados de Duas Igrejas e Lordelo, Paredes, e a história de Gonçalo, batizado duas vezes.",
@@ -14406,19 +14407,19 @@ const DADOS = {
   "6156": {
    "nome": "Gonçalo Manuel",
    "notas": [
-    "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Foi casado duas vezes: a primeira mulher chamava-se Maria Gonçalves.",
+    "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Antes vivia em Bouço, na mesma freguesia. Casou duas vezes: em 1606 com Maria Gonçalves e, já viúvo, a 14 de janeiro de 1612 com Maria André.",
     "Muito provável: não encontrei outro Tomé Manuel em Cerqueda, e uma filha de Gonçalo Manuel foi madrinha da primeira filha de Tomé que encontrei."
    ],
-   "fonte": "Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Casamento de Gonçalo Manuel, filho, Lordelo, Paredes, 30/09/1629 (casamentos 1594–1670, imagem 27), Arquivo Distrital do Porto; Casamento de Pedro Belchior e Antónia Manuel, Lordelo, Paredes, 1657 (casamentos 1594–1670, imagem 41), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto; Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Casamento de Gonçalo Manuel, filho, Lordelo, Paredes, 30/09/1629 (casamentos 1594–1670, imagem 27), Arquivo Distrital do Porto; Casamento de Pedro Belchior e Antónia Manuel, Lordelo, Paredes, 1657 (casamentos 1594–1670, imagem 41), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9b7f36cdacd849e780d1048a56256ddc"
   },
   "6157": {
    "nome": "Maria André",
    "notas": [
-    "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Foi a segunda mulher de Gonçalo Manuel.",
+    "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Foi a segunda mulher de Gonçalo Manuel, com quem casou a 14 de janeiro de 1612.",
     "Muito provável: não encontrei outro Tomé Manuel em Cerqueda, e uma filha de Gonçalo Manuel foi madrinha da primeira filha de Tomé que encontrei."
    ],
-   "fonte": "Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Casamento de Pedro Belchior e Antónia Manuel, Lordelo, Paredes, 1657 (casamentos 1594–1670, imagem 41), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto; Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Casamento de Pedro Belchior e Antónia Manuel, Lordelo, Paredes, 1657 (casamentos 1594–1670, imagem 41), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9b7f36cdacd849e780d1048a56256ddc"
   },
   "6168": {
@@ -16732,6 +16733,45 @@ const DADOS = {
    ],
    "fonte": "Batismo de Gonçalo, filho de Manuel Gaspar, Duas Igrejas, Paredes, 08/06/1603 (batismos 1588–1676, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/689d3ed5cfb048f6851edb502c92eb8e"
+  },
+  "12312": {
+   "nome": "Gonçalo Manuel",
+   "datas": "† antes de 1606",
+   "notas": [
+    "Vivia em Lordelo, Paredes. Já tinha morrido em abril de 1606.",
+    "Provado como pai de Gonçalo; muito provável como nosso antepassado, porque a ligação ao neto Tomé também o é."
+   ],
+   "fonte": "Casamento de Gonçalo Manuel e Maria Gonçalves, Lordelo, Paredes, 13/04/1606 (casamentos 1594–1670, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
+  },
+  "12313": {
+   "nome": "Maria Gaspar",
+   "datas": "† antes de 1606",
+   "notas": [
+    "Vivia em Lordelo, Paredes. Já tinha morrido em abril de 1606.",
+    "Provado como mãe de Gonçalo; muito provável como nossa antepassada, porque a ligação ao neto Tomé também o é."
+   ],
+   "fonte": "Casamento de Gonçalo Manuel e Maria Gonçalves, Lordelo, Paredes, 13/04/1606 (casamentos 1594–1670, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
+  },
+  "12314": {
+   "nome": "Sebastião André",
+   "datas": "† antes de 1612",
+   "notas": [
+    "Já tinha morrido em janeiro de 1612. O padre escreveu «Bastião».",
+    "Provado como pai de Maria André; muito provável como nosso antepassado, porque a ligação ao neto Tomé também o é."
+   ],
+   "fonte": "Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
+  },
+  "12315": {
+   "nome": "Eva Francisca",
+   "notas": [
+    "Era viúva em janeiro de 1612 e vivia no lugar de Cerqueda, em Lordelo, Paredes.",
+    "Provado como mãe de Maria André; muito provável como nossa antepassada, porque a ligação ao neto Tomé também o é."
+   ],
+   "fonte": "Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
   "12816": {
    "nome": "Pero Freire",
@@ -19137,6 +19177,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Um casamento que precisou do Papa",
+   "grau": "Muito provável",
+   "texto": "Em abril de 1606, Gonçalo Manuel casou em Lordelo com Maria Gonçalves. O padre anotou que os noivos estavam «dispensados por Sua Santidade»: havia entre eles um impedimento que só Roma podia levantar, e o registo não diz qual. Ela morreu cedo e ele voltou a casar em janeiro de 1612, com Maria André, a nossa antepassada.",
+   "fonte": "Casamento de Gonçalo Manuel e Maria Gonçalves, Lordelo, Paredes, 13/04/1606 (casamentos 1594–1670, imagem 12), Arquivo Distrital do Porto; Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
+  },
   {
    "titulo": "O Natal em que o ano mudou uma semana mais cedo",
    "grau": "Muito provável",
