@@ -6573,11 +6573,11 @@ const DADOS = {
   },
   "1206": {
    "nome": "Domingos Gonçalves",
-   "datas": "c. 02/05/1692",
+   "datas": "n. 10/06/1668 (muito provável); c. 02/05/1692",
    "notas": [
     "Vivia em Gondivai, em Leça do Balio. Casou duas vezes."
    ],
-   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, junho de 1668, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1207": {
@@ -10025,11 +10025,12 @@ const DADOS = {
   },
   "2412": {
    "nome": "Gonçalo Gonçalves",
+   "datas": "bat. 03/04/1624 (muito provável)",
    "notas": [
     "Vivia em Gondivai, em Leça do Balio. Batizou Isabel em 1658 e Domingas em 1663.",
     "No mesmo dia casaram dois filhos: Domingos e Domingas de Sousa."
    ],
-   "fonte": "Batismos de Leça do Balio, 21/01/1658 e 11/11/1663, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto; Batismos de Leça do Balio, 21/01/1658 e 11/11/1663, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2413": {
@@ -10042,13 +10043,13 @@ const DADOS = {
   },
   "2414": {
    "nome": "João Francisco",
-   "datas": "c. 07/12/1648",
+   "datas": "n. 18/11/1626; c. 07/12/1648",
    "notas": [
     "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
     "Vivia no lugar de Araújo, em Leça do Balio, onde lhe nasceram filhos entre 1657 e 1664.",
     "No mesmo dia casaram dois filhos: Maria da Silva e Domingos de Seabra."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 22/11/1626, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2415": {
@@ -13365,6 +13366,24 @@ const DADOS = {
    ],
    "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
+  },
+  "4824": {
+   "nome": "Gonçalo Gonçalves",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio. O filho tinha o nome dele.",
+    "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
+   ],
+   "fonte": "Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
+  },
+  "4825": {
+   "nome": "Justa Gonçalves",
+   "notas": [
+    "Vivia em Gondivai, em Leça do Balio.",
+    "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
+   ],
+   "fonte": "Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
   },
   "4828": {
    "nome": "Gaspar Francisco",
