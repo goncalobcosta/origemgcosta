@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Avós paternos: nove mortes novas em Leça do Balio, de 1626 a 1654, e três histórias. Um pai e um filho Camelo morreram com doze dias de diferença.",
   "Avó Maria: as mortes de cinco antepassados de Leça do Balio, entre 1796 e 1831, e quatro histórias novas: a morte repentina no campo, os cinco filhos perdidos, o filho que foi para o Brasil e os 34 mortos de 1809.",
   "Leça do Balio: 25 mortes de 1700 a 1788 e quatro histórias novas, entre elas a de José de Sousa, morto por ladrões em casa em 1778.",
   "Ramo da Adelina: as mortes de mais 31 antepassados em São Mamede de Infesta, entre 1681 e 1761, e quatro histórias: um soldado morto na fronteira, dois irmãos perdidos no caminho do Brasil, um funeral decidido por sentença e um homem que morreu na Beira.",
@@ -14415,11 +14416,12 @@ const DADOS = {
   },
   "4812": {
    "nome": "António Camelo",
-   "datas": "c. 14/04/1630",
+   "datas": "c. 14/04/1630; † 14/03/1641",
    "notas": [
-    "Era da aldeia de Santeiro, em Leça do Balio. Morreu antes de março de 1642."
+    "O registo chama-lhe «da Quinta». Teve dez padres no enterro. Morreu doze dias depois do pai. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
+    "Era da aldeia de Santeiro, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 14/03/1641 (imagem 16), Arquivo Distrital do Porto; Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "4813": {
@@ -14453,30 +14455,33 @@ const DADOS = {
   "4824": {
    "nome": "Gonçalo Gonçalves",
    "notas": [
+    "A segunda mulher, Maria Antónia, morreu a 10 de junho de 1642.",
     "Ficou viúvo e voltou a casar a 15 de abril de 1627, com Maria Antónia, filha de António André e de Maria Lopes.",
     "Vivia em Gondivai, em Leça do Balio. O filho tinha o nome dele.",
     "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto; Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 10/06/1642 (imagem 17), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto; Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
   },
   "4825": {
    "nome": "Justa Gonçalves",
+   "datas": "† 5/12/1626",
    "notas": [
-    "Morreu entre abril de 1624, quando batizou o filho, e abril de 1627, quando o marido voltou a casar.",
+    "O registo diz que era mulher de Gonçalo Gonçalves, de Gondivai. O mês lê-se com alguma dúvida. O filho tinha dois anos e o marido voltou a casar em abril.",
     "Vivia em Gondivai, em Leça do Balio.",
     "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto; Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 5/12/1626 (imagem 5), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto; Batismos de Leça do Balio, 3/04/1624, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5e5c209f100f4981a60e13417583a5bb"
   },
   "4828": {
    "nome": "Gaspar Francisco",
    "notas": [
+    "Perdeu uma filha, Maria, em 1643. O padre escreveu que tinha de nove para dez anos.",
     "Vivia no Outeiro de Real, em Leça do Balio.",
     "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 1643 (imagem 19), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4829": {
@@ -14490,20 +14495,23 @@ const DADOS = {
   },
   "4830": {
    "nome": "André Afonso",
+   "datas": "† 29/11/1654",
    "notas": [
+    "Deixou testamento. A mulher, Catarina Antónia, ficou herdeira.",
     "Vivia em Recarei de Baixo, em Leça do Balio.",
     "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4831": {
    "nome": "Catarina Antónia",
    "notas": [
+    "Ficou viúva a 29 de novembro de 1654 e herdeira do marido.",
     "Vivia em Recarei de Baixo, em Leça do Balio.",
     "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4836": {
@@ -16922,10 +16930,12 @@ const DADOS = {
   },
   "9624": {
    "nome": "Sebastião Camelo",
+   "datas": "† 2/03/1641",
    "notas": [
-    "Vivia na aldeia de Santeiro, em Leça do Balio. Morreu antes de março de 1642."
+    "O registo chama-lhe «da Quinta». Teve nove padres no enterro. O filho António morreu doze dias depois. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
+    "Vivia na aldeia de Santeiro, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 2/03/1641 (imagem 16), Arquivo Distrital do Porto; Casamentos de Águas Santas, 14/04/1630, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 20/03/1642, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8f95a1fab50140319ec223fbd09cb92f"
   },
   "9625": {
@@ -16972,21 +16982,25 @@ const DADOS = {
   },
   "9650": {
    "nome": "João Gonçalves",
+   "datas": "† 20/09/1634",
    "notas": [
+    "Teve sete padres no enterro. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Vivia em Gondivai, em Leça do Balio.",
     "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 20/09/1634 (imagem 12), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "9651": {
    "nome": "Domingas Gonçalves",
+   "datas": "† 17/04/1645",
    "notas": [
+    "Já era viúva. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "O nome próprio está abreviado no registo e lê-se com alguma dúvida.",
     "Vivia em Gondivai, em Leça do Balio.",
     "Ligação muito provável: entre 1623 e 1647, é o único Gonçalo que encontrei batizado em Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 17/04/1645 (imagem 20), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "9672": {
@@ -17027,13 +17041,15 @@ const DADOS = {
   },
   "9676": {
    "nome": "André Fernandes",
+   "datas": "† 28/11/1635",
    "notas": [
+    "Teve dez padres no enterro.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
-    "Vivia na aldeia de Goimil, em Leça do Balio. Morreu entre 1632 e novembro de 1636.",
+    "Vivia na aldeia de Goimil, em Leça do Balio.",
     "Teve outro filho, também André Fernandes, que casou em 1636 com Luísa de Sousa.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 28/11/1635 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "9677": {
@@ -17048,22 +17064,26 @@ const DADOS = {
   },
   "9678": {
    "nome": "Domingos Gonçalves",
+   "datas": "† 19/04/1632",
    "notas": [
+    "O registo trata-o pela alcunha: «o Larache, de Real». Deixou testamento.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
-    "Tinha a alcunha de «Larache». Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632.",
+    "Tinha a alcunha de «Larache». Vivia na aldeia de Real, em Leça do Balio.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 19/04/1632 (imagem 10), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "9679": {
    "nome": "Isabel Martins",
+   "datas": "† 2/07/1632",
    "notas": [
+    "Era viúva havia dois meses e meio.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
-    "Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632. O apelido está abreviado; a leitura mais provável é Martins.",
+    "Vivia na aldeia de Real, em Leça do Balio. O apelido está abreviado; a leitura mais provável é Martins.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 2/07/1632 (imagem 11), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "9761": {
@@ -19166,13 +19186,15 @@ const DADOS = {
   },
   "22220": {
    "nome": "André Fernandes",
+   "datas": "† 28/11/1635",
    "notas": [
+    "Teve dez padres no enterro.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
-    "Vivia na aldeia de Goimil, em Leça do Balio. Morreu entre 1632 e novembro de 1636.",
+    "Vivia na aldeia de Goimil, em Leça do Balio.",
     "Teve outro filho, também André Fernandes, que casou em 1636 com Luísa de Sousa.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 28/11/1635 (imagem 13), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "22221": {
@@ -19187,22 +19209,26 @@ const DADOS = {
   },
   "22222": {
    "nome": "Domingos Gonçalves",
+   "datas": "† 19/04/1632",
    "notas": [
+    "O registo trata-o pela alcunha: «o Larache, de Real». Deixou testamento.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
-    "Tinha a alcunha de «Larache». Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632.",
+    "Tinha a alcunha de «Larache». Vivia na aldeia de Real, em Leça do Balio.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 19/04/1632 (imagem 10), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "22223": {
    "nome": "Isabel Martins",
+   "datas": "† 2/07/1632",
    "notas": [
+    "Era viúva havia dois meses e meio.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
-    "Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632. O apelido está abreviado; a leitura mais provável é Martins.",
+    "Vivia na aldeia de Real, em Leça do Balio. O apelido está abreviado; a leitura mais provável é Martins.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 2/07/1632 (imagem 11), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "26804": {
@@ -20114,6 +20140,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Pão, vinho e um carneiro",
+   "grau": "Provado",
+   "texto": "Em Leça do Balio, a família levava comida à igreja quando alguém morria, e o padre apontava tudo. Por Maria Antónia, segunda mulher de Gonçalo Gonçalves, de Gondivai, deram em 1642 quatro alqueires de pão, doze vinténs de pão cozido, três canadas de vinho e um carneiro.",
+   "fonte": "Óbitos de Leça do Balio, 10/06/1642 (imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66086a5420264b83ba22692f639e6c71"
+  },
+  {
+   "titulo": "O casamento sem os pais",
+   "grau": "Muito provável",
+   "texto": "Domingos Gonçalves, «o Larache», morreu em Real a 19 de abril de 1632. A mulher, Isabel Martins, morreu a 2 de julho. A filha Domingas casou a 28 de setembro, menos de três meses depois, já sem pai nem mãe.",
+   "fonte": "Óbitos de Leça do Balio, 19/04 e 2/07/1632 (imagens 10 e 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66086a5420264b83ba22692f639e6c71"
+  },
+  {
+   "titulo": "Pai e filho em doze dias",
+   "grau": "Muito provável",
+   "texto": "Sebastião Camelo, «da Quinta», morreu a 2 de março de 1641, em Leça do Balio. O filho António morreu a 14. Deixou viúva Maria Barbosa, que voltou a casar um ano depois. São antepassados do avô Manuel.",
+   "fonte": "Óbitos de Leça do Balio, 2 e 14/03/1641 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66086a5420264b83ba22692f639e6c71"
+  },
   {
    "titulo": "Os 34 mortos de Leça do Balio",
    "grau": "Documentado",
