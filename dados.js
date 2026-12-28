@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais cinco antepassados de Cesar, dos anos 1630 a 1660, e a história da madrinha que veio a ser sogra.",
   "Dois batismos de 1731, em Carregosa, deram os nomes de mais 8 antepassados do bisavô Joaquim.",
   "Os livros de Cesar e de Carregosa deram 14 antepassados novos no ramo do bisavô Joaquim, com casamentos de 1677, 1680, 1694, 1705 e 1743.",
   "O padre deixou em branco o nome de uma mãe, em 1696. Um batismo de 1671 diz quem era, muito provavelmente: Domingas Francisca, de Fajões.",
@@ -5219,12 +5220,13 @@ const DADOS = {
    "nome": "Francisco António",
    "datas": "c. 24/10/1708",
    "notas": [
+    "Muito provável: batizado a 23/05/1688, em Carregosa.",
     "Casou a 24/10/1708, em Carregosa.",
     "Do lugar das Fontainhas. A filha Mariana casou a 8/08/1743; outros dois filhos casaram em 1743 e 1747.",
     "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa."
    ],
-   "fonte": "Casamentos de Carregosa, 24/10/1708, Arquivo Distrital de Aveiro; Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Carregosa, 23/05/1688, Arquivo Distrital de Aveiro; Casamentos de Carregosa, 24/10/1708, Arquivo Distrital de Aveiro; Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1139": {
@@ -7897,34 +7899,40 @@ const DADOS = {
   },
   "2274": {
    "nome": "Manuel Tavares",
+   "datas": "c. 2/07/1679",
    "notas": [
+    "Muito provável: casaram em Carregosa a 2/07/1679. Viviam em Azagães, a terra da filha.",
     "De Carregosa."
    ],
-   "fonte": "Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 2/07/1679, Arquivo Distrital de Aveiro; Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
   },
   "2275": {
    "nome": "Domingas Francisca",
+   "datas": "c. 2/07/1679",
    "notas": [
+    "Muito provável: casaram em Carregosa a 2/07/1679. Viviam em Azagães, a terra da filha.",
     "De Carregosa."
    ],
-   "fonte": "Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 2/07/1679, Arquivo Distrital de Aveiro; Batismos de Carregosa, 24/03/1731, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
   },
   "2276": {
    "nome": "António Luís",
    "notas": [
+    "Viviam no lugar das Fontainhas, em Carregosa, em 1688.",
     "De Carregosa. Já tinha morrido em 1733."
    ],
-   "fonte": "Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Carregosa, 23/05/1688, Arquivo Distrital de Aveiro; Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
   },
   "2277": {
    "nome": "Francisca Antónia",
    "notas": [
+    "Viviam no lugar das Fontainhas, em Carregosa, em 1688.",
     "De Carregosa. Já tinha morrido em 1733."
    ],
-   "fonte": "Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Carregosa, 23/05/1688, Arquivo Distrital de Aveiro; Batismos de Carregosa, 6/11/1731, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/e0871a0c75254b3bb4599ced01116a38"
   },
   "2278": {
@@ -10439,18 +10447,22 @@ const DADOS = {
   },
   "4596": {
    "nome": "António Francisco",
+   "datas": "c. 27/09/1664",
    "notas": [
+    "Casaram em Cesar no dia de São Cosme e São Damião, 27/09/1664.",
     "Do lugar de Mirões, em Cesar."
    ],
-   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Cesar, 27/09/1664, Arquivo Distrital de Aveiro; Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "4597": {
    "nome": "Maria Correia",
+   "datas": "c. 27/09/1664",
    "notas": [
+    "Casaram em Cesar no dia de São Cosme e São Damião, 27/09/1664.",
     "Do lugar de Mirões, em Cesar. A nora tinha o mesmo nome."
    ],
-   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Cesar, 27/09/1664, Arquivo Distrital de Aveiro; Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "4598": {
@@ -10473,30 +10485,33 @@ const DADOS = {
    "nome": "Pedro Álvares",
    "datas": "c. 12/08/1677",
    "notas": [
+    "Batizado a 24/10/1649, em Cesar.",
     "Casou a 12/08/1677, em Cesar.",
     "Nasceu no lugar de Vilarinho e viveu na Gândara."
    ],
-   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Cesar, 24/10/1649, Arquivo Distrital de Aveiro; Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "4601": {
    "nome": "Engrácia de Almeida",
    "datas": "c. 12/08/1677",
    "notas": [
+    "Muito provável: batizada a 27/08/1657, em Cesar, filha de Maria Ferreira, solteira, do lugar do Travasso.",
     "Casou a 12/08/1677, em Cesar. Já tinha morrido em 1702.",
     "Do lugar do Travasso. É dela que vem o apelido Almeida."
    ],
-   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Cesar, 27/08/1657, Arquivo Distrital de Aveiro; Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "4602": {
    "nome": "Manuel Godinho",
    "datas": "c. 21/09/1680",
    "notas": [
+    "Batizado a 11/07/1649, em Cesar.",
     "Casou a 21/09/1680, em Cesar.",
     "Do lugar da Gândara, em Cesar."
    ],
-   "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Cesar, 11/07/1649, Arquivo Distrital de Aveiro; Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "4603": {
@@ -11923,13 +11938,55 @@ const DADOS = {
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
+  "9192": {
+   "nome": "António Francisco",
+   "notas": [
+    "Do lugar de Mirões, em Cesar. Havia lá outro homem com o mesmo nome, também casado com uma Maria Francisca."
+   ],
+   "fonte": "Casamentos de Cesar, 27/09/1664, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
+  },
+  "9193": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Muito provável: os dois homens de Mirões chamados António Francisco eram casados com uma Maria Francisca. Um filho António foi batizado a 20/03/1638."
+   ],
+   "fonte": "Batismos de Cesar, 20/03/1638, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
+  },
+  "9194": {
+   "nome": "António Silvestre",
+   "notas": [
+    "Vivia no lugar do Travasso, em Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 27/09/1664, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
+  },
+  "9195": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Muito provável: o casamento da filha só diz o nome do pai, mas nos batismos de 1647, 1649 e 1654 a mulher dele é Maria Correia."
+   ],
+   "fonte": "Batismos de Cesar, 17/11/1649, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
+  },
   "9200": {
    "nome": "António Álvares",
    "notas": [
+    "Casou duas vezes. A primeira mulher foi Lucrécia Fernandes, e ainda teve filhos com ela em 1639 e 1641.",
     "Do lugar de Vilarinho, em Cesar."
    ],
-   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Cesar, 24/10/1649, Arquivo Distrital de Aveiro; Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "9201": {
+   "nome": "Catarina Fernandes",
+   "notas": [
+    "Do lugar de Vilarinho, em Cesar. Foi a segunda mulher de António Álvares.",
+    "Em 1657 foi madrinha de Engrácia, que vinte anos depois casou com o filho dela."
+   ],
+   "fonte": "Batismos de Cesar, 24/10/1649, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
   },
   "9202": {
    "nome": "Diogo de Almeida",
@@ -11940,11 +11997,12 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "9203": {
-   "nome": "Maria Francisca (ou Ferreira)",
+   "nome": "Maria Ferreira",
    "notas": [
-    "Do lugar do Travasso, em Cesar. O apelido está abreviado e não se lê com certeza."
+    "Muito provável: era solteira quando a filha foi batizada, a 27/08/1657.",
+    "Do lugar do Travasso, em Cesar. No casamento da filha o apelido está abreviado; no batismo lê-se Ferreira."
    ],
-   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "fonte": "Batismos de Cesar, 27/08/1657, Arquivo Distrital de Aveiro; Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "9204": {
@@ -13530,6 +13588,20 @@ const DADOS = {
  },
  "pistas": [
   {
+   "titulo": "O outro António Francisco de Mirões",
+   "grau": "Por confirmar",
+   "texto": "Um António Francisco e uma Maria Francisca tiveram uma filha a 25/04/1639, ainda solteiros, e casaram a 11/02/1640 com dispensa, por serem parentes em quarto grau. Podem ser da família, mas o antepassado parece ser o outro homem com o mesmo nome.",
+   "fonte": "Casamentos de Cesar, 11/02/1640, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
+  },
+  {
+   "titulo": "O pai da Engrácia era padre?",
+   "grau": "Possível, por provar",
+   "texto": "No batismo, em 1657, a mãe aparece como solteira e o pai não é nomeado. No casamento, em 1677, já se diz que o pai era Diogo de Almeida. Nos mesmos anos havia em Cesar um padre Diogo de Almeida, e o abade da freguesia nos anos 1660 chamava-se Diogo de Almeida Cabral. O nome é igual, mas nenhum registo diz que fosse ele.",
+   "fonte": "Batismos de Cesar, 1655 e 1657, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
+  },
+  {
    "titulo": "Uma ou duas Marias Brochadas?",
    "grau": "Por provar",
    "texto": "A 8 de fevereiro de 1649, em Amarante, a madrinha de um batismo foi «Maria, filha da Brochada». Nesses anos, uma Paula Brochada, da vila, é madrinha muitas vezes, sempre sem se falar de marido. Em 1658, uma Maria solteira é «filha da Brochada do Campo da Feira». E em 1654 nasceu ali outra Maria, filha de Maria Brochada. A mulher do Campo da Feira pode ser a que teve filhos do padre João de Araújo, ou a mãe dela. Paula pode ser a mais velha da família, mas nenhum registo o prova.",
@@ -13769,6 +13841,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A madrinha que veio a ser sogra",
+   "grau": "Muito provável",
+   "texto": "A 27/08/1657 foi batizada em Cesar a Engrácia, filha de uma mulher solteira do Travasso. A madrinha foi Catarina Fernandes, de Vilarinho, que tinha em casa um filho de sete anos, o Pedro. Vinte anos depois, a 12/08/1677, a Engrácia casou com ele.",
+   "fonte": "Batismos de Cesar, 27/08/1657, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79024795348b494da0ab9b532bd4fef1"
+  },
   {
    "titulo": "Dois irmãos com duas irmãs, na Gândara",
    "grau": "Provado",
