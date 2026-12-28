@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Encontradas as mortes das duas avós da bisavó Adelina: Rosa, em 1900, e Felizarda, em 1906.",
   "Quatro histórias novas de tetravós: a tropa, o padrinho viúvo, o casamento aos 38 e o jornaleiro que passou a carpinteiro.",
   "Irmãos da bisavó Adelina: António, Albertino e Isolina morreram em bebés. Está nas histórias.",
   "Quatro histórias novas dos trisavós: sessenta anos casados, seis gerações no Outeirinho, só no registo civil e noiva aos 17 anos.",
@@ -830,6 +831,7 @@ const DADOS = {
   "36": {
    "nome": "José Nogueira",
    "notas": [
+    "Morreu antes de julho de 1906: a mulher já era viúva.",
     "Casou a 3 de julho de 1850, em Custóias. Ainda não tinha a idade da lei: precisou do consentimento do pai e de provar que não estava recrutado para a tropa.",
     "Era carpinteiro, do lugar da Aldeia. Casou com Felizarda em Custóias. Outro filho, Manuel, nasceu a 11 de dezembro de 1863.",
     "De São Mamede de Infesta."
@@ -840,11 +842,12 @@ const DADOS = {
   "37": {
    "nome": "Felizarda de Jesus",
    "notas": [
+    "Lavadeira. Morreu a 22 de julho de 1906, às seis da manhã, na casa n.º 7 do Largo da Igreja, em São Mamede de Infesta. Tinha 79 anos e era viúva.",
     "Casou a 3 de julho de 1850, em Custóias.",
     "Era do lugar do Souto, em Custóias.",
     "De Custóias, Matosinhos."
    ],
-   "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Óbitos de São Mamede de Infesta, 1906, n.º 51 (imagem 18), Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "38": {
@@ -861,9 +864,9 @@ const DADOS = {
    "nome": "Rosa da Silva de Jesus",
    "notas": [
     "Foi batizada em São Mamede de Infesta. Casou a 30 de setembro de 1860, em Paranhos, com 20 anos. Assinou com uma cruz.",
-    "De São Mamede de Infesta. Morreu antes de fevereiro de 1903."
+    "Lavadeira. Morreu a 12 de março de 1900, às cinco da tarde, na casa n.º 27 do Telheiro, com 59 anos."
    ],
-   "fonte": "Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Óbitos de São Mamede de Infesta, 1900, n.º 15 (imagem 9), Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "40": {
@@ -19360,6 +19363,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A casa n.º 27 do Telheiro",
+   "grau": "Provado",
+   "texto": "Em ano e meio morreram três pessoas da família na mesma casa, a n.º 27 do Telheiro. Primeiro os irmãos Albertino e Isolina, ainda bebés, em agosto e setembro de 1898. Depois a avó deles, Rosa, a 12 de março de 1900. Adelina nasceu no mesmo lugar em janeiro de 1903.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1898 e 1900, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d2b394dbcdc443bf8783253037597a77"
+  },
+  {
+   "titulo": "As duas avós lavadeiras",
+   "grau": "Provado",
+   "texto": "As duas avós da bisavó Adelina eram lavadeiras, e a mãe também. A avó Rosa morreu em 1900, com 59 anos, antes de Adelina nascer. A avó Felizarda chegou aos 79: morreu numa manhã de julho de 1906, no Largo da Igreja, quando Adelina tinha três anos.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1900, n.º 15 (imagem 9), Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 1906, n.º 51 (imagem 18), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ba27c1ccd7b240c8823db811aa7f77f8"
+  },
   {
    "titulo": "Para casar, provar que não ia para a tropa",
    "grau": "Provado",
