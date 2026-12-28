@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: encontrado o casamento de João Barbosa e Domingas Francisca, a 23 de dezembro de 1657, com os quatro pais.",
   "Ramo do bisavô Luís: Fernando era o «Doutor» Fernando Álvares de Sousa, da quinta do Moinho Velho, e já temos os pais dele, o capitão Manuel Álvares de Sousa e Francisca Fernandes de Sousa.",
   "Carvalhosa, Paços de Ferreira: encontrado o batismo de Manuel Pinheiro, nascido a 7 de março de 1674.",
   "Ramo do bisavô Luís: casamento de 1697 em Carvalhosa, com mais 4 antepassados.",
@@ -11314,20 +11315,23 @@ const DADOS = {
   "3234": {
    "nome": "João Barbosa",
    "notas": [
+    "Casou em Carvalhosa a 23 de dezembro de 1657.",
     "Batizou a filha Domingas em Carvalhosa em outubro de 1672.",
+    "Era de Santo Estêvão de Vilela, em Paredes, filho de pais solteiros.",
     "Vivia no lugar de Sanguinhães, em Carvalhosa, Paços de Ferreira. Foi testemunha no casamento da filha Ângela, em 1697.",
     "Encontrei mais duas filhas que casaram em Carvalhosa: Ana em 1699 e Joana em 1714."
    ],
-   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3235": {
    "nome": "Domingas Francisca",
    "datas": "† antes de 03/1714",
    "notas": [
+    "Casou em Carvalhosa a 23 de dezembro de 1657.",
     "Vivia em Carvalhosa, Paços de Ferreira. Já tinha morrido quando a filha Joana casou, em março de 1714."
    ],
-   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3236": {
@@ -14652,6 +14656,38 @@ const DADOS = {
    ],
    "fonte": "Casamento em Casais, Lousada, 1642 (casamentos de 1587 a 1729, imagem 25), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "6468": {
+   "nome": "António Barbosa",
+   "notas": [
+    "Era de Santo Estêvão de Vilela, em Paredes. Era solteiro, e não estava casado com a mãe do filho João."
+   ],
+   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "6469": {
+   "nome": "Catarina Dias",
+   "notas": [
+    "Era de Santo Estêvão de Vilela, em Paredes. Era solteira."
+   ],
+   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "6470": {
+   "nome": "Gonçalo Francisco",
+   "notas": [
+    "Vivia em Sanguinhães, Carvalhosa, Paços de Ferreira. Outro filho, Francisco, casou em novembro de 1654."
+   ],
+   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "6471": {
+   "nome": "Marta Gonçalves",
+   "notas": [
+    "Vivia em Sanguinhães, Carvalhosa, Paços de Ferreira."
+   ],
+   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "6492": {
    "nome": "Adriano Gonçalves",
