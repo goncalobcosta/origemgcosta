@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: a morte de Tomé Pereira, em 1669, e as notícias do Brasil que chegavam a Lustosa.",
   "Ramo do bisavô Luís: mais 8 mortes em Lustosa, entre 1696 e 1707, a doença que calou os sinos em 1698 e os soldados que não voltaram em 1704.",
   "Ramo do bisavô Luís: as mortes de José Pereira de Castro (1894) e de Maria Joaquina Camelo (1896), avós da trisavó Blandina.",
   "Ramo do bisavô Luís: as datas de morte de 28 antepassados de Lustosa, entre 1712 e 1771, uma antepassada nova, Maria Monteira, e três histórias.",
@@ -15613,10 +15614,12 @@ const DADOS = {
   },
   "6542": {
    "nome": "Tomé Pereira",
+   "datas": "† 14/09/1669",
    "notas": [
+    "Morava no lugar da Pereira. Foi sepultado no adro da igreja.",
     "Era do lugar da Pereira, em Lustosa. Já tinha morrido em setembro de 1680."
    ],
-   "fonte": "casamento de Domingos da Costa e Maria Pereira, 23/09/1680, Lustosa, Lousada (casamentos 1663–1690, imagem 13), Arquivo Distrital do Porto",
+   "fonte": "óbito de Tomé Pereira, 14/09/1669, Lustosa, Lousada (óbitos 1663–1690, imagem 8), Arquivo Distrital do Porto; casamento de Domingos da Costa e Maria Pereira, 23/09/1680, Lustosa, Lousada (casamentos 1663–1690, imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b4b9357ea9ef41c7b53658d885daa8b0"
   },
   "6543": {
@@ -20539,6 +20542,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Notícias do Brasil",
+   "grau": "Documentado",
+   "texto": "Entre 1683 e 1690, o abade de Lustosa anotou a morte de três homens da freguesia «nas partes do Brasil»: um de Cacavelos, um de Talhos e um do Canto. De um deles nem soube dizer quando morreu. O pai, em Talhos, mandou fazer os ofícios na mesma. Em Talhos e no Canto viviam antepassados teus. Podem ser parentes, mas não está provado.",
+   "fonte": "óbitos de Lustosa, Lousada (1663–1690, imagens 28 e 42), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3fdd6fcec2ac421687d3f105a7a376f8"
+  },
   {
    "titulo": "Os soldados que não voltaram",
    "grau": "Provado",
