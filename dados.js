@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: o batismo de Maria Antónia, em 1649, diz onde vivia o pai: na rua das Flores, no Porto. Mais quatro lugares novos, de um casamento de 1614.",
   "Bisavó Adelina: mais um degrau, em Rio Tinto, Campanhã e São Pedro Fins, com casamentos de 1612 e 1621.",
   "Bisavó Adelina: Salvador João e Isabel Francisca casaram em São Pedro Fins a 15/05/1621, no mesmo dia que outros dois casais.",
   "Bisavó Adelina: três casamentos de Rio Tinto, de 1646 e 1647, dão mais uma geração. Um dos noivos veio de São Pedro Fins, na Maia.",
@@ -6023,27 +6024,29 @@ const DADOS = {
   },
   "1220": {
    "nome": "João André",
-   "datas": "c. 29/02/1672",
+   "datas": "bat. 17/02/1652; c. 29/02/1672",
    "notas": [
+    "Foi batizado em Rio Tinto a 17/02/1652. O padrinho chamava-se André, e daí deve vir o segundo nome.",
     "Casou com a Maria em Rio Tinto, no último dia de fevereiro de 1672. Era de Medancelhe e foi viver para a Lourinha.",
     "Batizou pelo menos seis filhos, entre 1673 e 1687.",
     "Da aldeia da Lourinha. Já tinha morrido em maio de 1717.",
     "De Rio Tinto, Gondomar.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 17/02/1652, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1221": {
    "nome": "Maria Antónia",
-   "datas": "c. 29/02/1672",
+   "datas": "bat. 17/01/1649; c. 29/02/1672",
    "notas": [
+    "Foi batizada em Rio Tinto a 17/01/1649. O padrinho foi um criado do padre.",
     "Casou com o João em Rio Tinto, em fevereiro de 1672. Era filha natural de um cidadão do Porto.",
     "Da aldeia da Lourinha.",
     "De Rio Tinto, Gondomar.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 17/01/1649, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1222": {
@@ -8930,33 +8933,36 @@ const DADOS = {
   },
   "2441": {
    "nome": "Margarida João",
-   "datas": "c. 20/02/1647",
+   "datas": "bat. 23/01/1622; c. 20/02/1647",
    "notas": [
+    "Muito provável: batizada em Rio Tinto a 23/01/1622. Uma irmã com o mesmo nome tinha sido batizada em março de 1620.",
     "Casou com o Domingos em Rio Tinto, a 20/02/1647.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 23/01/1622, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "2442": {
    "nome": "António da Silva Toscano",
    "notas": [
+    "Morava na rua das Flores, no Porto. Teve com a Margarida duas filhas: Maria (1649) e Antónia (1655).",
     "Cidadão da cidade do Porto. Teve a Maria com a Margarida, que era solteira.",
     "O padre deixou o nome dele escrito no casamento da filha, em 1672.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 17/01/1649 e 03/12/1655, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "2443": {
    "nome": "Margarida",
    "notas": [
+    "Teve duas filhas de António da Silva Toscano: Maria (1649) e Antónia (1655).",
     "Solteira, da aldeia da Lourinha, em Rio Tinto. O registo não dá o apelido.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 17/01/1649 e 03/12/1655, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 29/02/1672, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "2448": {
@@ -9059,13 +9065,14 @@ const DADOS = {
   },
   "2458": {
    "nome": "Manuel João",
-   "datas": "c. 10/08/1667",
+   "datas": "bat. 17/11/1647; c. 10/08/1667",
    "notas": [
+    "Foi batizado em Rio Tinto a 17/11/1647. Os padrinhos foram dois tios, filhos de Domingos Jorge, de Medancelhe.",
     "Casou com a Maria em Rio Tinto, a 10/08/1667. Casamento muito provável: batem certo os nomes e o lugar, com filhos batizados desde 1675.",
     "Do lugar de Santegãos, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 10/08/1667, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 17/11/1647, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 10/08/1667, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
   },
   "2459": {
@@ -11749,24 +11756,26 @@ const DADOS = {
   },
   "4916": {
    "nome": "Manuel João",
-   "datas": "c. 24/06/1646",
+   "datas": "bat. 15/04/1624; c. 24/06/1646",
    "notas": [
+    "Foi batizado em Rio Tinto a 15/04/1624.",
     "Casou com a Catarina em Rio Tinto, a 24/06/1646, dia de São João.",
     "Da aldeia de Santegãos, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 10/08/1667, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 15/04/1624, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 10/08/1667, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4917": {
    "nome": "Catarina Jorge",
-   "datas": "c. 24/06/1646",
+   "datas": "bat. 02/07/1615; c. 24/06/1646",
    "notas": [
+    "Muito provável: batizada em Rio Tinto a 02/07/1615.",
     "Casou com o Manuel em Rio Tinto, a 24/06/1646. Era de Medancelhe.",
     "Da aldeia de Santegãos, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 10/08/1667, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 02/07/1615, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 10/08/1667, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4918": {
@@ -13515,32 +13524,37 @@ const DADOS = {
   },
   "9827": {
    "nome": "Margarida João",
-   "datas": "c. 20/02/1647",
+   "datas": "bat. 23/01/1622; c. 20/02/1647",
    "notas": [
+    "Muito provável: batizada em Rio Tinto a 23/01/1622. Uma irmã com o mesmo nome tinha sido batizada em março de 1620.",
     "Casou com o Domingos em Rio Tinto, a 20/02/1647.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 26/10/1669, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 23/01/1622, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 26/10/1669, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9832": {
    "nome": "António Manuel",
+   "datas": "c. 20/04/1614",
    "notas": [
+    "Casou com a Maria em Rio Tinto, a 20/04/1614. Veio de Leça do Balio.",
     "Da aldeia de Santegãos, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 20/04/1614, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9833": {
    "nome": "Maria João",
+   "datas": "c. 20/04/1614",
    "notas": [
+    "Casou com o António em Rio Tinto, a 20/04/1614. Era da Lourinha e já não tinha pai. Em 1616, a madrinha da filha Isabel foi uma filha de Isabel Antónia, viúva, da Lourinha.",
     "Da aldeia de Santegãos, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 20/04/1614; Batismos de Rio Tinto, 10/07/1616, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9834": {
@@ -14857,6 +14871,42 @@ const DADOS = {
    "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
+  "19664": {
+   "nome": "Manuel Coelho",
+   "notas": [
+    "Da freguesia de Leça do Balio, em Matosinhos.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 20/04/1614, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
+  },
+  "19665": {
+   "nome": "Catarina Pires",
+   "notas": [
+    "Da freguesia de Leça do Balio, em Matosinhos.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 20/04/1614, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
+  },
+  "19666": {
+   "nome": "Domingos João",
+   "notas": [
+    "Da aldeia da Lourinha, em Rio Tinto. Já tinha morrido em abril de 1614.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 20/04/1614, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
+  },
+  "19667": {
+   "nome": "Isabel Antónia",
+   "notas": [
+    "Da aldeia da Lourinha, em Rio Tinto. Ainda era viva, e viúva, em 1616.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 20/04/1614; Batismos de Rio Tinto, 10/07/1616, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
+  },
   "19668": {
    "nome": "Paulo Jorge",
    "notas": [
@@ -15691,6 +15741,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Um pai na rua das Flores",
+   "grau": "Muito provável",
+   "texto": "Em janeiro de 1649, o padre de Rio Tinto batizou Maria, filha de Margarida, solteira, da aldeia da Lourinha. Enganou-se no nome da mãe, riscou e emendou por cima. Ela disse quem era o pai: António da Silva Toscano, morador na rua das Flores, no Porto. Quase sete anos depois, em dezembro de 1655, batizou outra filha e deu o mesmo pai. Quando a Maria casou, em 1672, o padre chamou-lhe «cidadão da cidade do Porto».",
+   "fonte": "Batismos de Rio Tinto, 17/01/1649 e 03/12/1655, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f1cc37670378444ebe2aa05c001b685b"
+  },
   {
    "titulo": "Duas gerações de casamentos trocados",
    "grau": "Muito provável",
