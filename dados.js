@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: três batismos de Rio Tinto (1692, 1694 e 1699) e mais dois antepassados, Salvador Fernandes e Maria João, de Medancelhe.",
   "Adelina: dois casamentos em Rio Tinto, de 1717 e 1720, e mais quatro antepassados.",
   "Adelina: Brás Fernandes e Maria João, da Cancela, em Ermesinde, casaram em 1671, e os pais dela em 1631.",
   "Bisavó Adelina: o casamento de Fernando Ferreira da Costa, em 1752, dá mais oito antepassados, de Rio Tinto e de Várzea do Douro.",
@@ -3804,14 +3805,15 @@ const DADOS = {
   },
   "611": {
    "nome": "Ana Maria",
-   "datas": "c. 13/05/1717",
+   "datas": "n. 23/05/1694 (provável); c. 13/05/1717",
    "notas": [
+    "Deve ser a Ana que nasceu a 23/05/1694. Os padrinhos eram de Campainha.",
     "Casou com o José em Rio Tinto, a 13/05/1717. Era da aldeia de Campainha.",
     "Num casamento de 1793 aparece como Ana de Jesus.",
     "Do lugar da Lourinha, em Rio Tinto.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 26/05/1694, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "612": {
@@ -6101,24 +6103,26 @@ const DADOS = {
   },
   "1228": {
    "nome": "Manuel Jorge",
-   "datas": "c. 03/11/1720",
+   "datas": "n. 15/10/1699; c. 03/11/1720",
    "notas": [
+    "Nasceu a 15/10/1699, em Medancelhe. Os padrinhos foram dois tios, André Fernandes e a irmã, Maria.",
     "Casou com a Josefa em Rio Tinto, a 03/11/1720. Eram primos em terceiro e quarto grau e precisaram de dispensa.",
     "De Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 17/10/1699, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1229": {
    "nome": "Josefa Ferreira",
-   "datas": "c. 03/11/1720",
+   "datas": "n. 04/01/1692; c. 03/11/1720",
    "notas": [
+    "Nasceu a 04/01/1692, em Santegãos, e foi batizada no Dia de Reis.",
     "Casou com o Manuel em Rio Tinto, a 03/11/1720. Era do lugar de Santegãos.",
     "De Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 06/01/1692, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1230": {
@@ -8981,19 +8985,21 @@ const DADOS = {
   "2456": {
    "nome": "Silvestre Fernandes",
    "notas": [
+    "Teve pelo menos três filhos em Medancelhe: Maria (1697), Manuel (1699) e Teodósia (1701).",
     "De Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 20/07/1697, 17/10/1699 e 15/05/1701, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
   },
   "2457": {
    "nome": "Maria Jorge",
    "notas": [
+    "Teve filhos em 1697, 1699 e 1701.",
     "De Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Rio Tinto, 20/07/1697, 17/10/1699 e 15/05/1701, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
   },
   "2458": {
@@ -11607,6 +11613,25 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Lourenço de Asmes, 28/09/1631 e 31/07/1671, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/086c824af552437fa886930e6dfdc6a3"
+  },
+  "4912": {
+   "nome": "Salvador Fernandes",
+   "notas": [
+    "De Medancelhe, em Rio Tinto. Ainda era vivo em 1699: foi testemunha no batismo do neto Manuel e assinou com uma cruz.",
+    "Casou os filhos Manuel (1697), André (1698) e Maria (1703).",
+    "Muito provável: em 1699, dois filhos deste casal aparecem como tios do neto Manuel."
+   ],
+   "fonte": "Batismos de Rio Tinto, 17/10/1699, e casamentos de 1697, 1698 e 1703, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6d23d16c872e42b6802b13a30284d65d"
+  },
+  "4913": {
+   "nome": "Maria João",
+   "notas": [
+    "De Medancelhe, em Rio Tinto.",
+    "Muito provável: em 1699, dois filhos deste casal aparecem como tios do neto Manuel."
+   ],
+   "fonte": "Batismos de Rio Tinto, 17/10/1699, e casamentos de 1697, 1698 e 1703, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6d23d16c872e42b6802b13a30284d65d"
   },
   "5124": {
    "nome": "António Pinto",
