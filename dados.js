@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: mais uma geração em Carvalhosa, com o casamento de Gonçalo Francisco e Marta Gonçalves, a 10 de maio de 1625.",
   "Ramo do bisavô Luís: encontrado o casamento de João Barbosa e Domingas Francisca, a 23 de dezembro de 1657, com os quatro pais.",
   "Ramo do bisavô Luís: Fernando era o «Doutor» Fernando Álvares de Sousa, da quinta do Moinho Velho, e já temos os pais dele, o capitão Manuel Álvares de Sousa e Francisca Fernandes de Sousa.",
   "Carvalhosa, Paços de Ferreira: encontrado o batismo de Manuel Pinheiro, nascido a 7 de março de 1674.",
@@ -14676,17 +14677,19 @@ const DADOS = {
   "6470": {
    "nome": "Gonçalo Francisco",
    "notas": [
+    "Casou em Carvalhosa a 10 de maio de 1625.",
     "Vivia em Sanguinhães, Carvalhosa, Paços de Ferreira. Outro filho, Francisco, casou em novembro de 1654."
    ],
-   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "6471": {
    "nome": "Marta Gonçalves",
    "notas": [
+    "Casou em Carvalhosa a 10 de maio de 1625.",
     "Vivia em Sanguinhães, Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto; Casamento de João Barbosa e Domingas Francisca, Carvalhosa, Paços de Ferreira, 23/12/1657 (casamentos 1641–1702, imagem 14), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "6492": {
@@ -16933,6 +16936,39 @@ const DADOS = {
    ],
    "fonte": "Óbito em Alvarenga, Lousada, 30/01/1611 (livro de 1537 a 1608, com óbitos até 1615, imagem 26), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/26350b10306b41289eee417262ce466d"
+  },
+  "12940": {
+   "nome": "Amador Francisco",
+   "notas": [
+    "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira.",
+    "Outro filho, João, casou a 1 de setembro de 1631."
+   ],
+   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7a49bc3beca3439095c9523377b8a2ef"
+  },
+  "12941": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira."
+   ],
+   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7a49bc3beca3439095c9523377b8a2ef"
+  },
+  "12942": {
+   "nome": "Domingos da Maia",
+   "notas": [
+    "Vivia no lugar de Sanguinhães, em Carvalhosa, Paços de Ferreira."
+   ],
+   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7a49bc3beca3439095c9523377b8a2ef"
+  },
+  "12943": {
+   "nome": "Margarida Velha",
+   "notas": [
+    "Vivia no lugar de Sanguinhães, em Carvalhosa, Paços de Ferreira. Velha era o apelido, o feminino de Velho."
+   ],
+   "fonte": "Casamento de Gonçalo Francisco e Marta Gonçalves, Carvalhosa, Paços de Ferreira, 10/05/1625 (casamentos 1620–1647, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7a49bc3beca3439095c9523377b8a2ef"
   },
   "12986": {
    "nome": "Gonçalo João",
