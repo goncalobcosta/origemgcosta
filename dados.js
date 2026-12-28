@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: três batismos em Espargo (1772 a 1777) confirmam os pais de Sebastião José e de Eufrásia e dizem onde viviam.",
   "Bisavó Adelina: em 1775 deixaram uma bebé à porta de Sebastião José, em Espargo. Ele foi o padrinho.",
   "Bisavó Adelina: a família do lugar de Lamas, em Paranhos, recuou mais uma geração, com Manuel Jorge, Maria João, António João e Margarida Francisca.",
   "Bisavó Adelina: o casamento de Manuel José dos Santos com Maria Francisca, em Paranhos, em 1797, trouxe 12 antepassados novos, de Lamas, Espargo, Vila da Feira e Rio Meão.",
@@ -2361,18 +2362,20 @@ const DADOS = {
   "308": {
    "nome": "Sebastião José da Costa",
    "notas": [
+    "Batizou três filhas em Espargo: Maria (1772), Ana (1774) e Micaela (1777).",
     "Em 1775 vivia no lugar do Caniço, em Espargo. Não sabia escrever: em 1776 foi testemunha de um casamento e assinou de cruz.",
     "De Espargo, na Feira. Pai de Manuel e de Francisco José dos Santos, que foram ambos viver para Lamas, em Paranhos."
    ],
-   "fonte": "Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "309": {
    "nome": "Eufrásia Maria",
    "notas": [
+    "Vivia no lugar do Caniço, em Espargo, pelo menos desde 1770. O batismo da filha Maria, em 1772, diz que a mãe dela era solteira.",
     "De Espargo, na Feira."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "310": {
@@ -3706,33 +3709,37 @@ const DADOS = {
   "616": {
    "nome": "Sebastião da Silva",
    "notas": [
+    "Vivia no lugar dos Matos, na Vila da Feira, segundo o batismo de uma neta em 1772. Os batismos de 1774 e 1777 dizem lugar da Portela.",
     "Da freguesia da Vila da Feira."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "617": {
    "nome": "Joana Maria",
    "notas": [
+    "Vivia com o marido no lugar dos Matos, na Vila da Feira. Num dos registos aparece como Joana Francisca.",
     "Da freguesia da Vila da Feira."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "618": {
    "nome": "José Coelho",
    "notas": [
+    "Era do lugar dos Alpoços, em Rio Meão (leitura provável do nome do lugar).",
     "De Rio Meão, na Feira."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "619": {
    "nome": "Maria Fernandes",
    "notas": [
+    "Era do lugar dos Casais, em Rio Meão. Em 1772 o padre escreveu que era solteira.",
     "De Rio Meão, na Feira."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "620": {
@@ -14589,7 +14596,7 @@ const DADOS = {
   {
    "titulo": "Deixaram-lhe uma menina à porta",
    "grau": "Muito provável",
-   "texto": "Em outubro de 1775, em Espargo, na Feira, alguém deixou uma bebé à porta de Sebastião José, no lugar do Caniço. A menina foi batizada no dia 4 e ele foi o padrinho. Deram-lhe o nome de Eufrásia, o mesmo da mulher dele. O registo não diz quem eram os pais, nem com quem a menina ficou.",
+   "texto": "Em outubro de 1775, em Espargo, na Feira, alguém deixou uma bebé à porta de Sebastião José, no lugar do Caniço. A menina foi batizada no dia 4 e ele foi o padrinho. Deram-lhe o nome de Eufrásia, o mesmo da mulher dele. O registo não diz quem eram os pais, nem com quem a menina ficou. Dois anos antes, Sebastião José já tinha sido padrinho de outro bebé abandonado, João Batista, encontrado junto ao cruzeiro da igreja.",
    "fonte": "Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/889a25a4ba1b49f086cebb90fcfcaac7"
   },
