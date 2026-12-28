@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: a morte e o testamento de Eufrásia Maria, em 1840, e a morte de Manuel Ferreira, em Lamas, em 1854.",
   "Doze mortes novas em Beiriz e em São Mamede de Infesta, entre 1821 e 1866, e três histórias: as três mortes de 1829 em Paredes, o testamento conjunto do armador e o bebé batizado pela parteira.",
   "Ramo da bisavó Adelina: encontradas as mortes de José Nogueira (1870), da mãe dele, Ana Joaquina (1861), e de Joaquim António dos Santos (1872).",
   "Descobertas cinco mortes em Beiriz, no ramo do bisavô Joaquim, entre 1876 e 1908. E um ofício novo na família: armador.",
@@ -1174,15 +1175,16 @@ const DADOS = {
   },
   "76": {
    "nome": "Manuel Ferreira dos Santos",
-   "datas": "n. 10/01/1796; c. 29/05/1816",
+   "datas": "n. 10/01/1796; c. 29/05/1816; † 11/01/1854",
    "notas": [
+    "A morte é muito provável: um Manuel Ferreira, de Lamas, casado com Maria Francisca, morreu a 11 de janeiro de 1854. O padre dá-lhe 55 anos (teria 58) e chama-lhe jornaleiro.",
     "Os padrinhos de batismo foram dois tios solteiros, António e Teresa.",
     "Era de Rio Tinto e foi viver para Paranhos. Casou aos 20 anos com Maria Francisca, do lugar de Lamas.",
     "O nascimento em Campainha, Rio Tinto, é muito provável: dos três casais com os nomes dos pais dele que casaram em Rio Tinto entre 1789 e 1801, só este tinha um filho Manuel com idade para casar em 1816.",
     "Pedreiro, do lugar de Lamas, em Paranhos.",
     "Avô paterno de Ana, segundo o batismo de 1862."
    ],
-   "fonte": "Batismos de Rio Tinto, 13/01/1796, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/05/1816, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Paranhos, 11/01/1854, Arquivo Distrital do Porto; Batismos de Rio Tinto, 13/01/1796, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/05/1816, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "77": {
@@ -1759,28 +1761,32 @@ const DADOS = {
    "nome": "Maria Francisca",
    "datas": "c. 29/11/1797",
    "notas": [
+    "Talvez seja ela a Maria Francisca, viúva, de 77 anos, de Lamas, que morreu a 27 de janeiro de 1854. O padre não sabia de quem era viúva, por isso fica por confirmar.",
     "Do lugar de Lamas, em Paranhos. Era irmã de Custódia, casada em 1801, e de António João Cedreira, casado em 1804.",
     "Avó materna de José Ferreira dos Santos, segundo o casamento de 1860."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Paranhos, 27/01/1854, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "156": {
    "nome": "José dos Santos",
    "notas": [
+    "Morreu antes de 17 de abril de 1840, quando a mulher já era viúva.",
     "Casou a 29 de janeiro de 1792, em São Mamede de Infesta.",
     "Avô paterno de Rosa, segundo o casamento de 1860. Viveu na Ventiela e no Telheiro, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 17/04/1840, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "157": {
    "nome": "Eufrásia Maria de Jesus",
+   "datas": "c. 29/01/1792; † 17/04/1840",
    "notas": [
+    "Morreu viúva a 17 de abril de 1840, no Telheiro. Deixou testamento, com trinta missas pela alma dela, e o filho Joaquim como testamenteiro.",
     "Casou a 29 de janeiro de 1792, em São Mamede de Infesta.",
     "Avó paterna de Rosa, segundo o casamento de 1860. De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 17/04/1840, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "158": {
@@ -19395,6 +19401,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Janeiro de 1854 em Lamas",
+   "grau": "Muito provável",
+   "texto": "Manuel Ferreira, de Lamas, em Paranhos, morreu a 11 de janeiro de 1854. Dezasseis dias depois morreu no mesmo lugar uma viúva de 77 anos, Maria Francisca. O nome, o lugar e a idade são os da sogra dele, mas o padre escreveu que não sabia de quem era viúva.",
+   "fonte": "Óbitos de Paranhos, 11/01/1854 e 27/01/1854, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6e5d1500cb2e418a95f45a618f7ed7b6"
+  },
+  {
+   "titulo": "As trinta missas da Eufrásia",
+   "grau": "Provado",
+   "texto": "Eufrásia Maria morreu viúva no Telheiro, em São Mamede de Infesta, a 17 de abril de 1840. No testamento pediu o hábito de Nossa Senhora do Carmo e trinta missas pela alma dela. Pediu mais cinco pela mãe, cinco pelo pai e cinco pelo marido, José. Quem ficou de cumprir tudo foi o filho Joaquim, o carpinteiro, bisavô da bisavó Adelina.",
+   "fonte": "Óbitos de São Mamede de Infesta, 17/04/1840, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/158f8e8606664087b0b98f31dd73aaa2"
+  },
   {
    "titulo": "Batizado pela parteira",
    "grau": "Provado",
