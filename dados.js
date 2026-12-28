@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Rebordosa, Paredes: encontrados os nascimentos de quatro antepassados e três histórias novas, entre elas a do padre que casou as irmãs.",
   "Rebordosa, Paredes: mais sete antepassados. Um deles, António Rebelo, veio da zona de Chaves e casou aqui em 1647.",
   "Rebordosa, Paredes: nove mortes entre 1687 e 1742, e um antepassado muito provável que terá chegado aos 105 anos.",
   "Rebordosa, Paredes, e Ordem, Lousada: encontradas as mortes de nove antepassados do bisavô Luís, entre 1744 e 1797, e dois testamentos com história.",
@@ -552,6 +553,28 @@ const DADOS = {
    "Maria de Almeida († 27/08/1781)",
    "Maria († 10/09/1782)"
   ],
+  "768": [
+   "Mariana (n. 6/10/1700), meia-irmã",
+   "José (n. 17/03/1702), meio-irmão",
+   "Domingos (n. 12/10/1703), meio-irmão",
+   "André (n. 9/12/1704), meio-irmão",
+   "António (n. 1/05/1706), meio-irmão",
+   "Catarina (n. 15/12/1707), meia-irmã",
+   "Mariana (n. 23/03/1709), meia-irmã",
+   "João (n. 23/06/1710), meio-irmão"
+  ],
+  "770": [
+   "Maria (n. 30/01/1684)",
+   "Joana (batizada a 12/01/1687)",
+   "Luísa (n. 20/03/1690)"
+  ],
+  "771": [
+   "Manuel (n. 8/10/1706)"
+  ],
+  "1536": [
+   "Luísa (n. 23/10/1681), meia-irmã",
+   "André (n. 10/05/1684), meio-irmão"
+  ],
   "1537": [
    "Francisco (n. 1/03/1661)",
    "Catarina (n. 1/01/1665, solteira, † fevereiro de 1688)",
@@ -561,6 +584,12 @@ const DADOS = {
   "1540": [
    "Domingos (n. 24/01/1652)",
    "António (n. 22/01/1654)"
+  ],
+  "1542": [
+   "Gonçalo (n. 10/01/1679)",
+   "Luísa (n. 23/09/1680)",
+   "Catarina (n. 20/02/1685)",
+   "João (n. 25/05/1690)"
   ],
   "1576": [
    "Maria Nunes, casada em 1699",
@@ -3040,13 +3069,14 @@ const DADOS = {
   },
   "384": {
    "nome": "Manuel Coelho da Silva",
-   "datas": "† 24/09/1792",
+   "datas": "n. 2/08/1710 † 24/09/1792",
    "notas": [
+    "Nasceu a 2 de agosto de 1710, em Fijó, e foi batizado a 6. A madrinha foi a tia Sebastiana, que era também a segunda mulher do avô. Viveu 82 anos.",
     "Morreu a 24 de setembro de 1792, viúvo pela segunda vez. Fez testamento e deixou como herdeiro o Custódio, filho do primeiro casamento.",
     "Era de Rebordosa, Paredes.",
     "Vivia no lugar de Fijó. Era viúvo de Ana Ribeira, de Gandra, quando casou com Custódia Moreira, a 17 de junho de 1754."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 24/09/1792 (óbitos de 1775 a 1796, imagem 25), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto; Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 2/08/1710 (batismos de 1678 a 1743, imagem 116), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 24/09/1792 (óbitos de 1775 a 1796, imagem 25), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto; Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
   },
   "385": {
@@ -4853,13 +4883,14 @@ const DADOS = {
   },
   "768": {
    "nome": "João Coelho",
-   "datas": "† 22/08/1722",
+   "datas": "n. 12/1689 † 22/08/1722",
    "notas": [
+    "Foi batizado em dezembro de 1689. Os padrinhos foram dois tios de Santiago, João e Isabel. Casou com 16 anos.",
     "Deve ser o João Coelho, de Fijó, que morreu a 22 de agosto de 1722. O nome e o lugar são os mesmos, mas o registo não diz o nome da mulher.",
     "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
     "Casou a 1 de junho de 1706, em Duas Igrejas, com a irmã da madrasta."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 22/08/1722 (óbitos de 1678 a 1743, imagem 68), Arquivo Distrital do Porto; Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 12/1689 (batismos de 1678 a 1743, imagem 32), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 22/08/1722 (óbitos de 1678 a 1743, imagem 68), Arquivo Distrital do Porto; Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "769": {
@@ -4875,22 +4906,25 @@ const DADOS = {
   },
   "770": {
    "nome": "João de Almeida",
-   "datas": "† 19/08/1750",
+   "datas": "n. 12/01/1681 † 19/08/1750",
    "notas": [
+    "Nasceu a 12 de janeiro de 1681, em Fijó, e foi batizado a 20. O padrinho foi o tio, o padre Manuel de Almeida, de Vandoma.",
     "Morreu a 19 de agosto de 1750. O registo chama-lhe João de Almeida Pereira. Fez testamento num tabelião e deixou a mulher encarregada de o cumprir.",
     "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
     "Casou a primeira vez a 12 de junho de 1702, com Maria Custódia Moreira, sua parente. Ela morreu em janeiro de 1727 e ele casou com Maria Moreira a 13 de junho de 1733, trinta e um anos depois."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 19/08/1750 (óbitos de 1743 a 1775, imagem 20), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 12/01/1681 (batismos de 1678 a 1743, imagem 11), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 19/08/1750 (óbitos de 1743 a 1775, imagem 20), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "771": {
    "nome": "Maria Moreira",
+   "datas": "n. 28/10/1701",
    "notas": [
+    "Nasceu a 28 de outubro de 1701, em Cortegada, e foi batizada a 30. A madrinha foi uma filha de Ivo Moreira, o avô. O padre chamou à mãe Isabel André, em vez de Isabel João.",
     "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
     "Era do lugar de Cortegada e casou a 13 de junho de 1733 com um viúvo de Fijó."
    ],
-   "fonte": "Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Rebordosa, Paredes, 28/10/1701 (batismos de 1678 a 1743, imagem 76), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "772": {
@@ -7857,6 +7891,7 @@ const DADOS = {
    "nome": "Cosme Rebelo",
    "datas": "n. 25/06/1649 † 19/04/1728",
    "notas": [
+    "Casou com Joana de Almeida a 13 de novembro de 1679, em Vandoma.",
     "Tudo indica que casou três vezes. Maria João morreu a 6 de julho de 1669 e Ana André em dezembro de 1676. Joana de Almeida foi a terceira.",
     "Nasceu a 25 de junho de 1649, em Fijó. É muito provável que seja ele: tem o mesmo nome e vivia no mesmo lugar.",
     "Morreu a 19 de abril de 1728, já viúvo. Fez testamento.",
@@ -7864,17 +7899,18 @@ const DADOS = {
     "Sabia escrever: assinou como testemunha num casamento, em setembro de 1694.",
     "Teve pelo menos mais três filhas que casaram em Rebordosa: Maria em 1710, Josefa em 1718 e Joana em 1725."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 1669 e 1676 (óbitos de 1588 a 1676, imagem 54 e 64), Arquivo Distrital do Porto; Batismo em Rebordosa, Paredes, 25/06/1649 (batismos de 1586 a 1679, imagem 113), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 19/04/1728 (óbitos de 1678 a 1743, imagem 79), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; casamentos de Rebordosa de 1694, 1710, 1718 e 1725 (casamentos 1678–1743, imagens 19, 43, 54 e 63), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Cosme Rebelo e Joana de Almeida, Vandoma, Paredes, 13/11/1679 (casamentos de 1656 a 1696, imagem 9), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 1669 e 1676 (óbitos de 1588 a 1676, imagem 54 e 64), Arquivo Distrital do Porto; Batismo em Rebordosa, Paredes, 25/06/1649 (batismos de 1586 a 1679, imagem 113), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 19/04/1728 (óbitos de 1678 a 1743, imagem 79), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; casamentos de Rebordosa de 1694, 1710, 1718 e 1725 (casamentos 1678–1743, imagens 19, 43, 54 e 63), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1541": {
    "nome": "Joana de Almeida",
    "datas": "† 29/09/1722",
    "notas": [
+    "Casou a 13 de novembro de 1679, em Vandoma, Paredes. Quem fez o casamento foi o irmão, o padre Manuel de Almeida, cura da freguesia. O registo não diz os nomes dos pais.",
     "Morreu a 29 de setembro de 1722, em Fijó. Fez testamento.",
-    "Era de Rebordosa, Paredes. O filho João ficou com o apelido dela."
+    "O filho João ficou com o apelido dela."
    ],
-   "fonte": "Óbito em Rebordosa, Paredes, 29/09/1722 (óbitos de 1678 a 1743, imagem 68), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Cosme Rebelo e Joana de Almeida, Vandoma, Paredes, 13/11/1679 (casamentos de 1656 a 1696, imagem 9), Arquivo Distrital do Porto; Óbito em Rebordosa, Paredes, 29/09/1722 (óbitos de 1678 a 1743, imagem 68), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1542": {
@@ -20978,6 +21014,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O noivo de 16 anos",
+   "grau": "Provado",
+   "texto": "João Coelho, de Fijó, casou a 1 de junho de 1706 com 16 anos. A noiva, Catarina da Silva, tinha 29 e era irmã da madrasta dele.",
+   "fonte": "Batismo de João Coelho, Rebordosa, Paredes, 12/1689 (batismos de 1678 a 1743, imagem 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/26a8dc468d0a4632b21f5be94d1bb9e6"
+  },
+  {
+   "titulo": "O tio era 40 dias mais velho",
+   "grau": "Provado",
+   "texto": "Em Fijó, Rebordosa, nasceram dois meninos no verão de 1710. O João, a 23 de junho, era filho de Domingos Coelho. O nosso Manuel, a 2 de agosto, era neto do mesmo Domingos. Tio e sobrinho tinham 40 dias de diferença, e as mães eram irmãs.",
+   "fonte": "Batismos de Rebordosa, Paredes, 23/06/1710 e 2/08/1710 (batismos de 1678 a 1743, imagem 116), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/26a8dc468d0a4632b21f5be94d1bb9e6"
+  },
+  {
+   "titulo": "O padre que casou as irmãs",
+   "grau": "Provado",
+   "texto": "O padre Manuel de Almeida era cura de Vandoma, em Paredes. Em 1679 casou ali a irmã Joana com o nosso Cosme Rebelo, e mais tarde casou também a Bárbara e a Ana. Nos registos escreveu sempre «minha irmã». Em 1681 foi padrinho do sobrinho João de Almeida.",
+   "fonte": "Casamentos de Vandoma, Paredes, 1679, 1685 e 1692 (casamentos de 1656 a 1696, imagens 9, 11 e 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1dedfcfbde964fd5ae99fa462b5447e4"
+  },
   {
    "titulo": "Nasceu a filha e morreu a mãe",
    "grau": "Muito provável",
