@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: quatro irmãos de um antepassado de Beiriz morreram entre 1695 e 1697, um deles em Moçambique, depois de a nau em que voltava da Índia naufragar.",
   "Bisavô Joaquim: Maria Antónia, da Fontainha, ficou viúva poucos anos depois de casar e voltou a casar em 1686.",
   "Bisavô Joaquim: Maria Antónia nasceu na Aguçadoura, em Navais, a 11 de janeiro de 1689. O nome da aldeia estava mal lido no site e ficou corrigido.",
   "Bisavô Joaquim: duas pistas novas, em Amorim (1622) e em Beiriz (1621).",
@@ -8388,11 +8389,12 @@ const DADOS = {
    "nome": "Manuel João",
    "datas": "c. 06/03/1681",
    "notas": [
+    "Tinha quatro irmãos solteiros que morreram entre 1695 e 1697: Joaquim, ao voltar da Índia; Domingos, carpinteiro, e António, na Baía; e Pedro, em Beiriz.",
     "Morreu novo: em abril de 1686, cinco anos depois do casamento, a mulher já era viúva.",
     "Era de Beiriz e foi viver para a terra da mulher. Casou em Amorim a 6 de março de 1681; no mesmo dia, o irmão Bento casou com uma irmã da noiva.",
     "Da Fontainha, em Cadilhe, Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2069": {
@@ -8419,10 +8421,11 @@ const DADOS = {
   "2071": {
    "nome": "Ana Antónia",
    "notas": [
+    "Depois da Maria, batizou na Aguçadoura o Manuel (1690), a Domingas (1693) e a Antónia (1695).",
     "Batizou a filha Maria em Navais, a 13/01/1689.",
     "Do lugar da Aguçadoura, em Navais, na Póvoa de Varzim."
    ],
-   "fonte": "Batismos de Navais, 13/01/1689, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Navais, 1690 a 1695, Arquivo Distrital do Porto; Batismos de Navais, 13/01/1689, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2072": {
@@ -8481,9 +8484,10 @@ const DADOS = {
    "nome": "Domingos Fernandes, o Novo",
    "datas": "c. 01/08/1673",
    "notas": [
+    "Muito provável: morreu a 21/12/1687. O padre chama-lhe «Domingos Fernandes o novo, de Paredes», como no casamento.",
     "Do lugar de Paredes, em Beiriz. Casou na missa da paróquia, a 1 de agosto de 1673. Já tinha morrido em janeiro de 1699."
    ],
-   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2079": {
@@ -11435,18 +11439,21 @@ const DADOS = {
    "nome": "Pedro Fernandes",
    "datas": "c. 01/07/1657",
    "notas": [
+    "Vivia na aldeia de Fraião, em Beiriz. Muito provável: morreu a 06/09/1703, sem testamento, e foi enterrado no adro da igreja.",
+    "Entre 1695 e 1697 chegou-lhe a notícia da morte de quatro filhos: um em Moçambique, dois na Baía, no Brasil, e um em casa.",
     "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
    ],
-   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4137": {
    "nome": "Francisca Martins",
    "datas": "c. 01/07/1657",
    "notas": [
+    "Vivia na aldeia de Fraião, em Beiriz. Teve pelo menos seis filhos; perdeu quatro entre 1695 e 1697.",
     "Vivia em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4138": {
@@ -15765,6 +15772,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O irmão que naufragou ao voltar da Índia",
+   "grau": "Muito provável",
+   "texto": "Em novembro de 1696, o abade de Beiriz recebeu uma carta. Joaquim, solteiro, filho de Pedro Fernandes e Francisca Martins, da aldeia de Fraião, vinha da Índia no ano anterior, na nau Nossa Senhora da Conceição, quando ela se afundou junto ao cabo Delgado, em Moçambique. Toda a gente se salvou. Joaquim ficou lá a trabalhar e lá morreu; muitos outros ficaram no hospital da terra. Ao mesmo tempo chegou uma certidão do Brasil: o irmão Domingos, carpinteiro, tinha morrido a 11 de outubro de 1695 no hospital da Baía. Em abril de 1697 morreu outro irmão, Pedro, em casa, e em maio soube-se que António morrera também na Baía. Eram irmãos do nosso Manuel João. A ligação assenta nos nomes dos pais e na freguesia.",
+   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7677f811590b421fa8f3a2b9100a30fc"
+  },
   {
    "titulo": "Um pai na rua das Flores",
    "grau": "Muito provável",
