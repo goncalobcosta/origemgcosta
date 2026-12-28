@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "O avô Manuel e a avó Maria eram, muito provavelmente, primos afastados: descendem de dois irmãos de Leça do Balio, José e Bernardo de Sousa, filhos do mesmo casal de 1723.",
   "Ramo da bisavó Adelina: achado o casamento de José Domingues e Josefa da Silva, a 18 de abril de 1779, em Leça do Balio. Dá quatro pessoas novas e resolve a dúvida sobre o avô José de Sousa.",
   "Custóias, 1833: a família do mestre ferreiro perdeu três pessoas em nove dias, durante o Cerco do Porto. Três histórias novas.",
   "Ramo da bisavó Adelina: nove antepassados de São Mamede de Infesta já têm a data da morte, entre 1762 e 1796. E uma história nova: o enteado morto no terramoto de Lisboa.",
@@ -2626,17 +2627,18 @@ const DADOS = {
   "302": {
    "nome": "José de Sousa",
    "notas": [
-    "De Leça do Balio. Vivia no lugar da Arroteia. O casamento da filha Josefa, em 1779, confirma que era ele o pai. Dois casamentos de netas dizem Estêvão da Silva, que terá sido outro marido de Antónia."
+    "Casou com Antónia em fevereiro de 1756. Ela era viúva e os dois eram parentes: precisaram de dispensa.",
+    "De Leça do Balio. Vivia no lugar da Arroteia. O casamento da filha Josefa, em 1779, confirma que era ele o pai. Dois casamentos de netas dizem Estêvão da Silva, que foi o primeiro marido de Antónia."
    ],
-   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd66e59b828441a099a7d9a1e33e51c8"
   },
   "303": {
    "nome": "Antónia Maria da Silva",
    "notas": [
-    "De Leça do Balio. Vivia no lugar da Arroteia. Muito provavelmente casou duas vezes: com Estêvão da Silva, pai de Maria e de Teresa, e com José de Sousa, pai de Josefa. Os registos dão-lhe sempre os mesmos pais."
+    "De Leça do Balio. Vivia no lugar da Arroteia. Casou duas vezes: a 17 de fevereiro de 1740 com Estêvão da Silva, pai de Maria e de Teresa, e em fevereiro de 1756, já viúva, com José de Sousa, pai de Josefa."
    ],
-   "fonte": "Casamentos de Leça do Balio, 9/06/1770 (imagem 21), 10/02/1777 (imagem 41) e 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 9/06/1770 (imagem 21), 10/02/1777 (imagem 41) e 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "304": {
@@ -4201,33 +4203,42 @@ const DADOS = {
   "604": {
    "nome": "Luís de Sousa",
    "notas": [
-    "De Leça do Balio. Vivia no lugar de Recarei de Cima."
+    "Muito provável: entra duas vezes na árvore, por dois filhos. José é antepassado do avô Manuel e Bernardo é antepassado da avó Maria.",
+    "Ficou viúvo da Ana e voltou a casar a 10/10/1736, com Joana da Silva, de Requarém de Cima, a mesma aldeia da primeira mulher.",
+    "Batizado em Leça do Balio a 28/01/1703. Casou aos 20 anos. O padrinho, Pantaleão Coelho de Sousa, era cirurgião no Porto.",
+    "Era do lugar de Araújo. Casou com a Ana em Leça do Balio, a 6/10/1723.",
+    "Natural de Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
+   "fonte": "Casamentos de Leça do Balio, 12/02/1749, fevereiro de 1756 e 18/04/1779, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1736, 10 de outubro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1703, 28 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "605": {
    "nome": "Ana da Silva",
    "notas": [
-    "De Leça do Balio. Vivia no lugar de Recarei de Cima."
+    "Muito provável: entra duas vezes na árvore, por dois filhos. José é antepassado do avô Manuel e Bernardo é antepassado da avó Maria.",
+    "Batizada em Leça do Balio a 29/04/1700. Muito provável: batem os nomes dos pais, o lugar e a idade. Já era viúva aos 23 anos, quando casou com o Luís.",
+    "Era de Requarém de Cima. Já era viúva de Manuel Álvares quando casou com o Luís, em 1723. Morreu antes de outubro de 1736.",
+    "Natural de Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
+   "fonte": "Casamentos de Leça do Balio, 12/02/1749, fevereiro de 1756 e 18/04/1779, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1700, 29 de abril, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "606": {
    "nome": "José da Silva",
    "notas": [
+    "Outras duas filhas casaram na mesma igreja: Ana Maria (1745) e Rita Maria (1748).",
     "De Leça do Balio. Vivia no lugar de Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40); Casamentos de Leça do Balio, 27/01/1745 e 20/11/1748 (imagens 20 e 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
   },
   "607": {
    "nome": "Mariana da Silva",
    "notas": [
+    "Outras duas filhas casaram na mesma igreja: Ana Maria (1745) e Rita Maria (1748).",
     "De Leça do Balio. Vivia no lugar de Gondivai."
    ],
-   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40); Casamentos de Leça do Balio, 27/01/1745 e 20/11/1748 (imagens 20 e 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
   },
   "608": {
@@ -6802,6 +6813,47 @@ const DADOS = {
    "fonte": "Batismos de Leça do Balio, 17/12/1657, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
+  "1208": {
+   "nome": "António Dias Peixoto",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Veio de Braga, da freguesia de São Victor, fora dos muros da cidade. Casou com a Domingas em Leça do Balio, a 27/08/1685.",
+    "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em outubro de 1723."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1209": {
+   "nome": "Domingas Coelha",
+   "datas": "nasceu em julho de 1666",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Já tinha morrido em outubro de 1736.",
+    "Nasceu com uma irmã gémea, que morreu. O registo é de 11/07/1666 e chama-lhe só Domingas, filha de Martim Coelho, do Araújo. Casou aos 19 anos.",
+    "Casou com o António em Leça do Balio, a 27/08/1685.",
+    "Vivia no lugar de Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1736, 10 de outubro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1666, 11 de julho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1210": {
+   "nome": "Domingos António",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia em Requarém de Cima, em Leça do Balio. Já tinha morrido em outubro de 1723."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1211": {
+   "nome": "Isabel Antónia",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia em Requarém de Cima, em Leça do Balio. Já tinha morrido em outubro de 1723."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
   "1216": {
    "nome": "Manuel Rodrigues",
    "datas": "c. novembro de 1671",
@@ -7330,22 +7382,24 @@ const DADOS = {
   "1388": {
    "nome": "Luís de Sousa",
    "notas": [
+    "Muito provável: entra duas vezes na árvore, por dois filhos. José é antepassado do avô Manuel e Bernardo é antepassado da avó Maria.",
     "Ficou viúvo da Ana e voltou a casar a 10/10/1736, com Joana da Silva, de Requarém de Cima, a mesma aldeia da primeira mulher.",
     "Batizado em Leça do Balio a 28/01/1703. Casou aos 20 anos. O padrinho, Pantaleão Coelho de Sousa, era cirurgião no Porto.",
     "Era do lugar de Araújo. Casou com a Ana em Leça do Balio, a 6/10/1723.",
     "Natural de Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1736, 10 de outubro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1703, 28 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 12/02/1749, fevereiro de 1756 e 18/04/1779, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1736, 10 de outubro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1703, 28 de janeiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1389": {
    "nome": "Ana da Silva",
    "notas": [
+    "Muito provável: entra duas vezes na árvore, por dois filhos. José é antepassado do avô Manuel e Bernardo é antepassado da avó Maria.",
     "Batizada em Leça do Balio a 29/04/1700. Muito provável: batem os nomes dos pais, o lugar e a idade. Já era viúva aos 23 anos, quando casou com o Luís.",
     "Era de Requarém de Cima. Já era viúva de Manuel Álvares quando casou com o Luís, em 1723. Morreu antes de outubro de 1736.",
     "Natural de Leça do Balio."
    ],
-   "fonte": "Batismos de Leça do Balio, 1700, 29 de abril, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 12/02/1749, fevereiro de 1756 e 18/04/1779, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1700, 29 de abril, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "1390": {
@@ -10473,6 +10527,46 @@ const DADOS = {
    "fonte": "Batismos de Leça do Balio, 31/10/1649, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
+  "2416": {
+   "nome": "Custódio Dias Peixoto",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia em Braga, na freguesia de São Victor, fora dos muros da cidade."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "2417": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia em Braga, na freguesia de São Victor."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "2418": {
+   "nome": "Martim Coelho",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Teve pelo menos três partos em Leça do Balio: Manuel (1662), Jacinta (1664) e as gémeas (1666). Tinha um irmão, Luís, em São Mamede de Infesta, que foi padrinho da Jacinta.",
+    "Este registo chama-lhe Martinho. Era de Santa Maria de Avioso, na Maia, e casou com a Maria em Leça do Balio, a 17/11/1659. Os pais dele estavam na igreja.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685.",
+    "Vivia no lugar de Araújo, em Leça do Balio."
+   ],
+   "fonte": "Batismos de Leça do Balio, 1662 a 1666, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "2419": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Casou com o Martim a 17/11/1659. O pai dela já tinha morrido.",
+    "Vivia no lugar de Araújo, em Leça do Balio. Tem o mesmo nome da mãe do genro, mas são duas pessoas."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
   "2440": {
    "nome": "Domingos João",
    "datas": "c. 20/02/1647",
@@ -11143,6 +11237,7 @@ const DADOS = {
   "2776": {
    "nome": "António Dias Peixoto",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Veio de Braga, da freguesia de São Victor, fora dos muros da cidade. Casou com a Domingas em Leça do Balio, a 27/08/1685.",
     "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em outubro de 1723."
    ],
@@ -11153,6 +11248,7 @@ const DADOS = {
    "nome": "Domingas Coelha",
    "datas": "nasceu em julho de 1666",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Já tinha morrido em outubro de 1736.",
     "Nasceu com uma irmã gémea, que morreu. O registo é de 11/07/1666 e chama-lhe só Domingas, filha de Martim Coelho, do Araújo. Casou aos 19 anos.",
     "Casou com o António em Leça do Balio, a 27/08/1685.",
@@ -11164,6 +11260,7 @@ const DADOS = {
   "2778": {
    "nome": "Domingos António",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Vivia em Requarém de Cima, em Leça do Balio. Já tinha morrido em outubro de 1723."
    ],
    "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
@@ -11172,6 +11269,7 @@ const DADOS = {
   "2779": {
    "nome": "Isabel Antónia",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Vivia em Requarém de Cima, em Leça do Balio. Já tinha morrido em outubro de 1723."
    ],
    "fonte": "Casamentos de Leça do Balio, 1723, 6 de outubro, Arquivo Distrital do Porto",
@@ -14093,6 +14191,51 @@ const DADOS = {
    "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
+  "4836": {
+   "nome": "Gaspar Gonçalves",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Casou com a Catarina Pires em Avioso, a 3/09/1631. Era de São Romão de Vermoim, na Maia.",
+    "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "4837": {
+   "nome": "Catarina Pires",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Casou duas vezes em Avioso: em 1622 com Afonso Pires e, já viúva, a 3/09/1631 com o Gaspar.",
+    "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "4838": {
+   "nome": "Domingos André",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Casou com a Domingas em Leça do Balio, a 28/09/1632. Era da aldeia de Goimil. Muito provável: batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia.",
+    "Teve filhos batizados em 1637, 1640 e 1643, na aldeia de Real.",
+    "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em novembro de 1659.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "4839": {
+   "nome": "Domingas Gonçalves",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Casou com o Domingos a 28/09/1632, quando já não tinha pai nem mãe. Era da aldeia de Real.",
+    "Vivia no lugar de Araújo, em Leça do Balio.",
+    "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   "4880": {
    "nome": "Salvador João",
    "datas": "c. 15/05/1621; m. 12/1640",
@@ -14578,6 +14721,7 @@ const DADOS = {
   "5552": {
    "nome": "Custódio Dias Peixoto",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Vivia em Braga, na freguesia de São Victor, fora dos muros da cidade."
    ],
    "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
@@ -14586,6 +14730,7 @@ const DADOS = {
   "5553": {
    "nome": "Maria Francisca",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Vivia em Braga, na freguesia de São Victor."
    ],
    "fonte": "Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
@@ -14594,6 +14739,7 @@ const DADOS = {
   "5554": {
    "nome": "Martim Coelho",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Teve pelo menos três partos em Leça do Balio: Manuel (1662), Jacinta (1664) e as gémeas (1666). Tinha um irmão, Luís, em São Mamede de Infesta, que foi padrinho da Jacinta.",
     "Este registo chama-lhe Martinho. Era de Santa Maria de Avioso, na Maia, e casou com a Maria em Leça do Balio, a 17/11/1659. Os pais dele estavam na igreja.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685.",
@@ -14605,6 +14751,7 @@ const DADOS = {
   "5555": {
    "nome": "Maria Francisca",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Casou com o Martim a 17/11/1659. O pai dela já tinha morrido.",
     "Vivia no lugar de Araújo, em Leça do Balio. Tem o mesmo nome da mãe do genro, mas são duas pessoas."
    ],
@@ -16500,6 +16647,83 @@ const DADOS = {
    "fonte": "Casamentos de Leça do Balio, 15/04/1627, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
+  "9672": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "De São Romão de Vermoim, na Maia. Provavelmente da aldeia de Currais, onde um casal com os mesmos nomes casou outro filho em 1620."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
+  "9673": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "De São Romão de Vermoim, na Maia."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
+  "9674": {
+   "nome": "Pedro Anes",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "De Santa Maria de Avioso, na Maia. Casou a filha Catarina em 1622."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
+  "9675": {
+   "nome": "Isabel Pires",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "De Santa Maria de Avioso, na Maia."
+   ],
+   "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/72d751c9b0964c9882fbba5bc852e90e"
+  },
+  "9676": {
+   "nome": "André Fernandes",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia na aldeia de Goimil, em Leça do Balio. Morreu entre 1632 e novembro de 1636.",
+    "Teve outro filho, também André Fernandes, que casou em 1636 com Luísa de Sousa.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "9677": {
+   "nome": "Francisca Gonçalves",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia na aldeia de Goimil, em Leça do Balio.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "9678": {
+   "nome": "Domingos Gonçalves",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Tinha a alcunha de «Larache». Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "9679": {
+   "nome": "Isabel Martins",
+   "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632. O apelido está abreviado; a leitura mais provável é Martins.",
+    "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   "9761": {
    "nome": "Catarina Anes",
    "datas": "m. 05/08/1624",
@@ -16961,6 +17185,7 @@ const DADOS = {
   "11108": {
    "nome": "Gaspar Gonçalves",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Casou com a Catarina Pires em Avioso, a 3/09/1631. Era de São Romão de Vermoim, na Maia.",
     "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
@@ -16971,6 +17196,7 @@ const DADOS = {
   "11109": {
    "nome": "Catarina Pires",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Casou duas vezes em Avioso: em 1622 com Afonso Pires e, já viúva, a 3/09/1631 com o Gaspar.",
     "Vivia em Santa Maria de Avioso, na Maia. Foi ao casamento do filho, em 1659.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
@@ -16981,6 +17207,7 @@ const DADOS = {
   "11110": {
    "nome": "Domingos André",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Casou com a Domingas em Leça do Balio, a 28/09/1632. Era da aldeia de Goimil. Muito provável: batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia.",
     "Teve filhos batizados em 1637, 1640 e 1643, na aldeia de Real.",
     "Vivia no lugar de Araújo, em Leça do Balio. Já tinha morrido em novembro de 1659.",
@@ -16992,6 +17219,7 @@ const DADOS = {
   "11111": {
    "nome": "Domingas Gonçalves",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Casou com o Domingos a 28/09/1632, quando já não tinha pai nem mãe. Era da aldeia de Real.",
     "Vivia no lugar de Araújo, em Leça do Balio.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685."
@@ -18526,6 +18754,7 @@ const DADOS = {
   "22216": {
    "nome": "Domingos Gonçalves",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "De São Romão de Vermoim, na Maia. Provavelmente da aldeia de Currais, onde um casal com os mesmos nomes casou outro filho em 1620."
    ],
    "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
@@ -18534,6 +18763,7 @@ const DADOS = {
   "22217": {
    "nome": "Maria Pires",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "De São Romão de Vermoim, na Maia."
    ],
    "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
@@ -18542,6 +18772,7 @@ const DADOS = {
   "22218": {
    "nome": "Pedro Anes",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "De Santa Maria de Avioso, na Maia. Casou a filha Catarina em 1622."
    ],
    "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
@@ -18550,6 +18781,7 @@ const DADOS = {
   "22219": {
    "nome": "Isabel Pires",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "De Santa Maria de Avioso, na Maia."
    ],
    "fonte": "Casamentos de Santa Maria de Avioso, 1631, 3 de setembro, Arquivo Distrital do Porto",
@@ -18558,6 +18790,7 @@ const DADOS = {
   "22220": {
    "nome": "André Fernandes",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Vivia na aldeia de Goimil, em Leça do Balio. Morreu entre 1632 e novembro de 1636.",
     "Teve outro filho, também André Fernandes, que casou em 1636 com Luísa de Sousa.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
@@ -18568,6 +18801,7 @@ const DADOS = {
   "22221": {
    "nome": "Francisca Gonçalves",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Vivia na aldeia de Goimil, em Leça do Balio.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
@@ -18577,6 +18811,7 @@ const DADOS = {
   "22222": {
    "nome": "Domingos Gonçalves",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Tinha a alcunha de «Larache». Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
@@ -18586,6 +18821,7 @@ const DADOS = {
   "22223": {
    "nome": "Isabel Martins",
    "notas": [
+    "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Vivia na aldeia de Real, em Leça do Balio. Morreu antes de setembro de 1632. O apelido está abreviado; a leitura mais provável é Martins.",
     "Muito provável: vem do casamento de 1632. Batem os nomes do casal e as datas, e Real e Araújo são lugares da mesma zona da freguesia."
    ],
@@ -19486,10 +19722,17 @@ const DADOS = {
  ],
  "historias": [
   {
-   "titulo": "O avô trocado",
+   "titulo": "Os avós paternos eram primos afastados",
    "grau": "Muito provável",
-   "texto": "Os registos davam dois nomes ao pai de Josefa Maria da Silva: José de Sousa e Estêvão da Silva. O casamento dela, em 1779, resolve a dúvida: era José de Sousa. Duas noivas da mesma aldeia, a Arroteia, casadas em 1770 e 1777, eram filhas de Estêvão e de uma Antónia da Silva com os mesmos pais. Antónia terá casado duas vezes, e os netos trocaram o avô pelo outro marido da avó.",
-   "fonte": "Casamentos de Leça do Balio, 9/06/1770, 10/02/1777 e 18/04/1779 (imagens 21, 41 e 48), Arquivo Distrital do Porto",
+   "texto": "O avô Manuel e a avó Maria descendem do mesmo casal de Leça do Balio: Luís de Sousa e Ana da Silva, casados em 1723. O avô vem do filho José e a avó vem do filho Bernardo. Os registos dos dois filhos dão os mesmos pais e a mesma aldeia, Recarei de Cima. Em 1779, um Bernardo de Sousa, do Araújo, foi testemunha no casamento da filha de José. O parentesco tem sete a oito gerações.",
+   "fonte": "Casamentos de Leça do Balio, 6/10/1723, 12/02/1749, fevereiro de 1756 e 18/04/1779, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/03784a054d1a4823aae568510fc90177"
+  },
+  {
+   "titulo": "O avô trocado",
+   "grau": "Provado",
+   "texto": "Os registos davam dois nomes ao pai de Josefa Maria da Silva: José de Sousa e Estêvão da Silva. O casamento dela, em 1779, resolve a dúvida: era José de Sousa. Estêvão da Silva foi o primeiro marido da mãe dela, Antónia, que casou em 1740 e voltou a casar, já viúva, em 1756. Os registos de duas netas trocaram o avô pelo primeiro marido da avó.",
+   "fonte": "Casamentos de Leça do Balio, 17/02/1740, fevereiro de 1756 e 18/04/1779, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
   },
   {
