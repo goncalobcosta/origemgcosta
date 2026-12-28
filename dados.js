@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís, Lustosa: a data da morte de 17 antepassados, entre 1771 e 1844, e três histórias. Domingos Monteiro morreu dez dias depois de casar pela segunda vez, o funeral de Domingos António Camelo teve 97 padres, e os franceses passaram por lá em 1809.",
   "Ramo do Luís, em Carvalhosa: mais 7 pessoas, entre elas um reitor, Brás Ferreira, e o filho mercador. Quatro histórias novas dos anos de 1665 a 1706.",
   "Bisavô Luís, em Carvalhosa: as mortes de Diogo Pinheiro (1722) e de Catarina João (1724), um casamento que precisou de licença do Papa e a história de Isabel, escrava no Moinho Velho.",
   "Ramo do bisavô Luís: encontrei as mortes do capitão Manuel Álvares de Sousa (1707) e da mulher, Francisca (1717), e o batismo de Domingas Francisca, de 1635.",
@@ -985,10 +986,11 @@ const DADOS = {
    "nome": "Emília Pereira de Castro",
    "datas": "cerca de 1849",
    "notas": [
+    "Um irmão, Constantino, morreu a 4 de janeiro de 1856.",
     "Vivia no lugar do Pinheiro, em Lustosa.",
     "Era de Lustosa, Lousada, e foi lá que casou."
    ],
-   "fonte": "Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "óbito de Constantino, 4/01/1856, Lustosa, Lousada (óbitos 1846–1859, imagem 29), Arquivo Distrital do Porto; Casamento em Lustosa, Lousada, 12/01/1871 (casamentos de 1871, imagem 2), Arquivo Distrital do Porto; Batismo de Blandina em Figueiras, Lousada, 13/08/1887 (batismos de 1875 a 1887, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c096e62b77114f00b154c7a375a9360f"
   },
   "52": {
@@ -2048,11 +2050,13 @@ const DADOS = {
   },
   "206": {
    "nome": "Manuel José Camelo",
+   "datas": "† 20/01/1826",
    "notas": [
+    "Morreu de repente, sem tempo para os sacramentos.",
     "Casou a 12 de outubro de 1801, em Lustosa. Em junho de 1783 já assinava como testemunha noutro casamento, ao lado de Domingos António Camelo.",
-    "Era do lugar de Sequeiros, em Lustosa, Lousada. Já tinha morrido em janeiro de 1845."
+    "Era do lugar de Sequeiros, em Lustosa, Lousada."
    ],
-   "fonte": "casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
+   "fonte": "óbito de Manuel José Camelo, 20/01/1826, Lustosa, Lousada (óbitos 1802–1838, imagem 42), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto; casamento de José Pereira de Castro e Maria Joaquina Camelo, 23/01/1845, Lustosa, Lousada (casamentos 1844–1846, imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fe7d3241c95c40b7bd923a81300c575a"
   },
   "207": {
@@ -3107,76 +3111,89 @@ const DADOS = {
   },
   "408": {
    "nome": "António Pereira de Castro",
-   "datas": "n. 24/04/1751",
+   "datas": "n. 24/04/1751; † 26/02/1811",
    "notas": [
+    "Tinha voltado a casar, com Maria Ferreira de Moura, que morreu em 1827.",
     "Nasceu no lugar do Pinheiro, em Lustosa, e casou a 9 de janeiro de 1775.",
     "Uma filha casou em 1816 com um espanhol que vivia em Massarelos, no Porto."
    ],
-   "fonte": "batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70); casamento de António Pereira e Maria Joaquina Luísa, 9/01/1775, Lustosa, Lousada (casamentos 1760–1803, imagem 47), Arquivo Distrital do Porto",
+   "fonte": "óbito de António Pereira de Castro, 26/02/1811, Lustosa, Lousada (óbitos 1802–1838, imagem 17), Arquivo Distrital do Porto; batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70); casamento de António Pereira e Maria Joaquina Luísa, 9/01/1775, Lustosa, Lousada (casamentos 1760–1803, imagem 47), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
   },
   "409": {
    "nome": "Maria Joaquina Pereira",
-   "datas": "n. 30/09/1754",
+   "datas": "n. 30/09/1754; † 31/03/1795",
    "notas": [
-    "Nasceu no lugar de Leirós, em Lustosa. O padrinho foi o abade da freguesia. Já tinha morrido em março de 1806."
+    "Quando morreu, o casal vivia no lugar de Lustosa. O óbito é muito provavelmente o dela: tem o nome dela e o do marido, mas não diz os pais.",
+    "Nasceu no lugar de Leirós, em Lustosa. O padrinho foi o abade da freguesia."
    ],
-   "fonte": "batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94); casamento de António Pereira e Maria Joaquina Luísa, 9/01/1775, Lustosa, Lousada (casamentos 1760–1803, imagem 47), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Joaquina, 31/03/1795, Lustosa, Lousada (óbitos 1771–1803, imagem 54), Arquivo Distrital do Porto; batismo de Maria Joaquina, 6/10/1754, Lustosa, Lousada (batismos 1742–1766, imagem 94); casamento de António Pereira e Maria Joaquina Luísa, 9/01/1775, Lustosa, Lousada (casamentos 1760–1803, imagem 47), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
   },
   "410": {
    "nome": "António José Monteiro",
-   "datas": "nasceu a 5/08/1765",
+   "datas": "nasceu a 5/08/1765; † 24/10/1844",
    "notas": [
+    "Morreu viúvo, nas Lajes.",
     "Muito provável: o batismo de 1765 tem os mesmos pais, mas teria só 18 anos quando casou.",
     "Era do lugar das Lajes, em Lustosa. Casou a 29 de abril de 1784."
    ],
-   "fonte": "batismo de António José, agosto de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 193), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "fonte": "óbito de António José Monteiro, 24/10/1844, Lustosa, Lousada (óbitos 1838–1846, imagem 8), Arquivo Distrital do Porto; batismo de António José, agosto de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 193), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "411": {
    "nome": "Maria Luís Neta",
+   "datas": "† 31/01/1837",
    "notas": [
+    "Morreu nas Lajes e deixou testamento.",
     "Era do lugar de São Mede, em Lustosa. Casou a 29 de abril de 1784."
    ],
-   "fonte": "casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Neta, 31/01/1837, Lustosa, Lousada (óbitos 1802–1838, imagem 59), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "412": {
    "nome": "Domingos António Camelo",
+   "datas": "† 27/02/1794",
    "notas": [
+    "Morreu viúvo e deixou testamento. O funeral teve 97 padres.",
     "Casou com Quitéria a 10 de fevereiro de 1738, em Lustosa.",
     "Vivia no lugar de Sequeiros, em Lustosa. Sabia escrever: assinou como testemunha em vários casamentos.",
     "Um dos filhos chamava-se José António Camelo e assinou como padrinho em 1759. É, muito provavelmente, o padre com o mesmo nome e do mesmo lugar que veio a ser abade de Lustosa.",
     "Teve também uma filha, Rosa Maria Camelo, que casou em 1803."
    ],
-   "fonte": "casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto; casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos António Camelo, 27/02/1794, Lustosa, Lousada (óbitos 1771–1803, imagem 51), Arquivo Distrital do Porto; casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto; casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "413": {
    "nome": "Quitéria Ferreira Barbosa",
+   "datas": "† 16/08/1784",
    "notas": [
+    "Foi enterrada na capela-mor da igreja de Lustosa. O funeral teve 86 padres.",
     "Casou a 10 de fevereiro de 1738, em Lustosa. A mãe já tinha morrido.",
     "Vivia no lugar de Sequeiros, em Lustosa."
    ],
-   "fonte": "casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto; casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
+   "fonte": "óbito de Quitéria Ferreira Barbosa, 16/08/1784, Lustosa, Lousada (óbitos 1771–1803, imagem 32), Arquivo Distrital do Porto; casamento de Domingos António Camelo e Quitéria Ferreira Barbosa, 10/02/1738, Lustosa, Lousada (casamentos 1710–1759, imagem 57), Arquivo Distrital do Porto; casamento de Rosa Maria Camelo, 10/08/1803, Lustosa, Lousada (casamentos 1802–1818, imagem 4), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "414": {
    "nome": "José Monteiro Duarte",
+   "datas": "† 22/01/1811",
    "notas": [
+    "Morreu no lugar da Bouça.",
     "Era do lugar do Cavo, em Lustosa. Casou a 14 de fevereiro de 1774.",
     "Muito provável: no casamento da filha, em 1801, o padre escreveu «José do Arte Monteiro». O nome da mulher e o lugar batem certo."
    ],
-   "fonte": "casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
+   "fonte": "óbito de José Monteiro Duarte, 22/01/1811, Lustosa, Lousada (óbitos 1802–1838, imagem 17), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "415": {
    "nome": "Antónia Pereira",
+   "datas": "† 15/11/1819",
    "notas": [
+    "Morreu viúva, no lugar da Bouça.",
     "Era do lugar da Bouça, em Lustosa. Casou a 14 de fevereiro de 1774."
    ],
-   "fonte": "casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
+   "fonte": "óbito de Antónia Pereira, 15/11/1819, Lustosa, Lousada (óbitos 1802–1838, imagem 32), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto; casamento de Manuel José Camelo e Maria Pereira, 12/10/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 103), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "416": {
@@ -4981,18 +4998,22 @@ const DADOS = {
   },
   "816": {
    "nome": "José Ferreira de Castro",
+   "datas": "† 21/05/1794",
    "notas": [
+    "Morreu no Pinheiro, casado com Maria Pereira.",
     "Era do lugar do Pinheiro, em Lustosa. Casou a 3 de agosto de 1750."
    ],
-   "fonte": "casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81); batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70), Arquivo Distrital do Porto",
+   "fonte": "óbito de José de Castro, 21/05/1794, Lustosa, Lousada (óbitos 1771–1803, imagem 53), Arquivo Distrital do Porto; casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81); batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "817": {
    "nome": "Maria Pereira",
+   "datas": "† 12/01/1818",
    "notas": [
+    "Morreu viúva, no Pinheiro.",
     "Era do lugar do Cabo, em Lustosa. Casou a 3 de agosto de 1750."
    ],
-   "fonte": "casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81); batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Pereira, 12/01/1818, Lustosa, Lousada (óbitos 1802–1838, imagem 27), Arquivo Distrital do Porto; casamento de José Ferreira de Castro e Maria Pereira, 3/08/1750, Lustosa, Lousada (casamentos 1710–1759, imagens 80 e 81); batismo de António, 25/04/1751, Lustosa, Lousada (batismos 1742–1766, imagem 70), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "818": {
@@ -5013,28 +5034,34 @@ const DADOS = {
   },
   "820": {
    "nome": "Domingos Monteiro",
+   "datas": "† 8/07/1801",
    "notas": [
+    "Morreu dez dias depois do segundo casamento.",
     "Casou a 12 de maio de 1764, em Lustosa. Já viúvo, voltou a casar a 28 de junho de 1801 com Clara Maria, também viúva.",
     "Era do lugar das Lajes, em Lustosa."
    ],
-   "fonte": "casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14); segundo casamento de Domingos Monteiro, 28/06/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 102), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos Monteiro, 8/07/1801, Lustosa, Lousada (óbitos 1771–1803, imagem 78), Arquivo Distrital do Porto; casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14); segundo casamento de Domingos Monteiro, 28/06/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 102), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "821": {
    "nome": "Catarina Antónia",
+   "datas": "† 9/03/1798",
    "notas": [
+    "Morreu nas Lajes.",
     "Era do lugar da Refonteira. Casou a 12 de maio de 1764 e já tinha morrido em junho de 1801.",
     "Era do lugar das Lajes, em Lustosa."
    ],
-   "fonte": "casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14); segundo casamento de Domingos Monteiro, 28/06/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 102), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
+   "fonte": "óbito de Catarina Antónia, 9/03/1798, Lustosa, Lousada (óbitos 1771–1803, imagem 61), Arquivo Distrital do Porto; casamento de Domingos Monteiro e Catarina Antónia, 12/05/1764, Lustosa, Lousada (casamentos 1760–1803, imagem 14); segundo casamento de Domingos Monteiro, 28/06/1801, Lustosa, Lousada (casamentos 1760–1803, imagem 102), Arquivo Distrital do Porto; casamento de António José Monteiro e Maria Luís Neta, 29/04/1784, Lustosa, Lousada (casamentos 1760–1803, imagem 69), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "822": {
    "nome": "Manuel Luís",
+   "datas": "† 4/09/1800",
    "notas": [
+    "O óbito chama-lhe Manuel Luís Pimenta, de São Mede. É muito provavelmente ele, pela mulher e pelo lugar dela.",
     "Era do lugar da Gandra, em Lustosa. Casou em fevereiro de 1756."
    ],
-   "fonte": "casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
+   "fonte": "óbito de Manuel Luís Pimenta, 4/09/1800, Lustosa, Lousada (óbitos 1771–1803, imagem 74), Arquivo Distrital do Porto; casamento de Manuel Luís e Teresa Neta Pimenta, fevereiro de 1756, Lustosa, Lousada (casamentos 1710–1759, imagem 88), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/304a1411a67343749cc4dd15e983e3cc"
   },
   "823": {
@@ -5082,11 +5109,13 @@ const DADOS = {
   },
   "828": {
    "nome": "Domingos Monteiro",
+   "datas": "† 21/12/1797",
    "notas": [
+    "Morreu no Cavo. Ao lado do registo, o padre escreveu «pobre».",
     "Casou a 10 de novembro de 1742, em Lustosa.",
     "Vivia no lugar do Cavo, em Lustosa."
    ],
-   "fonte": "casamento de Domingos Monteiro e Ana Ferreira, 10/11/1742, Lustosa, Lousada (casamentos 1710–1759, imagem 65); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "óbito de Domingos Monteiro, 21/12/1797, Lustosa, Lousada (óbitos 1771–1803, imagem 61), Arquivo Distrital do Porto; casamento de Domingos Monteiro e Ana Ferreira, 10/11/1742, Lustosa, Lousada (casamentos 1710–1759, imagem 65); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "829": {
@@ -5109,11 +5138,13 @@ const DADOS = {
   },
   "831": {
    "nome": "Maria Pereira",
+   "datas": "† 26/09/1797",
    "notas": [
+    "Morreu na Bouça, ainda casada com Narciso.",
     "Casou a 6 de outubro de 1753, em Lustosa. Os pais não eram casados.",
     "Vivia no lugar da Bouça, em Lustosa."
    ],
-   "fonte": "casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
+   "fonte": "óbito de Maria Pereira, 26/09/1797, Lustosa, Lousada (óbitos 1771–1803, imagem 59), Arquivo Distrital do Porto; casamento de Narciso Garcia e Maria Pereira, 6/10/1753, Lustosa, Lousada (casamentos 1710–1759, imagem 85); batismo de Pedro António, setembro de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 195), Arquivo Distrital do Porto; casamento de José Monteiro Duarte e Antónia Pereira, 14/02/1774, Lustosa, Lousada (casamentos 1760–1803, imagem 45), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4a4dcbf678304182a94a5edfdc7f872d"
   },
   "832": {
@@ -8201,20 +8232,23 @@ const DADOS = {
   },
   "1658": {
    "nome": "Paulo Gonçalves",
+   "datas": "† 22/11/1771",
    "notas": [
+    "Morreu viúvo, em Bustares.",
     "Casou a 2 de junho de 1707, em Lustosa.",
     "Nasceu no lugar da Vela e viveu no de Bustares. Em 1742 assinou de cruz no casamento da filha."
    ],
-   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
+   "fonte": "óbito de Paulo Gonçalves, 22/11/1771, Lustosa, Lousada (óbitos 1771–1803, imagem 4), Arquivo Distrital do Porto; casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "1659": {
    "nome": "Rosária Ferreira",
    "notas": [
+    "Morreu antes de novembro de 1771: o marido já era viúvo.",
     "Casou a 2 de junho de 1707, em Lustosa.",
     "Nasceu no lugar da Longra."
    ],
-   "fonte": "casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
+   "fonte": "óbito de Paulo Gonçalves, 22/11/1771, Lustosa, Lousada (óbitos 1771–1803, imagem 4), Arquivo Distrital do Porto; casamento de Paulo Gonçalves e Rosária Ferreira, 2/06/1707, Lustosa, Lousada (casamentos 1690–1708, imagem 26); batismo de Teresa Maria, abril de 1759, Lustosa, Lousada (batismos 1742–1766, imagem 136), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c9024e720c5643e190c7dfdad1f8157d"
   },
   "1660": {
@@ -20385,6 +20419,27 @@ const DADOS = {
  ],
  "historias": [
   {
+   "titulo": "Os franceses chegam a Lustosa",
+   "grau": "Documentado",
+   "texto": "Em março de 1809, a segunda invasão francesa passou pela terra dos Camelo e dos Pereira de Castro. Manuel Luís saiu a 18 de março para combater os franceses e nunca mais apareceu: o padre acabou por registá-lo como morto, sem dia nem sepultura. Domingos Monteiro, de Sequeiros, o lugar dos Camelo, morreu no combate da Ponte de Negrelos a 25 de março. Eram da mesma freguesia, mas não há prova de que fossem da família.",
+   "fonte": "óbitos de Manuel Luís e Domingos Monteiro, 1809, Lustosa, Lousada (óbitos 1802–1838, imagens 11 e 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/669522d5ceaa4158bf7e53a3af2367f6"
+  },
+  {
+   "titulo": "Noventa e sete padres num funeral",
+   "grau": "Provado",
+   "texto": "Quando Domingos António Camelo morreu, em fevereiro de 1794, foram 97 padres ao funeral, em Lustosa. No da mulher, Quitéria, dez anos antes, tinham sido 86, e ela ficou na capela-mor. Os dois registos foram assinados pelo abade José António Camelo, que era muito provavelmente filho deles. O abade morreu em 1799 e também foi enterrado na capela-mor.",
+   "fonte": "óbitos de Quitéria Ferreira Barbosa, Domingos António Camelo e José António Camelo, Lustosa, Lousada (óbitos 1771–1803, imagens 32, 51 e 62), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6a18b1eeb1204b0d94a0f21f0edf93b9"
+  },
+  {
+   "titulo": "Casou e morreu dez dias depois",
+   "grau": "Provado",
+   "texto": "Domingos Monteiro, do lugar das Lajes, em Lustosa, ficou viúvo de Catarina em março de 1798. Voltou a casar a 28 de junho de 1801, com Clara Maria, também viúva. Morreu a 8 de julho, dez dias depois. O padre já não chegou a tempo de lhe dar a comunhão.",
+   "fonte": "casamento de Domingos Monteiro, 28/06/1801 (casamentos 1760–1803, imagem 102); óbitos de Catarina Antónia e Domingos Monteiro (óbitos 1771–1803, imagens 61 e 78), Lustosa, Lousada, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/6a18b1eeb1204b0d94a0f21f0edf93b9"
+  },
+  {
    "titulo": "Guiomar, a outra escrava do Moinho Velho",
    "grau": "Provado",
    "texto": "Guiomar era escrava do capitão Manuel Álvares e morreu em junho de 1686. Só recebeu a penitência. O senhor mandou dizer uma missa e deu 400 réis de oferta; o filho dele, António, teve ofícios de 18 e de 30 padres.",
@@ -21741,7 +21796,7 @@ const DADOS = {
   {
    "titulo": "O padre dos Camelo",
    "grau": "Muito provável",
-   "texto": "Em fevereiro de 1759, José António Camelo, do lugar de Sequeiros, assinou como padrinho num batismo em Lustosa. O registo diz de quem era filho: Domingos António Camelo, antepassado do avô António. Em 1765 já havia um padre José António Camelo a escrever os assentos da paróquia, e foi ele que registou o nascimento de um António José Monteiro, muito provavelmente outro antepassado. Mais tarde foi abade de Lustosa, até 1797. O nome e o lugar são os mesmos, mas falta um registo que diga de quem o padre era filho.",
+   "texto": "Em fevereiro de 1759, José António Camelo, do lugar de Sequeiros, assinou como padrinho num batismo em Lustosa. O registo diz de quem era filho: Domingos António Camelo, antepassado do avô António. Em 1765 já havia um padre José António Camelo a escrever os assentos da paróquia, e foi ele que registou o nascimento de um António José Monteiro, muito provavelmente outro antepassado. Foi abade de Lustosa entre 1773 e 15 de junho de 1799, dia em que morreu. O nome e o lugar são os mesmos, mas falta um registo que diga de quem o padre era filho.",
    "fonte": "Batismo de 27/02/1759, Lustosa, Lousada (batismos 1742–1766, imagem 134); batismo de António José, agosto de 1765, Lustosa, Lousada (batismos 1742–1766, imagem 193); casamentos 1760–1803, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/507b5eae3055429689b89563f692afff"
   },
