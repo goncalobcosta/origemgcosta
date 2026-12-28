@@ -11655,8 +11655,9 @@ const DADOS = {
   },
   "4880": {
    "nome": "Salvador João",
-   "datas": "c. 15/05/1621",
+   "datas": "c. 15/05/1621; m. 12/1640",
    "notas": [
+    "Morreu em dezembro de 1640 nos arrabaldes do Porto, na freguesia de Santo Ildefonso.",
     "Em 1614 foi padrinho duas vezes. O padre diz sempre: «filho de Catarina Anes, viúva, do Forno».",
     "Batizou mais dois filhos em São Pedro Fins: Gonçalo, a 19/06/1633, e outro a 29/11/1637.",
     "Casou com a Isabel em São Pedro Fins, a 15/05/1621. No mesmo dia casaram mais dois casais.",
@@ -11664,7 +11665,7 @@ const DADOS = {
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 19/06/1633 e 29/11/1637, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Pedro Fins, 05/01/1641, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 19/06/1633 e 29/11/1637, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "4881": {
@@ -13423,13 +13424,15 @@ const DADOS = {
   },
   "9761": {
    "nome": "Catarina Anes",
+   "datas": "m. 05/08/1624",
    "notas": [
+    "Morreu a 05/08/1624, sem testamento. Os herdeiros mandaram dizer cinco missas.",
     "Viúva em 1614. Vivia no Forno, em São Pedro Fins, na Maia.",
     "Muito provável: é o único Salvador João que aparece na freguesia nesses anos.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Pedro Fins, 05/08/1624, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c85550380564a07a4c1d5ffc78ba476"
   },
   "9764": {
@@ -14778,8 +14781,9 @@ const DADOS = {
   },
   "19652": {
    "nome": "Salvador João",
-   "datas": "c. 15/05/1621",
+   "datas": "c. 15/05/1621; m. 12/1640",
    "notas": [
+    "Morreu em dezembro de 1640 nos arrabaldes do Porto, na freguesia de Santo Ildefonso.",
     "Em 1614 foi padrinho duas vezes. O padre diz sempre: «filho de Catarina Anes, viúva, do Forno».",
     "Batizou mais dois filhos em São Pedro Fins: Gonçalo, a 19/06/1633, e outro a 29/11/1637.",
     "Casou com a Isabel em São Pedro Fins, a 15/05/1621. No mesmo dia casaram mais dois casais.",
@@ -14787,7 +14791,7 @@ const DADOS = {
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 19/06/1633 e 29/11/1637, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Pedro Fins, 05/01/1641, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 19/06/1633 e 29/11/1637, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 15/05/1621, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "19653": {
@@ -15247,13 +15251,15 @@ const DADOS = {
   },
   "39305": {
    "nome": "Catarina Anes",
+   "datas": "m. 05/08/1624",
    "notas": [
+    "Morreu a 05/08/1624, sem testamento. Os herdeiros mandaram dizer cinco missas.",
     "Viúva em 1614. Vivia no Forno, em São Pedro Fins, na Maia.",
     "Muito provável: é o único Salvador João que aparece na freguesia nesses anos.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Pedro Fins, 05/08/1624, Arquivo Distrital do Porto; Batismos de São Pedro Fins, 27/04/1614 e 11/05/1614, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/8c85550380564a07a4c1d5ffc78ba476"
   },
   "39308": {
@@ -15597,6 +15603,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Morreu no mês da Restauração",
+   "grau": "Muito provável",
+   "texto": "Em dezembro de 1640, o mês em que Portugal recuperou a independência, o Salvador João morreu longe de casa, nos arrabaldes do Porto. A notícia só ficou escrita em São Pedro Fins, na Maia, a 5 de janeiro. O padre anotou que a mulher nada mandara fazer pela alma dele.",
+   "fonte": "Óbitos de São Pedro Fins, 05/01/1641, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d0c208129b244298817373b523722447"
+  },
   {
    "titulo": "Dois irmãos casam com dois irmãos",
    "grau": "Muito provável",
