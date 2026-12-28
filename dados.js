@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Adelina: dois casamentos em Rio Tinto, de 1717 e 1720, e mais quatro antepassados.",
   "Adelina: Brás Fernandes e Maria João, da Cancela, em Ermesinde, casaram em 1671, e os pais dela em 1631.",
   "Bisavó Adelina: o casamento de Fernando Ferreira da Costa, em 1752, dá mais oito antepassados, de Rio Tinto e de Várzea do Douro.",
   "Bisavó Adelina: em Ermesinde, dois casamentos de 1709 e 1712 dão oito antepassados novos.",
@@ -3792,21 +3793,25 @@ const DADOS = {
   },
   "610": {
    "nome": "José André",
+   "datas": "c. 13/05/1717",
    "notas": [
+    "Casou com a Ana Maria em Rio Tinto, a 13/05/1717. O pai já tinha morrido.",
     "Do lugar da Lourinha, em Rio Tinto.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "611": {
    "nome": "Ana Maria",
+   "datas": "c. 13/05/1717",
    "notas": [
+    "Casou com o José em Rio Tinto, a 13/05/1717. Era da aldeia de Campainha.",
     "Num casamento de 1793 aparece como Ana de Jesus.",
     "Do lugar da Lourinha, em Rio Tinto.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 21/11/1793, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/812b7bf6729a4247a09dec4102c22859"
   },
   "612": {
@@ -6012,37 +6017,41 @@ const DADOS = {
   "1220": {
    "nome": "João André",
    "notas": [
+    "Da aldeia da Lourinha. Já tinha morrido em maio de 1717.",
     "De Rio Tinto, Gondomar.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1221": {
    "nome": "Maria Antónia",
    "notas": [
+    "Da aldeia da Lourinha.",
     "De Rio Tinto, Gondomar.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1222": {
    "nome": "Domingos António",
    "notas": [
+    "Da aldeia de Campainha.",
     "De Rio Tinto, Gondomar.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1223": {
    "nome": "Maria Antónia",
    "notas": [
+    "Da aldeia de Campainha.",
     "De Rio Tinto, Gondomar.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 13/05/1717, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1224": {
@@ -6092,20 +6101,24 @@ const DADOS = {
   },
   "1228": {
    "nome": "Manuel Jorge",
+   "datas": "c. 03/11/1720",
    "notas": [
+    "Casou com a Josefa em Rio Tinto, a 03/11/1720. Eram primos em terceiro e quarto grau e precisaram de dispensa.",
     "De Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1229": {
    "nome": "Josefa Ferreira",
+   "datas": "c. 03/11/1720",
    "notas": [
+    "Casou com o Manuel em Rio Tinto, a 03/11/1720. Era do lugar de Santegãos.",
     "De Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1230": {
@@ -8964,6 +8977,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
+  },
+  "2456": {
+   "nome": "Silvestre Fernandes",
+   "notas": [
+    "De Medancelhe, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
+  },
+  "2457": {
+   "nome": "Maria Jorge",
+   "notas": [
+    "De Medancelhe, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
+  },
+  "2458": {
+   "nome": "Manuel João",
+   "notas": [
+    "Do lugar de Santegãos, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
+  },
+  "2459": {
+   "nome": "Maria Ferreira",
+   "notas": [
+    "Do lugar de Santegãos, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
   },
   "2480": {
    "nome": "Gonçalo Jorge",
@@ -15073,6 +15122,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Primos com licença do Papa",
+   "grau": "Muito provável",
+   "texto": "Manuel Jorge, de Medancelhe, e Josefa Ferreira, de Santegãos, eram primos em terceiro e quarto grau. Para casarem em Rio Tinto, a 03/11/1720, precisaram de uma dispensa papal, confirmada em Braga.",
+   "fonte": "Casamentos de Rio Tinto, 03/11/1720, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cd00adc30f214daab9457709baacdbef"
+  },
   {
    "titulo": "Primos em quarto grau, com licença do Núncio",
    "grau": "Documentado",
