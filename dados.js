@@ -13459,7 +13459,7 @@ const DADOS = {
   "9766": {
    "nome": "João Anes",
    "notas": [
-    "Já tinha morrido em 1612.",
+    "Já tinha morrido em 1595, quando a viúva voltou a casar.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
@@ -13470,11 +13470,12 @@ const DADOS = {
   "9767": {
    "nome": "Benta Miguel",
    "notas": [
+    "Já viúva, voltou a casar a 03/11/1595 com Domingos Manuel, viúvo, de Campainha. Ele foi testemunha do casamento da enteada, em 1612.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 03/11/1595, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9824": {
@@ -13544,20 +13545,25 @@ const DADOS = {
   },
   "9834": {
    "nome": "Domingos Jorge",
+   "datas": "c. 12/08/1601",
    "notas": [
+    "Casou com a Maria em Rio Tinto, a 12/08/1601. Nasceu em Santegãos e já não tinha pai.",
+    "Muito provável que seja este casal: em 1602 já lhe chamam «Domingos Jorge, de Medancelhe».",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9835": {
    "nome": "Maria Anes",
+   "datas": "c. 12/08/1601",
    "notas": [
+    "Casou com o Domingos em Rio Tinto, a 12/08/1601. Já não tinha mãe.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 24/06/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "9836": {
@@ -14743,6 +14749,27 @@ const DADOS = {
    "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
+  "19534": {
+   "nome": "João Miguel",
+   "notas": [
+    "Já tinha morrido em 1595.",
+    "Da freguesia de Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1595, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19535": {
+   "nome": "Isabel Dias",
+   "notas": [
+    "Da freguesia de Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1595, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
   "19648": {
    "nome": "António de Azevedo",
    "notas": [
@@ -14828,6 +14855,45 @@ const DADOS = {
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
    "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 20/02/1647, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19668": {
+   "nome": "Paulo Jorge",
+   "notas": [
+    "Já tinha morrido em 1601.",
+    "Da aldeia de Santegãos, em Rio Tinto. O padre escreve «Palos».",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19669": {
+   "nome": "Maria Anes",
+   "notas": [
+    "Da aldeia de Santegãos, em Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19670": {
+   "nome": "Manuel Gonçalves «Vendaval»",
+   "notas": [
+    "O padre chama-lhe «Vendaval», talvez alcunha. Morreu entre agosto de 1601 e setembro de 1602.",
+    "Da freguesia de Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "19671": {
+   "nome": "Maria Anes",
+   "notas": [
+    "Já tinha morrido em 1601.",
+    "Da freguesia de Rio Tinto.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 12/08/1601, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "22136": {
@@ -15286,7 +15352,7 @@ const DADOS = {
   "39310": {
    "nome": "João Anes",
    "notas": [
-    "Já tinha morrido em 1612.",
+    "Já tinha morrido em 1595, quando a viúva voltou a casar.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
@@ -15297,11 +15363,12 @@ const DADOS = {
   "39311": {
    "nome": "Benta Miguel",
    "notas": [
+    "Já viúva, voltou a casar a 03/11/1595 com Domingos Manuel, viúvo, de Campainha. Ele foi testemunha do casamento da enteada, em 1612.",
     "Da aldeia de Medancelhe, em Rio Tinto.",
     "Entra duas vezes na árvore.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Tinto, 03/11/1595, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 16/06/1612, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   },
   "44334": {
@@ -15339,6 +15406,27 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Francisco Soares, 29/10/1589, António Soares, 17/08/1592, e Paulo Fernandes, 12/11/1607, Vila Boa de Quires, Marco de Canaveses (casamentos de 1587 a 1645, imagens 4, 6 e 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/897d9591d6f94f04943d4791dc6d9df5"
+  },
+  "78622": {
+   "nome": "João Miguel",
+   "notas": [
+    "Já tinha morrido em 1595.",
+    "Da freguesia de Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1595, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
+  "78623": {
+   "nome": "Isabel Dias",
+   "notas": [
+    "Da freguesia de Rio Tinto.",
+    "Entra duas vezes na árvore.",
+    "Ligação muito provável: assenta no batismo de Manuel, em 1796."
+   ],
+   "fonte": "Casamentos de Rio Tinto, 03/11/1595, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
   }
  },
  "pistas": [
@@ -15603,6 +15691,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Duas gerações de casamentos trocados",
+   "grau": "Muito provável",
+   "texto": "Em agosto de 1601, em Rio Tinto, o Domingos Jorge casou com a Maria Anes, filha do Manuel Gonçalves «Vendaval». Um ano depois, o irmão dele, Paulo, casou com a irmã dela, Isabel. Em 1646 os filhos do Domingos repetiram: dois irmãos casaram com dois irmãos de Santegãos, no mesmo dia.",
+   "fonte": "Casamentos de Rio Tinto, 12/08/1601, 07/09/1602 e 24/06/1646, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d4a9eeed8a8f4189ad53aad9215830c1"
+  },
   {
    "titulo": "Morreu no mês da Restauração",
    "grau": "Muito provável",
