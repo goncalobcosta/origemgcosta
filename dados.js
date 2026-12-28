@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Adelina: Brás Fernandes e Maria João, da Cancela, em Ermesinde, casaram em 1671, e os pais dela em 1631.",
   "Bisavó Adelina: o casamento de Fernando Ferreira da Costa, em 1752, dá mais oito antepassados, de Rio Tinto e de Várzea do Douro.",
   "Bisavó Adelina: em Ermesinde, dois casamentos de 1709 e 1712 dão oito antepassados novos.",
   "Bisavó Adelina: o casamento de José Fernandes Camarão, em 1769, dá mais oito antepassados, de Rio Tinto, Ermesinde e Valongo.",
@@ -5983,10 +5984,11 @@ const DADOS = {
   "1217": {
    "nome": "Paula Barbosa",
    "notas": [
+    "Viu casar pelo menos mais quatro filhos entre cerca de 1699 e 1715: Maria, Isabel, Bernarda e Domingos.",
     "Avó paterna de Fernando, que nasceu em São Martinho de Várzea do Douro.",
     "Ligação muito provável: assenta em Manuel ser o que nasceu em Campainha em 1796."
    ],
-   "fonte": "Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Martinho de Várzea do Douro, 1699 a 1715, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 27/09/1752, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/407f89de0ccb48c2bb3ebdbefe952b74"
   },
   "1218": {
@@ -6058,11 +6060,12 @@ const DADOS = {
    "nome": "Luzia Antónia",
    "datas": "c. 18/01/1712",
    "notas": [
+    "Deve ser a Luzia nascida na Ermida a 13/12/1688. Nesse batismo o pai aparece como Pedro António, e não Pedro João; a mãe é a mesma, Maria Antónia.",
     "Casou com o António em São Lourenço de Asmes, a 18/01/1712.",
     "Os registos põem-na ora em Rebordãos, em Rio Tinto, ora na Ermida, em São Lourenço de Asmes.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Lourenço de Asmes, 15/12/1688, Arquivo Distrital do Porto; Casamentos de São Lourenço de Asmes, 18/01/1712, Arquivo Distrital do Porto; Casamentos de Rio Tinto, 08/02/1769, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/18dd2f1d70e04460afc118fda6395bde"
   },
   "1226": {
@@ -8924,20 +8927,24 @@ const DADOS = {
   },
   "2452": {
    "nome": "Brás Fernandes",
+   "datas": "c. 31/07/1671",
    "notas": [
+    "Casou com a Maria João a 31/07/1671, muito provavelmente. Havia na freguesia outro casal com os mesmos nomes, mas esse vivia em Sá.",
     "Da aldeia da Cancela, em São Lourenço de Asmes, hoje Ermesinde. Já tinha morrido em junho de 1709.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de São Lourenço de Asmes, 31/07/1671, Arquivo Distrital do Porto; Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
   },
   "2453": {
    "nome": "Maria João",
+   "datas": "c. 31/07/1671",
    "notas": [
+    "Na Cancela teve o Manuel, nascido a 17/10/1677, a Maria, em 1679, e outro Manuel, em 1682. Não se sabe qual dos dois Manuéis é o nosso.",
     "Da aldeia da Cancela, em São Lourenço de Asmes. Já tinha morrido em junho de 1709.",
     "Ligação muito provável: assenta no batismo de Manuel, em 1796."
    ],
-   "fonte": "Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Lourenço de Asmes, 1677, 1679 e 1682, Arquivo Distrital do Porto; Casamentos de São Lourenço de Asmes, 30/06/1709, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6e7acc4aad6e4ddb8546d25ad58d5800"
   },
   "2454": {
@@ -11531,6 +11538,26 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Nevogilde, 14/01/1618; óbitos de Nevogilde, 1648 e 1650, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/440573f6dcea4120a98d91e7b1bf6187"
+  },
+  "4906": {
+   "nome": "Bento João",
+   "datas": "c. 28/09/1631",
+   "notas": [
+    "Da aldeia da Cancela, em São Lourenço de Asmes, hoje Ermesinde. Já tinha morrido em julho de 1671.",
+    "Muito provável: é o pai da Maria João que casou em 1671."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 28/09/1631 e 31/07/1671, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/086c824af552437fa886930e6dfdc6a3"
+  },
+  "4907": {
+   "nome": "Justa António",
+   "datas": "c. 28/09/1631",
+   "notas": [
+    "Casou com o Bento em São Lourenço de Asmes, a 28/09/1631.",
+    "Muito provável: é a mãe da Maria João que casou em 1671."
+   ],
+   "fonte": "Casamentos de São Lourenço de Asmes, 28/09/1631 e 31/07/1671, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/086c824af552437fa886930e6dfdc6a3"
   },
   "5124": {
    "nome": "António Pinto",
@@ -15046,6 +15073,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Primos em quarto grau, com licença do Núncio",
+   "grau": "Documentado",
+   "texto": "Por volta de 1699, Maria Barbosa, de Bitetos, filha de Manuel Rodrigues e Paula Barbosa, casou com um parente em quarto grau. Foi preciso um breve do Núncio Apostólico. Ainda não se sabe por que lado eram primos.",
+   "fonte": "Casamentos de São Martinho de Várzea do Douro, cerca de 1699, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f81fd6a1c50b4156b7f834fc374bad16"
+  },
   {
    "titulo": "De Várzea do Douro para Rio Tinto",
    "grau": "Muito provável",
