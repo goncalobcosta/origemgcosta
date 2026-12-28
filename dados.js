@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Cristelos, Lousada: 12 pessoas novas, os pais e os avós de Gonçalo Gomes e de Catarina Pinta. Recuam até antes de 1629. Duas histórias novas.",
   "Ordem e Cristelos, Lousada: descobertas as mortes de Domingos José de Sampaio, dos sogros dele, e de Gonçalo Gomes e Catarina Pinta. Duas histórias novas.",
   "Cristelos, Lousada: os pais de André Fernandes e de Isabel Gomes Pinta, a morte dela em 1742 e duas histórias da casa da Barrada.",
   "Silvares, Lousada: datas de morte de seis antepassados do bisavô Luís, de 1747 a 1840, e duas histórias da casa da Barrada.",
@@ -549,6 +550,17 @@ const DADOS = {
    "Gonçalo (23/07/1667)",
    "Catarina (1676)",
    "Josefa (08/05/1679)"
+  ],
+  "3155": [
+   "Maria (17/01/1635)",
+   "Sebastião Pinto, estudante (27/10/1636 – 24/02/1656)"
+  ],
+  "6309": [
+   "André Gonçalves (casou a 23/03/1641 com Ângela Pinta, morreu a 27/03/1695)"
+  ],
+  "6311": [
+   "Paula Pinta (casou a 26/09/1632 com Domingos de Cáceres, tabelião; morreu a 23/06/1665)",
+   "Maria Pinta (casou a 20/11/1633)"
   ]
  },
  "pessoas": {
@@ -11924,10 +11936,11 @@ const DADOS = {
   },
   "3155": {
    "nome": "Catarina Pinta",
-   "datas": "† 16/02/1718",
+   "datas": "08/1638 † 16/02/1718",
    "notas": [
+    "Muito provável: nasceu em Madrelhe em agosto de 1638. Uma prima com o mesmo nome nasceu em abril de 1639, noutra casa. Os avós maternos eram os mesmos.",
     "Morreu em Madrelhe, com cerca de 77 anos.",
-    "Vivia no lugar de Madrelhe, em Cristelos, Lousada. É a pessoa mais antiga que se conhece neste ramo com o apelido Pinto."
+    "Vivia no lugar de Madrelhe, em Cristelos, Lousada."
    ],
    "fonte": "Óbito em Cristelos, Lousada, 16/02/1718 (óbitos de 1715 a 1765, imagem 5), Arquivo Distrital do Porto; Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; batismos de 1579–1714, imagens 61 a 69, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
@@ -15538,6 +15551,46 @@ const DADOS = {
    "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
   },
+  "6308": {
+   "nome": "Damião Gomes",
+   "datas": "† 05/06/1690",
+   "notas": [
+    "Vivia em Madrelhe, em Cristelos, Lousada. O herdeiro foi o filho, Gonçalo Gomes.",
+    "Casou a 15 de abril de 1641. Os pais eram de Vila Nova, em Casais, Lousada."
+   ],
+   "fonte": "Óbito em Cristelos, Lousada, 05/06/1690 (óbitos de 1590–1714, imagem 23); Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
+  },
+  "6309": {
+   "nome": "Maria Gonçalves",
+   "datas": "† 23/12/1678",
+   "notas": [
+    "Era do Barreiro, em Cristelos, Lousada.",
+    "Muito provável: era a mulher de Damião Gomes, e o filho Gonçalo nasceu cerca de dois anos depois do casamento. Falta o batismo dele."
+   ],
+   "fonte": "Óbito em Cristelos, Lousada, 23/12/1678 (óbitos de 1590–1714, imagem 19); Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  "6310": {
+   "nome": "Sebastião Gonçalves",
+   "datas": "† 19/08/1639",
+   "notas": [
+    "Muito provável: era de Madrelhe, em Cristelos, Lousada, o lugar onde Catarina Pinta viveu. A filha Catarina nasceu em agosto de 1638.",
+    "Casou em 1633 e morreu seis anos depois. Deixou 60 missas em testamento."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 1633 (casamentos de 1588–1714, imagem 10); Óbito em Cristelos, Lousada, 19/08/1639 (óbitos de 1590–1714, imagem 3); batismos de 1579–1714, imagem 45, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
+  },
+  "6311": {
+   "nome": "Ângela Pinta",
+   "datas": "† 13/08/1696",
+   "notas": [
+    "Muito provável: em 1660 a filha Catarina foi madrinha num batismo, em Cristelos, Lousada.",
+    "Ficou viúva em 1639 e voltou a casar a 23 de março de 1641, com André Gonçalves. O registo da morte dá-lhe cerca de 80 anos."
+   ],
+   "fonte": "Óbito em Cristelos, Lousada, 13/08/1696 (óbitos de 1590–1714, imagem 28); Casamento em Cristelos, Lousada, 23/03/1641 (casamentos de 1588–1714, imagem 12); batismos de 1579–1714, imagem 60, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
+  },
   "6408": {
    "nome": "Pedro Freire",
    "notas": [
@@ -18180,6 +18233,74 @@ const DADOS = {
    "fonte": "Batismos de Graça, 02/1596, e de Salvador, 01/1599, Lordelo, Paredes (batismos 1593–1671, imagens 8 e 14), Arquivo Distrital do Porto; Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
+  "12616": {
+   "nome": "Manuel Gomes",
+   "notas": [
+    "Vivia em Vila Nova, em Casais, Lousada."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  "12617": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Vivia em Vila Nova, em Casais, Lousada."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  "12618": {
+   "nome": "Gonçalo Gonçalves",
+   "notas": [
+    "Vivia no Barreiro, em Cristelos, Lousada."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  "12619": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "Vivia no Barreiro, em Cristelos, Lousada. Tinha o mesmo nome da filha."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  "12620": {
+   "nome": "Sebastião Gonçalves",
+   "datas": "† 03/07/1629",
+   "notas": [
+    "Vivia em Madrelhe, em Cristelos, Lousada. Tinha o mesmo nome do filho."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 1633 (casamentos de 1588–1714, imagem 10); Óbito em Cristelos, Lousada, 03/07/1629 (óbitos de 1590–1714, imagem 53), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
+  },
+  "12621": {
+   "nome": "Maria Álvares",
+   "notas": [
+    "Era viúva quando o filho casou, em 1633. Uma Maria Álvares morreu em Cristelos a 2 de abril de 1639, e é provável que seja ela."
+   ],
+   "fonte": "Casamento em Cristelos, Lousada, 1633 (casamentos de 1588–1714, imagem 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  "12622": {
+   "nome": "Pantaleão Ribeiro",
+   "datas": "† 04/01/1650",
+   "notas": [
+    "Vivia em Cristelos, Lousada. Na morte dele houve um ofício com trinta padres.",
+    "Teve pelo menos três filhas: Paula, Ângela e Maria."
+   ],
+   "fonte": "Óbito em Cristelos, Lousada, 04/01/1650 (óbitos de 1590–1714, imagem 7); Casamento em Cristelos, Lousada, 23/03/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
+  },
+  "12623": {
+   "nome": "Leonor Pinta",
+   "datas": "† 29/05/1634",
+   "notas": [
+    "Foi sepultada dentro da igreja de Cristelos, Lousada. É a pessoa mais antiga que se conhece neste ramo com o apelido Pinto."
+   ],
+   "fonte": "Óbito em Cristelos, Lousada, 29/05/1634 (óbitos de 1590–1714, imagem 55); Casamento em Cristelos, Lousada, 23/03/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
+  },
   "12816": {
    "nome": "Pero Freire",
    "notas": [
@@ -20697,6 +20818,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois casamentos em três semanas",
+   "grau": "Provado",
+   "texto": "Em Cristelos, Lousada, a viúva Ângela Pinta casou com André Gonçalves a 23 de março de 1641. Três semanas depois, a 15 de abril, casou a irmã dele, Maria, com Damião Gomes. Uns vinte anos mais tarde, o filho de Damião, Gonçalo, já estava casado com Catarina Pinta, muito provavelmente filha de Ângela.",
+   "fonte": "Casamento em Cristelos, Lousada, 23/03 e 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
+  },
+  {
+   "titulo": "O estudante a quem o abade chamou «meu sobrinho»",
+   "grau": "Provado",
+   "texto": "Sebastião Pinto era estudante e filho de Ângela Pinta e Sebastião Gonçalves, de Madrelhe, em Cristelos, Lousada. Morreu a 24 de fevereiro de 1656, com 19 anos. Foi o próprio abade, André Pinto Ribeiro, quem escreveu o registo, e tratou-o por «meu sobrinho». Vieram 35 padres ao ofício do enterro.",
+   "fonte": "Óbito em Cristelos, Lousada, 24/02/1656 (óbitos de 1590–1714, imagem 10), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
+  },
   {
    "titulo": "As sessenta missas de Custódia",
    "grau": "Provado",
