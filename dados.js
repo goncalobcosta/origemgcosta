@@ -1,6 +1,8 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: mais 5 antepassados e uma história, a do pai e do filho que casaram com duas irmãs.",
+  "Ramo do bisavô Luís: mais 7 antepassados em Rebordosa, até meados do século XVII.",
   "Ramo do bisavô Luís: mais 12 antepassados em Rebordosa e Duas Igrejas, Paredes, com os apelidos Coelho, Silva, Almeida, Rebelo e Moreira.",
   "Ramo do bisavô Adriano: em Telões, a 3/11/1590, morreram no mesmo dia João Gonçalves e Isabel Pires. Dez semanas depois as duas famílias juntaram-se em dois casamentos. Há também as mortes de Francisca Dias (1642) e de Inácia Gomes (1643).",
   "Avó Arminda: a 15 de janeiro de 1591, em Telões, Amarante, pai e filho casaram no mesmo dia com duas irmãs, e descendemos dos dois casais. São mais seis lugares na árvore, e os batismos de Maria (1604) e de Paula da Fonseca (1601).",
@@ -1260,10 +1262,11 @@ const DADOS = {
   },
   "99": {
    "nome": "Ana Joaquina Nunes",
+   "datas": "04/10/1802",
    "notas": [
     "Casou a 31 de janeiro de 1827, na Ordem, Lousada. Era do lugar da Bouça."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "Batismo na Ordem, Lousada, 06/10/1802 (batismos 1774–1811, imagem 78), Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
   },
   "100": {
@@ -2792,7 +2795,7 @@ const DADOS = {
    "notas": [
     "Era de Rebordosa, Paredes.",
     "Vivia no lugar de Fijó. Casou a 17 de junho de 1754 com um viúvo do mesmo lugar.",
-    "Os casamentos de duas netas, em 1816 e 1821, chamam-lhe Custódia Nunes. Foi engano: o casamento dela e os batismos de três netos dizem Moreira."
+    "Os casamentos de duas netas, em 1816 e 1821, chamam-lhe Custódia Nunes. Foi engano: o casamento dela e os batismos dos netos dizem Moreira, incluindo o da Ana, que casou em 1821."
    ],
    "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto; Batismos dos netos Maria, Joaquina e José na Ordem, Lousada, 1787, 1789 e 1791 (batismos 1774–1811, imagens 35, 40 e 45), Arquivo Distrital do Porto; casamento de Ana da Silva e Francisco José Ferreira, 13/12/1821, Ordem, Lousada (casamentos 1812–1843, imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/81cb2c5893674146b5df7ae443338f12"
@@ -4470,33 +4473,37 @@ const DADOS = {
   "768": {
    "nome": "João Coelho",
    "notas": [
-    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
+    "Casou a 1 de junho de 1706, em Duas Igrejas, com a irmã da madrasta."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "769": {
    "nome": "Catarina da Silva",
    "notas": [
-    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
+    "Era do lugar das Quintãs, em Duas Igrejas, e casou a 1 de junho de 1706. A irmã Sebastiana já era casada com o sogro dela."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "770": {
    "nome": "João de Almeida",
    "notas": [
-    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
+    "Casou a primeira vez a 12 de junho de 1702, com Maria Custódia Moreira, sua parente. Ficou viúvo e casou com Maria Moreira a 13 de junho de 1733, trinta e um anos depois."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "771": {
    "nome": "Maria Moreira",
    "notas": [
-    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
+    "Era do lugar de Cortegada e casou a 13 de junho de 1733 com um viúvo de Fijó."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "772": {
@@ -7218,41 +7225,47 @@ const DADOS = {
   "1536": {
    "nome": "Domingos Coelho",
    "notas": [
-    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
+    "Casou a 17 de maio de 1686, em Rebordosa. Ficou viúvo e casou de novo a 28 de abril de 1698, em Duas Igrejas, com Sebastiana de Sousa."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1537": {
    "nome": "Maria Dias",
    "notas": [
-    "Vivia no lugar de Fijó, em Rebordosa, Paredes."
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
+    "Casou a 17 de maio de 1686, em Rebordosa. Já tinha morrido em abril de 1698."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1538": {
-   "nome": "Manuel da Silva",
+   "nome": "Gonçalo de Sousa",
    "notas": [
+    "Já tinha morrido em abril de 1698. O casamento do neto, em 1754, chama-lhe Manuel da Silva, mas os casamentos das duas filhas, em 1698 e 1706, dizem Gonçalo de Sousa.",
     "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1539": {
    "nome": "Maria Manuel",
    "notas": [
+    "Já tinha morrido em abril de 1698.",
     "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1540": {
    "nome": "Cosme Rebelo",
    "notas": [
-    "Era de Rebordosa, Paredes."
+    "Vivia no lugar de Fijó, em Rebordosa, Paredes.",
+    "Sabia escrever: assinou como testemunha num casamento, em setembro de 1694.",
+    "Teve pelo menos mais três filhas que casaram em Rebordosa: Maria em 1710, Josefa em 1718 e Joana em 1725."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João de Almeida e Maria Custódia Moreira, Rebordosa, 12/06/1702 (casamentos 1678–1743, imagem 30), Arquivo Distrital do Porto; casamentos de Rebordosa de 1694, 1710, 1718 e 1725 (casamentos 1678–1743, imagens 19, 43, 54 e 63), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1541": {
@@ -7266,17 +7279,19 @@ const DADOS = {
   "1542": {
    "nome": "Manuel Moreira",
    "notas": [
+    "Chamavam-lhe Manuel Moreira Ivo, porque era filho de Ivo Moreira. Casou em janeiro de 1701.",
     "Vivia no lugar de Cortegada, em Rebordosa, Paredes."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1543": {
-   "nome": "Maria Gaspar",
+   "nome": "Isabel João",
    "notas": [
+    "Casou em janeiro de 1701. No casamento da filha, em 1733, chamam-lhe Isabel Gaspar, porque o pai era Domingos Gaspar. No da neta, em 1754, trocaram o nome para Maria.",
     "Vivia no lugar de Cortegada, em Rebordosa, Paredes."
    ],
-   "fonte": "Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto; Casamento de João de Almeida e Maria Moreira, Rebordosa, 13/06/1733 (casamentos 1678–1743, imagem 76), Arquivo Distrital do Porto; Casamento de Manuel Coelho da Silva e Custódia Moreira, Rebordosa, 17/06/1754 (casamentos 1744–1774, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a477f07233ba459abadc70d2a7e7e565"
   },
   "1568": {
@@ -11008,6 +11023,73 @@ const DADOS = {
    "fonte": "Batismos de Leça do Balio, 1692, 5 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1727, 22 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
+  "3072": {
+   "nome": "Domingos Coelho",
+   "notas": [
+    "Era de Rebordosa, Paredes. O filho tem o mesmo nome."
+   ],
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
+  "3073": {
+   "nome": "Maria João",
+   "notas": [
+    "Era de Rebordosa, Paredes. Já tinha morrido em maio de 1686."
+   ],
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
+  "3074": {
+   "nome": "Sebastião Dias",
+   "notas": [
+    "Era de Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
+  "3075": {
+   "nome": "Senhorinha Martins",
+   "notas": [
+    "Era de Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de Domingos Coelho e Maria Dias, Rebordosa, 17/05/1686 (casamentos 1678–1743, imagem 11), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
+  "3084": {
+   "nome": "Ivo Moreira",
+   "notas": [
+    "Vivia no lugar de Cortegada, em Rebordosa, Paredes.",
+    "O filho Manuel ficou conhecido por Manuel Moreira Ivo.",
+    "Casou em maio de 1673. Os pais dele não eram casados."
+   ],
+   "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto; Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
+  "3085": {
+   "nome": "Catarina João",
+   "notas": [
+    "Casou em maio de 1673, em Rebordosa. Os pais já tinham morrido.",
+    "Muito provável: não encontrei outro Ivo Moreira em Rebordosa, mas o casamento do filho não diz o nome da mãe."
+   ],
+   "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "3086": {
+   "nome": "Domingos Gaspar",
+   "notas": [
+    "Era de Rebordosa, Paredes."
+   ],
+   "fonte": "Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
+  "3087": {
+   "nome": "Isabel João",
+   "notas": [
+    "Era de Rebordosa, Paredes. A filha tinha o mesmo nome."
+   ],
+   "fonte": "Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
   "3164": {
    "nome": "Francisco Soares",
    "notas": [
@@ -14241,6 +14323,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
+  },
+  "6168": {
+   "nome": "Sebastião Dias",
+   "notas": [
+    "Era de Santa Marinha de Astromil, Paredes. Não era casado com a mãe do filho Ivo.",
+    "Muito provável: não encontrei outro Ivo Moreira em Rebordosa, mas o casamento do filho não diz o nome da mãe."
+   ],
+   "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "6169": {
+   "nome": "Antónia",
+   "notas": [
+    "Vivia na Mouta, em Rebordosa, Paredes. Era solteira. O registo não diz o apelido dela.",
+    "Muito provável: não encontrei outro Ivo Moreira em Rebordosa, mas o casamento do filho não diz o nome da mãe."
+   ],
+   "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "6170": {
+   "nome": "Domingos João",
+   "notas": [
+    "Era do Azevido, em Rebordosa, Paredes. Já tinha morrido em maio de 1673.",
+    "Muito provável: não encontrei outro Ivo Moreira em Rebordosa, mas o casamento do filho não diz o nome da mãe."
+   ],
+   "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
+  },
+  "6171": {
+   "nome": "Antónia Dias",
+   "notas": [
+    "Era do Azevido, em Rebordosa, Paredes. Já tinha morrido em maio de 1673.",
+    "Muito provável: não encontrei outro Ivo Moreira em Rebordosa, mas o casamento do filho não diz o nome da mãe."
+   ],
+   "fonte": "Casamento de Ivo Moreira e Catarina João, Rebordosa, maio de 1673 (casamentos 1587–1679, imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73a2fd2a811a4f21b8b673c70a771dda"
   },
   "6408": {
    "nome": "Pedro Freire",
@@ -18913,6 +19031,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Pai e filho casaram com duas irmãs",
+   "grau": "Provado",
+   "texto": "Domingos Coelho, de Fijó, ficou viúvo de Maria Dias. Em 1698 casou com Sebastiana de Sousa, das Quintãs. Oito anos depois, o filho João casou com Catarina da Silva, irmã de Sebastiana. Catarina passou a ser nora da própria irmã, e João ficou cunhado do pai.",
+   "fonte": "Casamento de Domingos Coelho e Sebastiana de Sousa, Duas Igrejas, Paredes, 28/04/1698 (casamentos 1685–1742, imagem 9), Arquivo Distrital do Porto; Casamento de João Coelho e Catarina da Silva, Duas Igrejas, Paredes, 01/06/1706 (casamentos 1685–1742, imagem 14), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/bd5f8c35f5a5471193d7b86533939f5b"
+  },
+  {
+   "titulo": "Manuel Moreira Ivo, o filho do Ivo",
+   "grau": "Provado",
+   "texto": "Em 1733 e em 1754 o padre de Rebordosa acrescentou «Ivo» ao nome de Manuel Moreira. O casamento dele, em 1701, explica porquê: era filho de Ivo Moreira, de Cortegada. O nome do pai ficou-lhe agarrado como alcunha.",
+   "fonte": "Casamento de Manuel Moreira e Isabel João, Rebordosa, janeiro de 1701 (casamentos 1678–1743, imagem 29), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/e4ea1126ca094283b359850cdf619d89"
+  },
   {
    "titulo": "O engano do padre que escondeu doze antepassados",
    "grau": "Provado",
