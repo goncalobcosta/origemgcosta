@@ -1377,10 +1377,12 @@ const DADOS = {
   },
   "129": {
    "nome": "Maria Teresa",
+   "datas": "n. 13/03/1785",
    "notas": [
+    "Muito provável: nasceu a 13/03/1785, em Amorim. O registo dá os mesmos avós do casamento dos pais, em 1780.",
     "De Amorim, Póvoa de Varzim."
    ],
-   "fonte": "batismo de António, 1815, Beiriz (imagem 69)",
+   "fonte": "Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "130": {
@@ -3214,17 +3216,18 @@ const DADOS = {
   "516": {
    "nome": "Miguel Gonçalves",
    "notas": [
+    "Em 1781 vivia em Cadilhe, no sítio da Fontainha. Foi avô de Manuel (1781), José (1783) e Maria (1785).",
     "Do lugar de Amorim, na Póvoa de Varzim.",
-    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+    "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "517": {
    "nome": "Maria Antónia",
    "notas": [
     "Do lugar de Amorim, na Póvoa de Varzim.",
-    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+    "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
    "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
@@ -3232,17 +3235,18 @@ const DADOS = {
   "518": {
    "nome": "Manuel João Furtado",
    "notas": [
+    "Em 1781 vivia em Mandim e foi padrinho do neto Manuel. Assinou o registo.",
     "Do lugar de Travassos, em Amorim.",
-    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+    "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 6/05/1781, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "519": {
    "nome": "Petronila Martins",
    "notas": [
     "Do lugar de Travassos, em Amorim.",
-    "Muito provável, mas não certo: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este é o que era do lugar de Amorim, como diz o batismo do neto em 1815."
+    "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
    "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
