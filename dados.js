@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais quatro casamentos em Terroso e Rio Mau. O mais antigo é de 5 de novembro de 1584.",
   "Ramo do bisavô Joaquim: mais três casamentos de Beiriz, de 1656, 1658 e 1683, e um casal de Terroso que entra na árvore por dois filhos.",
   "Ramo do bisavô Joaquim: os Azevedo de Terroso recuam até 1598, com o casamento de André João, de Bagunte, com Maria Álvares, de Sejães.",
   "Ramo do bisavô Joaquim: descobri de onde vem o apelido Azevedo, em Terroso. Vem de Isabel de Azevedo, que casou em 1630. Mais seis antepassados.",
@@ -12506,18 +12507,20 @@ const DADOS = {
   },
   "4188": {
    "nome": "Manuel Álvares",
+   "datas": "bat. 26/11/1634; c. 07/10/1657",
    "notas": [
     "Do lugar de Paranho, em Terroso."
    ],
-   "fonte": "Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 26/11/1634 (imagem 25); Casamentos de Terroso, 07/10/1657 (imagem 20); Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4189": {
    "nome": "Catarina Francisca",
+   "datas": "bat. 10/08/1632; c. 07/10/1657",
    "notas": [
-    "Do lugar de Paranho, em Terroso."
+    "Nasceu no lugar das Pouças, em Terroso, e foi viver para Paranho."
    ],
-   "fonte": "Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 10/08/1632 (imagem 23); Casamentos de Terroso, 07/10/1657 (imagem 20); Casamentos de Beiriz, 11/06/1679 (imagem 10); Batismos de Terroso, 12/09/1660 (imagem 56), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4190": {
@@ -12645,24 +12648,24 @@ const DADOS = {
   },
   "4292": {
    "nome": "Domingos Gonçalves",
-   "datas": "c. 27/04/1653",
+   "datas": "bat. 09/06/1630; c. 27/04/1653",
    "notas": [
     "Casaram em Terroso a 27/04/1653. No mesmo dia, o irmão dele, Manuel, casou com a irmã dela, Domingas.",
     "Vivia no lugar de Chamozinhos, em Terroso.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 09/06/1630 (imagem 22); Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4293": {
    "nome": "Isabel Martins",
-   "datas": "c. 27/04/1653",
+   "datas": "bat. 20/10/1630; c. 27/04/1653",
    "notas": [
     "Casaram em Terroso a 27/04/1653. No mesmo dia, o irmão dele, Manuel, casou com a irmã dela, Domingas.",
     "Vivia no lugar de Chamozinhos, em Terroso.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Terroso, 20/10/1630 (imagem 22); Casamentos de Terroso, 27/04/1653 (imagem 17); Casamentos de Terroso, 22/11/1693 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "4294": {
@@ -14753,6 +14756,43 @@ const DADOS = {
    "fonte": "Casamentos de Beiriz, 03/05/1658 (imagens 3 e 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
+  "8376": {
+   "nome": "Manuel Álvares",
+   "datas": "c. 07/11/1629",
+   "notas": [
+    "Do lugar de Paranho, em Terroso. O filho tinha o mesmo nome.",
+    "No mesmo dia, Tomé Álvares, também de Paranho, casou com a irmã da noiva."
+   ],
+   "fonte": "Casamentos de Terroso, 07/11/1629 (imagem 8); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8377": {
+   "nome": "Maria Fernandes",
+   "datas": "c. 07/11/1629",
+   "notas": [
+    "Era do lugar do Vilar, em Terroso, e foi viver para Paranho."
+   ],
+   "fonte": "Casamentos de Terroso, 07/11/1629 (imagem 8); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8378": {
+   "nome": "Francisco Enes",
+   "datas": "c. 22/12/1620",
+   "notas": [
+    "Viveu no lugar das Pouças, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8379": {
+   "nome": "Catarina Martins",
+   "datas": "c. 22/12/1620",
+   "notas": [
+    "Do lugar das Pouças, em Terroso. O pai já tinha morrido quando ela casou."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
   "8380": {
    "nome": "Pedro Gonçalves",
    "notas": [
@@ -16374,19 +16414,22 @@ const DADOS = {
   },
   "16720": {
    "nome": "Pedro Martins",
-   "datas": "† antes de 15/10/1630",
+   "datas": "c. 05/11/1584; † antes de 15/10/1630",
    "notas": [
-    "De São Cristóvão de Rio Mau, em Vila do Conde."
+    "Era de Terroso, filho de mãe solteira, e casou em Rio Mau, terra da mulher.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
    ],
-   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16721": {
    "nome": "Maria Pires",
+   "datas": "c. 05/11/1584",
    "notas": [
-    "De São Cristóvão de Rio Mau, em Vila do Conde."
+    "De São Cristóvão de Rio Mau, em Vila do Conde. Em julho de 1611 casou ali a filha Isabel.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
    ],
-   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2) e 25/07/1611 (imagem 17); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16722": {
@@ -16409,21 +16452,24 @@ const DADOS = {
   },
   "16744": {
    "nome": "Pedro Martins",
-   "datas": "† antes de 15/10/1630",
+   "datas": "c. 05/11/1584; † antes de 15/10/1630",
    "notas": [
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
-    "De São Cristóvão de Rio Mau, em Vila do Conde."
+    "Era de Terroso, filho de mãe solteira, e casou em Rio Mau, terra da mulher.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
    ],
-   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16745": {
    "nome": "Maria Pires",
+   "datas": "c. 05/11/1584",
    "notas": [
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
-    "De São Cristóvão de Rio Mau, em Vila do Conde."
+    "De São Cristóvão de Rio Mau, em Vila do Conde. Em julho de 1611 casou ali a filha Isabel.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
    ],
-   "fonte": "Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2) e 25/07/1611 (imagem 17); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16746": {
@@ -16444,6 +16490,55 @@ const DADOS = {
     "Do lugar de Sejães, em Terroso."
    ],
    "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16754": {
+   "nome": "Pedro Enes",
+   "notas": [
+    "Do lugar do Vilar, em Terroso. Casou duas filhas no mesmo dia, a 7/11/1629."
+   ],
+   "fonte": "Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16755": {
+   "nome": "Beatriz Fernandes",
+   "notas": [
+    "Do lugar do Vilar, em Terroso. O padre escreve «Briatis»."
+   ],
+   "fonte": "Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16756": {
+   "nome": "Gonçalo Enes",
+   "notas": [
+    "De Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16757": {
+   "nome": "Maria Gonçalves",
+   "notas": [
+    "De Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16758": {
+   "nome": "João Gonçalves",
+   "datas": "† antes de 22/12/1620",
+   "notas": [
+    "Do lugar das Pouças, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16759": {
+   "nome": "Isabel Martins",
+   "notas": [
+    "Do lugar das Pouças, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16858": {
@@ -17140,6 +17235,33 @@ const DADOS = {
    "fonte": "óbito de Inês Gomes, 6/07/1645, Telões, Amarante (óbitos de 1616 a 1658, imagem 44), Arquivo Distrital do Porto; casamento de André Fernandes e Paula da Fonseca, 3/08/1639, Telões, Amarante (casamentos de 1622 a 1669, imagem 22), Arquivo Distrital do Porto; casamento do filho António da Fonseca, 19/01/1647, Telões, Amarante (imagem 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
+  "33441": {
+   "nome": "Cecília Vaz",
+   "notas": [
+    "Mulher solteira, de Terroso. Teve o filho Pedro, que casou em Rio Mau em 1584. O pai não vem indicado.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
+   ],
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
+  },
+  "33442": {
+   "nome": "João Pires",
+   "notas": [
+    "De Rio Mau, em Vila do Conde.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
+   ],
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
+  },
+  "33443": {
+   "nome": "Maria Pires",
+   "notas": [
+    "De Rio Mau, em Vila do Conde. A filha tinha o mesmo nome.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
+   ],
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
+  },
   "33446": {
    "nome": "Domingos Gonçalves",
    "notas": [
@@ -17157,6 +17279,36 @@ const DADOS = {
    ],
    "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
+  },
+  "33489": {
+   "nome": "Cecília Vaz",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "Mulher solteira, de Terroso. Teve o filho Pedro, que casou em Rio Mau em 1584. O pai não vem indicado.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
+   ],
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
+  },
+  "33490": {
+   "nome": "João Pires",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "De Rio Mau, em Vila do Conde.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
+   ],
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
+  },
+  "33491": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
+    "De Rio Mau, em Vila do Conde. A filha tinha o mesmo nome.",
+    "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
+   ],
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
   },
   "33494": {
    "nome": "Domingos Gonçalves",
@@ -17568,6 +17720,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Duas irmãs do Vilar no mesmo dia",
+   "grau": "Provado",
+   "texto": "A 7/11/1629, em Terroso, Manuel Álvares casou com Maria Fernandes e Tomé Álvares casou com a irmã dela, Isabel. Os dois noivos eram do lugar de Paranho. O padre enganou-se no pai da segunda noiva e corrigiu na própria frase.",
+   "fonte": "Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  {
+   "titulo": "Pedro, filho de Cecília Vaz, solteira",
+   "grau": "Muito provável",
+   "texto": "A 5/11/1584, Pedro Martins casou em Rio Mau com Maria Pires. O padre escreveu que era «filho de Cecília Vaz, solteira», de Terroso, e não disse quem era o pai. Quarenta e seis anos depois, o filho João casou em Terroso, a terra da avó.",
+   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
+  },
   {
    "titulo": "Casaram dois Azevedos, e eram primos",
    "grau": "Provado",
