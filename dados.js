@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Irmãos da bisavó Adelina: António, Albertino e Isolina morreram em bebés. Está nas histórias.",
   "Quatro histórias novas dos trisavós: sessenta anos casados, seis gerações no Outeirinho, só no registo civil e noiva aos 17 anos.",
   "Começaram as histórias geração a geração. Quatro novas dos bisavós: Pedro e Fernanda, Adelina, Luís e Emília, e Maria Amélia.",
   "Ramo do bisavô Luís: mais uma geração em Carvalhosa, com o casamento de Gonçalo Francisco e Marta Gonçalves, a 10 de maio de 1625.",
@@ -445,10 +446,10 @@ const DADOS = {
    "Margarida (15/11/1890)",
    "Joaquim (25/02/1892)",
    "Leopoldina (06/05/1893)",
-   "António (01/09/1894)",
+   "António (01/09/1894 a 11/12/1894)",
    "Rosa (13/10/1895)",
-   "Isolina (01/07/1897)",
-   "Albertino (05/07/1898)",
+   "Isolina (01/07/1897 a 25/09/1898)",
+   "Albertino (05/07/1898 a 31/08/1898)",
    "António (05/10/1899)",
    "Arminda (20/09/1901), ligada à família do Miro"
   ],
@@ -19359,6 +19360,13 @@ const DADOS = {
  ],
  "historias": [
   {
+   "titulo": "Vinte e cinco dias em 1898",
+   "grau": "Provado",
+   "texto": "Antes de Adelina nascer, os pais perderam dois filhos quase seguidos, na casa n.º 27 do Telheiro. Albertino, que tinha nascido em julho, morreu a 31 de agosto de 1898. Isolina, com um ano, morreu a 25 de setembro. Já tinham perdido António em 1894. Os registos não dizem de que morreram.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1894 (n.º 75) e 1898 (n.os 51 e 62), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7bc28b3918d14ca08e70692650290088"
+  },
+  {
    "titulo": "Sessenta anos casados",
    "grau": "Provado",
    "texto": "Manuel Gonçalves da Costa, pedreiro, e Polónia Ferreira, jornaleira, casaram em Paranhos a 23 de maio de 1896. Ela morreu a 9 de janeiro de 1957, depois de 60 anos de casamento. Ele morreu em fevereiro de 1958, treze meses depois. Tinha 87 anos.",
@@ -19394,7 +19402,7 @@ const DADOS = {
   {
    "titulo": "Catorze filhos em vinte anos",
    "grau": "Provado",
-   "texto": "A bisavó Adelina cresceu numa casa cheia. A mãe, Ana, lavadeira no Telheiro, teve pelo menos catorze filhos: o primeiro, Domingos, em abril de 1883, e Adelina em janeiro de 1903. Dois rapazes chamaram-se António, um de 1894 e outro de 1899. Costumava repetir-se o nome quando o primeiro morria em pequeno, mas falta confirmar.",
+   "texto": "A bisavó Adelina cresceu numa casa cheia. A mãe, Ana, lavadeira no Telheiro, teve pelo menos catorze filhos: o primeiro, Domingos, em abril de 1883, e Adelina em janeiro de 1903. Dois rapazes chamaram-se António. O primeiro nasceu em setembro de 1894 e morreu com três meses. O segundo, de 1899, ficou com o mesmo nome.",
    "fonte": "batismos de São Mamede de Infesta, 1883 a 1903, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/79f01fb8a6be424897dc05546ac8fcd8"
   },
