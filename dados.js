@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Avó Maria: as mortes de cinco antepassados de Leça do Balio, entre 1796 e 1831, e quatro histórias novas: a morte repentina no campo, os cinco filhos perdidos, o filho que foi para o Brasil e os 34 mortos de 1809.",
   "Leça do Balio: 25 mortes de 1700 a 1788 e quatro histórias novas, entre elas a de José de Sousa, morto por ladrões em casa em 1778.",
   "Ramo da Adelina: as mortes de mais 31 antepassados em São Mamede de Infesta, entre 1681 e 1761, e quatro histórias: um soldado morto na fronteira, dois irmãos perdidos no caminho do Brasil, um funeral decidido por sentença e um homem que morreu na Beira.",
   "Ramo do Joaquim: mais 21 óbitos em Beiriz, de 1630 a 1705, e quatro histórias. O primeiro «Cascão» morreu em Lisboa.",
@@ -1890,19 +1891,21 @@ const DADOS = {
   "172": {
    "nome": "Joaquim dos Santos",
    "notas": [
+    "Vivia no Araújo, em Leça do Balio. Três filhos morreram pequenos: João em 1831, outro João em 1833 e Joaquim em 1835.",
     "Casou com a Joaquina em Leça do Balio, a 26/02/1829.",
     "Natural de Custóias, Matosinhos."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 31/08/1831, 1/06/1833 e 14/08/1835 (imagens 118, 127 e 138), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
   },
   "173": {
    "nome": "Joaquina de Sousa",
    "notas": [
+    "O registo da morte de um filho, em 1831, chama-lhe Joaquina de Sousa Seabra. Perdeu três filhos pequenos entre 1831 e 1835.",
     "Vivia no lugar de Araújo, em Leça do Balio, quando casou, a 26/02/1829.",
     "Natural de Leça do Balio, Matosinhos."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 31/08/1831, 1/06/1833 e 14/08/1835 (imagens 118, 127 e 138), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1829, 26 de fevereiro, Arquivo Distrital do Porto; Batismos de Leça da Palmeira, 1856, 11 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4b8049441f614f9ab739ed12be82f593"
   },
   "174": {
@@ -2658,10 +2661,11 @@ const DADOS = {
   "303": {
    "nome": "Antónia Maria da Silva",
    "notas": [
+    "Ainda vivia em agosto de 1792. Nessa altura já não havia notícias do filho José, que tinha ido para o Brasil, há mais de vinte anos.",
     "Perdeu os dois maridos: Estêvão morreu a 13/09/1754 e José foi morto por ladrões a 9/09/1778.",
     "De Leça do Balio. Vivia no lugar da Arroteia. Casou duas vezes: a 17 de fevereiro de 1740 com Estêvão da Silva, pai de Maria e de Teresa, e em fevereiro de 1756, já viúva, com José de Sousa, pai de Josefa."
    ],
-   "fonte": "Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 9/06/1770 (imagem 21), 10/02/1777 (imagem 41) e 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 28/08/1792 (imagem 16), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 17/02/1740 (imagem 5); Casamentos de Leça do Balio, fevereiro de 1756 (imagem 40), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 9/06/1770 (imagem 21), 10/02/1777 (imagem 41) e 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "304": {
@@ -2873,20 +2877,24 @@ const DADOS = {
   },
   "346": {
    "nome": "José de Seabra",
+   "datas": "† 18/02/1831",
    "notas": [
+    "Morreu de repente no Campo do Muro, já viúvo, e o juiz do couto mandou levantar um auto. Chamavam-lhe José de Seabra da Cruz.",
     "Casou com a Custódia em Leça do Balio, em novembro de 1793. Em 1829 aparece como José Seabra da Cruz.",
     "Natural de Leça do Balio, Matosinhos. Já tinha morrido em 1855."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 18/02/1831 (imagem 116 e 117), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
   },
   "347": {
    "nome": "Custódia de Sousa",
+   "datas": "† 14/12/1828",
    "notas": [
+    "Morreu no Araújo e deixou testamento. O testamenteiro foi o marido. Perdeu cinco filhos pequenos entre dezembro de 1807 e julho de 1810.",
     "Era do lugar de Araújo, em Leça do Balio. Casou em novembro de 1793.",
     "Natural de Leça do Balio, Matosinhos. Já tinha morrido em 1855."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 14/12/1828 (imagem 108), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto; Casamentos de Leça da Palmeira, 1855, 29 de maio, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/87023203dcf04bf3b8eada22138602de"
   },
   "348": {
@@ -4648,29 +4656,35 @@ const DADOS = {
   },
   "693": {
    "nome": "Leonarda de Sousa",
+   "datas": "† 10/10/1814",
    "notas": [
+    "Morreu viúva, em Requarém de Baixo. O testamento deixou 350 missas por ela e outras 50 pelo marido, pelos pais e por dois tios, Manuel de Sousa e o padre João de Sousa. Deixou também esmolas aos pobres.",
     "Era do lugar de Araújo quando casou, a 20/06/1757, com um parente.",
     "Vivia em Requarém de Baixo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1757, 20 de junho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 10/10/1814 (imagem 60), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1757, 20 de junho, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "694": {
    "nome": "Bernardo de Sousa",
+   "datas": "† 21/02/1796",
    "notas": [
+    "Deixou testamento. Pediu para ser enterrado com o hábito de São Francisco e três ofícios de dez padres cada um. O testamenteiro foi o filho António de Sousa, de Moreira.",
     "Casou com a Margarida em Leça do Balio, a 12/02/1749.",
     "Vivia no lugar da Rua do Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1749, 12 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 21/02/1796 (imagem 26), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1749, 12 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "695": {
    "nome": "Margarida Duarte",
+   "datas": "† 4/10/1813",
    "notas": [
+    "Morreu viúva e deixou testamento. O testamenteiro foi o genro, José de Seabra.",
     "Era do lugar de Araújo quando casou, a 12/02/1749.",
     "Vivia no lugar da Rua do Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1749, 12 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 4/10/1813 (imagem 55), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1749, 12 de fevereiro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1793, novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ecf6469619ae40d495c39722cce47dd3"
   },
   "768": {
@@ -20100,6 +20114,34 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Os 34 mortos de Leça do Balio",
+   "grau": "Documentado",
+   "texto": "Entre 27 e 29 de março de 1809, até os franceses entrarem no Porto, morreram 34 pessoas de Leça do Balio. O padre fez a lista, lugar por lugar: homens, mulheres e crianças, enterrados «em vários sítios». Nenhum é antepassado conhecido, mas três eram do Araújo, onde viviam José de Seabra, Custódia de Sousa e a mãe dela, Margarida.",
+   "fonte": "Óbitos de Leça do Balio, 27 a 29/03/1809 (imagens 36 e 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a42dd713961144698899f79f83253118"
+  },
+  {
+   "titulo": "O filho que foi para o Brasil",
+   "grau": "Documentado",
+   "texto": "José, filho de Antónia da Silva, da Arroteia, em Leça do Balio, foi para o Brasil e nunca mais se soube dele. Passados mais de vinte anos sem notícias, a mãe levantou do cofre a herança que ele tinha recebido do pai. Em 1792, o padre exigiu que ela pagasse as missas por alma do filho, como se fazia com os mortos. Antónia é antepassada do avô Manuel.",
+   "fonte": "Óbitos de Leça do Balio, 28/08/1792 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/acd92d0838b043328041586ce26e5952"
+  },
+  {
+   "titulo": "Cinco filhos em menos de três anos",
+   "grau": "Documentado",
+   "texto": "José de Seabra e Custódia de Sousa, do Araújo, perderam cinco rapazes pequenos: José em dezembro de 1807, Joaquim em outubro de 1808, os gémeos Joaquim e José no mesmo dia, a 5 de agosto de 1809, e mais um Joaquim em julho de 1810. A filha Joaquina sobreviveu, e é dela que vem a avó Maria.",
+   "fonte": "Óbitos de Leça do Balio, 10/12/1807, 16/10/1808, 5/08/1809 e 29/07/1810 (imagens 31, 34, 41 e 45), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a42dd713961144698899f79f83253118"
+  },
+  {
+   "titulo": "Morreu de repente no campo",
+   "grau": "Documentado",
+   "texto": "José de Seabra da Cruz, do Araújo, em Leça do Balio, antepassado da avó Maria, morreu de repente a 18 de fevereiro de 1831, no Campo do Muro. O padre escreveu «segundo me disseram», e o juiz do couto fez um auto. Era viúvo de Custódia de Sousa há pouco mais de dois anos.",
+   "fonte": "Óbitos de Leça do Balio, 14/12/1828 e 18/02/1831 (imagens 108, 116 e 117), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a42dd713961144698899f79f83253118"
+  },
   {
    "titulo": "Morto por ladrões, em casa",
    "grau": "Provado",
