@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Descobertas as mortes de duas irmãs bebés da bisavó Adelina e de um tio pedreiro. Seis histórias novas dos trisavós e tetravós.",
   "Encontradas as mortes das duas avós da bisavó Adelina: Rosa, em 1900, e Felizarda, em 1906.",
   "Quatro histórias novas de tetravós: a tropa, o padrinho viúvo, o casamento aos 38 e o jornaleiro que passou a carpinteiro.",
   "Irmãos da bisavó Adelina: António, Albertino e Isolina morreram em bebés. Está nas histórias.",
@@ -445,9 +446,9 @@ const DADOS = {
    "José (02/12/1884)",
    "Albertina (17/12/1887)",
    "Olívia (05/07/1889)",
-   "Margarida (15/11/1890)",
+   "Margarida (15/11/1890 a 30/09/1891)",
    "Joaquim (25/02/1892)",
-   "Leopoldina (06/05/1893)",
+   "Leopoldina (06/05/1893 a 11/10/1893)",
    "António (01/09/1894 a 11/12/1894)",
    "Rosa (13/10/1895)",
    "Isolina (01/07/1897 a 25/09/1898)",
@@ -660,7 +661,7 @@ const DADOS = {
    "notas": [
     "Nasceu à uma da manhã, no Telheiro, e foi batizada a 7 de dezembro de 1862. Morreu em Infesta aos 74 anos: a data está escrita na margem do batismo.",
     "Lavadeira, do Telheiro, em São Mamede de Infesta. Casou aos 19 anos.",
-    "Teve pelo menos 14 filhos em 20 anos."
+    "Teve pelo menos 14 filhos em 20 anos. Cinco morreram bebés."
    ],
    "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
@@ -853,6 +854,7 @@ const DADOS = {
   "38": {
    "nome": "José Ferreira dos Santos",
    "notas": [
+    "O filho José, também pedreiro, morreu no Telheiro a 13 de julho de 1894, com 32 anos.",
     "Casou a 30 de setembro de 1860, em Paranhos, com 22 anos. Assinou com uma cruz.",
     "Casou com Rosa em Paranhos, no Porto, antes de dezembro de 1862.",
     "Pedreiro, de Paranhos. Em 1903 já era viúvo e foi padrinho da neta Adelina."
@@ -19363,6 +19365,48 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Cinco bebés em sete anos",
+   "grau": "Provado",
+   "texto": "Ana e Domingos, os pais da bisavó Adelina, tiveram pelo menos 14 filhos. Cinco morreram bebés em sete anos, todos no Telheiro: Margarida (1891, dez meses), Leopoldina (1893, cinco meses), António (1894, três meses), Albertino e Isolina (1898). Adelina, a última que se conhece, nasceu em 1903.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1891 (n.º 78), 1893 (n.º 61), 1894 e 1898, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/289e67abfa604979a126188038d92fdf"
+  },
+  {
+   "titulo": "O tio pedreiro e a filha Margarida",
+   "grau": "Provado",
+   "texto": "José Ferreira dos Santos tinha o nome e o ofício do pai: pedreiro. Era irmão de Ana, a mãe da bisavó Adelina. Morreu no Telheiro a 13 de julho de 1894, com 32 anos, casado com Rosa Joaquina Pedra e com filhos. Um mês depois, a 13 de agosto, morreu a filha Margarida, de sete meses.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1894, n.os 34 e 49, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/530def72feea4a6a8684e61af104e41b"
+  },
+  {
+   "titulo": "Pedreiros que sabiam assinar",
+   "grau": "Provado",
+   "texto": "Custódio Gonçalves da Costa, pedreiro de Beiriz, assinou o nome quando casou, em 1869. O filho Manuel, também pedreiro, assinou em 1896. No outro lado da família do avô Manuel, José Ferreira dos Santos, pedreiro de Paranhos, tinha assinado com uma cruz em 1860.",
+   "fonte": "Casamentos de Beiriz, 1869, e de Paranhos, 1860 e 1896, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9a5308c613df457c86d36acf1b0db1d2"
+  },
+  {
+   "titulo": "De criado de servir a caseiro",
+   "grau": "Documentado",
+   "texto": "António Leite, conhecido por «Tibúrcio», era criado de servir quando casou, em 1868. Um ano depois era jornaleiro e em 1890 já era caseiro: cultivava terras de outros. Nesse ano, o filho António casou com Maria Moreira de Carvalho, de 19 anos, que precisou da autorização do pai. Também foram caseiros, na Paradela, em Fervença, onde nasceu Emília, a mãe do bisavô Adriano.",
+   "fonte": "Casamento de 1868 e batismo de 1869, Fervença, Arquivo de Braga; casamento de 2/11/1890, Telões, Arquivo Distrital do Porto",
+   "url": "https://pesquisa.adb.uminho.pt/descriptions/1013276"
+  },
+  {
+   "titulo": "Uma família de Novelhe",
+   "grau": "Documentado",
+   "texto": "Custódio Nunes de Oliveira já era de Novelhe, em Penafiel, quando os franceses o mataram, em 1809. António Coelho de Oliveira nasceu no mesmo lugar em 1851 e ficou lá, já proprietário, com Emília Gomes Pacheco, de Beire. A filha Cândida nasceu em Novelhe em 1890, mais de 80 anos depois da morte de Custódio.",
+   "fonte": "Batismos de Santiago de Subarrifana, 1851 e 1890, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/73cdc30c285a420abee3fdff1fb500ff"
+  },
+  {
+   "titulo": "Um padre, uma freira e um padrinho subdiácono",
+   "grau": "Documentado",
+   "texto": "Joaquina de Jesus nasceu em Caíde de Rei em 1862. O padrinho foi um primo, Baltasar José de Sousa, que era subdiácono, um passo antes de ser padre. Joaquina casou com António Cardoso da Cunha Moniz, lavrador da Infesta, em Aveleda, e tiveram pelo menos nove filhos. Um, Abílio, foi padre no Bonfim, no Porto. Outra, Inácia, foi freira.",
+   "fonte": "Batismo de Joaquina, 1862, Caíde de Rei, Arquivo Distrital do Porto; folhas da família Cardoso",
+   "url": "https://digitarq.arquivos.pt/documentDetails/536a7a9d4be141cf94da238390a7fb68"
+  },
   {
    "titulo": "A casa n.º 27 do Telheiro",
    "grau": "Provado",
