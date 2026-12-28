@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Retirámos a pista de que a mãe da Fernanda seria de Leça do Balio: essa Maria Rosa casou em 1926 com outro homem. Continuamos à procura.",
   "Fernanda e Maria Amélia: duas pistas para as mães delas, ainda por provar.",
   "Vandoma, Paredes: o testamento do padre Manuel de Almeida, irmão de Joana de Almeida, com regras para cinco missas por ano.",
   "Rebordosa, Paredes: encontrados os nascimentos de quatro antepassados e três histórias novas, entre elas a do padre que casou as irmãs.",
@@ -20741,13 +20742,6 @@ const DADOS = {
   }
  },
  "pistas": [
-  {
-   "titulo": "A mãe da Fernanda pode ser de Leça do Balio",
-   "grau": "Por provar",
-   "texto": "Procuramos Maria Rosa Martins dos Santos. A 23 de fevereiro de 1899 nasceu uma Maria Rosa na Agrela, em Leça do Balio, filha de Joaquim dos Santos Calvário e de Margarida dos Santos Bela, que casaram em 1889. O avô materno era José Martins, de Ramalde, por isso o nome encaixa. Mas ainda nada a liga a Manuel António nem à Fernanda.",
-   "fonte": "Batismos de Leça do Balio, 1899, n.º 19, e casamentos de Leça do Balio, 17/08/1889, n.º 11, Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/ec11de41555b4c78a7bba0b5b977a07f"
-  },
   {
    "titulo": "A mãe da Maria Amélia pode ter nascido no Marco",
    "grau": "Por provar",
