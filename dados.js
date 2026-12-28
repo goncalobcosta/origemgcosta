@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: mais 11 antepassados em Beiriz e Amorim, com casamentos de 1681, 1657 e 1649, e a história de um pai com o nome em branco.",
   "Bisavô Joaquim: mais 6 antepassados da Fontainha, em Amorim, e de Navais, num casamento de 1710.",
   "Bisavô Joaquim: mais 10 antepassados, em Beiriz, Amorim e Navais, com casamentos de 1699, 1673 e 1605.",
   "Bisavô Joaquim: 16 antepassados novos em Terroso, Navais e Amorim, até 1616. E em 1771 já alguém andava a investigar esta mesma linha.",
@@ -7804,18 +7805,22 @@ const DADOS = {
   },
   "2068": {
    "nome": "Manuel João",
+   "datas": "c. 06/03/1681",
    "notas": [
+    "Era de Beiriz e foi viver para a terra da mulher. Casou em Amorim a 6 de março de 1681; no mesmo dia, o irmão Bento casou com uma irmã da noiva.",
     "Da Fontainha, em Cadilhe, Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2069": {
    "nome": "Maria Antónia",
+   "datas": "c. 06/03/1681",
    "notas": [
+    "Quando casou, em 1681, o pai já tinha morrido.",
     "Da Fontainha, em Cadilhe, Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2070": {
@@ -10578,6 +10583,42 @@ const DADOS = {
    "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
    "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
   },
+  "4136": {
+   "nome": "Pedro Fernandes",
+   "datas": "c. 01/07/1657",
+   "notas": [
+    "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4137": {
+   "nome": "Francisca Martins",
+   "datas": "c. 01/07/1657",
+   "notas": [
+    "Vivia em Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4138": {
+   "nome": "Domingos António",
+   "datas": "c. 10/03/1649",
+   "notas": [
+    "Filho de Ana Pires. No casamento, o padre deixou em branco o nome do pai, um homem de Formariz. Morreu antes de março de 1681."
+   ],
+   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
+  },
+  "4139": {
+   "nome": "Maria Gomes",
+   "datas": "c. 10/03/1649",
+   "notas": [
+    "Da Fontainha, em Amorim. Casou duas filhas no mesmo dia, em 1681."
+   ],
+   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
+  },
   "4144": {
    "nome": "Francisco Eanes",
    "datas": "c. 25/08/1647",
@@ -10616,9 +10657,10 @@ const DADOS = {
   "4158": {
    "nome": "Manuel Fernandes",
    "notas": [
+    "Em 1652 batizou com Maria André outra filha, Maria.",
     "Do lugar de Paredes, em Beiriz. Tinha a alcunha «Carrizino», que outro Manuel Fernandes já usava em Beiriz em 1624. Já tinha morrido em agosto de 1673."
    ],
-   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 16/01/1652, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4159": {
@@ -12165,6 +12207,62 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "8272": {
+   "nome": "Pedro Fernandes",
+   "notas": [
+    "Muito provável. Do lugar de Paredes, em Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8273": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Muito provável. Do lugar de Paredes, em Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8274": {
+   "nome": "João Martins",
+   "notas": [
+    "Muito provável. De Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8275": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "Muito provável. De Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "8277": {
+   "nome": "Ana Pires, a Tata",
+   "notas": [
+    "De Aver-o-Mar, na Póvoa de Varzim. Teve um filho, Domingos, de um homem de Formariz."
+   ],
+   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
+  },
+  "8278": {
+   "nome": "Pedro Pires",
+   "notas": [
+    "Da Fontainha, em Amorim."
+   ],
+   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
+  },
+  "8279": {
+   "nome": "Maria Pires",
+   "notas": [
+    "Da Fontainha, em Amorim."
+   ],
+   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
   },
   "8288": {
    "nome": "Pedro Eanes",
@@ -14171,6 +14269,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "No ano em que o país teve novo rei",
+   "grau": "Contexto",
+   "texto": "O padre de Amorim abriu o livro de casamentos de 1641 a lembrar que foi o ano em que «se levantou neste Reino de Portugal» D. João IV. Nesse livro está o casamento de Domingos António e Maria Gomes, de 1649.",
+   "fonte": "Casamentos de Amorim, 1641, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
+  },
+  {
+   "titulo": "Um pai com o nome em branco",
+   "grau": "Provado",
+   "texto": "Em 1649, no casamento de Domingos António, o padre escreveu que a mãe, Ana Pires, «a Tata», lhe dera por pai um homem de Formariz. Deixou um espaço para o nome e nunca o preencheu.",
+   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
+  },
   {
    "titulo": "Dois casamentos trocados, duas vezes",
    "grau": "Provado",
