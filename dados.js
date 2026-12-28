@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: a Maria Antónia, da Fontainha, em Amorim, terá sido batizada a 27/05/1649. Casou com 31 anos, com um rapaz de 20.",
   "Ramo do bisavô Joaquim: mais dois lugares em Beiriz, Manuel Pires e Catarina Pires, que em 1621 casaram três filhos em dois meses.",
   "Ramo do bisavô Joaquim: Francisca Martins terá sido batizada em Beiriz a 13 de maio de 1635. É a mãe dos quatro irmãos que morreram entre 1695 e 1697.",
   "História nova: em 1688 nasceu em Beiriz a Antónia, quatro meses depois de o pai, Domingos Fernandes, morrer.",
@@ -8408,13 +8409,14 @@ const DADOS = {
   },
   "2069": {
    "nome": "Maria Antónia",
-   "datas": "c. 06/03/1681",
+   "datas": "bat. 27/05/1649; c. 06/03/1681",
    "notas": [
+    "Muito provável: foi batizada em Amorim a 27/05/1649, dois meses e meio depois do casamento dos pais. É a única Maria deste casal que se encontrou até 1669. Assim, casou com 31 anos, com um rapaz de 20.",
     "Enviuvou cedo e voltou a casar a 10/04/1686, com Manuel Gonçalves, da aldeia do Paço, em Terroso.",
     "Quando casou, em 1681, o pai já tinha morrido.",
     "Da Fontainha, em Cadilhe, Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 27/05/1649, Arquivo Distrital do Porto; Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 06/03/1681, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2070": {
@@ -11479,18 +11481,20 @@ const DADOS = {
    "nome": "Domingos António",
    "datas": "c. 10/03/1649",
    "notas": [
+    "Vivia na Fontainha. Batizou a Maria (27/05/1649), a Isabel (18/01/1654) e a Francisca (20/06/1655).",
     "Filho de Ana Pires. No casamento, o padre deixou em branco o nome do pai, um homem de Formariz. Morreu antes de março de 1681."
    ],
-   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 1649 a 1655, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
   },
   "4139": {
    "nome": "Maria Gomes",
    "datas": "c. 10/03/1649",
    "notas": [
+    "O padre deu-lhe três apelidos em seis anos: Francisca em 1649, Pires em 1654 e Gomes em 1655. A irmã Ana, ainda solteira, foi madrinha da Isabel em 1654.",
     "Da Fontainha, em Amorim. Casou duas filhas no mesmo dia, em 1681."
    ],
-   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 1649 a 1655, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
   },
   "4144": {
@@ -13303,9 +13307,10 @@ const DADOS = {
   "8278": {
    "nome": "Pedro Pires",
    "notas": [
+    "Outra filha, a Ana, foi crismada em outubro de 1631, quando o arcebispo de Braga visitou Vila do Conde.",
     "Da Fontainha, em Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "fonte": "Crismados de Amorim, 22/10/1631, Arquivo Distrital do Porto; Casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/759f939131b644868df42b2c32929193"
   },
   "8279": {
