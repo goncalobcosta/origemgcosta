@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: casamento de 1697 em Carvalhosa, com mais 4 antepassados.",
   "Ramo do bisavô Luís: mais 4 antepassados de Carvalhosa, Paços de Ferreira, e a história de dois noivos que eram parentes duas vezes.",
   "Ramo do bisavô Luís: mais 4 antepassados de Lordelo, já falecidos ou viúvos por volta de 1606 e 1612, e a história de um casamento com dispensa do Papa.",
   "Ramo do bisavô Luís: mais 3 antepassados de Lordelo e Duas Igrejas, e a história de Tomé, batizado no dia de Natal.",
@@ -7521,18 +7522,20 @@ const DADOS = {
   "1616": {
    "nome": "Manuel Pinheiro",
    "notas": [
+    "Casou em Carvalhosa a 21 de abril de 1697.",
     "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira.",
     "Outra filha, Maria, casou em novembro de 1729."
    ],
-   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1617": {
    "nome": "Ângela Barbosa",
    "notas": [
+    "Casou em Carvalhosa a 21 de abril de 1697.",
     "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira. O apelido Barbosa do filho João vem dela."
    ],
-   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1618": {
@@ -11282,6 +11285,41 @@ const DADOS = {
    ],
    "fonte": "Casamento em Casais, Lousada, 1642 (casamentos de 1587 a 1729, imagem 25), Arquivo Distrital do Porto; Casamento em Casais, Lousada, 29/08/1686 (casamentos de 1587 a 1729, imagem 38), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/6485496c26d04b9bb99b12d03f5c10e7"
+  },
+  "3232": {
+   "nome": "Diogo Pinheiro",
+   "notas": [
+    "Vivia no lugar do Monte, em Carvalhosa, Paços de Ferreira. Foi testemunha no casamento do filho Manuel, em 1697.",
+    "Encontrei cinco filhos que casaram em Carvalhosa: Serafina e Manuel em 1697, Diogo em 1706, Gervásio em 1710 e Francisco em 1720."
+   ],
+   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos dos filhos Serafina, 01/1697, Diogo, 12/1706, Gervásio, 06/1710, e Francisco, 01/1720, Carvalhosa (casamentos 1641–1702, imagem 47, e 1702–1731, imagens 9, 17 e 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "3233": {
+   "nome": "Catarina João",
+   "notas": [
+    "Vivia no lugar do Monte, em Carvalhosa, Paços de Ferreira, com o marido, Diogo Pinheiro."
+   ],
+   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos dos filhos Serafina, 01/1697, Diogo, 12/1706, Gervásio, 06/1710, e Francisco, 01/1720, Carvalhosa (casamentos 1641–1702, imagem 47, e 1702–1731, imagens 9, 17 e 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "3234": {
+   "nome": "João Barbosa",
+   "notas": [
+    "Vivia no lugar de Sanguinhães, em Carvalhosa, Paços de Ferreira. Foi testemunha no casamento da filha Ângela, em 1697.",
+    "Encontrei mais duas filhas que casaram em Carvalhosa: Ana em 1699 e Joana em 1714."
+   ],
+   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "3235": {
+   "nome": "Domingas Francisca",
+   "datas": "† antes de 03/1714",
+   "notas": [
+    "Vivia em Carvalhosa, Paços de Ferreira. Já tinha morrido quando a filha Joana casou, em março de 1714."
+   ],
+   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3240": {
    "nome": "João Martins",
@@ -19218,6 +19256,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois casamentos em três meses",
+   "grau": "Provado",
+   "texto": "Diogo Pinheiro e Catarina João, do lugar do Monte, em Carvalhosa, casaram dois filhos em 1697: Serafina em janeiro e Manuel, o nosso antepassado, a 21 de abril. O marido de Serafina, Estêvão Gomes, foi testemunha do cunhado. O último filho que encontrei casou 23 anos depois, em 1720.",
+   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos dos filhos Serafina, 01/1697, Diogo, 12/1706, Gervásio, 06/1710, e Francisco, 01/1720, Carvalhosa (casamentos 1641–1702, imagem 47, e 1702–1731, imagens 9, 17 e 32), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
   {
    "titulo": "Parentes duas vezes",
    "grau": "Provado",
