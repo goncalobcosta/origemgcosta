@@ -1222,11 +1222,12 @@ const DADOS = {
    "nome": "Maria Francisca",
    "datas": "c. 29/05/1816",
    "notas": [
+    "Muito provável: era avó de Joaquim, filho do alfaiate João de Sousa, que morreu com 9 meses em Lamas, a 4 de setembro de 1860. O registo dá os nomes dos avós.",
     "Casou com Manuel em Paranhos. A irmã Antónia casou em 1834 com Justino, muito provavelmente irmão de Manuel.",
     "Do lugar de Lamas, em Paranhos.",
     "Avó paterna de Ana, segundo o batismo de 1862."
    ],
-   "fonte": "Casamentos de Paranhos, 29/05/1816, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Paranhos, 1860, n.º 41 (imagem 11), Arquivo Distrital do Porto; Casamentos de Paranhos, 29/05/1816, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "78": {
