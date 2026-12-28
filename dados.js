@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: mais 10 antepassados, em Beiriz, Amorim e Navais, com casamentos de 1699, 1673 e 1605.",
   "Bisavô Joaquim: 16 antepassados novos em Terroso, Navais e Amorim, até 1616. E em 1771 já alguém andava a investigar esta mesma linha.",
   "Ramo do bisavô Joaquim: em Amorim, na Póvoa de Varzim, um casamento no último dia de 1733 dá mais quatro antepassados.",
   "Ramo do bisavô Joaquim: mais cinco antepassados de Cesar, dos anos 1630 a 1660, e a história da madrinha que veio a ser sogra.",
@@ -5070,18 +5071,22 @@ const DADOS = {
   },
   "1038": {
    "nome": "Luís João",
+   "datas": "c. 19/01/1699",
    "notas": [
+    "Casou em Beiriz, terra da noiva, a 19 de janeiro de 1699.",
     "Do lugar de Amorim. Já tinha morrido em setembro de 1729, quando casou outra filha."
    ],
-   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1039": {
    "nome": "Maria Martins",
+   "datas": "c. 19/01/1699",
    "notas": [
+    "Era do lugar de Paredes, em Beiriz. Quando casou, em 1699, o pai já tinha morrido.",
     "Do lugar de Amorim. Casou três filhas: Maria em 1729, Petronila em 1733 e Teresa em 1737."
    ],
-   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1120": {
@@ -7811,6 +7816,40 @@ const DADOS = {
    "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4b7de8b9eef04723b5a495da69e0a705"
   },
+  "2076": {
+   "nome": "Gonçalo João",
+   "notas": [
+    "Vivia em Amorim, na Póvoa de Varzim."
+   ],
+   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2077": {
+   "nome": "Isabel João",
+   "notas": [
+    "Vivia em Amorim, na Póvoa de Varzim."
+   ],
+   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2078": {
+   "nome": "Domingos Fernandes, o Novo",
+   "datas": "c. 01/08/1673",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz. Casou na missa da paróquia, a 1 de agosto de 1673. Já tinha morrido em janeiro de 1699."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2079": {
+   "nome": "Domingas Martins",
+   "datas": "c. 01/08/1673",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz. Em 1712, já viúva, mandou uma filha ser madrinha da neta Petronila."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
   "2244": {
    "nome": "Domingos Martins",
    "notas": [
@@ -10520,6 +10559,22 @@ const DADOS = {
    "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
+  "4158": {
+   "nome": "Manuel Fernandes",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz. Tinha uma alcunha que se lê «Carrizino». Ainda era vivo em 1673."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4159": {
+   "nome": "Maria André",
+   "notas": [
+    "Do lugar de Paredes, em Beiriz."
+   ],
+   "fonte": "Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
   "4522": {
    "nome": "Pedro João",
    "notas": [
@@ -12059,18 +12114,22 @@ const DADOS = {
   },
   "8288": {
    "nome": "Pedro Eanes",
+   "datas": "c. 08/06/1605",
    "notas": [
+    "Muito provável: casou em Navais a 8 de junho de 1605. Os nomes, a terra e a idade dos filhos batem certo.",
     "Vivia em Navais, na Póvoa de Varzim. Casou dois filhos no mesmo dia, em 1647."
    ],
-   "fonte": "Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Navais, 08/06/1605, Arquivo Distrital do Porto; Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8289": {
    "nome": "Maria André",
+   "datas": "c. 08/06/1605",
    "notas": [
+    "Muito provável: casou em Navais a 8 de junho de 1605. Os pais moravam ao pé da igreja.",
     "Vivia em Navais, na Póvoa de Varzim."
    ],
-   "fonte": "Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Navais, 08/06/1605, Arquivo Distrital do Porto; Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8290": {
@@ -13282,6 +13341,38 @@ const DADOS = {
    ],
    "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
+  },
+  "16576": {
+   "nome": "João Eanes",
+   "notas": [
+    "Muito provável. De Navais. Já tinha morrido em 1605."
+   ],
+   "fonte": "Casamentos de Navais, 08/06/1605, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a5b74c98b0544c0c8fb3c120a08931d9"
+  },
+  "16577": {
+   "nome": "Mulher de João Eanes",
+   "notas": [
+    "Muito provável. De Navais. O nome próprio está apagado no registo; o apelido parece Eanes."
+   ],
+   "fonte": "Casamentos de Navais, 08/06/1605, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a5b74c98b0544c0c8fb3c120a08931d9"
+  },
+  "16578": {
+   "nome": "João André",
+   "notas": [
+    "Muito provável. Morava ao pé da igreja de Navais."
+   ],
+   "fonte": "Casamentos de Navais, 08/06/1605, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a5b74c98b0544c0c8fb3c120a08931d9"
+  },
+  "16579": {
+   "nome": "Isabel Pires",
+   "notas": [
+    "Muito provável. De Navais."
+   ],
+   "fonte": "Casamentos de Navais, 08/06/1605, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/a5b74c98b0544c0c8fb3c120a08931d9"
   },
   "16580": {
    "nome": "João Pires",
