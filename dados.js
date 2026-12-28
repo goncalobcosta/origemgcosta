@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavô Luís, em Carvalhosa: as mortes de Diogo Pinheiro (1722) e de Catarina João (1724), um casamento que precisou de licença do Papa e a história de Isabel, escrava no Moinho Velho.",
   "Ramo do bisavô Luís: encontrei as mortes do capitão Manuel Álvares de Sousa (1707) e da mulher, Francisca (1717), e o batismo de Domingas Francisca, de 1635.",
   "Correção: a mulher do escrivão Manuel de Sousa chamava-se Catarina Pereira, e não Ferreira. Quatro batismos de filhos, de 1624 a 1628, e uma história nova.",
   "Avó Maria: mais uma geração dos Seabra, de Requarém de Baixo, com um escrivão dos impostos da Maia e um padre que casou a irmã. A árvore passa a 2010 lugares.",
@@ -4906,21 +4907,23 @@ const DADOS = {
   "808": {
    "nome": "João Pinheiro Barbosa",
    "notas": [
+    "Ele e a mulher eram parentes em 4.º grau, dos dois lados. Só puderam casar com dispensa do Papa.",
     "Casou em Carvalhosa a 1 de outubro de 1732. O registo chama-lhe só João Pinheiro; o apelido Barbosa é o da mãe.",
     "Vivia em Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
+   "fonte": "Dispensa no casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "809": {
    "nome": "Maria Pinheiro de Sousa",
    "datas": "bat. 20/06/1705",
    "notas": [
+    "Ela e o marido eram parentes em 4.º grau, dos dois lados. Só puderam casar com dispensa do Papa.",
     "Foi batizada em Carvalhosa a 20 de junho de 1705. O padre só escreveu o nome da mãe, solteira; o do pai aparece no casamento.",
     "Casou em Carvalhosa a 1 de outubro de 1732. Os pais não eram casados. Tinha vivido alguns anos em Raimonda.",
     "Vivia em Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Batismo de Maria, Carvalhosa, Paços de Ferreira, 20/06/1705 (batismos 1703–1738, imagem 10), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
+   "fonte": "Dispensa no casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Batismo de Maria, Carvalhosa, Paços de Ferreira, 20/06/1705 (batismos 1703–1738, imagem 10), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "810": {
@@ -7919,12 +7922,13 @@ const DADOS = {
    "nome": "Fernando Álvares de Sousa",
    "datas": "† antes de 10/1732",
    "notas": [
+    "O irmão João, capitão, tinha em 1730 uma mulher escravizada em casa, no Moinho Velho. Chamava-se Isabel.",
     "Vivia no lugar do Moinho Velho, em Carvalhosa, Paços de Ferreira. Não era casado com a mãe da filha Maria.",
     "Em 1710 o padre chama-lhe «Doutor» e diz que vivia na sua quinta do Moinho Velho. Assinava com uma grande rubrica.",
     "Um irmão era o capitão João Álvares de Sousa. Outro era padre, o Dr. Manuel Álvares de Sousa, tesoureiro do mosteiro de Ferreira.",
     "O apelido Álvares passou para o neto José."
    ],
-   "fonte": "Batismos de Carvalhosa, Paços de Ferreira, em que foi padrinho: 15/06/1708, 6/10/1710 e 1/02/1711 (batismos 1703–1738, imagens 23, 37 e 39), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "Óbito de Isabel, Carvalhosa, Paços de Ferreira, 26/06/1730 (óbitos 1707–1761, imagem 65), Arquivo Distrital do Porto; Batismos de Carvalhosa, Paços de Ferreira, em que foi padrinho: 15/06/1708, 6/10/1710 e 1/02/1711 (batismos 1703–1738, imagens 23, 37 e 39), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1619": {
@@ -11815,19 +11819,23 @@ const DADOS = {
   },
   "3232": {
    "nome": "Diogo Pinheiro",
+   "datas": "† 12/09/1722",
    "notas": [
+    "Morreu no lugar do Monte a 12 de setembro de 1722. Fez testamento de viva voz: três ofícios de cinco padres, e a parte livre dos bens para a mulher dispor como quisesse.",
     "Vivia no lugar do Monte, em Carvalhosa, Paços de Ferreira. Foi testemunha no casamento do filho Manuel, em 1697.",
     "Encontrei cinco filhos que casaram em Carvalhosa: Serafina e Manuel em 1697, Diogo em 1706, Gervásio em 1710 e Francisco em 1720."
    ],
-   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos dos filhos Serafina, 01/1697, Diogo, 12/1706, Gervásio, 06/1710, e Francisco, 01/1720, Carvalhosa (casamentos 1641–1702, imagem 47, e 1702–1731, imagens 9, 17 e 32), Arquivo Distrital do Porto",
+   "fonte": "Óbito de Diogo Pinheiro, Carvalhosa, Paços de Ferreira, 12/09/1722 (óbitos 1707–1761, imagens 49 e 50), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos dos filhos Serafina, 01/1697, Diogo, 12/1706, Gervásio, 06/1710, e Francisco, 01/1720, Carvalhosa (casamentos 1641–1702, imagem 47, e 1702–1731, imagens 9, 17 e 32), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3233": {
    "nome": "Catarina João",
+   "datas": "† 5/01/1724",
    "notas": [
+    "Morreu viúva no lugar do Monte a 5 de janeiro de 1724. No testamento deixou às filhas Maria e Catarina a sua parte livre e a que o marido lhe tinha deixado.",
     "Vivia no lugar do Monte, em Carvalhosa, Paços de Ferreira, com o marido, Diogo Pinheiro."
    ],
-   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos dos filhos Serafina, 01/1697, Diogo, 12/1706, Gervásio, 06/1710, e Francisco, 01/1720, Carvalhosa (casamentos 1641–1702, imagem 47, e 1702–1731, imagens 9, 17 e 32), Arquivo Distrital do Porto",
+   "fonte": "Óbito de Catarina João, Carvalhosa, Paços de Ferreira, 5/01/1724 (óbitos 1707–1761, imagem 53), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos dos filhos Serafina, 01/1697, Diogo, 12/1706, Gervásio, 06/1710, e Francisco, 01/1720, Carvalhosa (casamentos 1641–1702, imagem 47, e 1702–1731, imagens 9, 17 e 32), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
   },
   "3234": {
@@ -20297,6 +20305,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Casar só com licença do Papa",
+   "grau": "Provado",
+   "texto": "João Pinheiro e Maria Pinheira casaram em Carvalhosa a 1 de outubro de 1732. Eram parentes em 4.º grau, dos dois lados, e precisaram de uma bula do Papa para poderem casar.",
+   "fonte": "Dispensa no casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
+  },
+  {
+   "titulo": "Isabel, escrava no Moinho Velho",
+   "grau": "Provado",
+   "texto": "A 26 de junho de 1730 morreu em Carvalhosa uma mulher a quem o padre chama «Isabel, escrava do capitão João Álvares de Sousa, do Moinho Velho». Recebeu os sacramentos e foi enterrada na igreja. O registo não diz a idade nem de onde veio. O capitão era irmão do Doutor Fernando, antepassado do bisavô Luís.",
+   "fonte": "Óbito de Isabel, Carvalhosa, Paços de Ferreira, 26/06/1730 (óbitos 1707–1761, imagem 65), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5f56adcfbf97475c8d9f9c0c6300eaa8"
+  },
   {
    "titulo": "O capitão que morreu fora de casa",
    "grau": "Provado",
