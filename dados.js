@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: a família do lugar de Lamas, em Paranhos, recuou mais uma geração, com Manuel Jorge, Maria João, António João e Margarida Francisca.",
   "Bisavó Adelina: o casamento de Manuel José dos Santos com Maria Francisca, em Paranhos, em 1797, trouxe 12 antepassados novos, de Lamas, Espargo, Vila da Feira e Rio Meão.",
   "Bisavó Adelina: um antepassado de Nevogilde, Gonçalo André, morreu na Baía, no Brasil, por volta de 1648.",
   "Bisavó Adelina: Joana da Costa, de Nevogilde, casou em 1698 e outra vez em 1702. Os pais dela casaram em 1654.",
@@ -3734,17 +3735,19 @@ const DADOS = {
   "620": {
    "nome": "Pedro João",
    "notas": [
+    "O filho António João casou a 13 de janeiro de 1757, e esse registo diz quem eram os pais de Pedro.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "621": {
    "nome": "Maria Francisca",
    "notas": [
+    "O casamento do filho António, em 1757, dá os pais dela.",
     "Do lugar de Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "622": {
@@ -5809,6 +5812,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
+  },
+  "1240": {
+   "nome": "Manuel Jorge",
+   "notas": [
+    "Do lugar de Lamas, em Paranhos."
+   ],
+   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
+  },
+  "1241": {
+   "nome": "Maria João",
+   "notas": [
+    "Do lugar de Lamas, em Paranhos."
+   ],
+   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
+  },
+  "1242": {
+   "nome": "António João",
+   "notas": [
+    "De Rio Tinto, Gondomar."
+   ],
+   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
+  },
+  "1243": {
+   "nome": "Margarida Francisca",
+   "notas": [
+    "Do lugar de Lamas, em Paranhos."
+   ],
+   "fonte": "Casamentos de Paranhos, 13/01/1757, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/22905ea41606423990295bbeecbda17c"
   },
   "1280": {
    "nome": "António Francisco",
