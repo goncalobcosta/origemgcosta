@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: 16 antepassados novos em Terroso, Navais e Amorim, até 1616. E em 1771 já alguém andava a investigar esta mesma linha.",
   "Ramo do bisavô Joaquim: em Amorim, na Póvoa de Varzim, um casamento no último dia de 1733 dá mais quatro antepassados.",
   "Ramo do bisavô Joaquim: mais cinco antepassados de Cesar, dos anos 1630 a 1660, e a história da madrinha que veio a ser sogra.",
   "Dois batismos de 1731, em Carregosa, deram os nomes de mais 8 antepassados do bisavô Joaquim.",
@@ -3235,25 +3236,27 @@ const DADOS = {
   },
   "518": {
    "nome": "Manuel João Furtado",
-   "datas": "c. 31/12/1733",
+   "datas": "n. 13/11/1709; c. 31/12/1733",
    "notas": [
+    "Nasceu em Travassos e foi batizado a 15/11/1709. O avô André João veio de Terroso e foi testemunha.",
     "Casaram em Amorim no último dia de 1733.",
     "Em 1781 vivia em Mandim e foi padrinho do neto Manuel. Assinou o registo.",
     "Do lugar de Travassos, em Amorim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Batismos de Amorim, 6/05/1781, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 15/11/1709, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Batismos de Amorim, 6/05/1781, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "519": {
    "nome": "Petronila Martins",
-   "datas": "c. 31/12/1733",
+   "datas": "n. 14/06/1712; c. 31/12/1733",
    "notas": [
+    "Foi batizada a 17/06/1712. A madrinha era de Paredes, em Beiriz.",
     "Casaram em Amorim no último dia de 1733.",
     "Do lugar de Travassos, em Amorim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 17/06/1712, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "560": {
@@ -5047,18 +5050,22 @@ const DADOS = {
   },
   "1036": {
    "nome": "Manuel João",
+   "datas": "c. 20/01/1709",
    "notas": [
+    "Era do lugar de São Lourenço, em Terroso. Casou com uma parente e precisou de licença.",
     "Do lugar de Travassos, em Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1037": {
    "nome": "Maria Francisca",
+   "datas": "c. 20/01/1709",
    "notas": [
+    "Casou com um parente e precisou de licença.",
     "Do lugar de Travassos, em Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1038": {
@@ -7768,6 +7775,42 @@ const DADOS = {
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
+  "2072": {
+   "nome": "André João",
+   "datas": "c. 8/07/1675",
+   "notas": [
+    "Vivia em São Lourenço, em Terroso, na Póvoa de Varzim.",
+    "Casou no mesmo dia que a irmã, que casou com o irmão da mulher dele.",
+    "Em novembro de 1709 foi testemunha no batismo do neto Manuel. Assinou com uma cruz."
+   ],
+   "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "2073": {
+   "nome": "Isabel Gonçalves",
+   "datas": "c. 8/07/1675",
+   "notas": [
+    "Era do lugar do Paço, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "2074": {
+   "nome": "Manuel Francisco Caroto",
+   "notas": [
+    "Vivia em Travassos, em Amorim. Já tinha morrido em janeiro de 1709."
+   ],
+   "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4b7de8b9eef04723b5a495da69e0a705"
+  },
+  "2075": {
+   "nome": "Domingas Francisca",
+   "notas": [
+    "Vivia em Travassos, em Amorim. Era mãe da Maria Francisca."
+   ],
+   "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/4b7de8b9eef04723b5a495da69e0a705"
+  },
   "2244": {
    "nome": "Domingos Martins",
    "notas": [
@@ -10442,6 +10485,41 @@ const DADOS = {
    "fonte": "batismo de Maria, 1655, Retorta (imagem 49)",
    "url": "https://digitarq.arquivos.pt/documentDetails/aebe34038c3d4d35af51ff9d0c63e442"
   },
+  "4144": {
+   "nome": "Francisco Eanes",
+   "datas": "c. 25/08/1647",
+   "notas": [
+    "Era de Navais e foi viver para São Lourenço, em Terroso.",
+    "Casou no mesmo dia que o irmão Domingos, com duas irmãs."
+   ],
+   "fonte": "Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "4145": {
+   "nome": "Maria Pires",
+   "datas": "c. 25/08/1647",
+   "notas": [
+    "Era de São Lourenço, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "4146": {
+   "nome": "Gaspar Gonçalves",
+   "notas": [
+    "Vivia no Paço, em Terroso. Casou dois filhos no mesmo dia, em 1675."
+   ],
+   "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4147": {
+   "nome": "Domingas Gonçalves",
+   "notas": [
+    "Vivia no Paço, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 8/07/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
   "4522": {
    "nome": "Pedro João",
    "notas": [
@@ -11979,6 +12057,40 @@ const DADOS = {
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
   },
+  "8288": {
+   "nome": "Pedro Eanes",
+   "notas": [
+    "Vivia em Navais, na Póvoa de Varzim. Casou dois filhos no mesmo dia, em 1647."
+   ],
+   "fonte": "Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8289": {
+   "nome": "Maria André",
+   "notas": [
+    "Vivia em Navais, na Póvoa de Varzim."
+   ],
+   "fonte": "Casamentos de Terroso, 25/08/1647, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8290": {
+   "nome": "João Pires",
+   "datas": "c. 22/12/1616",
+   "notas": [
+    "Era de São Lourenço, em Terroso. Casou com uma parente em 4.º grau e precisou de licença."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "8291": {
+   "nome": "Isabel Pires",
+   "datas": "c. 22/12/1616",
+   "notas": [
+    "Era de São Lourenço, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
   "9192": {
    "nome": "António Francisco",
    "notas": [
@@ -13171,6 +13283,38 @@ const DADOS = {
    "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
+  "16580": {
+   "nome": "João Pires",
+   "notas": [
+    "Vivia em São Lourenço, em Terroso. Era viúvo em dezembro de 1616."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16581": {
+   "nome": "Catarina Gonçalves",
+   "notas": [
+    "Vivia em São Lourenço, em Terroso. Morreu antes de dezembro de 1616."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16582": {
+   "nome": "Francisco Pires",
+   "notas": [
+    "Vivia em São Lourenço, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  "16583": {
+   "nome": "Catarina Pires",
+   "notas": [
+    "Vivia em São Lourenço, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
   "22136": {
    "nome": "Domingos Coelho",
    "notas": [
@@ -13882,6 +14026,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois casamentos trocados, duas vezes",
+   "grau": "Provado",
+   "texto": "A 25 de agosto de 1647, em Terroso, os irmãos Francisco e Domingos, de Navais, casaram com as irmãs Maria e Antónia. A 8 de julho de 1675, o filho André João casou com Isabel Gonçalves e a irmã dele, Francisca, casou com o irmão dela, Domingos.",
+   "fonte": "Casamentos de Terroso, 25/08/1647 e 8/07/1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
+  {
+   "titulo": "Alguém já fez esta árvore, em 1771",
+   "grau": "Provado",
+   "texto": "Em maio de 1771, Manuel Martins, solteiro, filho de João Martins, pediu ao padre de Terroso certidões dos casamentos de 1616, 1647 e 1675. São três gerações seguidas da nossa família. O padre deixou nota disso na margem. Não se sabe para que as queria.",
+   "fonte": "Casamentos de Terroso, notas à margem de 1616, 1647 e 1675, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
+  },
   {
    "titulo": "A madrinha que veio a ser sogra",
    "grau": "Muito provável",
