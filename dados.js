@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: achado o casamento de José Domingues e Josefa da Silva, a 18 de abril de 1779, em Leça do Balio. Dá quatro pessoas novas e resolve a dúvida sobre o avô José de Sousa.",
   "Custóias, 1833: a família do mestre ferreiro perdeu três pessoas em nove dias, durante o Cerco do Porto. Três histórias novas.",
   "Ramo da bisavó Adelina: nove antepassados de São Mamede de Infesta já têm a data da morte, entre 1762 e 1796. E uma história nova: o enteado morto no terramoto de Lisboa.",
   "Ramo da bisavó Adelina: as mortes de Maria Antónia (1802), Simão dos Santos (1803) e Maria Clara (1805), e os 16 vizinhos mortos pelos franceses em 1809.",
@@ -1722,28 +1723,32 @@ const DADOS = {
   "149": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Perdeu um filho, Manuel, a 16 de setembro de 1801, com pouco mais de um ano.",
     "Morreu a 3 de agosto de 1833, viúva, no lugar do Souto, em Custóias. O padre escreveu «pobre». O filho Manuel tinha morrido cinco dias antes. O registo de uma filha chama-lhe Ana Joaquina dos Reis.",
     "Do lugar da Devesa. Casou a 14 de fevereiro de 1798, em São Mamede de Infesta.",
     "Natural de São Mamede de Infesta."
    ],
-   "fonte": "Óbitos de Custóias, 3/08/1833 (imagem 57) e 4/01/1868 (imagem 3), Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 16/09/1801 (imagem 12), Arquivo Distrital do Porto; Óbitos de Custóias, 3/08/1833 (imagem 57) e 4/01/1868 (imagem 3), Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "150": {
    "nome": "José Domingues",
    "notas": [
+    "Casou a 18 de abril de 1779, em Leça do Balio.",
     "Lavrador. Foi pai de José Domingues, que morreu a 30 de novembro de 1866 com 86 anos, e de Felizarda da Silva, que morreu solteira a 25 de julho de 1862.",
     "Do lugar da Fonte, em Custóias."
    ],
-   "fonte": "Óbitos de Custóias, 1862, n.º 10, e 1866, n.º 18, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, e 1866, n.º 18, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "151": {
    "nome": "Josefa Maria da Silva",
    "notas": [
-    "Natural de Leça do Balio. Viveu no lugar da Fonte, em Custóias."
+    "Muito provável: morreu a 7 de agosto de 1809. O óbito diz só «Josefa da Silva, da aldeia da Fonte».",
+    "Casou a 18 de abril de 1779, em Leça do Balio.",
+    "Nasceu em Leça do Balio e os pais viviam no lugar da Arroteia. Viveu no lugar da Fonte, em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 7/08/1809 (imagem 36), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "152": {
@@ -2621,17 +2626,17 @@ const DADOS = {
   "302": {
    "nome": "José de Sousa",
    "notas": [
-    "Muito provável. De Leça do Balio. É o nome que dão o batismo da neta Margarida e o óbito da neta Felizarda, em 1862. Os casamentos de duas netas dizem Estêvão da Silva, por isso ainda pode haver troca."
+    "De Leça do Balio. Vivia no lugar da Arroteia. O casamento da filha Josefa, em 1779, confirma que era ele o pai. Dois casamentos de netas dizem Estêvão da Silva, que terá sido outro marido de Antónia."
    ],
-   "fonte": "Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd66e59b828441a099a7d9a1e33e51c8"
   },
   "303": {
    "nome": "Antónia Maria da Silva",
    "notas": [
-    "De Leça do Balio. Os casamentos de duas netas chamam ao marido Estêvão da Silva. O batismo da neta Margarida e o óbito da neta Felizarda (1862) dizem José de Sousa."
+    "De Leça do Balio. Vivia no lugar da Arroteia. Muito provavelmente casou duas vezes: com Estêvão da Silva, pai de Maria e de Teresa, e com José de Sousa, pai de Josefa. Os registos dão-lhe sempre os mesmos pais."
    ],
-   "fonte": "Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 9/06/1770 (imagem 21), 10/02/1777 (imagem 41) e 18/04/1779 (imagem 48), Arquivo Distrital do Porto; Óbitos de Custóias, 1862, n.º 10, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "304": {
@@ -4192,6 +4197,38 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
+  },
+  "604": {
+   "nome": "Luís de Sousa",
+   "notas": [
+    "De Leça do Balio. Vivia no lugar de Recarei de Cima."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
+  },
+  "605": {
+   "nome": "Ana da Silva",
+   "notas": [
+    "De Leça do Balio. Vivia no lugar de Recarei de Cima."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
+  },
+  "606": {
+   "nome": "José da Silva",
+   "notas": [
+    "De Leça do Balio. Vivia no lugar de Gondivai."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
+  },
+  "607": {
+   "nome": "Mariana da Silva",
+   "notas": [
+    "De Leça do Balio. Vivia no lugar de Gondivai."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 18/04/1779 (imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
   },
   "608": {
    "nome": "Francisco Gomes",
@@ -19448,6 +19485,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O avô trocado",
+   "grau": "Muito provável",
+   "texto": "Os registos davam dois nomes ao pai de Josefa Maria da Silva: José de Sousa e Estêvão da Silva. O casamento dela, em 1779, resolve a dúvida: era José de Sousa. Duas noivas da mesma aldeia, a Arroteia, casadas em 1770 e 1777, eram filhas de Estêvão e de uma Antónia da Silva com os mesmos pais. Antónia terá casado duas vezes, e os netos trocaram o avô pelo outro marido da avó.",
+   "fonte": "Casamentos de Leça do Balio, 9/06/1770, 10/02/1777 e 18/04/1779 (imagens 21, 41 e 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/aedc290335d3444ba68d17d4a3617ed2"
+  },
   {
    "titulo": "Um acampamento de soldados na freguesia",
    "grau": "Documentado",
