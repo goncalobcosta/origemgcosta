@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: mais 6 antepassados da Fontainha, em Amorim, e de Navais, num casamento de 1710.",
   "Bisavô Joaquim: mais 10 antepassados, em Beiriz, Amorim e Navais, com casamentos de 1699, 1673 e 1605.",
   "Bisavô Joaquim: 16 antepassados novos em Terroso, Navais e Amorim, até 1616. E em 1771 já alguém andava a investigar esta mesma linha.",
   "Ramo do bisavô Joaquim: em Amorim, na Póvoa de Varzim, um casamento no último dia de 1733 dá mais quatro antepassados.",
@@ -3219,33 +3220,36 @@ const DADOS = {
   "516": {
    "nome": "Miguel Gonçalves",
    "notas": [
+    "Já tinha morrido em novembro de 1751.",
     "Em 1781 vivia em Cadilhe, no sítio da Fontainha. Foi avô de Manuel (1781), José (1783) e Maria (1785).",
     "Do lugar de Amorim, na Póvoa de Varzim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 13/11/1751, Arquivo Distrital do Porto; Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "517": {
    "nome": "Maria Antónia",
    "notas": [
+    "Filha de Manuel João e Maria Antónia, da Fontainha, em Cadilhe. Já viúva, teve um filho, Leonardo, a 10/11/1751.",
     "Do lugar de Amorim, na Póvoa de Varzim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 13/11/1751, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "518": {
    "nome": "Manuel João Furtado",
    "datas": "n. 13/11/1709; c. 31/12/1733",
    "notas": [
+    "Teve um filho José, nascido a 5/02/1750. O registo confirma os pais dele e os da mulher.",
     "Nasceu em Travassos e foi batizado a 15/11/1709. O avô André João veio de Terroso e foi testemunha.",
     "Casaram em Amorim no último dia de 1733.",
     "Em 1781 vivia em Mandim e foi padrinho do neto Manuel. Assinou o registo.",
     "Do lugar de Travassos, em Amorim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
-   "fonte": "Batismos de Amorim, 15/11/1709, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Batismos de Amorim, 6/05/1781, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 08/02/1750, Arquivo Distrital do Porto; Batismos de Amorim, 15/11/1709, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto; Batismos de Amorim, 6/05/1781, Arquivo Distrital do Porto; Casamentos de Amorim, 3/04/1780, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "519": {
@@ -5048,6 +5052,24 @@ const DADOS = {
    ],
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
+  },
+  "1034": {
+   "nome": "Manuel João",
+   "datas": "c. 13/02/1710",
+   "notas": [
+    "Da Fontainha, em Cadilhe, Amorim. Antes de casar esteve oito meses fora, em Santa Susana, no bispado de Coimbra, e teve de trazer papéis de lá."
+   ],
+   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
+  },
+  "1035": {
+   "nome": "Maria Antónia",
+   "datas": "c. 13/02/1710",
+   "notas": [
+    "Natural de Navais, na Póvoa de Varzim, do lugar da Becadoura."
+   ],
+   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "1036": {
    "nome": "Manuel João",
@@ -7779,6 +7801,38 @@ const DADOS = {
    ],
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2068": {
+   "nome": "Manuel João",
+   "notas": [
+    "Da Fontainha, em Cadilhe, Amorim."
+   ],
+   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
+  },
+  "2069": {
+   "nome": "Maria Antónia",
+   "notas": [
+    "Da Fontainha, em Cadilhe, Amorim."
+   ],
+   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
+  },
+  "2070": {
+   "nome": "Manuel Gonçalves",
+   "notas": [
+    "Do lugar da Becadoura, em Navais, na Póvoa de Varzim."
+   ],
+   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
+  },
+  "2071": {
+   "nome": "Ana Antónia",
+   "notas": [
+    "Do lugar da Becadoura, em Navais, na Póvoa de Varzim."
+   ],
+   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2072": {
    "nome": "André João",
