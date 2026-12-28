@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Vandoma, Paredes: o testamento do padre Manuel de Almeida, irmão de Joana de Almeida, com regras para cinco missas por ano.",
   "Rebordosa, Paredes: encontrados os nascimentos de quatro antepassados e três histórias novas, entre elas a do padre que casou as irmãs.",
   "Rebordosa, Paredes: mais sete antepassados. Um deles, António Rebelo, veio da zona de Chaves e casou aqui em 1647.",
   "Rebordosa, Paredes: nove mortes entre 1687 e 1742, e um antepassado muito provável que terá chegado aos 105 anos.",
@@ -21014,6 +21015,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O testamento do padre Manuel",
+   "grau": "Provado",
+   "texto": "O padre Manuel de Almeida, irmão da nossa Joana de Almeida, morreu em Vandoma a 13 de agosto de 1723. Deixou tudo à sobrinha Gabriela, mas com regras: cinco missas por ano em dias certos, no altar de São José, com água benta sobre a sepultura no fim de cada uma. Ela tinha ainda de lhe mandar pôr uma pedra na campa.",
+   "fonte": "Óbito em Vandoma, Paredes, 13/08/1723 (óbitos de 1697 a 1744, imagem 17), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/38a9c579cf6b4bdab0f1846307a46f77"
+  },
   {
    "titulo": "O noivo de 16 anos",
    "grau": "Provado",
