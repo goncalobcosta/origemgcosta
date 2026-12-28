@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ordem e Cristelos, Lousada: descobertas as mortes de Domingos José de Sampaio, dos sogros dele, e de Gonçalo Gomes e Catarina Pinta. Duas histórias novas.",
   "Cristelos, Lousada: os pais de André Fernandes e de Isabel Gomes Pinta, a morte dela em 1742 e duas histórias da casa da Barrada.",
   "Silvares, Lousada: datas de morte de seis antepassados do bisavô Luís, de 1747 a 1840, e duas histórias da casa da Barrada.",
   "Penamaior, Paços de Ferreira: datas de morte de quatro antepassados da família Coelho Torres, de 1786 a 1811, o apelido de Maria Gonçalves, que faltava, e duas histórias.",
@@ -520,6 +521,9 @@ const DADOS = {
    "Maria de Fátima, freira (1929)",
    "Abel (1931)"
   ],
+  "24": [
+   "Maria (morreu a 05/08/1881, com 13 meses)"
+  ],
   "26": [
    "António",
    "Emília",
@@ -532,6 +536,9 @@ const DADOS = {
   ],
   "98": [
    "Padre Manuel de Sampaio (morreu a 23/03/1864, com 78 anos)"
+  ],
+  "99": [
+   "Joaquim Nunes Gonçalves (solteiro, morreu a 04/02/1849)"
   ],
   "1576": [
    "Maria Nunes, casada em 1699",
@@ -977,6 +984,7 @@ const DADOS = {
    "nome": "João Coelho da Silva",
    "datas": "26/01/1835",
    "notas": [
+    "Em 1881 o registo da morte de uma filha chama-lhe negociante.",
     "Casou na Ordem a 26 de outubro de 1873, com 38 anos. Sabia assinar.",
     "Era de Silvares, Lousada, e vivia na Bouça de Cima, na Ordem."
    ],
@@ -1351,11 +1359,13 @@ const DADOS = {
   },
   "98": {
    "nome": "Domingos José de Sampaio",
+   "datas": "† 31/12/1872",
    "notas": [
+    "Morreu às cinco e meia da tarde do último dia de 1872, no lugar da Cruz, na Ordem, com 72 anos. Era lavrador proprietário.",
     "Casou a 31 de janeiro de 1827, na Ordem, Lousada. Vinha do lugar da Barrada, em Silvares. O registo dá os nomes dos quatro avós dele e dos quatro dela.",
     "O neto Domingos tem o nome dele."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Ordem, Lousada, 31/12/1872 (óbitos de 1860 a 1881, imagem 22), Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Domingos na Ordem, Lousada, 11/03/1883 (batismos de 1883, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/dc690c48c5c54d37a2ca39f17efc4d25"
   },
   "99": {
@@ -2012,20 +2022,24 @@ const DADOS = {
   },
   "198": {
    "nome": "José Nunes Gonçalves",
+   "datas": "† 26/03/1843",
    "notas": [
+    "Morreu na Bouça de Cima, na Ordem.",
     "Era do lugar da Bouça.",
     "Era da Ordem, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Ordem, Lousada, 26/03/1843 (óbitos de 1843 a 1859, imagens 2 e 3), Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "199": {
    "nome": "Custódia Maria Nogueira",
+   "datas": "† 23/09/1856",
    "notas": [
+    "Morreu viúva, na Bouça de Cima, na Ordem. Deixou testamento.",
     "Era do lugar da Bouça.",
     "Era da Ordem, Lousada."
    ],
-   "fonte": "casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Ordem, Lousada, 23/09/1856 (óbitos de 1843 a 1859, imagem 20), Arquivo Distrital do Porto; casamento de Domingos José de Sampaio e Ana Joaquina, 31/01/1827, Ordem, Lousada (casamentos 1812–1843, imagem 9), Arquivo Distrital do Porto; Batismo de Felicidade em Silvares, Lousada, 26/02/1843 (batismos de 1824 a 1852, imagem 101), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/15722463325445de81e0b577df9a61d7"
   },
   "200": {
@@ -11900,18 +11914,22 @@ const DADOS = {
   },
   "3154": {
    "nome": "Gonçalo Gomes",
+   "datas": "† 07/03/1728",
    "notas": [
+    "Morreu viúvo, em Madrelhe, com cerca de 85 anos, dez anos depois da mulher.",
     "Vivia no lugar de Madrelhe, em Cristelos, Lousada. Teve pelo menos cinco filhos, entre 1662 e 1679."
    ],
-   "fonte": "Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; batismos de 1579–1714, imagens 61 a 69, Arquivo Distrital do Porto",
+   "fonte": "Óbito em Cristelos, Lousada, 07/03/1728 (óbitos de 1715 a 1765, imagem 12), Arquivo Distrital do Porto; Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; batismos de 1579–1714, imagens 61 a 69, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
   },
   "3155": {
    "nome": "Catarina Pinta",
+   "datas": "† 16/02/1718",
    "notas": [
+    "Morreu em Madrelhe, com cerca de 77 anos.",
     "Vivia no lugar de Madrelhe, em Cristelos, Lousada. É a pessoa mais antiga que se conhece neste ramo com o apelido Pinto."
    ],
-   "fonte": "Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; batismos de 1579–1714, imagens 61 a 69, Arquivo Distrital do Porto",
+   "fonte": "Óbito em Cristelos, Lousada, 16/02/1718 (óbitos de 1715 a 1765, imagem 5), Arquivo Distrital do Porto; Casamento em Cristelos, Lousada, 20/04/1704 (casamentos de 1588–1714, imagem 25), Arquivo Distrital do Porto; batismos de 1579–1714, imagens 61 a 69, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
   },
   "3164": {
@@ -20679,6 +20697,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "As sessenta missas de Custódia",
+   "grau": "Provado",
+   "texto": "Custódia Maria Nogueira morreu a 23 de setembro de 1856, na Ordem, Lousada. No testamento pediu 40 missas pela alma dela, dez pelo marido, José Nunes Gonçalves, e dez pelos pais.",
+   "fonte": "Óbito na Ordem, Lousada, 23/09/1856 (óbitos de 1843 a 1859, imagem 20), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7bf0008ec234497c83551c0092af7140"
+  },
+  {
+   "titulo": "O mendigo que morreu em casa de Domingos José",
+   "grau": "Provado",
+   "texto": "A 30 de dezembro de 1854, um homem chamado José, natural de Nevogilde, que andava a pedir de porta em porta, morreu de repente em casa de Domingos José de Sampaio, na Ordem, Lousada. Foi enterrado na igreja no dia de Ano Novo.",
+   "fonte": "Óbito na Ordem, Lousada, 30/12/1854 (óbitos de 1843 a 1859, imagem 18), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7bf0008ec234497c83551c0092af7140"
+  },
   {
    "titulo": "O nome que o padre deixou em branco",
    "grau": "Provado",
