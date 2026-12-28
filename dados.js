@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavô Joaquim: as mortes de mais 15 antepassados em Terroso, entre 1593 e 1662, e três histórias: o gaiteiro de São Lourenço, o Domingos que pedia pelas portas e a Cecília, que deixou o pão que houvesse em casa.",
   "Bisavô Joaquim: as mortes de 15 antepassados em Terroso, entre 1688 e 1733, e duas histórias: a filha que morreu cinco dias depois do pai e o Manuel Álvares, que foi encomendar as próprias missas.",
   "Bisavô Joaquim: Manuel Alves da Fonte, lavrador de Terroso, morreu a 20 de fevereiro de 1853.",
   "Bisavó Adelina: mais seis mortes em Custóias, de 1657 a 1686, e duas histórias: o casal que morreu com três dias de diferença e o Mateus João, que perdeu dois filhos num verão.",
@@ -16153,20 +16154,22 @@ const DADOS = {
   },
   "8290": {
    "nome": "João Pires",
-   "datas": "c. 22/12/1616",
+   "datas": "c. 22/12/1616; † 04/04/1653",
    "notas": [
+    "Morreu em São Lourenço a 4/04/1653. A mulher ainda era viva. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Era de São Lourenço, em Terroso. Casou com uma parente em 4.º grau e precisou de licença."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 04/04/1653 (imagem 30), Arquivo Distrital do Porto; Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8291": {
    "nome": "Isabel Pires",
-   "datas": "c. 22/12/1616",
+   "datas": "c. 22/12/1616; † 05/11/1662",
    "notas": [
+    "Morreu viúva, em São Lourenço. O padre chama-lhe viúva «do gaiteiro». Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Era de São Lourenço, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 05/11/1662 (imagem 37), Arquivo Distrital do Porto; Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8304": {
@@ -16330,11 +16333,12 @@ const DADOS = {
   },
   "8379": {
    "nome": "Catarina Martins",
-   "datas": "bat. 15/10/1595; c. 22/12/1620",
+   "datas": "bat. 15/10/1595; c. 22/12/1620; † 21/07/1658",
    "notas": [
+    "Morreu nas Pouças a 21/07/1658. Pediu três ofícios de dez padres cada um.",
     "Do lugar das Pouças, em Terroso. O pai já tinha morrido quando ela casou."
    ],
-   "fonte": "Batismos de Terroso, 15/10/1595 (imagem 15); Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 21/07/1658 (imagem 33), Arquivo Distrital do Porto; Batismos de Terroso, 15/10/1595 (imagem 15); Casamentos de Terroso, 22/12/1620 (imagem 6); Casamentos de Terroso, 07/10/1657 (imagem 20), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "8380": {
@@ -18262,10 +18266,12 @@ const DADOS = {
   },
   "16580": {
    "nome": "João Pires",
+   "datas": "† 31/10/1618",
    "notas": [
+    "Morreu em São Lourenço. O registo parece chamar-lhe gaiteiro. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Vivia em São Lourenço, em Terroso. Era viúvo em dezembro de 1616."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 31/10/1618 (imagem 6), Arquivo Distrital do Porto; Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16581": {
@@ -18278,10 +18284,12 @@ const DADOS = {
   },
   "16582": {
    "nome": "Francisco Pires",
+   "datas": "† 22/01/1640",
    "notas": [
+    "Morreu viúvo, em São Lourenço, a 22/01/1640. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Vivia em São Lourenço, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 22/01/1640 (imagem 24), Arquivo Distrital do Porto; Casamentos de Terroso, 22/12/1616, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16583": {
@@ -18314,20 +18322,22 @@ const DADOS = {
   },
   "16722": {
    "nome": "André João",
-   "datas": "c. 27/09/1598; † antes de 15/10/1630",
+   "datas": "c. 27/09/1598; † 27/05/1623",
    "notas": [
+    "Morreu em Sejães. Disse que a mulher fizesse por ele o que ele faria por ela. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Veio de Bagunte, em Vila do Conde, e ficou a viver em Sejães, terra da mulher. Tiveram pelo menos oito filhos, entre 1599 e 1614."
    ],
-   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 27/05/1623 (imagem 12), Arquivo Distrital do Porto; Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16723": {
    "nome": "Maria Álvares",
-   "datas": "c. 27/09/1598",
+   "datas": "c. 27/09/1598; † 17/11/1658",
    "notas": [
+    "Morreu em Sejães, 60 anos depois de casar. Deixou testamento, e o genro João Martins ficou encarregado de o cumprir.",
     "Do lugar de Sejães, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 17/11/1658 (imagem 34), Arquivo Distrital do Porto; Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16744": {
@@ -18354,31 +18364,34 @@ const DADOS = {
   },
   "16746": {
    "nome": "André João",
-   "datas": "c. 27/09/1598; † antes de 15/10/1630",
+   "datas": "c. 27/09/1598; † 27/05/1623",
    "notas": [
+    "Morreu em Sejães. Disse que a mulher fizesse por ele o que ele faria por ela. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
     "Veio de Bagunte, em Vila do Conde, e ficou a viver em Sejães, terra da mulher. Tiveram pelo menos oito filhos, entre 1599 e 1614."
    ],
-   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 27/05/1623 (imagem 12), Arquivo Distrital do Porto; Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16747": {
    "nome": "Maria Álvares",
-   "datas": "c. 27/09/1598",
+   "datas": "c. 27/09/1598; † 17/11/1658",
    "notas": [
+    "Morreu em Sejães, 60 anos depois de casar. Deixou testamento, e o genro João Martins ficou encarregado de o cumprir.",
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
     "Do lugar de Sejães, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 17/11/1658 (imagem 34), Arquivo Distrital do Porto; Casamentos de Terroso, 27/09/1598 (imagem 5); Casamentos de Terroso, 15/10/1630 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16754": {
    "nome": "Pedro Enes",
-   "datas": "c. 03/05/1594",
+   "datas": "c. 03/05/1594; † 18/01/1629",
    "notas": [
-    "Do lugar do Vilar, em Terroso. Casou duas filhas no mesmo dia, a 7/11/1629."
+    "Morreu no Vilar em janeiro. O ano está emendado, mas lê-se 1629. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
+    "Do lugar do Vilar, em Terroso. Duas filhas casaram no mesmo dia, a 7/11/1629."
    ],
-   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6); Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 18/01/1629 (imagem 18), Arquivo Distrital do Porto; Casamentos de Terroso, 03/05/1594 (imagem 6); Casamentos de Terroso, 07/11/1629 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16755": {
@@ -18392,22 +18405,24 @@ const DADOS = {
   },
   "16756": {
    "nome": "Gonçalo Enes",
-   "datas": "c. 10/07/1596",
+   "datas": "c. 10/07/1596; † 19/12/1639",
    "notas": [
+    "Morreu nas Pouças a 19/12/1639.",
     "Do lugar das Pouças, em Terroso. Chamavam-lhe «o novo», porque havia outro com o mesmo nome no lugar.",
     "Os noivos eram parentes e precisaram de dispensa vinda de Roma."
    ],
-   "fonte": "Casamentos de Terroso, 10/07/1596 (imagem 5); Batismos de Terroso, 20/05/1599 (imagem 19); Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 19/12/1639 (imagem 24), Arquivo Distrital do Porto; Casamentos de Terroso, 10/07/1596 (imagem 5); Batismos de Terroso, 20/05/1599 (imagem 19); Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16757": {
-   "nome": "Catarina Gonçalves (ou Maria Gonçalves)",
-   "datas": "c. 10/07/1596",
+   "nome": "Catarina Gonçalves",
+   "datas": "c. 10/07/1596; † 06/04/1641",
    "notas": [
+    "Morreu nas Pouças a 6/04/1641. O filho Francisco Enes deu a oferta. Também aqui se chama Catarina.",
     "Do lugar das Pouças, em Terroso.",
     "No casamento, em 1596, e no batismo do filho, em 1599, chama-se Catarina. Em 1608 e 1620, o padre chama Maria à mulher de Gonçalo Enes. Pode ser engano, ou ele ter casado outra vez."
    ],
-   "fonte": "Casamentos de Terroso, 10/07/1596 (imagem 5); Batismos de Terroso, 20/05/1599 (imagem 19) e 16/11/1608 (imagem 30); Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 06/04/1641 (imagem 25), Arquivo Distrital do Porto; Casamentos de Terroso, 10/07/1596 (imagem 5); Batismos de Terroso, 20/05/1599 (imagem 19) e 16/11/1608 (imagem 30); Casamentos de Terroso, 22/12/1620 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/739eaae06c3b42f692d593327c0f8d10"
   },
   "16758": {
@@ -19244,11 +19259,13 @@ const DADOS = {
   },
   "33441": {
    "nome": "Cecília Vaz",
+   "datas": "† 01/1593",
    "notas": [
+    "Morreu no lugar da Ordem em janeiro de 1593. Pediu que dessem à igreja o pão que houvesse em casa, e foi o filho Pedro Martins quem o fez. Muito provável: batem certo o nome dela, o do filho e a terra.",
     "Mulher solteira, de Terroso. Teve o filho Pedro, que casou em Rio Mau em 1584. O pai não vem indicado.",
     "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
    ],
-   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 01/1593 (imagem 2), Arquivo Distrital do Porto; Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
   },
   "33442": {
@@ -19271,30 +19288,36 @@ const DADOS = {
   },
   "33446": {
    "nome": "Domingos Gonçalves",
+   "datas": "† 18/04/1620",
    "notas": [
+    "Morreu em Sejães. O padre escreveu que era pobre e pedia pelas portas. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Do lugar de Sejães, em Terroso.",
     "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
    ],
-   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 18/04/1620 (imagem 7), Arquivo Distrital do Porto; Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
   "33447": {
    "nome": "Maria Álvares",
+   "datas": "† 27/10/1613",
    "notas": [
+    "Morreu em Sejães, já velha e pobre. O marido, Domingos, deu a oferta. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Do lugar de Sejães, em Terroso. A filha tinha o mesmo nome.",
     "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
    ],
-   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 27/10/1613 (imagem 16), Arquivo Distrital do Porto; Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
   "33489": {
    "nome": "Cecília Vaz",
+   "datas": "† 01/1593",
    "notas": [
+    "Morreu no lugar da Ordem em janeiro de 1593. Pediu que dessem à igreja o pão que houvesse em casa, e foi o filho Pedro Martins quem o fez. Muito provável: batem certo o nome dela, o do filho e a terra.",
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
     "Mulher solteira, de Terroso. Teve o filho Pedro, que casou em Rio Mau em 1584. O pai não vem indicado.",
     "Muito provável: é o único casal Pedro Martins e Maria Pires que apareceu nos casamentos de Rio Mau entre 1583 e 1621."
    ],
-   "fonte": "Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 01/1593 (imagem 2), Arquivo Distrital do Porto; Casamentos de Rio Mau, 05/11/1584 (imagem 2), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d9d6b0424e074b4598458f3499812cdb"
   },
   "33490": {
@@ -19319,38 +19342,46 @@ const DADOS = {
   },
   "33494": {
    "nome": "Domingos Gonçalves",
+   "datas": "† 18/04/1620",
    "notas": [
+    "Morreu em Sejães. O padre escreveu que era pobre e pedia pelas portas. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
     "Do lugar de Sejães, em Terroso.",
     "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
    ],
-   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 18/04/1620 (imagem 7), Arquivo Distrital do Porto; Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
   "33495": {
    "nome": "Maria Álvares",
+   "datas": "† 27/10/1613",
    "notas": [
+    "Morreu em Sejães, já velha e pobre. O marido, Domingos, deu a oferta. Muito provável: batem certo o nome e o lugar, mas o registo não diz os pais.",
     "Entra duas vezes na árvore, por dois filhos de João Martins e Isabel de Azevedo.",
     "Do lugar de Sejães, em Terroso. A filha tinha o mesmo nome.",
     "Muito provável: em 1596 tinham uma filha Maria, solteira, em Sejães, e Domingos foi testemunha do casamento dela, em 1598."
    ],
-   "fonte": "Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 27/10/1613 (imagem 16), Arquivo Distrital do Porto; Batismos de Terroso, 05/05/1596 (imagem 17); Casamentos de Terroso, 27/09/1598 (imagem 5), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
   "33508": {
    "nome": "Pedro Enes",
+   "datas": "† 06/09/1608",
    "notas": [
+    "Morreu a 6/09/1608. Chamavam-lhe «o velho», porque o filho tinha o mesmo nome. Muito provável: bate certo o nome, mas falta o lugar.",
     "Do lugar do Vilar, em Terroso. O filho tinha o mesmo nome."
    ],
-   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 06/09/1608 (imagem 13), Arquivo Distrital do Porto; Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
   "33509": {
    "nome": "Catarina André",
+   "datas": "† 18/11/1603",
    "notas": [
+    "Morreu a 18/11/1603. O padre chama-lhe mulher de Pedro Enes, «o velho». Muito provável: batem certo os nomes dos dois, mas falta o lugar.",
     "Do lugar do Vilar, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Terroso, 18/11/1603 (imagem 12), Arquivo Distrital do Porto; Casamentos de Terroso, 03/05/1594 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2da86afba14249b1af742690b5294de9"
   },
   "33510": {
@@ -19829,6 +19860,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O pão que houvesse em casa",
+   "grau": "Muito provável",
+   "texto": "Cecília Vaz era mãe solteira, no lugar da Ordem, em Terroso. Morreu em janeiro de 1593, sem testamento. Só pediu que oferecessem à igreja o pão que houvesse em casa. O filho, Pedro Martins, fez muito mais: chamou sete padres e deu ofertas durante um ano.",
+   "fonte": "Óbitos de Terroso, 01/1593 (imagem 2), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/18ef7df4fdec480c9b44395b5cc863bf"
+  },
+  {
+   "titulo": "Pedia pelas portas",
+   "grau": "Muito provável",
+   "texto": "Domingos Gonçalves vivia em Sejães, em Terroso. A mulher, Maria Álvares, morreu em 1613, velha e pobre. Ele morreu a 18 de abril de 1620, e o padre escreveu que «pedia pelas portas». Não deixou nada para missas. Alguns parentes trataram do que faltava, por sua vontade.",
+   "fonte": "Óbitos de Terroso, 27/10/1613 e 18/04/1620, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b739239d9ed34215b80925a20b858b6b"
+  },
+  {
+   "titulo": "O gaiteiro de São Lourenço",
+   "grau": "Muito provável",
+   "texto": "Isabel Pires morreu em 1662, em São Lourenço, em Terroso. O padre chamou-lhe viúva «do gaiteiro». O marido, João Pires, tinha morrido em 1653. O pai dele, também João Pires, parece ter a mesma alcunha no registo da morte, em 1618. Tocar gaita pode ter passado de pai para filho.",
+   "fonte": "Óbitos de Terroso, 31/10/1618, 04/04/1653 e 05/11/1662 (imagens 6, 30 e 37), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b739239d9ed34215b80925a20b858b6b"
+  },
   {
    "titulo": "Foi encomendar as próprias missas",
    "grau": "Provado",
