@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Os livros de Cesar e de Carregosa deram 14 antepassados novos no ramo do bisavô Joaquim, com casamentos de 1677, 1680, 1694, 1705 e 1743.",
   "O padre deixou em branco o nome de uma mãe, em 1696. Um batismo de 1671 diz quem era, muito provavelmente: Domingas Francisca, de Fajões.",
   "O ramo do bisavô Joaquim chega a 1660 em Fajões: mais 26 lugares e oito casamentos encontrados.",
   "Encontrados três casamentos de Fajões, de 1721, 1723 e 1725, no ramo do bisavô Joaquim.",
@@ -3325,18 +3326,22 @@ const DADOS = {
   },
   "568": {
    "nome": "Pedro Vaz",
+   "datas": "c. 8/08/1743",
    "notas": [
+    "Casou a 8/08/1743, em Carregosa.",
     "Do lugar de Azagães, em Carregosa, Oliveira de Azeméis."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
   },
   "569": {
    "nome": "Mariana de Bastos",
+   "datas": "c. 8/08/1743",
    "notas": [
+    "Casou a 8/08/1743, em Carregosa.",
     "Do lugar de Azagães, em Carregosa. O apelido Bastos veio dela."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
   },
   "570": {
@@ -5188,37 +5193,41 @@ const DADOS = {
   "1136": {
    "nome": "António Vaz",
    "notas": [
-    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "O filho Pedro casou a 8/08/1743.",
+    "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa."
    ],
-   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1137": {
    "nome": "Maria Tavares",
    "notas": [
-    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "O filho Pedro casou a 8/08/1743.",
+    "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa."
    ],
-   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1138": {
    "nome": "Francisco António",
    "notas": [
-    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "Do lugar das Fontainhas. A filha Mariana casou a 8/08/1743; outros dois filhos casaram em 1743 e 1747.",
+    "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa."
    ],
-   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1139": {
    "nome": "Domingas de Bastos",
    "notas": [
-    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "Do lugar das Fontainhas. No casamento da filha, em 1743, o padre chamou-lhe Maria; nos de outros dois filhos é Domingas.",
+    "Confirmado no casamento de Pedro Vaz e Mariana de Bastos, em 1743. O padre de Fajões, em 1771, tinha trocado os avós.",
     "De Azagães, em Carregosa. O apelido Bastos terá vindo dela."
    ],
-   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Carregosa, 8/08/1743, Arquivo Distrital de Aveiro; Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "1140": {
@@ -7956,34 +7965,42 @@ const DADOS = {
   },
   "2298": {
    "nome": "António Francisco",
+   "datas": "c. 13/02/1694",
    "notas": [
+    "Casou a 13/02/1694, em Cesar, às oito da manhã.",
     "Do lugar do Outeiro, em Cesar, Oliveira de Azeméis."
    ],
-   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro; Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "2299": {
    "nome": "Maria Correia",
+   "datas": "c. 13/02/1694",
    "notas": [
+    "Casou a 13/02/1694, em Cesar, às oito da manhã.",
     "Do lugar do Outeiro, em Cesar."
    ],
-   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro; Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "2300": {
    "nome": "João Álvares",
+   "datas": "c. 2/05/1705",
    "notas": [
+    "Casou a 2/05/1705, em Cesar. Três anos antes, um irmão dele tinha casado com uma irmã dela.",
     "Do lugar da Gândara, em Cesar. Confirmado no casamento de outro filho, em 1744."
    ],
-   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Cesar, 2/05/1705, Arquivo Distrital de Aveiro; Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "2301": {
    "nome": "Joana Pereira",
+   "datas": "c. 2/05/1705",
    "notas": [
+    "Casou a 2/05/1705, em Cesar. Três anos antes, um irmão dele tinha casado com uma irmã dela.",
     "Do lugar da Gândara, em Cesar."
    ],
-   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Cesar, 2/05/1705, Arquivo Distrital de Aveiro; Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "2302": {
@@ -10347,6 +10364,78 @@ const DADOS = {
    "fonte": "Casamentos de Fajões, 5/10/1692, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/0277a5e5c04f4f60b1ca482ebd72d5f0"
   },
+  "4596": {
+   "nome": "António Francisco",
+   "notas": [
+    "Do lugar de Mirões, em Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "4597": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Do lugar de Mirões, em Cesar. A nora tinha o mesmo nome."
+   ],
+   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "4598": {
+   "nome": "Manuel Francisco",
+   "notas": [
+    "Do lugar do Outeiro, em Cesar. Já tinha morrido em 1694."
+   ],
+   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "4599": {
+   "nome": "Catarina Manuel",
+   "notas": [
+    "Do lugar do Outeiro, em Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 13/02/1694, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "4600": {
+   "nome": "Pedro Álvares",
+   "datas": "c. 12/08/1677",
+   "notas": [
+    "Casou a 12/08/1677, em Cesar.",
+    "Nasceu no lugar de Vilarinho e viveu na Gândara."
+   ],
+   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "4601": {
+   "nome": "Engrácia de Almeida",
+   "datas": "c. 12/08/1677",
+   "notas": [
+    "Casou a 12/08/1677, em Cesar. Já tinha morrido em 1702.",
+    "Do lugar do Travasso. É dela que vem o apelido Almeida."
+   ],
+   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "4602": {
+   "nome": "Manuel Godinho",
+   "datas": "c. 21/09/1680",
+   "notas": [
+    "Casou a 21/09/1680, em Cesar.",
+    "Do lugar da Gândara, em Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "4603": {
+   "nome": "Domingas Pereira",
+   "datas": "c. 21/09/1680",
+   "notas": [
+    "Casou a 21/09/1680, em Cesar.",
+    "Veio da Bemposta, que era do bispado de Coimbra."
+   ],
+   "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
   "5124": {
    "nome": "António Pinto",
    "notas": [
@@ -11760,6 +11849,54 @@ const DADOS = {
    ],
    "fonte": "casamento de Manuel, 1624, Beiriz (imagem 6)",
    "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  "9200": {
+   "nome": "António Álvares",
+   "notas": [
+    "Do lugar de Vilarinho, em Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "9202": {
+   "nome": "Diogo de Almeida",
+   "notas": [
+    "Do lugar do Travasso, em Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "9203": {
+   "nome": "Maria Francisca (ou Ferreira)",
+   "notas": [
+    "Do lugar do Travasso, em Cesar. O apelido está abreviado e não se lê com certeza."
+   ],
+   "fonte": "Casamentos de Cesar, 12/08/1677, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "9204": {
+   "nome": "Diogo Godinho",
+   "notas": [
+    "De Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "9205": {
+   "nome": "Maria João",
+   "notas": [
+    "De Cesar."
+   ],
+   "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
+  "9206": {
+   "nome": "António Nogueira",
+   "notas": [
+    "Da Bemposta, bispado de Coimbra."
+   ],
+   "fonte": "Casamentos de Cesar, 21/09/1680, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
   },
   "10248": {
    "nome": "Fernão Gonçalves",
@@ -13559,6 +13696,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos com duas irmãs, na Gândara",
+   "grau": "Provado",
+   "texto": "Em 1702, Manuel Álvares de Almeida casou com Maria Pereira, em Cesar. Três anos depois, o irmão João casou com a irmã dela, Joana. As duas famílias viviam no mesmo lugar, a Gândara. O João e a Joana são nossos antepassados.",
+   "fonte": "Casamentos de Cesar, 19/02/1702 e 2/05/1705, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/85347769fbdc46bc9ef63af7b0536ea8"
+  },
   {
    "titulo": "O filho da viúva das Moutas",
    "grau": "Muito provável",
