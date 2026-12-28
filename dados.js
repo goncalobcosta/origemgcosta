@@ -1,7 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
-  "Beiriz, 1750: o batismo de uma neta confirma os quatro avós do ramo de Fraião e Mourilhe.",
+  "Correção no ramo do bisavô Joaquim: havia dois Joões de Azevedo em Fraião e estava na árvore o errado. Entram os avós do lugar da Ordem, em Terroso, e saem os de Mourilhe.",
   "João dos Santos, avô materno do bisavô Joaquim, nasceu no Porto a 11/02/1849. O batismo dá os quatro avós dele: dois de Beduído e dois de Campelo.",
   "Bisavô Joaquim: em Terroso, dois casamentos de 1693 e 1698 dão oito antepassados novos.",
   "Bisavô Joaquim: apareceram dois casamentos procurados há muito, em Amorim (1733) e em Terroso (1708), e com eles seis antepassados novos.",
@@ -1450,13 +1450,14 @@ const DADOS = {
   },
   "130": {
    "nome": "José António Luís",
-   "datas": "c. 15/01/1814",
+   "datas": "n. 28/05/1789; c. 15/01/1814",
    "notas": [
+    "Muito provável: é o José que nasceu em Vila Verde a 28/05/1789, o único filho com esse nome que apareceu entre 1784 e 1796.",
     "Já viúvo, casou em Beiriz a 15/01/1814.",
     "Do lugar de Vila Verde. Antes tinha sido casado com Custódia Maria das Neves, de quem teve filhos em 1809 e 1812.",
     "De Touguinhó."
    ],
-   "fonte": "Casamentos de Beiriz, 15/01/1814 (imagem 44), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
+   "fonte": "Batismos de Touguinhó, 31/05/1789 (imagem 219); Casamentos de Beiriz, 15/01/1814 (imagem 44), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto; batismo de Custódio, 1844, Beiriz (imagem 10)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "131": {
@@ -2213,12 +2214,13 @@ const DADOS = {
   },
   "261": {
    "nome": "Mariana Antónia Teresa",
-   "datas": "c. 02/12/1783",
+   "datas": "n. 29/03/1756; c. 02/12/1783",
    "notas": [
+    "Muito provável: é a Mariana que nasceu em Fraião a 29/03/1756. A madrinha também se chamava Mariana.",
     "Era do lugar de Fraião, em Beiriz, onde casou. Não houve bênçãos, por ser tempo do Advento.",
     "Do lugar de Vila Verde, em Touguinhó."
    ],
-   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 30/03/1756 (imagem 21); Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
   },
   "262": {
@@ -2233,12 +2235,13 @@ const DADOS = {
   },
   "263": {
    "nome": "Teresa Maria",
-   "datas": "c. 12/11/1775",
+   "datas": "n. 11/10/1757; c. 12/11/1775",
    "notas": [
+    "Nasceu em Fraião a 11/10/1757. O padrinho foi um tio, André Gonçalves dos Santos, que vivia no Porto.",
     "Casou em Beiriz a 12/11/1775. Era de Fraião.",
     "Do lugar do Outeiro, em Beiriz."
    ],
-   "fonte": "Casamentos de Beiriz, 12/11/1775 (imagem 7), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 16/10/1757 (imagens 27 e 28); Casamentos de Beiriz, 12/11/1775 (imagem 7), Arquivo Distrital do Porto; Batismos de Touguinhó, 14/09/1816 e 25/09/1819, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7302b6587b6f4399b67f6a1a86230f32"
   },
   "268": {
@@ -3532,25 +3535,24 @@ const DADOS = {
   },
   "522": {
    "nome": "João de Azevedo",
-   "datas": "n. 15/04/1709; c. 14/12/1733",
+   "datas": "c. 08/06/1752",
    "notas": [
-    "Casou em Amorim a 14/12/1733.",
-    "Nasceu em Fraião a 15/04/1709. O padrinho foi Estêvão Luís, que também está nesta árvore.",
-    "Do lugar de Fraião, em Beiriz. Ficou viúvo e voltou a casar em janeiro de 1779, com a viúva Serafina Fernandes."
+    "Era do lugar da Ordem, em Terroso. Casou em Beiriz a 8/06/1752 e ficou a viver em Fraião.",
+    "Enviuvou cedo. Em novembro de 1760 já tinha uma filha da segunda mulher, Leonarda Antónia.",
+    "Corrigido a 28/12/2026: antes estava aqui outro João de Azevedo, também de Fraião e casado com uma Antónia Manuel."
    ],
-   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto; Batismos de Beiriz, 21/04/1709 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+   "fonte": "Casamentos de Beiriz, 08/06/1752 (imagem 9); Batismos de Beiriz, março de 1756 e novembro de 1760 (imagens 21 e 41); Batismos de Touguinhó, 1787 a 1794 (imagens 214, 219, 225 e 232), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
   },
   "523": {
-   "nome": "Antónia Manuel",
-   "datas": "c. 14/12/1733",
+   "nome": "Antónia de Azevedo (ou Antónia Manuel)",
+   "datas": "c. 08/06/1752; † entre 1756 e 1760",
    "notas": [
-    "Teve em Fraião, entre outros, a Ana (março de 1742), o Manuel (outubro de 1745) e a Antónia (abril de 1750).",
-    "Casou em Amorim a 14/12/1733. Era do lugar de Mourilhe.",
-    "Do lugar de Fraião, em Beiriz. Foi a primeira mulher de João de Azevedo e já tinha morrido em janeiro de 1779."
+    "Era de Fraião, em Beiriz, e foi a primeira mulher de João de Azevedo.",
+    "Quatro batismos de netos chamam-lhe Antónia de Azevedo. O casamento da filha, em 1783, e o batismo de uma neta, em 1784, chamam-lhe Antónia Manuel, o nome da mãe dela."
    ],
-   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
+   "fonte": "Casamentos de Beiriz, 08/06/1752 (imagem 9); Batismos de Beiriz, março de 1756 e novembro de 1760 (imagens 21 e 41); Batismos de Touguinhó, 1784 a 1794 (imagens 208, 214, 219, 225 e 232), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
   },
   "524": {
    "nome": "João Martins",
@@ -5713,43 +5715,42 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1044": {
-   "nome": "Manuel João",
+   "nome": "Domingos João Ribeiro",
+   "datas": "c. 13/09/1722; † antes de 08/06/1752",
    "notas": [
-    "O batismo de uma neta, em abril de 1750, confirma-o como avô.",
-    "Do lugar de Fraião, em Beiriz. Já tinha morrido em dezembro de 1733."
+    "Casou em Terroso a 13/09/1722. Vinha de uma freguesia de São Tiago, no arcebispado de Braga, ainda por identificar.",
+    "Viveu no lugar da Ordem, em Terroso."
    ],
-   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13); Casamentos de Beiriz, 08/06/1752 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "1045": {
-   "nome": "Catarina de Azevedo",
+   "nome": "Sebastiana de Azevedo",
+   "datas": "c. 13/09/1722",
    "notas": [
-    "Do lugar de Fraião, em Beiriz. Era viúva em 1733."
+    "Era do lugar da Ordem, em Terroso, onde casou a 13/09/1722. Em junho de 1752 já era viúva."
    ],
-   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13); Casamentos de Beiriz, 08/06/1752 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "1046": {
-   "nome": "Manuel António",
-   "datas": "c. 13/01/1698; † antes de maio de 1750",
+   "nome": "Domingos de Azevedo",
+   "datas": "c. 09/02/1728",
    "notas": [
-    "Já tinha morrido em abril de 1750, quando se batizou a neta Antónia.",
-    "Casou com a Maria em Terroso, a 13/01/1698.",
-    "Do lugar de Mourilhe, em Amorim. Em 1736 foi testemunha no batismo de uma neta, em Beiriz."
+    "Casou em Beiriz a 9/02/1728. Era de Fraião, tal como a noiva.",
+    "Os noivos eram parentes em quarto grau e precisaram de dispensa."
    ],
-   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Beiriz, 08/06/1752 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1047": {
-   "nome": "Maria Manuel",
-   "datas": "c. 13/01/1698; † antes de maio de 1750",
+   "nome": "Antónia Manuel",
+   "datas": "c. 09/02/1728; † antes de 08/06/1752",
    "notas": [
-    "Já tinha morrido em abril de 1750, quando se batizou a neta Antónia.",
-    "Casou com o Manuel em Terroso, a 13/01/1698. Os pais eram de Terroso.",
-    "Do lugar de Mourilhe, em Amorim."
+    "Era de Fraião, em Beiriz. Foi a primeira mulher de Domingos de Azevedo."
    ],
-   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Beiriz, 08/06/1752 (imagem 9), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "1052": {
    "nome": "João Gonçalves Loureiro",
@@ -9047,37 +9048,70 @@ const DADOS = {
    "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
-  "2092": {
-   "nome": "Domingos André",
+  "2088": {
+   "nome": "Pedro Jorge Ribeiro",
    "notas": [
-    "Vivia no lugar de Mourilhe, em Amorim."
+    "De uma freguesia de São Tiago, no arcebispado de Braga, ainda por identificar."
    ],
-   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
+  },
+  "2089": {
+   "nome": "Senhorinha Domingues",
+   "notas": [
+    "De uma freguesia de São Tiago, no arcebispado de Braga, ainda por identificar."
+   ],
+   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
+  },
+  "2090": {
+   "nome": "Domingos de Azevedo",
+   "notas": [
+    "Do lugar da Ordem, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
+  },
+  "2091": {
+   "nome": "Ana Fernandes",
+   "notas": [
+    "Do lugar da Ordem, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
+  },
+  "2092": {
+   "nome": "Manuel João",
+   "datas": "† antes de 14/12/1733",
+   "notas": [
+    "Era de Fraião, em Beiriz. Foi testemunha no casamento do filho, em 1728."
+   ],
+   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2093": {
-   "nome": "Maria Antónia",
+   "nome": "Catarina de Azevedo",
    "notas": [
-    "Vivia no lugar de Mourilhe, em Amorim."
+    "Vivia em Fraião, em Beiriz. Era viúva em dezembro de 1733."
    ],
-   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2094": {
    "nome": "Manuel Francisco",
    "notas": [
-    "Era de Terroso."
+    "Era de Fraião, em Beiriz. Foi testemunha no casamento da filha, em 1728."
    ],
-   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2095": {
-   "nome": "Francisca Antónia",
+   "nome": "Maria João",
    "notas": [
-    "Era de Terroso."
+    "Vivia em Fraião, em Beiriz. Foi a segunda mulher de Manuel Francisco."
    ],
-   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2104": {
    "nome": "António Gonçalves Loureiro",
