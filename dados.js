@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Avó Maria: mais uma geração dos Seabra, de Requarém de Baixo, com um escrivão dos impostos da Maia e um padre que casou a irmã. A árvore passa a 2010 lugares.",
   "Avós paternos: nove mortes novas em Leça do Balio, de 1626 a 1654, e três histórias. Um pai e um filho Camelo morreram com doze dias de diferença.",
   "Avó Maria: as mortes de cinco antepassados de Leça do Balio, entre 1796 e 1831, e quatro histórias novas: a morte repentina no campo, os cinco filhos perdidos, o filho que foi para o Brasil e os 34 mortos de 1809.",
   "Leça do Balio: 25 mortes de 1700 a 1788 e quatro histórias novas, entre elas a de José de Sousa, morto por ladrões em casa em 1778.",
@@ -10705,12 +10706,13 @@ const DADOS = {
   },
   "2406": {
    "nome": "António Camelo",
-   "datas": "c. 16/02/1659",
+   "datas": "c. 16/02/1659; † 21/06/1695",
    "notas": [
+    "O registo chama-lhe «da Quinta», como ao pai e ao avô. Teve 18 padres no ofício e deixou testamento. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Em 1660 vivia na quinta de Safiães, em Leça do Balio.",
     "Tinha o nome do pai. O apelido Barbosa da filha vem da mãe dele."
    ],
-   "fonte": "Casamentos de Custóias, 16/02/1659; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 21/06/1695 (imagem 20), Arquivo Distrital do Porto; Casamentos de Custóias, 16/02/1659; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
   },
   "2407": {
@@ -10746,25 +10748,27 @@ const DADOS = {
   },
   "2414": {
    "nome": "João Francisco",
-   "datas": "n. 18/11/1626; c. 07/12/1648",
+   "datas": "n. 18/11/1626; c. 07/12/1648; † 7/08/1686",
    "notas": [
+    "Deixou testamento. Tinha 59 anos e foi amortalhado com o hábito de São Francisco. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
     "Viveu primeiro em Real, onde nasceram Manuel (outubro de 1649), Margarida (26/12/1652) e Domingos (30/11/1655).",
     "Vivia no lugar de Araújo, em Leça do Balio, onde lhe nasceram filhos entre 1657 e 1664.",
     "No mesmo dia casaram dois filhos: Maria da Silva e Domingos de Seabra."
    ],
-   "fonte": "Batismos de Leça do Balio, 31/10/1649, 1/01/1653 e 7/12/1655, Arquivo Distrital do Porto; Batismos de Leça do Balio, 22/11/1626, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 7/08/1686 (imagem 13), Arquivo Distrital do Porto; Batismos de Leça do Balio, 31/10/1649, 1/01/1653 e 7/12/1655, Arquivo Distrital do Porto; Batismos de Leça do Balio, 22/11/1626, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2415": {
    "nome": "Benta André",
    "datas": "c. 07/12/1648",
    "notas": [
+    "Em 1653 foi madrinha do sobrinho Miguel, filho do irmão André.",
     "No batismo do filho Manuel, em 1649, o padrinho foi o irmão dela, André, filho de André Afonso.",
     "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Batismos de Leça do Balio, 31/10/1649, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1/09/1653 (imagem 58), Arquivo Distrital do Porto; Batismos de Leça do Balio, 31/10/1649, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2416": {
@@ -10787,14 +10791,16 @@ const DADOS = {
   },
   "2418": {
    "nome": "Martim Coelho",
+   "datas": "† 7/12/1683",
    "notas": [
+    "Não deixou testamento. A filha Domingas casou dois anos depois. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Teve pelo menos três partos em Leça do Balio: Manuel (1662), Jacinta (1664) e as gémeas (1666). Tinha um irmão, Luís, em São Mamede de Infesta, que foi padrinho da Jacinta.",
     "Este registo chama-lhe Martinho. Era de Santa Maria de Avioso, na Maia, e casou com a Maria em Leça do Balio, a 17/11/1659. Os pais dele estavam na igreja.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Batismos de Leça do Balio, 1662 a 1666, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 7/12/1683 (imagem 9), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1662 a 1666, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2419": {
@@ -11425,13 +11431,14 @@ const DADOS = {
    "nome": "João de Seabra",
    "datas": "† 1700",
    "notas": [
+    "Muito provável: nasceu a 24/06/1659, filho de André Afonso e de Isabel de Sousa, de Requarém de Baixo. Batem certo o lugar, a idade, o apelido do irmão Francisco de Seabra e a dispensa de parentesco de 1757.",
     "Morreu sem testamento. A mulher e os filhos fizeram-lhe três ofícios de 20 padres.",
     "Teve também um filho António, que casou pela segunda vez a 22/09/1729.",
     "Teve pelo menos cinco filhos batizados em Leça do Balio: Rafaela (1686), Miguel (1688), Agostinho (1690), José (1692) e João (1693).",
     "Vivia em Requarém de Baixo, em Leça do Balio.",
     "Teve um filho padre, Miguel de Sousa."
    ],
-   "fonte": "Óbitos de Leça do Balio, 1700 (imagem 5), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1729, 22 de setembro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 1700 (imagem 5), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1729, 22 de setembro, Arquivo Distrital do Porto; Batismos de Leça do Balio, 1686 a 1695, Arquivo Distrital do Porto; Casamentos de Custóias, 1719, 25 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "2769": {
@@ -11497,10 +11504,11 @@ const DADOS = {
   "2775": {
    "nome": "Isabel de Sousa",
    "notas": [
+    "Muito provável: era filha de André Afonso e de Isabel de Sousa, de Requarém de Baixo. Tinha o nome da mãe, e o irmão Francisco de Seabra foi o testamenteiro dela em 1696.",
     "Muito provável: em novembro de 1723 era viúva e tinha em casa o irmão, Francisco de Seabra, que lá morreu de repente. Pode vir daí o parentesco com os Seabra de Requarém.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Óbitos de Leça do Balio, 8/11/1723 (imagem 34), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 8/11/1723 (imagem 34), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1732, 21 de março, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "2776": {
@@ -14497,21 +14505,25 @@ const DADOS = {
    "nome": "André Afonso",
    "datas": "† 29/11/1654",
    "notas": [
+    "Entra três vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Deixou testamento. A mulher, Catarina Antónia, ficou herdeira.",
     "Vivia em Recarei de Baixo, em Leça do Balio.",
     "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4831": {
    "nome": "Catarina Antónia",
+   "datas": "† 18/01/1682",
    "notas": [
+    "Entra três vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Morreu viúva. O herdeiro foi o filho, André Afonso. Viveu mais 27 anos do que o marido.",
     "Ficou viúva a 29 de novembro de 1654 e herdeira do marido.",
     "Vivia em Recarei de Baixo, em Leça do Balio.",
     "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 18/01/1682 (imagem 7), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4836": {
@@ -14964,6 +14976,28 @@ const DADOS = {
    "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro; Casamentos de Lourosa, 1720, 22 de abril, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/5d54a0ea3583461ea02d1c93f652eaa6"
   },
+  "5536": {
+   "nome": "André Afonso",
+   "datas": "c. 21/08/1652; † 6/10/1685",
+   "notas": [
+    "Entra duas vezes na árvore: João de Seabra e Isabel de Sousa devem ser dois filhos deste casal (ligação muito provável).",
+    "Casou com a Isabel na ermida de São Pedro, no Araújo. Quem os casou foi o padre Damião de Sousa, irmão da noiva.",
+    "Vivia em Requarém de Baixo, em Leça do Balio. Teve Miguel (1653), Manuel (1654) e João (1659)."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 6/10/1685 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "5537": {
+   "nome": "Isabel de Sousa",
+   "datas": "c. 21/08/1652; † 17/05/1696",
+   "notas": [
+    "Entra duas vezes na árvore: João de Seabra e Isabel de Sousa devem ser dois filhos deste casal (ligação muito provável).",
+    "Morreu viúva e deixou testamento. O testamenteiro foi o filho Francisco de Seabra.",
+    "Era irmã do padre Damião de Sousa, que a casou e foi padrinho do filho João."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   "5540": {
    "nome": "Domingos Martins",
    "notas": [
@@ -15041,6 +15075,28 @@ const DADOS = {
    "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto; Casamentos de Custóias, 1709, 29 de janeiro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
+  "5550": {
+   "nome": "André Afonso",
+   "datas": "c. 21/08/1652; † 6/10/1685",
+   "notas": [
+    "Entra duas vezes na árvore: João de Seabra e Isabel de Sousa devem ser dois filhos deste casal (ligação muito provável).",
+    "Casou com a Isabel na ermida de São Pedro, no Araújo. Quem os casou foi o padre Damião de Sousa, irmão da noiva.",
+    "Vivia em Requarém de Baixo, em Leça do Balio. Teve Miguel (1653), Manuel (1654) e João (1659)."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 6/10/1685 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "5551": {
+   "nome": "Isabel de Sousa",
+   "datas": "c. 21/08/1652; † 17/05/1696",
+   "notas": [
+    "Entra duas vezes na árvore: João de Seabra e Isabel de Sousa devem ser dois filhos deste casal (ligação muito provável).",
+    "Morreu viúva e deixou testamento. O testamenteiro foi o filho Francisco de Seabra.",
+    "Era irmã do padre Damião de Sousa, que a casou e foi padrinho do filho João."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 17/05/1696 (imagem 22), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   "5552": {
    "nome": "Custódio Dias Peixoto",
    "notas": [
@@ -15061,14 +15117,16 @@ const DADOS = {
   },
   "5554": {
    "nome": "Martim Coelho",
+   "datas": "† 7/12/1683",
    "notas": [
+    "Não deixou testamento. A filha Domingas casou dois anos depois. Muito provável: batem certo o nome e o lugar, mas o registo não nomeia a família.",
     "Entra duas vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
     "Teve pelo menos três partos em Leça do Balio: Manuel (1662), Jacinta (1664) e as gémeas (1666). Tinha um irmão, Luís, em São Mamede de Infesta, que foi padrinho da Jacinta.",
     "Este registo chama-lhe Martinho. Era de Santa Maria de Avioso, na Maia, e casou com a Maria em Leça do Balio, a 17/11/1659. Os pais dele estavam na igreja.",
     "Muito provável: os nomes e o lugar batem certo com o casamento da filha, em 1685.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Batismos de Leça do Balio, 1662 a 1666, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Leça do Balio, 7/12/1683 (imagem 9), Arquivo Distrital do Porto; Batismos de Leça do Balio, 1662 a 1666, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1685, 27 de agosto, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "5555": {
@@ -17491,6 +17549,47 @@ const DADOS = {
    "fonte": "Casamentos de Lourosa, 1689, 16 de março, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/a44e438320ae42b9b310d6e2ca493943"
   },
+  "11072": {
+   "nome": "André Afonso",
+   "datas": "† 29/11/1654",
+   "notas": [
+    "Entra três vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia em Recarei de Baixo, o mesmo que Requarém de Baixo. Deixou testamento e a mulher ficou herdeira."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11073": {
+   "nome": "Catarina Antónia",
+   "datas": "† 18/01/1682",
+   "notas": [
+    "Entra três vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Morreu viúva. O herdeiro foi o filho, André Afonso."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 18/01/1682 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11074": {
+   "nome": "Manuel de Sousa",
+   "datas": "† 5/11/1642 (muito provável)",
+   "notas": [
+    "Entra duas vezes na árvore (ligação muito provável).",
+    "Muito provável: era o escrivão das sisas do concelho da Maia, os impostos sobre as compras e vendas. Teve 24 padres no enterro.",
+    "Já tinha morrido em janeiro de 1647, quando casou a filha Antónia. Vivia no Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 5/11/1642 (imagem 18), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11075": {
+   "nome": "Catarina Ferreira",
+   "notas": [
+    "Entra duas vezes na árvore (ligação muito provável).",
+    "O apelido está abreviado no registo; a leitura mais provável é Ferreira.",
+    "Vivia no Araújo, em Leça do Balio. Teve um filho padre, Damião de Sousa."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
   "11082": {
    "nome": "André Afonso, «o novo»",
    "notas": [
@@ -17543,6 +17642,47 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Custóias, 1677, 9 de outubro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ac0c9300b50c48e287478ff37b3aa2be"
+  },
+  "11100": {
+   "nome": "André Afonso",
+   "datas": "† 29/11/1654",
+   "notas": [
+    "Entra três vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Vivia em Recarei de Baixo, o mesmo que Requarém de Baixo. Deixou testamento e a mulher ficou herdeira."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 29/11/1654 (imagem 28), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11101": {
+   "nome": "Catarina Antónia",
+   "datas": "† 18/01/1682",
+   "notas": [
+    "Entra três vezes na árvore, pelo avô Manuel e pela avó Maria (ligação muito provável).",
+    "Morreu viúva. O herdeiro foi o filho, André Afonso."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 18/01/1682 (imagem 7), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11102": {
+   "nome": "Manuel de Sousa",
+   "datas": "† 5/11/1642 (muito provável)",
+   "notas": [
+    "Entra duas vezes na árvore (ligação muito provável).",
+    "Muito provável: era o escrivão das sisas do concelho da Maia, os impostos sobre as compras e vendas. Teve 24 padres no enterro.",
+    "Já tinha morrido em janeiro de 1647, quando casou a filha Antónia. Vivia no Araújo, em Leça do Balio."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto; Óbitos de Leça do Balio, 5/11/1642 (imagem 18), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "11103": {
+   "nome": "Catarina Ferreira",
+   "notas": [
+    "Entra duas vezes na árvore (ligação muito provável).",
+    "O apelido está abreviado no registo; a leitura mais provável é Ferreira.",
+    "Vivia no Araújo, em Leça do Balio. Teve um filho padre, Damião de Sousa."
+   ],
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 16/01/1647 (imagem 24), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "11108": {
    "nome": "Gaspar Gonçalves",
@@ -20140,6 +20280,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Porque é que eram parentes",
+   "grau": "Muito provável",
+   "texto": "Em 1757, João de Seabra e Leonarda de Sousa precisaram de licença da Igreja para casar, por serem parentes, e o registo não diz de que grau. A resposta parece estar em 1652: o bisavô dela e o bisavô dele eram o mesmo homem, André Afonso, de Requarém de Baixo.",
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 e 20/06/1757; Óbitos de Leça do Balio, 17/05/1696 e 8/11/1723, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  {
+   "titulo": "Casados pelo irmão da noiva",
+   "grau": "Provado",
+   "texto": "A 21 de agosto de 1652, André Afonso e Isabel de Sousa casaram na ermida de São Pedro, no Araújo, com licença especial. O padre foi Damião de Sousa, irmão da noiva. Sete anos depois, foi ele o padrinho do sobrinho João.",
+   "fonte": "Casamentos de Leça do Balio, 21/08/1652 (imagens 28 e 29); Batismos de Leça do Balio, 1/07/1659 (imagem 70), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  {
+   "titulo": "O escrivão dos impostos",
+   "grau": "Muito provável",
+   "texto": "Manuel de Sousa era escrivão das sisas do concelho da Maia: apontava os impostos sobre o que se comprava e vendia. Morreu a 5 de novembro de 1642, em Leça do Balio, e teve 24 padres no enterro. Os vizinhos tinham quatro, sete ou dez. É antepassado da avó Maria.",
+   "fonte": "Óbitos de Leça do Balio, 5/11/1642 (imagem 18), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/66086a5420264b83ba22692f639e6c71"
+  },
   {
    "titulo": "Pão, vinho e um carneiro",
    "grau": "Provado",
