@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "São Mamede de Infesta: já se sabe quando morreram o pedreiro José Nogueira (1833), os sogros dele (1815 e 1824) e José dos Santos (1833). Quatro histórias novas.",
   "Paranhos, 1832: uma granada do Cerco do Porto matou um carpinteiro e a filha, na freguesia dos nossos Ferreira.",
   "Ramo da bisavó Adelina: Manuel José dos Santos morreu em Lamas em 1817, e o vizinho João da Silva foi morto pelos franceses em 1809.",
   "Ramo da bisavó Adelina: a morte e o testamento de Eufrásia Maria, em 1840, e a morte de Manuel Ferreira, em Lamas, em 1854.",
@@ -841,7 +842,7 @@ const DADOS = {
    "nome": "José Nogueira",
    "notas": [
     "Morreu a 11 de setembro de 1870, às seis da manhã, na casa n.º 1 do lugar da Aldeia. Tinha 42 anos e deixou seis filhos. O registo diz que era seareiro.",
-    "Casou a 3 de julho de 1850, em Custóias. Ainda não tinha a idade da lei: precisou do consentimento do pai e de provar que não estava recrutado para a tropa.",
+    "Casou a 3 de julho de 1850, em Custóias. Ainda não tinha a idade da lei: precisou de consentimento e de provar que não estava recrutado para a tropa. O registo fala no consentimento do pai, mas o pai tinha morrido em 1833.",
     "Era carpinteiro, do lugar da Aldeia. Casou com Felizarda em Custóias. Outro filho, Manuel, nasceu a 11 de dezembro de 1863.",
     "De São Mamede de Infesta."
    ],
@@ -1136,25 +1137,27 @@ const DADOS = {
   "72": {
    "nome": "José Nogueira",
    "notas": [
-    "Pedreiro. Morreu antes de abril de 1861.",
+    "Pedreiro. Morreu a 7 de agosto de 1833, durante o Cerco do Porto. Deixou testamento, com oitenta missas, e a mulher como testamenteira.",
+    "Perdeu pelo menos cinco filhos antes de morrer.",
     "Casou a 17 de julho de 1800, em São Mamede de Infesta. O registo diz que era neto de um abade.",
     "Natural do lugar da Corogeira, em São Mamede de Infesta. Três filhas casaram na freguesia: Joaquina Rita (1826), Maria Joaquina e Albina (1835).",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avô paterno de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 1861, n.º 10, e 1870, n.º 33, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 7/08/1833, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 1861, n.º 10, e 1870, n.º 33, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "73": {
    "nome": "Ana Joaquina",
    "notas": [
+    "Ficou viúva a 7 de agosto de 1833 e viveu mais 27 anos.",
     "Costureira. Morreu a 5 de abril de 1861, às nove da noite, no lugar da Aldeia. Era viúva, tinha 79 anos segundo o registo e deixou testamento.",
     "Casou a 17 de julho de 1800, em São Mamede de Infesta.",
     "Natural do lugar de Moalde, em São Mamede de Infesta.",
     "Do lugar da Aldeia, em São Mamede de Infesta.",
     "Avó paterna de Domingos, segundo o batismo de 1861."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 1861, n.º 10, e 1870, n.º 33, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 7/08/1833, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 1861, n.º 10, e 1870, n.º 33, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 17/07/1800, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/a7947bbaefde418faa90931ada0a5fca"
   },
   "74": {
@@ -1678,21 +1681,23 @@ const DADOS = {
   "146": {
    "nome": "António José dos Santos",
    "notas": [
+    "Morreu de repente a 29 de junho de 1815, com 64 anos. Deixou testamento, com oitenta missas, e o genro José Nogueira como primeiro testamenteiro.",
     "Casou a 22/12/1776, em São Mamede de Infesta.",
     "Do lugar da Aldeia. Os casamentos de três netas chamam-lhe António José dos Santos; o do neto José, em 1850, só José dos Santos.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 29/06/1815, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "147": {
    "nome": "Ana Maria",
    "notas": [
+    "Morreu a 20 de fevereiro de 1824, com 70 anos, viúva, no lugar da Aldeia. Chamaram o padre às duas da manhã, mas ele já não chegou a tempo.",
     "Casou a 22/12/1776, em São Mamede de Infesta.",
     "Do lugar da Lagoa, em São Mamede de Infesta.",
     "De São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 20/02/1824, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 22/12/1776, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 9/04/1826, Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "148": {
@@ -1775,22 +1780,23 @@ const DADOS = {
   "156": {
    "nome": "José dos Santos",
    "notas": [
-    "Morreu antes de 17 de abril de 1840, quando a mulher já era viúva.",
+    "Morreu a 3 de dezembro de 1833, no Telheiro, sem testamento. Foi enterrado no adro da igreja.",
     "Casou a 29 de janeiro de 1792, em São Mamede de Infesta.",
     "Avô paterno de Rosa, segundo o casamento de 1860. Viveu na Ventiela e no Telheiro, em São Mamede de Infesta."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 17/04/1840, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 3/12/1833, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 17/04/1840, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "157": {
    "nome": "Eufrásia Maria de Jesus",
    "datas": "c. 29/01/1792; † 17/04/1840",
    "notas": [
+    "Um irmão dela, José, jornaleiro e solteiro, vivia com o casal e morreu em casa deles a 19 de novembro de 1818.",
     "Morreu viúva a 17 de abril de 1840, no Telheiro. Deixou testamento, com trinta missas pela alma dela, e o filho Joaquim como testamenteiro.",
     "Casou a 29 de janeiro de 1792, em São Mamede de Infesta.",
     "Avó paterna de Rosa, segundo o casamento de 1860. De São Mamede de Infesta."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 17/04/1840, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 19/11/1818, Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 17/04/1840, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 29/01/1792, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "158": {
@@ -2709,6 +2715,7 @@ const DADOS = {
   "314": {
    "nome": "Francisco José da Silva",
    "notas": [
+    "Muito provável: morreu antes de janeiro de 1812, quando a mulher já era viúva.",
     "Casou a 14/08/1760, em São Mamede de Infesta. O registo diz que foi enjeitado e criado em casa de um padre, em Santiago da Carreira, no arcebispado de Braga.",
     "Natural de Lousada, segundo o casamento da filha. Os pais dele eram desconhecidos.",
     "Do lugar do Carril Branco, em São Mamede de Infesta."
@@ -2719,10 +2726,11 @@ const DADOS = {
   "315": {
    "nome": "Rosa Maria",
    "notas": [
+    "Muito provável: morreu a 17 de janeiro de 1812, viúva, com setenta e tal anos, no Telheiro, onde vivia a filha Eufrásia. O padre escreveu que já não estava em seu juízo.",
     "Casou a 14/08/1760. Era natural de São Miguel do Souto, na Feira.",
     "Do lugar do Carril Branco, em São Mamede de Infesta."
    ],
-   "fonte": "Casamentos de São Mamede de Infesta, 14/08/1760, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 17/01/1812, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/08/1760, Arquivo Distrital do Porto; Casamentos de Custóias, 4/04/1814, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "320": {
@@ -19406,6 +19414,34 @@ const DADOS = {
  ],
  "historias": [
   {
+   "titulo": "As mesmas oitenta missas",
+   "grau": "Provado",
+   "texto": "Em 1815, António José dos Santos deixou oitenta missas no testamento: sessenta por ele, dez pelos pais e dez por duas irmãs. Quem ficou de as mandar dizer foi o genro, o pedreiro José Nogueira. Em 1833, José Nogueira deixou também oitenta: sessenta por ele, dez pelos pais e dez pelos sogros.",
+   "fonte": "Óbitos de São Mamede de Infesta, 29/06/1815 e 7/08/1833, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cf502f2e95a9485782e71d03d2160556"
+  },
+  {
+   "titulo": "O padre não chegou a tempo",
+   "grau": "Provado",
+   "texto": "Na noite de 20 de fevereiro de 1824 chamaram o padre às duas da manhã, para confessar Ana Maria, de 70 anos, viúva, da Aldeia. Mal ele tinha saído de casa, vieram avisá-lo de que ela já tinha morrido. O marido, António José dos Santos, também morrera de repente, em 1815.",
+   "fonte": "Óbitos de São Mamede de Infesta, 29/06/1815 e 20/02/1824, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cf502f2e95a9485782e71d03d2160556"
+  },
+  {
+   "titulo": "Os cinco filhos do pedreiro",
+   "grau": "Provado",
+   "texto": "José Nogueira e Ana Joaquina perderam cinco filhos em dez anos. Domingos viveu quinze horas, em janeiro de 1819. Antónia morreu com 14 meses, em 1821, e António com quase dois anos, em 1824. Outra Antónia morreu com 21 meses, em 1826. Manuel tinha 21 anos: em março de 1829 teve um «pasmo de nervos» que não o deixava abrir a boca. Hoje diríamos talvez tétano.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1819 a 1829, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cf502f2e95a9485782e71d03d2160556"
+  },
+  {
+   "titulo": "O Cerco em São Mamede de Infesta",
+   "grau": "Documentado",
+   "texto": "A 28 de novembro de 1832 houve combate na freguesia. Vicência Maria Vieira, do lugar do Tronco, morreu em casa com um tiro que os soldados meteram para dentro. A 13 de agosto de 1833, um soldado realista matou a tiro Manuel Ferreira, do Telheiro. No Telheiro e na Aldeia viviam então os nossos José dos Santos e José Nogueira, que morreram nesse ano. Os registos não dizem de quê.",
+   "fonte": "Óbitos de São Mamede de Infesta, 28/11/1832 e 13/08/1833, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cf502f2e95a9485782e71d03d2160556"
+  },
+  {
    "titulo": "O Cerco do Porto entra em casa",
    "grau": "Documentado",
    "texto": "Em 1832, durante o Cerco do Porto, a guerra chegou a Paranhos, a freguesia dos nossos Ferreira de Lamas. No lugar Novo do Monte, um soldado de Infantaria 5 matou Bertolo António com um tiro, a 8 de novembro. A 9 de dezembro, uma granada matou Maria, filha do carpinteiro Manuel Álvares. O pai, ferido em casa por uma granada, morreu no mesmo dia no hospital do convento da Formiga. Não são nossos antepassados.",
@@ -19548,7 +19584,7 @@ const DADOS = {
   {
    "titulo": "Para casar, provar que não ia para a tropa",
    "grau": "Provado",
-   "texto": "José Nogueira, carpinteiro, quis casar com Felizarda, do Souto, em Custóias, em 1850. Ainda não tinha a idade da lei. Precisou do consentimento do pai e de provar que não estava recrutado para a tropa. Casaram a 3 de julho. São avós da bisavó Adelina.",
+   "texto": "José Nogueira, carpinteiro, quis casar com Felizarda, do Souto, em Custóias, em 1850. Ainda não tinha a idade da lei. Precisou de consentimento e de provar que não estava recrutado para a tropa. O padre escreveu que o consentimento era do pai, mas o pai tinha morrido em 1833. Casaram a 3 de julho. São avós da bisavó Adelina.",
    "fonte": "Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
