@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Penamaior, Paços de Ferreira: datas de morte de quatro antepassados da família Coelho Torres, de 1786 a 1811, o apelido de Maria Gonçalves, que faltava, e duas histórias.",
   "Figueiras, Lousada, a terra dos Beça: datas de morte de 11 antepassados do bisavô Luís, de 1700 a 1900, e três histórias da Casa da Quintã e do Moinho.",
   "Ramo do bisavô Luís, Raimonda: a data da morte de 17 antepassados, entre 1673 e 1853, e quatro histórias. Entre elas, a Casa da Velha, um casal com mais de 60 anos de casados e uma herança esperada do Brasil.",
   "Ramo do bisavô Luís: a morte de Tomé Pereira, em 1669, e as notícias do Brasil que chegavam a Lustosa.",
@@ -3086,22 +3087,26 @@ const DADOS = {
   },
   "402": {
    "nome": "Manuel Coelho Sobrão",
+   "datas": "† 13/06/1786",
    "notas": [
+    "Morreu de repente, com cerca de 30 anos. Só teve tempo de se confessar.",
     "Casou em Penamaior a 4 de maio de 1778. O registo chama-lhe filho natural, ou seja, os pais não eram casados.",
     "Era alferes. «Sobrão» é também o nome do lugar de Meixomil de onde vinha. Vivia em Formentãos, em Penamaior.",
     "Era de Meixomil, Paços de Ferreira."
    ],
-   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Penamaior, Paços de Ferreira, 13/06/1786 (óbitos de 1762 a 1792, imagem 66), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
   },
   "403": {
    "nome": "Maria Coelho Torres",
+   "datas": "† 7/07/1811",
    "notas": [
+    "Ficou viúva em 1786 e voltou a casar, com António José Carneiro Nunes. Morreu com 55 anos.",
     "Era filha natural: a mãe era solteira. O registo diz, mesmo assim, quem eram os pais e os quatro avós.",
     "Era filha do capitão Custódio Coelho Torres.",
     "Era de Penamaior, Paços de Ferreira."
    ],
-   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Penamaior, Paços de Ferreira, 7/07/1811 (óbitos de 1792 a 1836, imagem 37), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto; Batismo de Manuel Caetano em Figueiras, Lousada, 21/02/1815 (batismos de 1797 a 1849, imagem 50), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/40130356ffae44b5bd3ed35cd50e6cdd"
   },
   "404": {
@@ -4947,20 +4952,24 @@ const DADOS = {
   },
   "806": {
    "nome": "Custódio Coelho Torres",
+   "datas": "† 10/04/1809",
    "notas": [
+    "Chegou a sargento-mor. Morreu viúvo, com 85 anos, e deixou a filha Maria como herdeira. Foram 40 padres ao enterro.",
     "Não era casado com a Maria, mãe da filha.",
     "Era capitão. Vivia no lugar de Formentãos, em Penamaior, Paços de Ferreira. O apelido Torres vem dele."
    ],
-   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Penamaior, Paços de Ferreira, 10/04/1809 (óbitos de 1792 a 1836, imagem 32), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
   },
   "807": {
-   "nome": "Maria",
+   "nome": "Maria Gonçalves",
+   "datas": "† 25/11/1796",
    "notas": [
+    "Morreu solteira, com cerca de 70 anos. O óbito dá o apelido, Gonçalves, como o do pai. Foi a filha, Maria Coelho Torres, que lhe fez o enterro, com 13 padres e música.",
     "Era solteira. Os pais eram da Reguenga, em Santo Tirso.",
-    "Vivia no lugar de Formentãos, em Penamaior. O segundo nome não se lê com certeza."
+    "Vivia no lugar de Formentãos, em Penamaior."
    ],
-   "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Penamaior, Paços de Ferreira, 25/11/1796 (óbitos de 1792 a 1836, imagem 12), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto; Casamento em Penamaior, Paços de Ferreira, 22/11/1800 (casamentos de 1792 a 1838, imagens 15 e 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/cb423b04acd84481bc9ecfd03f0bb51d"
   },
   "808": {
@@ -20599,6 +20608,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O sargento-mor e a filha herdeira",
+   "grau": "Provado",
+   "texto": "Custódio Coelho Torres teve a filha Maria com Maria Gonçalves, com quem não casou. A mulher dele, Catarina Ferreira da Silva, morreu em 1798. Quando ele morreu, a 10 de abril de 1809, deixou a filha como herdeira. Eram dias de guerra: duas semanas antes, outro homem da freguesia tinha sido morto a combater os franceses na Ponte de Negrelos.",
+   "fonte": "Óbitos de Penamaior, Paços de Ferreira, 1792 a 1836, imagens 16, 32 e 35, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/65af8ab8a4db4897947d32f00ba640c5"
+  },
+  {
+   "titulo": "Dois alferes, pai e filho, mortos de repente",
+   "grau": "Provado",
+   "texto": "O alferes Manuel Coelho Sobrão, de Formentãos, em Penamaior, morreu de repente a 13 de junho de 1786, com cerca de 30 anos. Vinte anos depois, a 27 de junho de 1806, o filho Custódio José, também alferes e solteiro, morreu da mesma maneira, com cerca de 22. Foi Maria Coelho Torres, mulher de um e mãe do outro, que fez os dois enterros.",
+   "fonte": "Óbitos de Penamaior, Paços de Ferreira: 1762 a 1792, imagem 66; 1792 a 1836, imagem 28, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/65af8ab8a4db4897947d32f00ba640c5"
+  },
   {
    "titulo": "Nove anos de lutos na Casa da Quintã",
    "grau": "Provado",
