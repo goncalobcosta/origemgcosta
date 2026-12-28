@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: mais 4 antepassados de Carvalhosa, Paços de Ferreira, e a história de dois noivos que eram parentes duas vezes.",
   "Ramo do bisavô Luís: mais 4 antepassados de Lordelo, já falecidos ou viúvos por volta de 1606 e 1612, e a história de um casamento com dispensa do Papa.",
   "Ramo do bisavô Luís: mais 3 antepassados de Lordelo e Duas Igrejas, e a história de Tomé, batizado no dia de Natal.",
   "Ramo do bisavô Luís: datas de nascimento de 1619 a 1642, mais uma antepassada, Ana Manuel, e a história da noiva nove anos mais velha.",
@@ -4688,17 +4689,19 @@ const DADOS = {
   "808": {
    "nome": "João Pinheiro Barbosa",
    "notas": [
+    "Casou em Carvalhosa a 1 de outubro de 1732. O registo chama-lhe só João Pinheiro; o apelido Barbosa é o da mãe.",
     "Vivia em Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "809": {
    "nome": "Maria Pinheiro de Sousa",
    "notas": [
+    "Casou em Carvalhosa a 1 de outubro de 1732. Os pais não eram casados. Tinha vivido alguns anos em Raimonda.",
     "Vivia em Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
+   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "810": {
@@ -7514,6 +7517,42 @@ const DADOS = {
    ],
    "fonte": "Casamento em Penamaior, Paços de Ferreira, 4/05/1778 (casamentos de 1763 a 1791, imagem 26), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d5c4cfeb32774656b18179d34f1102a9"
+  },
+  "1616": {
+   "nome": "Manuel Pinheiro",
+   "notas": [
+    "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira.",
+    "Outra filha, Maria, casou em novembro de 1729."
+   ],
+   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
+  },
+  "1617": {
+   "nome": "Ângela Barbosa",
+   "notas": [
+    "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira. O apelido Barbosa do filho João vem dela."
+   ],
+   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
+  },
+  "1618": {
+   "nome": "Fernando Álvares",
+   "datas": "† antes de 10/1732",
+   "notas": [
+    "Vivia no lugar do Moinho Velho, em Carvalhosa, Paços de Ferreira. Não era casado com a mãe da filha Maria.",
+    "O apelido Álvares passou para o neto José. O nome próprio está em tinta sumida: Fernando é a leitura mais provável."
+   ],
+   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
+  },
+  "1619": {
+   "nome": "Catarina Pinheira",
+   "datas": "† antes de 10/1732",
+   "notas": [
+    "Era solteira e vivia no lugar de Aldozinde, em Carvalhosa, Paços de Ferreira."
+   ],
+   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1620": {
    "nome": "Manuel Martins",
@@ -14416,6 +14455,7 @@ const DADOS = {
   "6157": {
    "nome": "Maria André",
    "notas": [
+    "Não está nos batismos de Lordelo, que começam em maio de 1593: deve ter nascido antes.",
     "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Foi a segunda mulher de Gonçalo Manuel, com quem casou a 14 de janeiro de 1612.",
     "Muito provável: não encontrei outro Tomé Manuel em Cerqueda, e uma filha de Gonçalo Manuel foi madrinha da primeira filha de Tomé que encontrei."
    ],
@@ -16761,16 +16801,17 @@ const DADOS = {
     "Já tinha morrido em janeiro de 1612. O padre escreveu «Bastião».",
     "Provado como pai de Maria André; muito provável como nosso antepassado, porque a ligação ao neto Tomé também o é."
    ],
-   "fonte": "Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Graça, 02/1596, e de Salvador, 01/1599, Lordelo, Paredes (batismos 1593–1671, imagens 8 e 14), Arquivo Distrital do Porto; Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
   "12315": {
    "nome": "Eva Francisca",
    "notas": [
+    "Encontrei mais dois filhos dela e de Sebastião: Graça, nascida em fevereiro de 1596, e Salvador, nascido em janeiro de 1599.",
     "Era viúva em janeiro de 1612 e vivia no lugar de Cerqueda, em Lordelo, Paredes.",
     "Provado como mãe de Maria André; muito provável como nossa antepassada, porque a ligação ao neto Tomé também o é."
    ],
-   "fonte": "Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Graça, 02/1596, e de Salvador, 01/1599, Lordelo, Paredes (batismos 1593–1671, imagens 8 e 14), Arquivo Distrital do Porto; Casamento de Gonçalo Manuel e Maria André, Lordelo, Paredes, 14/01/1612 (casamentos 1594–1670, imagem 17), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
   "12816": {
@@ -19177,6 +19218,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Parentes duas vezes",
+   "grau": "Provado",
+   "texto": "João Pinheiro e Maria Pinheira casaram em Carvalhosa a 1 de outubro de 1732. Eram parentes em quarto grau por dois lados da família, por isso foi preciso uma bula do Papa. Os pais de João eram casados; os de Maria não, e já tinham morrido os dois. O neto dos quatro, José, juntou no nome os dois lados: Álvares Pinheiro.",
+   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
+  },
   {
    "titulo": "Um casamento que precisou do Papa",
    "grau": "Muito provável",
