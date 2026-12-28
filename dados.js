@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: os Paiva recuam a João de Paiva, de Alfena, que casou em 1609 e em 1620, e aos pais dele.",
   "Ramo da bisavó Adelina: mais quatro antepassados da aldeia de Real, em Folgosa, com um casamento de 1639. E o casamento de Catarina de Paiva, em Alfena: 22 de dezembro de 1643.",
   "Ramo da bisavó Adelina: António Domingues nasceu a 9 de setembro de 1672, em Baguim, Alfena, e está confirmado o casamento dos pais, em 1669.",
   "Ramo da bisavó Adelina: mais quatro antepassados, de Folgosa e Alfena. António Domingues enviuvou e voltou a casar em 1714; os pais dele devem ter casado em 1669.",
@@ -9889,11 +9890,11 @@ const DADOS = {
   },
   "2370": {
    "nome": "Domingos de Paiva",
-   "datas": "c. 19/08/1693",
+   "datas": "n. 06/10/1662, c. 19/08/1693",
    "notas": [
     "Natural de Alfena, em Valongo. Casou e viveu em São Pedro Fins, na Maia. É dele que vem o apelido «Paiva», que os Moreira usaram durante mais de cem anos."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 18/05/1722, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Alfena, 12/10/1662, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 18/05/1722, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
   },
   "2371": {
@@ -13332,19 +13333,19 @@ const DADOS = {
    "datas": "c. 22/12/1643",
    "notas": [
     "Vivia em Baguim, Alfena. Teve pelo menos Maria (1648), Isabel (1649), João (1651), Manuel (1654), Catarina (1655) e Domingos.",
-    "De Alfena, em Valongo. Morreu antes de agosto de 1693."
+    "Deve ter vindo de fora: a 6 de dezembro de 1643, dias antes de casar, foi padrinho em Alfena um Domingos Pedro «da freguesia de Santiago da Carreira». Morreu antes de agosto de 1693."
    ],
    "fonte": "Casamentos de Alfena, 22/12/1643, Arquivo Distrital do Porto; Batismos de Alfena, 1648 a 1655, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
   },
   "4741": {
    "nome": "Catarina de Paiva",
-   "datas": "c. 22/12/1643",
+   "datas": "bat. 10/12/1623, c. 22/12/1643",
    "notas": [
-    "Do lugar de Baguim, em Alfena.",
+    "Do lugar de Baguim, em Alfena. Foi madrinha de quatro crianças entre 1640 e 1642, sempre como «filha de João de Paiva».",
     "De Alfena, em Valongo. Morreu antes de agosto de 1693. O apelido «Paiva», que a família guardou até ao século XIX, veio dela: o filho não usou o nome do pai."
    ],
-   "fonte": "Casamentos de Alfena, 22/12/1643, Arquivo Distrital do Porto; Batismos de Alfena, 1648 a 1655, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Alfena, 10/12/1623 e 1640 a 1642, Arquivo Distrital do Porto; Casamentos de Alfena, 22/12/1643, Arquivo Distrital do Porto; Batismos de Alfena, 1648 a 1655, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7f7ccc0ab0934f99bd8126a3027d6ecf"
   },
   "4742": {
@@ -15687,6 +15688,26 @@ const DADOS = {
    "fonte": "Casamentos de São Pedro Fins, 1673; Batismos de São Pedro Fins, 2/07/1653, 24/02/1655 e junho de 1663, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0be3196edb994ea8a2d54ce2503f4659"
   },
+  "9482": {
+   "nome": "João de Paiva",
+   "datas": "c. 13/01/1609 e 21/09/1620",
+   "notas": [
+    "Vivia em Baguim, Alfena, e vinha de Cabeda, na mesma freguesia. Casou primeiro com Isabel Gonçalves, de quem teve João (1613) e Isabel (1617). Viúvo, casou em 1620 com Maria Gonçalves.",
+    "Ligação muito provável: o casamento de 1643 não diz os pais de Catarina, mas ela é a única Catarina de Paiva, de Baguim, com idade para casar que encontrei nos livros de Alfena."
+   ],
+   "fonte": "Casamentos de Alfena, 13/01/1609 e 21/09/1620, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d42fbb9d6a834be28ace79c7369123ae"
+  },
+  "9483": {
+   "nome": "Maria Gonçalves",
+   "datas": "c. 21/09/1620",
+   "notas": [
+    "Vivia junto à igreja de Alfena quando casou com João de Paiva, que era viúvo.",
+    "Ligação muito provável: o casamento de 1643 não diz os pais de Catarina, mas ela é a única Catarina de Paiva, de Baguim, com idade para casar que encontrei nos livros de Alfena."
+   ],
+   "fonte": "Casamentos de Alfena, 21/09/1620, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d42fbb9d6a834be28ace79c7369123ae"
+  },
   "9492": {
    "nome": "António Gonçalves",
    "notas": [
@@ -17344,6 +17365,46 @@ const DADOS = {
    "fonte": "batismo de Maria, 1613, Beiriz (imagem 33)",
    "url": "https://digitarq.arquivos.pt/documentDetails/266da7a3e52c4383a6b450db14174e74"
   },
+  "18964": {
+   "nome": "Pedro (ou Gaspar) Gonçalves",
+   "datas": "m. antes de 1609",
+   "notas": [
+    "De Cabeda, Alfena. O casamento do filho, em 1609, chama-lhe Pedro. O da filha Maria, em 1614, parece dizer Gaspar.",
+    "Ligação muito provável: o casamento de 1643 não diz os pais de Catarina, mas ela é a única Catarina de Paiva, de Baguim, com idade para casar que encontrei nos livros de Alfena."
+   ],
+   "fonte": "Casamentos de Alfena, 13/01/1609 e 25/05/1614, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d42fbb9d6a834be28ace79c7369123ae"
+  },
+  "18965": {
+   "nome": "Isabel Pires",
+   "datas": "viva em 1609",
+   "notas": [
+    "De Cabeda, Alfena. Já era viúva em janeiro de 1609.",
+    "Ligação muito provável: o casamento de 1643 não diz os pais de Catarina, mas ela é a única Catarina de Paiva, de Baguim, com idade para casar que encontrei nos livros de Alfena."
+   ],
+   "fonte": "Casamentos de Alfena, 13/01/1609 e 25/05/1614, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d42fbb9d6a834be28ace79c7369123ae"
+  },
+  "18966": {
+   "nome": "Gonçalo Gonçalves",
+   "datas": "m. antes de 1620",
+   "notas": [
+    "De Alfena. Já tinha morrido quando a filha casou, em setembro de 1620.",
+    "Ligação muito provável: o casamento de 1643 não diz os pais de Catarina, mas ela é a única Catarina de Paiva, de Baguim, com idade para casar que encontrei nos livros de Alfena."
+   ],
+   "fonte": "Casamentos de Alfena, 21/09/1620, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d42fbb9d6a834be28ace79c7369123ae"
+  },
+  "18967": {
+   "nome": "Isabel Fernandes",
+   "datas": "viva em 1620",
+   "notas": [
+    "Vivia junto à igreja de Alfena em 1620, já viúva.",
+    "Ligação muito provável: o casamento de 1643 não diz os pais de Catarina, mas ela é a única Catarina de Paiva, de Baguim, com idade para casar que encontrei nos livros de Alfena."
+   ],
+   "fonte": "Casamentos de Alfena, 21/09/1620, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d42fbb9d6a834be28ace79c7369123ae"
+  },
   "19534": {
    "nome": "João Miguel",
    "notas": [
@@ -18467,7 +18528,7 @@ const DADOS = {
   {
    "titulo": "De onde vêm os Moreira de Paiva",
    "grau": "Provado",
-   "texto": "O nome veio de uma mulher: Catarina de Paiva, de Alfena. O filho Domingos ficou com o apelido dela, e não com o do pai. Em 1722, em São Pedro Fins, na Maia, a neta Maria Moreira casou com Manuel Moreira. O filho deles casou em 1748 e usou só o apelido do avô materno: Manuel de Paiva. O neto juntou os dois e ficou Manuel Moreira de Paiva. O nome chegou assim a Francisco Moreira de Paiva, mestre ferreiro em Custóias em 1822.",
+   "texto": "O nome veio de uma mulher: Catarina de Paiva, de Alfena. Muito provavelmente herdou-o do pai, João de Paiva, que casou em 1609 e outra vez em 1620. O filho dela, Domingos, ficou com o apelido da mãe, e não com o do pai. Em 1722, em São Pedro Fins, na Maia, a neta Maria Moreira casou com Manuel Moreira. O filho deles casou em 1748 e usou só o apelido do avô materno: Manuel de Paiva. O neto juntou os dois e ficou Manuel Moreira de Paiva. O nome chegou assim a Francisco Moreira de Paiva, mestre ferreiro em Custóias em 1822.",
    "fonte": "Casamentos de São Pedro Fins, 18/05/1722 e 30/06/1748; Casamentos de Custóias, 1/03/1772 e 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
   },
