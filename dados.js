@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavó Adelina: mais seis mortes em Custóias, de 1657 a 1686, e duas histórias: o casal que morreu com três dias de diferença e o Mateus João, que perdeu dois filhos num verão.",
   "Bisavó Adelina: as mortes de mais oito antepassados em Custóias, entre 1704 e 1738, e a história da Marcelina, que morreu em casa da mãe.",
   "Bisavó Adelina: mais três mortes em Custóias (1755, 1780 e 1787) e a história de seis gerações no lugar da Fonte.",
   "Bisavó Adelina: quatro mortes em Custóias, entre 1769 e 1792, e duas histórias novas.",
@@ -10369,10 +10370,11 @@ const DADOS = {
    "nome": "Mateus João",
    "datas": "bat. 26/09/1632; c. 18/10/1656",
    "notas": [
+    "Muito provável: morreu a 27 de maio de 1686, com 53 anos, menos de um ano depois de perder dois filhos.",
     "Foi o primeiro batizado do livro mais antigo de Custóias. O padre começou-o com ele.",
     "Casou aos 24 anos, em Custóias."
    ],
-   "fonte": "Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656; Batismos de Custóias, 1/04/1695 (batismo da neta Maria), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 27/05/1686 (imagem 27), , Arquivo Distrital do Porto; Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656; Batismos de Custóias, 1/04/1695 (batismo da neta Maria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "2377": {
@@ -10515,10 +10517,11 @@ const DADOS = {
    "nome": "Isabel André",
    "datas": "bat. 01/11/1626 (muito provável); c. 14/02/1646",
    "notas": [
+    "Muito provável: morreu a 25 de junho de 1684 e deixou testamento.",
     "No batismo, o padre escreveu «Isabelinha».",
     "Era de Ramalde. Quando casou, os pais já tinham morrido. Muito provável: os nomes e a terra batem certo, e uma Catarina André, de Ramalde, foi madrinha de uma filha do casal em 1659."
    ],
-   "fonte": "Batismos de Ramalde, 1/11/1626; Batismos de Custóias, 16/02/1649; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel); Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 25/06/1684 (imagem 26), , Arquivo Distrital do Porto; Batismos de Ramalde, 1/11/1626; Batismos de Custóias, 16/02/1649; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel); Casamentos de Ramalde, 14/02/1646, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e675a8b8897644ffb0bbb1fcfc502ee2"
   },
   "2406": {
@@ -14048,17 +14051,19 @@ const DADOS = {
   "4752": {
    "nome": "João Afonso",
    "notas": [
+    "Muito provável: morreu a 30 de janeiro de 1659, três dias depois da mulher. Deixou testamento.",
     "Vivia em Custóias. Batizou Mateus em 1632 e Margarida em 1636."
    ],
-   "fonte": "Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 30/01/1659 (imagem 13), , Arquivo Distrital do Porto; Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "4753": {
    "nome": "Ana Francisca",
    "notas": [
+    "Muito provável: morreu a 27 de janeiro de 1659, três dias antes do marido.",
     "Vivia em Custóias."
    ],
-   "fonte": "Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 27/01/1659 (imagem 13), , Arquivo Distrital do Porto; Batismos de Custóias, 26/09/1632; Casamentos de Custóias, 18/10/1656, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "4754": {
@@ -14202,17 +14207,18 @@ const DADOS = {
   "4814": {
    "nome": "Domingos Gonçalves, «o Milheiro»",
    "notas": [
+    "Morreu a 21 de janeiro de 1660, em Esposade de Cima, e deixou testamento.",
     "«Milheiro» era a alcunha. Vivia em Esposade e teve pelo menos Bento (1633), António (1636) e Maria (1638)."
    ],
-   "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 21/01/1660 (imagem 14), , Arquivo Distrital do Porto; Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "4815": {
    "nome": "Maria Antónia",
    "notas": [
-    "Vivia em Esposade. Morreu antes de 1659."
+    "Vivia em Esposade. Morreu a 9 de julho de 1657 e deixou testamento."
    ],
-   "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 9/07/1657 (imagem 12), , Arquivo Distrital do Porto; Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "4824": {
@@ -19801,6 +19807,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois filhos num verão",
+   "grau": "Muito provável",
+   "texto": "Mateus João, de Custóias, já tinha perdido o filho Domingos, solteiro, em janeiro de 1676. No verão de 1685 perdeu mais dois em cinco semanas: João, a 12 de julho, e Francisco, a 15 de agosto. Morreu ele próprio em maio de 1686, com 53 anos. No ano seguinte morreu a filha Margarida. O filho Manuel, de quem descendemos, viveu até aos 77.",
+   "fonte": "Óbitos de Custóias, 16/01/1676, 12/07/1685, 15/08/1685, 27/05/1686 e 14/07/1687 (imagens 22, 26, 27 e 28), , Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cf651fe635244c0ea2da22dafaf67ef7"
+  },
+  {
+   "titulo": "Três dias de diferença",
+   "grau": "Muito provável",
+   "texto": "Ana Francisca morreu em Custóias a 27 de janeiro de 1659. O marido, João Afonso, morreu três dias depois, a 30. O padre não escreveu de que morreram. São os pais de Mateus João, o primeiro batizado do livro mais antigo da freguesia.",
+   "fonte": "Óbitos de Custóias, 27 e 30/01/1659 (imagem 13), , Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/cf651fe635244c0ea2da22dafaf67ef7"
+  },
   {
    "titulo": "Morreu em casa da mãe",
    "grau": "Provado",
