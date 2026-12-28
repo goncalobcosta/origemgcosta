@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Carvalhosa, Paços de Ferreira: encontrado o batismo de Manuel Pinheiro, nascido a 7 de março de 1674.",
   "Ramo do bisavô Luís: casamento de 1697 em Carvalhosa, com mais 4 antepassados.",
   "Ramo do bisavô Luís: mais 4 antepassados de Carvalhosa, Paços de Ferreira, e a história de dois noivos que eram parentes duas vezes.",
   "Ramo do bisavô Luís: mais 4 antepassados de Lordelo, já falecidos ou viúvos por volta de 1606 e 1612, e a história de um casamento com dispensa do Papa.",
@@ -7521,12 +7522,14 @@ const DADOS = {
   },
   "1616": {
    "nome": "Manuel Pinheiro",
+   "datas": "n. 7/03/1674",
    "notas": [
+    "Nasceu a 7 de março de 1674 e foi batizado a 11, em Carvalhosa. Casou com 23 anos.",
     "Casou em Carvalhosa a 21 de abril de 1697.",
     "Vivia no lugar de Fontão, em Carvalhosa, Paços de Ferreira.",
     "Outra filha, Maria, casou em novembro de 1729."
    ],
-   "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Manuel, Carvalhosa, Paços de Ferreira, 11/03/1674 (batismos 1641–1703, imagem 51), Arquivo Distrital do Porto; Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento de Maria Pinheira e Manuel Vieira, Carvalhosa, Paços de Ferreira, 22/11/1729 (casamentos 1702–1731, imagem 52), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1617": {
@@ -11306,6 +11309,7 @@ const DADOS = {
   "3234": {
    "nome": "João Barbosa",
    "notas": [
+    "Batizou a filha Domingas em Carvalhosa em outubro de 1672.",
     "Vivia no lugar de Sanguinhães, em Carvalhosa, Paços de Ferreira. Foi testemunha no casamento da filha Ângela, em 1697.",
     "Encontrei mais duas filhas que casaram em Carvalhosa: Ana em 1699 e Joana em 1714."
    ],
