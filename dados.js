@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavô Joaquim: apareceram dois casamentos procurados há muito, em Amorim (1733) e em Terroso (1708), e com eles seis antepassados novos.",
   "Bisavô Joaquim: mais 14 antepassados em Beiriz e Rates, com casamentos de 1675, 1697 e 1699. Uma das linhas veio de Rio Mau e outra de Apúlia.",
   "Encontrado o casamento de José Francisco com Teresa Fernandes, em Rates, a 16 de setembro de 1754. Traz os oito avós dos dois; um deles veio de Apúlia.",
   "A família Cascão, da linha Costa, aparece também do lado da mulher: Pedro Manuel, de Beiriz, é muito provavelmente filho de Manuel Gonçalves Cascão e Isabel Luís.",
@@ -3481,28 +3482,34 @@ const DADOS = {
   },
   "521": {
    "nome": "Antónia Fernandes",
-   "datas": "c. 24/06/1762",
+   "datas": "n. 30/06/1737; c. 24/06/1762",
    "notas": [
+    "Nasceu em Beiriz a 30/06/1737 e foi batizada a 4 de julho.",
     "Casou em Beiriz a 24/06/1762. Era de Beiriz.",
     "Do lugar de Vila Verde, em Touguinhó."
    ],
-   "fonte": "Casamentos de Beiriz, 24/06/1762 (imagem 24), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 04/07/1737 (imagem 101), Arquivo Distrital do Porto; Casamentos de Beiriz, 24/06/1762 (imagem 24), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "522": {
    "nome": "João de Azevedo",
+   "datas": "n. 15/04/1709; c. 14/12/1733",
    "notas": [
+    "Casou em Amorim a 14/12/1733.",
+    "Nasceu em Fraião a 15/04/1709. O padrinho foi Estêvão Luís, que também está nesta árvore.",
     "Do lugar de Fraião, em Beiriz. Ficou viúvo e voltou a casar em janeiro de 1779, com a viúva Serafina Fernandes."
    ],
-   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto; Batismos de Beiriz, 21/04/1709 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "523": {
    "nome": "Antónia Manuel",
+   "datas": "c. 14/12/1733",
    "notas": [
+    "Casou em Amorim a 14/12/1733. Era do lugar de Mourilhe.",
     "Do lugar de Fraião, em Beiriz. Foi a primeira mulher de João de Azevedo e já tinha morrido em janeiro de 1779."
    ],
-   "fonte": "Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "524": {
@@ -3532,11 +3539,12 @@ const DADOS = {
   },
   "527": {
    "nome": "Maria Teresa",
-   "datas": "c. 21/11/1756; † antes de 22/05/1794",
+   "datas": "n. 20/03/1734; c. 21/11/1756; † antes de 22/05/1794",
    "notas": [
+    "Nasceu no Outeiro a 20/03/1734. Muito provável: já tinha havido outra irmã Maria, em 1728, que deve ter morrido.",
     "Casou em Beiriz a 21/11/1756. Era do Outeiro. Já tinha morrido em maio de 1794."
    ],
-   "fonte": "Casamentos de Beiriz, 21/11/1756 (imagem 13); Batismos de Beiriz, 02/12/1770 (imagem 97), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, 21/03/1734 (imagem 88), Arquivo Distrital do Porto; Casamentos de Beiriz, 21/11/1756 (imagem 13); Batismos de Beiriz, 02/12/1770 (imagem 97), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
   },
   "536": {
@@ -5664,6 +5672,38 @@ const DADOS = {
    "fonte": "Casamentos de Beiriz, 23/12/1722 (imagem 6), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
+  "1044": {
+   "nome": "Manuel João",
+   "notas": [
+    "Do lugar de Fraião, em Beiriz. Já tinha morrido em dezembro de 1733."
+   ],
+   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "1045": {
+   "nome": "Catarina de Azevedo",
+   "notas": [
+    "Do lugar de Fraião, em Beiriz. Era viúva em 1733."
+   ],
+   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "1046": {
+   "nome": "Manuel António",
+   "notas": [
+    "Do lugar de Mourilhe, em Amorim. Em 1736 foi testemunha no batismo de uma neta, em Beiriz."
+   ],
+   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
+  "1047": {
+   "nome": "Maria Manuel",
+   "notas": [
+    "Do lugar de Mourilhe, em Amorim."
+   ],
+   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
+  },
   "1052": {
    "nome": "João Gonçalves Loureiro",
    "datas": "n. 17/01/1701; c. 26/12/1729",
@@ -5707,22 +5747,25 @@ const DADOS = {
   },
   "1072": {
    "nome": "Estêvão Luís",
-   "datas": "n. 04/08/1683; † antes de 07/05/1752",
+   "datas": "n. 04/08/1683; c. 05/08/1708; † antes de 07/05/1752",
    "notas": [
+    "Casou em Terroso a 05/08/1708. Na véspera, o irmão Manuel tinha casado com a meia-irmã da noiva.",
     "Nasceu em Beiriz a 04/08/1683 e foi batizado a 7. Em 1709 foi padrinho de um menino de Fraião, e o padre escreveu de quem ele era filho.",
     "De Paredes, em Beiriz. Já tinha morrido em maio de 1752.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Batismos de Beiriz, 07/08/1683 (imagem 40); Batismos de Beiriz, 21/04/1709 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto; Batismos de Beiriz, 07/08/1683 (imagem 40); Batismos de Beiriz, 21/04/1709 (imagem 17), Arquivo Distrital do Porto; Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
   },
   "1073": {
    "nome": "Domingas João",
+   "datas": "c. 05/08/1708",
    "notas": [
+    "Casou em Terroso a 05/08/1708. Era do lugar de Sejães.",
     "De Paredes, em Beiriz. Era viúva em maio de 1752.",
     "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto; Casamentos de Beiriz, 07/05/1752 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f78c4a48a8734ec2b176a4d90b548aa8"
   },
   "1074": {
@@ -9049,6 +9092,24 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Beiriz, 14/01/1675 (imagem 8), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2146": {
+   "nome": "António Gonçalves",
+   "notas": [
+    "Do lugar de Sejães, em Terroso. Casou duas vezes. Já tinha morrido em agosto de 1708.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "2147": {
+   "nome": "Domingas João",
+   "notas": [
+    "Do lugar de Sejães, em Terroso. Foi a segunda mulher de António Gonçalves. A filha tinha o mesmo nome.",
+    "Ligação muito provável: assenta em José Luís ser o avô da Maria Teresa batizada em 1846."
+   ],
+   "fonte": "Casamentos de Terroso, 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
   },
   "2148": {
    "nome": "Manuel da Costa",
@@ -16691,13 +16752,6 @@ const DADOS = {
  },
  "pistas": [
   {
-   "titulo": "João de Azevedo, de Fraião, terá nascido em 1709",
-   "grau": "Provável",
-   "texto": "A 15/04/1709 nasceu em Fraião um João, filho de Manuel João e de Catarina de Azevedo. O nome e o lugar batem certo com o nosso João de Azevedo, mas falta o primeiro casamento dele para o provar.",
-   "fonte": "Batismos de Beiriz, 21/04/1709 (imagem 17), Arquivo Distrital do Porto",
-   "url": "https://digitarq.arquivos.pt/documentDetails/c029de0d008d4ba8bd9c89452475391a"
-  },
-  {
    "titulo": "Dois irmãos com dois irmãos, em Beiriz",
    "grau": "Por confirmar",
    "texto": "A 10 de junho de 1621, Pedro e Antónia Fernandes, que devem ser irmãos, casaram com Ana e António, filhos de Manuel Pires, de Paredes. Pedro e Ana tiveram um filho Pedro em 1631. Pode ser o nosso Pedro Fernandes, que casou em 1657. Mas nesse casamento o padre chamou Maria à mãe dele, e não Ana.",
@@ -16972,6 +17026,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos, duas irmãs, dois dias",
+   "grau": "Provado",
+   "texto": "Em agosto de 1708, dois irmãos de Paredes, em Beiriz, foram casar a Terroso com duas meias-irmãs de Sejães. O Manuel casou a 4 com a Custódia, e o Estêvão, nosso antepassado, casou a 5 com a Domingas.",
+   "fonte": "Casamentos de Terroso, 04 e 05/08/1708 (imagem 26), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
   {
    "titulo": "O alfaiate que assinava o nome",
    "grau": "Provado",
