@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavó Adelina: as mortes de mais oito antepassados em Custóias, entre 1704 e 1738, e a história da Marcelina, que morreu em casa da mãe.",
   "Bisavó Adelina: mais três mortes em Custóias (1755, 1780 e 1787) e a história de seis gerações no lugar da Fonte.",
   "Bisavó Adelina: quatro mortes em Custóias, entre 1769 e 1792, e duas histórias novas.",
   "Ramo da bisavó Adelina: mais três pessoas em Custóias e Leça do Balio. António Domingues, nascido em 1666, casou em 1689 e mudou-se para a terra da mulher.",
@@ -4108,11 +4109,11 @@ const DADOS = {
    "datas": "n. 11/10/1700 (muito provável); c. 1728",
    "notas": [
     "Muito provável: morreu a 6 de setembro de 1780, na aldeia da Igreja, em Custóias, com 79 anos. Fez testamento, foi enterrado com o hábito de São Francisco e teve dez padres no enterro.",
-    "Era viúvo de outra Josefa Maria, também de Aldoar, com quem casara a 23 de maio de 1723.",
+    "Era viúvo de outra Josefa Maria, também de Aldoar, com quem casara a 23 de maio de 1723 e que morreu a 17 de dezembro de 1726.",
     "Casou a 24 de outubro de 1728, em Aldoar.",
     "Natural do lugar da Aldeia, em Custóias."
    ],
-   "fonte": "Óbitos de Custóias, 6/09/1780 (imagens 26 e 27), Arquivo Distrital do Porto; Batismos de Custóias, 17/10/1700, Arquivo Distrital do Porto; Casamentos de Aldoar, 23/05/1723, Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 17/12/1726 (imagem 35), Arquivo Distrital do Porto; Óbitos de Custóias, 6/09/1780 (imagens 26 e 27), Arquivo Distrital do Porto; Batismos de Custóias, 17/10/1700, Arquivo Distrital do Porto; Casamentos de Aldoar, 23/05/1723, Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "595": {
@@ -4181,11 +4182,11 @@ const DADOS = {
    "datas": "c. 1703",
    "notas": [
     "O casal batizou uma Ana nascida a 15/02/1691. Se for ela, casou aos 12 anos. Pode ter havido outra mais velha.",
-    "Morreu antes de maio de 1735, quando casou o filho João.",
+    "Morreu de repente a 6 de novembro de 1725, no lugar da Fonte. Tinha feito testamento e foi enterrada com o hábito de São Francisco. O marido viveu mais 30 anos.",
     "Casou a 4 de outubro de 1703, em Custóias.",
     "De Custóias."
    ],
-   "fonte": "Batismos de Custóias, 15/02/1691, Arquivo Distrital do Porto; Casamentos de Custóias, 12/05/1735, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 6/11/1725 (imagem 33), Arquivo Distrital do Porto; Batismos de Custóias, 15/02/1691, Arquivo Distrital do Porto; Casamentos de Custóias, 12/05/1735, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto; Casamentos de Custóias, 24/10/1784 (casamento da neta Quitéria), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "602": {
@@ -6642,20 +6643,21 @@ const DADOS = {
    "nome": "Manuel João",
    "datas": "n. 21/01/1661",
    "notas": [
+    "Muito provável: morreu a 10 de abril de 1738, viúvo, no lugar de Santiago, em Custóias, com 77 anos.",
     "Nasceu em Custóias, filho de Mateus João e Maria João.",
     "De Custóias. Confirmado pelos casamentos de três netos, em 1772, 1777 e 1778."
    ],
-   "fonte": "Batismos de Custóias, 23/01/1661, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 10/04/1738 (imagem 47), Arquivo Distrital do Porto; Batismos de Custóias, 23/01/1661, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1189": {
    "nome": "Maria Antónia",
    "notas": [
     "O batismo de uma filha, em 1695, diz que os pais dela eram de Gatões, em Guifões.",
-    "Morreu antes de outubro de 1728.",
+    "Muito provável: morreu a 26 de novembro de 1725, no lugar de Santiago, em Custóias.",
     "O casamento de um neto, em 1778, diz que era de Santa Cruz do Bispo."
    ],
-   "fonte": "Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 26/11/1725 (imagem 33), Arquivo Distrital do Porto; Casamentos de Aldoar, 24/10/1728, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1190": {
@@ -6762,35 +6764,39 @@ const DADOS = {
   "1200": {
    "nome": "Manuel Domingues",
    "notas": [
+    "Muito provável: morreu a 16 de agosto de 1724, em Esposade de Cima. Fez testamento e foi enterrado com o hábito de São Domingos, como depois a mulher.",
     "Vivia em Esposade, em Custóias. Esteve no casamento do filho, em 1703."
    ],
-   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 16/08/1724 (imagem 31), Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1201": {
-   "nome": "Luzia Dias",
+   "nome": "Luísa Dias",
    "notas": [
+    "Morreu a 15 de novembro de 1729, viúva, em Esposade de Cima. Fez testamento e foi enterrada com o hábito de São Domingos. A filha Luísa tinha morrido a 9 de março de 1698, com 15 anos.",
     "Vivia em Esposade, em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 9/03/1698 (imagem 5) e 15/11/1729 (imagem 38), Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1202": {
    "nome": "Domingos Afonso",
    "datas": "bat. 16/02/1649",
    "notas": [
+    "Morreu a 6 de outubro de 1721, viúvo, com 72 anos. Mandaram chamar o padre à pressa, mas quando ele chegou já tinha morrido.",
     "Vivia no lugar da Fonte, em Custóias. Esteve no casamento da filha, em 1703."
    ],
-   "fonte": "Batismos de Custóias, 16/02/1649 e 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 6/10/1721 (imagem 27), Arquivo Distrital do Porto; Batismos de Custóias, 16/02/1649 e 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1203": {
    "nome": "Marcelina Barbosa",
    "datas": "n. 07/08/1660",
    "notas": [
+    "Morreu a 20 de novembro de 1704, com 44 anos, em Safiães, em casa da mãe. Foi enterrada na igreja de Leça. O filho Gabriel tinha morrido a 23 de dezembro de 1699, com 5 anos.",
     "Nasceu na quinta de Safiães, em Leça do Balio. A madrinha foi Ângela Barbosa, de Águas Santas, a terra da avó. Vivia no lugar da Fonte, em Custóias."
    ],
-   "fonte": "Batismos de Leça do Balio, 7/08/1660, Arquivo Distrital do Porto; Batismos de Custóias, 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 23/12/1699 (imagem 7) e 20/11/1704 (imagem 12), Arquivo Distrital do Porto; Batismos de Leça do Balio, 7/08/1660, Arquivo Distrital do Porto; Batismos de Custóias, 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1204": {
@@ -10529,9 +10535,10 @@ const DADOS = {
    "nome": "Maria Antónia",
    "datas": "bat. 31/10/1638; c. 16/02/1659",
    "notas": [
+    "Ainda vivia em novembro de 1704, com 66 anos, quando a filha Marcelina morreu em casa dela, em Safiães.",
     "De Esposade, em Custóias. Casou aos 20 anos, já sem mãe."
    ],
-   "fonte": "Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 20/11/1704 (imagem 12), Arquivo Distrital do Porto; Batismos de Custóias, 31/10/1638; Casamentos de Custóias, 16/02/1659, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "2412": {
@@ -10626,9 +10633,10 @@ const DADOS = {
   "2425": {
    "nome": "Madalena Francisca",
    "notas": [
+    "Muito provável: morreu a 16 de fevereiro de 1724, em Esposade de Cima. Fez testamento e pediu para ser enterrada embrulhada num lençol.",
     "Vivia em Esposade de Cima, em Custóias."
    ],
-   "fonte": "Batismos de Custóias, 5/11/1666 (imagem 32), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 16/02/1724 (imagem 29), Arquivo Distrital do Porto; Batismos de Custóias, 5/11/1666 (imagem 32), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/d19dd381b8e14e48b8a4faea72697d26"
   },
   "2426": {
@@ -19793,6 +19801,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Morreu em casa da mãe",
+   "grau": "Provado",
+   "texto": "Marcelina Barbosa vivia em Custóias com o marido, Domingos Afonso. Na antevéspera do Natal de 1699 perderam o Gabriel, de 5 anos. Cinco anos depois, a 20 de novembro de 1704, a Marcelina morreu em Safiães, a quinta onde tinha nascido, em casa da mãe. Tinha 44 anos. O marido ficou viúvo e viveu até 1721. São antepassados da bisavó Adelina.",
+   "fonte": "Óbitos de Custóias, 23/12/1699, 20/11/1704 e 6/10/1721 (imagens 7, 12 e 27); Batismos de Leça do Balio, 7/08/1660, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/68f007dbc0ff4c2c8819242c1ed95912"
+  },
   {
    "titulo": "Seis gerações no lugar da Fonte",
    "grau": "Muito provável",
