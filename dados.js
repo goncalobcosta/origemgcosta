@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavô Joaquim: Manuel Alves da Fonte, lavrador de Terroso, morreu a 20 de fevereiro de 1853.",
   "Bisavó Adelina: mais seis mortes em Custóias, de 1657 a 1686, e duas histórias: o casal que morreu com três dias de diferença e o Mateus João, que perdeu dois filhos num verão.",
   "Bisavó Adelina: as mortes de mais oito antepassados em Custóias, entre 1704 e 1738, e a história da Marcelina, que morreu em casa da mãe.",
   "Bisavó Adelina: mais três mortes em Custóias (1755, 1780 e 1787) e a história de seis gerações no lugar da Fonte.",
@@ -1565,10 +1566,12 @@ const DADOS = {
   "132": {
    "nome": "Manuel Alves",
    "notas": [
+    "Morreu a 20 de fevereiro de 1853, em Terroso, e foi sepultado na igreja no dia seguinte. A mulher ainda vivia.",
+    "O filho Manuel morreu a 15 de agosto de 1866, também em Paçô, com 67 anos. Por isso, os pais já teriam casado por volta de 1799.",
     "O registo de óbito do filho João dá-lhe o nome completo: Manuel Alves da Fonte, lavrador.",
     "Do lugar de Paçô, em Terroso. Casaram lá três filhos: Manuel (2/07/1826), José (30/08/1827) e Francisco (4/02/1834)."
    ],
-   "fonte": "Óbitos de Beiriz, 1877, n.º 3, Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Óbitos de Terroso, 20/02/1853 (imagem 24) e 15/08/1866 (imagem 56), Arquivo Distrital do Porto; Óbitos de Beiriz, 1877, n.º 3, Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "133": {
