@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Bisavó Adelina: quatro mortes em Custóias, entre 1769 e 1792, e duas histórias novas.",
   "Ramo da bisavó Adelina: mais três pessoas em Custóias e Leça do Balio. António Domingues, nascido em 1666, casou em 1689 e mudou-se para a terra da mulher.",
   "Ramo da bisavó Adelina: José da Silva e Mariana da Silva casaram a 14 de abril de 1711, em Leça do Balio. O registo dá os pais dos dois, quatro pessoas novas.",
   "O avô Manuel e a avó Maria eram, muito provavelmente, primos afastados: descendem de dois irmãos de Leça do Balio, José e Bernardo de Sousa, filhos do mesmo casal de 1723.",
@@ -2572,20 +2573,21 @@ const DADOS = {
   "296": {
    "nome": "Manuel Moreira de Paiva",
    "notas": [
+    "Muito provável: morreu a 23 de setembro de 1792, no lugar do Souto. O óbito diz só Manuel Moreira. Não houve tempo para a extrema-unção. Fez testamento, mas não deixou missas de ofício pela alma.",
     "Casou a 1 de março de 1772, em Custóias, e viveu no lugar do Souto. Ficou viúvo e voltou a casar a 14 de novembro de 1780.",
     "Natural do lugar dos Arcos.",
     "De São Pedro Fins, na Maia."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772 e 14/11/1780, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 23/09/1792 (imagem 56), Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772 e 14/11/1780, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "297": {
    "nome": "Quitéria Maria de Jesus",
    "notas": [
-    "Casou a 1 de março de 1772, em Custóias. Morreu antes de novembro de 1780.",
+    "Casou a 1 de março de 1772, em Custóias. Muito provável: morreu a 7 de outubro de 1777, no lugar do Souto, cinco anos e meio depois de casar. O padre só lhe deu a extrema-unção, «por estar variada», ou seja, a delirar.",
     "Natural do lugar da Aldeia, em Custóias."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772 e 14/11/1780, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 7/10/1777 (imagem 21), Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772 e 14/11/1780, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "298": {
@@ -2611,19 +2613,21 @@ const DADOS = {
   "300": {
    "nome": "Manuel Domingues",
    "notas": [
+    "Muito provável: morreu a 1 de janeiro de 1769, no lugar da Fonte, em Custóias. Fez testamento e foi enterrado dentro da igreja, com o hábito de São Francisco. O óbito não diz o nome da mulher, mas o nome completo e o lugar batem certo.",
     "Casou a 1/03/1753, na igreja de Leça do Balio. O registo chama-lhe Manuel Domingues de Jesus.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 1/01/1769 (imagem 7), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "301": {
    "nome": "Inácia Maria",
    "notas": [
+    "Muito provável: morreu a 16 de dezembro de 1777, no lugar da Fonte, em Custóias. Fez testamento e foi enterrada dentro da igreja, com o hábito de Nossa Senhora do Carmo. O óbito não diz o nome do marido.",
     "Casou a 1/03/1753. O registo chama-lhe Inácia da Silva, do lugar de Gondivai, em Leça do Balio.",
     "De Custóias."
    ],
-   "fonte": "Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Custóias, 16/12/1777 (imagem 21), Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1/03/1753, Arquivo Distrital do Porto; Casamentos de Custóias, 2/05/1822, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/f028e1d7488a43f191c0bf7b4b1e0e63"
   },
   "302": {
@@ -19785,6 +19789,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O escravo de Esposade de Cima",
+   "grau": "Documentado",
+   "texto": "A 30 de janeiro de 1792 morreu em Custóias José, escravo de Manuel Dias. Teve cinco padres no enterro e vésperas cantadas, porque o antigo senhor, João Dias, o deixara escrito no testamento. Não é da família, mas viveu na aldeia de vários antepassados da bisavó Adelina.",
+   "fonte": "Óbitos de Custóias, 30/01/1792 (imagem 54), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3e7e8a31e99c411fa70186a47d644ae1"
+  },
+  {
+   "titulo": "Enterrados com roupa de frade",
+   "grau": "Muito provável",
+   "texto": "Entre 1769 e 1792 morreram em Custóias quatro antepassados da bisavó Adelina: Manuel Domingues de Jesus e Inácia da Silva, da Fonte, e Manuel Moreira e Quitéria Maria de Jesus, do Souto. Foram todos enterrados dentro da igreja, vestidos com um hábito religioso: os homens com o de São Francisco, as mulheres com o do Carmo. A Quitéria morreu a delirar, e o padre não a pôde confessar.",
+   "fonte": "Óbitos de Custóias, 1766–1798 (imagens 7, 21 e 56), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/3e7e8a31e99c411fa70186a47d644ae1"
+  },
   {
    "titulo": "Os avós paternos eram primos afastados",
    "grau": "Muito provável",
