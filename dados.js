@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Adelina: um batismo de 1767 põe em dúvida quem eram os pais de Sebastião José da Costa. As duas versões estão no site.",
   "Bisavó Adelina: três batismos em Espargo (1772 a 1777) confirmam os pais de Sebastião José e de Eufrásia e dizem onde viviam.",
   "Bisavó Adelina: em 1775 deixaram uma bebé à porta de Sebastião José, em Espargo. Ele foi o padrinho.",
   "Bisavó Adelina: a família do lugar de Lamas, em Paranhos, recuou mais uma geração, com Manuel Jorge, Maria João, António João e Margarida Francisca.",
@@ -2362,20 +2363,22 @@ const DADOS = {
   "308": {
    "nome": "Sebastião José da Costa",
    "notas": [
+    "Em janeiro de 1767 batizou outra filha, Custódia. Esse registo dá-lhe outros pais: Francisco, de São Jorge, e Maria, da Vila da Feira, ambos solteiros. Os quatro registos seguintes dizem Sebastião da Silva e Joana Maria. Falta perceber porquê.",
     "Batizou três filhas em Espargo: Maria (1772), Ana (1774) e Micaela (1777).",
     "Em 1775 vivia no lugar do Caniço, em Espargo. Não sabia escrever: em 1776 foi testemunha de um casamento e assinou de cruz.",
     "De Espargo, na Feira. Pai de Manuel e de Francisco José dos Santos, que foram ambos viver para Lamas, em Paranhos."
    ],
-   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "309": {
    "nome": "Eufrásia Maria",
    "notas": [
+    "Já vivia no Caniço em janeiro de 1767, quando nasceu a filha Custódia. Esse registo diz só que era filha de Maria, solteira, de Rio Meão.",
     "Vivia no lugar do Caniço, em Espargo, pelo menos desde 1770. O batismo da filha Maria, em 1772, diz que a mãe dela era solteira.",
     "De Espargo, na Feira."
    ],
-   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "310": {
@@ -3709,37 +3712,41 @@ const DADOS = {
   "616": {
    "nome": "Sebastião da Silva",
    "notas": [
+    "Por confirmar: o batismo de uma neta, em 1767, dá outro avô, Francisco, solteiro, de São Jorge. O nome de Sebastião da Silva vem de três batismos posteriores e do casamento de 1797.",
     "Vivia no lugar dos Matos, na Vila da Feira, segundo o batismo de uma neta em 1772. Os batismos de 1774 e 1777 dizem lugar da Portela.",
     "Da freguesia da Vila da Feira."
    ],
-   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "617": {
    "nome": "Joana Maria",
    "notas": [
+    "Por confirmar: o batismo de uma neta, em 1767, chama à avó apenas Maria, solteira, natural da Vila da Feira.",
     "Vivia com o marido no lugar dos Matos, na Vila da Feira. Num dos registos aparece como Joana Francisca.",
     "Da freguesia da Vila da Feira."
    ],
-   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "618": {
    "nome": "José Coelho",
    "notas": [
+    "O batismo de uma neta, em 1767, não diz o nome dele: refere só a mãe, solteira.",
     "Era do lugar dos Alpoços, em Rio Meão (leitura provável do nome do lugar).",
     "De Rio Meão, na Feira."
    ],
-   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "619": {
    "nome": "Maria Fernandes",
    "notas": [
+    "O batismo de uma neta, em 1767, também diz que era solteira e de Rio Meão.",
     "Era do lugar dos Casais, em Rio Meão. Em 1772 o padre escreveu que era solteira.",
     "De Rio Meão, na Feira."
    ],
-   "fonte": "Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro; Batismos de Espargo, 30/09/1772, 22/09/1774 e 22/04/1777, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "620": {
@@ -14339,6 +14346,13 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Quem eram os pais de Sebastião José da Costa?",
+   "grau": "Por confirmar",
+   "texto": "Quatro registos, de 1772 a 1797, dizem que era filho de Sebastião da Silva e Joana Maria, da Vila da Feira. Mas o mais antigo, o batismo da filha Custódia em janeiro de 1767, diz que era filho de Francisco, de São Jorge, que tinha morado em Pardilhó, e de Maria, da Vila da Feira, os dois solteiros. Pode ter nascido fora do casamento e sido criado por outro casal, ou um dos padres enganou-se. O batismo dele na Vila da Feira deve resolver a dúvida.",
+   "fonte": "Batismos de Espargo, 28/01/1767, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/889a25a4ba1b49f086cebb90fcfcaac7"
+  },
   {
    "titulo": "O outro António Francisco de Mirões",
    "grau": "Por confirmar",
