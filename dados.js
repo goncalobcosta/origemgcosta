@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: duas pistas novas, em Amorim (1622) e em Beiriz (1621).",
   "Bisavó Adelina: o batismo de Maria Antónia, em 1649, diz onde vivia o pai: na rua das Flores, no Porto. Mais quatro lugares novos, de um casamento de 1614.",
   "Bisavó Adelina: mais um degrau, em Rio Tinto, Campanhã e São Pedro Fins, com casamentos de 1612 e 1621.",
   "Bisavó Adelina: Salvador João e Isabel Francisca casaram em São Pedro Fins a 15/05/1621, no mesmo dia que outros dois casais.",
@@ -15480,6 +15481,20 @@ const DADOS = {
   }
  },
  "pistas": [
+  {
+   "titulo": "Dois irmãos com dois irmãos, em Beiriz",
+   "grau": "Por confirmar",
+   "texto": "A 10 de junho de 1621, Pedro e Antónia Fernandes, que devem ser irmãos, casaram com Ana e António, filhos de Manuel Pires, de Paredes. Pedro e Ana tiveram um filho Pedro em 1631. Pode ser o nosso Pedro Fernandes, que casou em 1657. Mas nesse casamento o padre chamou Maria à mãe dele, e não Ana.",
+   "fonte": "Casamentos de Beiriz, 10/06/1621 e 01/07/1657, e batismos de Beiriz, 18/05/1631, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7b8f2c3635ad486e8f6a4a675e59b3f0"
+  },
+  {
+   "titulo": "O filho do moleiro",
+   "grau": "Por confirmar",
+   "texto": "Em janeiro de 1622, o padre de Amorim batizou um Domingos, filho de Ana, solteira, de Aver-o-Mar, e escreveu: «disseram que era seu pai o moleiro da Azenha Retorta». Pode ser o nosso Domingos António, que casou em 1649. Nesse registo, a mãe é Ana Pires, a Tata, de Aver-o-Mar, e o pai é um homem de Formariz, com o nome em branco.",
+   "fonte": "Batismos de Amorim, 20/01/1622, e casamentos de Amorim, 10/03/1649, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/2cfa0a3b5f0043d89eee47b426f6b312"
+  },
   {
    "titulo": "Quem era o pai de Sebastião José da Costa?",
    "grau": "Por confirmar",
