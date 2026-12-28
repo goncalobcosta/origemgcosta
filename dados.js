@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: Maria Antónia nasceu na Aguçadoura, em Navais, a 11 de janeiro de 1689. O nome da aldeia estava mal lido no site e ficou corrigido.",
   "Bisavô Joaquim: duas pistas novas, em Amorim (1622) e em Beiriz (1621).",
   "Bisavó Adelina: o batismo de Maria Antónia, em 1649, diz onde vivia o pai: na rua das Flores, no Porto. Mais quatro lugares novos, de um casamento de 1614.",
   "Bisavó Adelina: mais um degrau, em Rio Tinto, Campanhã e São Pedro Fins, com casamentos de 1612 e 1621.",
@@ -5359,11 +5360,12 @@ const DADOS = {
   },
   "1035": {
    "nome": "Maria Antónia",
-   "datas": "c. 13/02/1710",
+   "datas": "n. 11/01/1689; c. 13/02/1710",
    "notas": [
-    "Natural de Navais, na Póvoa de Varzim, do lugar da Becadoura."
+    "Nasceu na Aguçadoura a 11/01/1689 e foi batizada dois dias depois, em Navais. Casou com 21 anos.",
+    "Natural de Navais, na Póvoa de Varzim, do lugar da Aguçadoura."
    ],
-   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Navais, 13/01/1689, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "1036": {
@@ -8403,17 +8405,19 @@ const DADOS = {
   "2070": {
    "nome": "Manuel Gonçalves",
    "notas": [
-    "Do lugar da Becadoura, em Navais, na Póvoa de Varzim."
+    "Batizou a filha Maria em Navais, a 13/01/1689.",
+    "Do lugar da Aguçadoura, em Navais, na Póvoa de Varzim."
    ],
-   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Navais, 13/01/1689, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2071": {
    "nome": "Ana Antónia",
    "notas": [
-    "Do lugar da Becadoura, em Navais, na Póvoa de Varzim."
+    "Batizou a filha Maria em Navais, a 13/01/1689.",
+    "Do lugar da Aguçadoura, em Navais, na Póvoa de Varzim."
    ],
-   "fonte": "Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Navais, 13/01/1689, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "2072": {
