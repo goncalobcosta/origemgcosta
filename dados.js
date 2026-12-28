@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: em 1775 deixaram uma bebé à porta de Sebastião José, em Espargo. Ele foi o padrinho.",
   "Bisavó Adelina: a família do lugar de Lamas, em Paranhos, recuou mais uma geração, com Manuel Jorge, Maria João, António João e Margarida Francisca.",
   "Bisavó Adelina: o casamento de Manuel José dos Santos com Maria Francisca, em Paranhos, em 1797, trouxe 12 antepassados novos, de Lamas, Espargo, Vila da Feira e Rio Meão.",
   "Bisavó Adelina: um antepassado de Nevogilde, Gonçalo André, morreu na Baía, no Brasil, por volta de 1648.",
@@ -2360,9 +2361,10 @@ const DADOS = {
   "308": {
    "nome": "Sebastião José da Costa",
    "notas": [
+    "Em 1775 vivia no lugar do Caniço, em Espargo. Não sabia escrever: em 1776 foi testemunha de um casamento e assinou de cruz.",
     "De Espargo, na Feira. Pai de Manuel e de Francisco José dos Santos, que foram ambos viver para Lamas, em Paranhos."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "309": {
@@ -2376,9 +2378,10 @@ const DADOS = {
   "310": {
    "nome": "Domingos João",
    "notas": [
+    "Uma irmã dele, Maria Francisca, casou em Paranhos a 19/04/1766.",
     "Do lugar de Lamas, em Paranhos. Teve pelo menos três filhos: Maria Francisca, Custódia e António."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Paranhos, 19/04/1766, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4e89284c652040229ffc7777696c99eb"
   },
   "311": {
@@ -14583,6 +14586,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Deixaram-lhe uma menina à porta",
+   "grau": "Muito provável",
+   "texto": "Em outubro de 1775, em Espargo, na Feira, alguém deixou uma bebé à porta de Sebastião José, no lugar do Caniço. A menina foi batizada no dia 4 e ele foi o padrinho. Deram-lhe o nome de Eufrásia, o mesmo da mulher dele. O registo não diz quem eram os pais, nem com quem a menina ficou.",
+   "fonte": "Batismos de Espargo, 04/10/1775, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/889a25a4ba1b49f086cebb90fcfcaac7"
+  },
   {
    "titulo": "Morreu na Baía, e a notícia veio de barco",
    "grau": "Muito provável",
