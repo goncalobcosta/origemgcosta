@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: Manuel José dos Santos morreu em Lamas em 1817, e o vizinho João da Silva foi morto pelos franceses em 1809.",
   "Ramo da bisavó Adelina: a morte e o testamento de Eufrásia Maria, em 1840, e a morte de Manuel Ferreira, em Lamas, em 1854.",
   "Doze mortes novas em Beiriz e em São Mamede de Infesta, entre 1821 e 1866, e três histórias: as três mortes de 1829 em Paredes, o testamento conjunto do armador e o bebé batizado pela parteira.",
   "Ramo da bisavó Adelina: encontradas as mortes de José Nogueira (1870), da mãe dele, Ana Joaquina (1861), e de Joaquim António dos Santos (1872).",
@@ -1749,18 +1750,20 @@ const DADOS = {
   },
   "154": {
    "nome": "Manuel José dos Santos",
-   "datas": "c. 29/11/1797",
+   "datas": "c. 29/11/1797; † 06/11/1817",
    "notas": [
+    "Morreu em Lamas a 6 de novembro de 1817, sem testamento. Antes tinha perdido três filhos pequenos: Manuel em 1807, Joaquim em 1810 e Maria em 1811.",
     "Era de Espargo, na Feira. Casou em Paranhos com Maria Francisca, do lugar de Lamas, e ficou a viver ali: em 1813 foi testemunha do casamento do irmão Francisco. A ligação é muito provável: os nomes e o lugar são os que constam do casamento do neto, em 1860.",
     "Avô materno de José Ferreira dos Santos, segundo o casamento de 1860."
    ],
-   "fonte": "Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Paranhos, 8/10/1807, 5/01/1810, 27/07/1811 e 6/11/1817, Arquivo Distrital do Porto; Casamentos de Paranhos, 29/11/1797, Arquivo Distrital do Porto; Casamentos de Paranhos, 1860, n.º 16, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/75b1c7d835d94dd28f630af30d1ba6f7"
   },
   "155": {
    "nome": "Maria Francisca",
    "datas": "c. 29/11/1797",
    "notas": [
+    "Ficou viúva a 6 de novembro de 1817.",
     "Talvez seja ela a Maria Francisca, viúva, de 77 anos, de Lamas, que morreu a 27 de janeiro de 1854. O padre não sabia de quem era viúva, por isso fica por confirmar.",
     "Do lugar de Lamas, em Paranhos. Era irmã de Custódia, casada em 1801, e de António João Cedreira, casado em 1804.",
     "Avó materna de José Ferreira dos Santos, segundo o casamento de 1860."
@@ -19401,6 +19404,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O vizinho de Lamas morto pelos franceses",
+   "grau": "Documentado",
+   "texto": "João da Silva, de Lamas, em Paranhos, morreu às mãos dos franceses quando eles entraram no Porto, a 29 de março de 1809. Foi enterrado junto a um moinho de vento, no monte onde caiu. Três pedreiros da freguesia viram-no morrer e contaram-no ao padre nove meses depois. Não é antepassado conhecido, mas vivia no mesmo lugar que a família da bisavó Adelina. O livro regista mais mortos desse dia.",
+   "fonte": "Óbitos de Paranhos, assento de 27/12/1809, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bb93aa0d20b49df8babff9daa206fa9"
+  },
+  {
+   "titulo": "Três filhos em quatro anos",
+   "grau": "Muito provável",
+   "texto": "Manuel José dos Santos, vindo de Espargo, na Feira, e Maria Francisca viviam em Lamas, em Paranhos. Perderam três filhos pequenos: Manuel em outubro de 1807, Joaquim em janeiro de 1810 e Maria em julho de 1811. Outra filha, também Maria Francisca, casou em maio de 1816. O pai morreu a 6 de novembro do ano seguinte. São antepassados da bisavó Adelina.",
+   "fonte": "Óbitos de Paranhos, 1807, 1810, 1811 e 1817, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bb93aa0d20b49df8babff9daa206fa9"
+  },
   {
    "titulo": "Janeiro de 1854 em Lamas",
    "grau": "Muito provável",
