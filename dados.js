@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Doze mortes novas em Beiriz e em São Mamede de Infesta, entre 1821 e 1866, e três histórias: as três mortes de 1829 em Paredes, o testamento conjunto do armador e o bebé batizado pela parteira.",
   "Ramo da bisavó Adelina: encontradas as mortes de José Nogueira (1870), da mãe dele, Ana Joaquina (1861), e de Joaquim António dos Santos (1872).",
   "Descobertas cinco mortes em Beiriz, no ramo do bisavô Joaquim, entre 1876 e 1908. E um ofício novo na família: armador.",
   "Descobertas as mortes de duas irmãs bebés da bisavó Adelina e de um tio pedreiro. Seis histórias novas dos trisavós e tetravós.",
@@ -847,13 +848,14 @@ const DADOS = {
   "37": {
    "nome": "Felizarda de Jesus",
    "notas": [
+    "Perdeu dois filhos em bebé: Camila, a 1 de janeiro de 1854, e um menino, a 7 de setembro de 1857, que a parteira batizou à pressa.",
     "Ficou viúva em setembro de 1870, com seis filhos.",
     "Lavadeira. Morreu a 22 de julho de 1906, às seis da manhã, na casa n.º 7 do Largo da Igreja, em São Mamede de Infesta. Tinha 79 anos e era viúva.",
     "Casou a 3 de julho de 1850, em Custóias.",
     "Era do lugar do Souto, em Custóias.",
     "De Custóias, Matosinhos."
    ],
-   "fonte": "Óbitos de São Mamede de Infesta, 1906, n.º 51 (imagem 18), Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
+   "fonte": "Óbitos de São Mamede de Infesta, 1854 e 1857 (imagens 8, 30 e 31), Arquivo Distrital do Porto; Óbitos de São Mamede de Infesta, 1906, n.º 51 (imagem 18), Arquivo Distrital do Porto; Casamentos de Custóias, 3/07/1850, Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1861, n.º 43, Arquivo Distrital do Porto; casamento de 1882, São Mamede de Infesta (imagem 22)",
    "url": "https://digitarq.arquivos.pt/documentDetails/45fa4f04da794729b4030c2bc6ca4f6e"
   },
   "38": {
@@ -1197,6 +1199,7 @@ const DADOS = {
   "78": {
    "nome": "Joaquim António dos Santos",
    "notas": [
+    "Um filho, José António, morreu solteiro a 5 de setembro de 1855.",
     "Morreu a 9 de novembro de 1872, às oito da noite, no Hospital da Ordem Terceira do Carmo, no Porto. Tinha 65 anos e deixou cinco filhos. Foi sepultado em São Mamede de Infesta.",
     "Carpinteiro, do Telheiro, em São Mamede de Infesta. Em 1861 já era viúvo e sabia assinar."
    ],
@@ -1206,9 +1209,10 @@ const DADOS = {
   "79": {
    "nome": "Joaquina da Silva de Jesus",
    "notas": [
+    "Morreu a 3 de abril de 1859, casada. Foi amortalhada em hábito de carmelita e sepultada no cemitério, com cinco padres. O marido viveu mais 13 anos.",
     "Do Telheiro, em São Mamede de Infesta. Morreu antes de março de 1861."
    ],
-   "fonte": "Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
+   "fonte": "Óbitos de São Mamede de Infesta, 1859 (imagem 42), Arquivo Distrital do Porto; Batismos de São Mamede de Infesta, 1862, n.º 54, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/fcbf81c928ee42da975d6db90b1a6487"
   },
   "80": {
@@ -1492,23 +1496,25 @@ const DADOS = {
   },
   "128": {
    "nome": "Manuel Gonçalves da Costa",
-   "datas": "n. 31/07/1782",
+   "datas": "31/07/1782 a 20/07/1864",
    "notas": [
+    "Morreu a 20 de julho de 1864, às nove da manhã, na Quintã. O padre deu-lhe 83 anos, mas ia fazer 82. Era armador. Fez testamento em conjunto com a mulher e deixou vários filhos, todos casados.",
     "Era armador, segundo o registo de óbito do filho António.",
     "Do lugar da Quintã, em Beiriz."
    ],
-   "fonte": "Óbitos de Beiriz, 1889, n.º 2, Arquivo Distrital do Porto; batismo de Manuel, 1782, Beiriz (imagem 137)",
+   "fonte": "Óbitos de Beiriz, 1864, n.º 12 (imagens 113 e 114), Arquivo Distrital do Porto; Óbitos de Beiriz, 1889, n.º 2, Arquivo Distrital do Porto; batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
   "129": {
    "nome": "Maria Teresa",
-   "datas": "n. 13/03/1785",
+   "datas": "13/03/1785 a 11/06/1866",
    "notas": [
+    "Morreu a 11 de junho de 1866, às nove da manhã, na Quintã, viúva havia quase dois anos. O registo dá os pais, Manuel Gonçalves e Mariana Martins, lavradores de Amorim. Fez testamento e os filhos estavam todos casados.",
     "O registo de óbito do filho António chama-lhe «armadora».",
     "Muito provável: nasceu a 13/03/1785, em Amorim. O registo dá os mesmos avós do casamento dos pais, em 1780.",
     "De Amorim, Póvoa de Varzim."
    ],
-   "fonte": "Óbitos de Beiriz, 1889, n.º 2, Arquivo Distrital do Porto; Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
+   "fonte": "Óbitos de Beiriz, 1866, n.º 7 (imagens 121 e 122), Arquivo Distrital do Porto; Óbitos de Beiriz, 1889, n.º 2, Arquivo Distrital do Porto; Batismos de Amorim, 15/03/1785, Arquivo Distrital do Porto; batismo de António, 1815, Beiriz (imagem 69)",
    "url": "https://digitarq.arquivos.pt/documentDetails/acdbc5cc436b4b3dbe23fa3b6cec0416"
   },
   "130": {
@@ -1554,23 +1560,26 @@ const DADOS = {
   },
   "134": {
    "nome": "José Luís",
-   "datas": "n. 12/07/1780; c. 16/04/1814; † antes de 13/04/1844",
+   "datas": "n. 12/07/1780; c. 16/04/1814; † 7/05/1829",
    "notas": [
+    "Morreu a 7 de maio de 1829, em Paredes, com 48 anos. A mãe morreu nove dias depois e o pai em agosto.",
     "Nasceu a 12/07/1780, em Paredes. O padre escreveu que a mãe tinha sido exposta.",
     "Já tinha morrido quando o filho António casou, a 13/04/1844. Uma das testemunhas chamava-se João Lopes, muito provavelmente o genro.",
     "Do lugar de Paredes. Casou em Beiriz a 16/04/1814.",
     "De Beiriz."
    ],
-   "fonte": "Batismos de Beiriz, 17/07/1780 (imagem 134), Arquivo Distrital do Porto; Casamentos de Beiriz, 13/04/1844 (imagem 94), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Óbitos de Beiriz, 1829 (imagem 28), Arquivo Distrital do Porto; Batismos de Beiriz, 17/07/1780 (imagem 134), Arquivo Distrital do Porto; Casamentos de Beiriz, 13/04/1844 (imagem 94), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "135": {
    "nome": "Maria Teresa",
+   "datas": "c. 16/04/1814; † 30/12/1862",
    "notas": [
+    "Morreu a 30 de dezembro de 1862, às seis da manhã, em Paredes, viúva havia 33 anos. Não pôde comungar por ter a garganta paralisada. Deixou um filho e uma filha, já casados. O padre deu-lhe 83 anos, talvez a mais.",
     "Era do lugar do Calvário, na vila de Rates, e casou em Beiriz a 16/04/1814.",
     "Foi madrinha da neta em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
+   "fonte": "Óbitos de Beiriz, 1862, n.º 15 (imagens 101 e 102), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto; batismo de Maria Teresa, 1846, Beiriz (imagem 18)",
    "url": "https://digitarq.arquivos.pt/documentDetails/05a1ccbfa47f4d17a869978440a67d70"
   },
   "136": {
@@ -2232,21 +2241,24 @@ const DADOS = {
   },
   "256": {
    "nome": "Domingos Gonçalves da Costa",
-   "datas": "n. 7/01/1757",
+   "datas": "7/01/1757 a 7/11/1826",
    "notas": [
+    "Morreu a 7 de novembro de 1826, viúvo, com 69 anos. Fez testamento.",
     "Do lugar da Quintã, em Beiriz. Batizado a 9 de janeiro.",
     "É o primeiro da linha com o apelido Costa. O pai aparece só como Gonçalves.",
     "Em 1788 aparece com a mulher na lista dos crismados."
    ],
-   "fonte": "batismo de Domingos, 1757, Beiriz (imagem 25)",
+   "fonte": "Óbitos de Beiriz, 1826 (imagem 24), Arquivo Distrital do Porto; batismo de Domingos, 1757, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
   "257": {
    "nome": "Maria Gomes",
+   "datas": "† 27/01/1821",
    "notas": [
+    "Morreu a 27 de janeiro de 1821, na Quintã, e foi sepultada dentro da igreja, com seis padres no ofício.",
     "Filha de mãe solteira, de Macieira."
    ],
-   "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
+   "fonte": "Óbitos de Beiriz, 1821 (imagem 17), Arquivo Distrital do Porto; batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
   "258": {
@@ -2311,24 +2323,26 @@ const DADOS = {
   },
   "268": {
    "nome": "Manuel Luís",
-   "datas": "c. 20/12/1776",
+   "datas": "c. 20/12/1776; † 21/08/1829",
    "notas": [
+    "Morreu de repente a 21 de agosto de 1829, em Paredes, três meses depois da mulher.",
     "Casou em Beiriz a 20/12/1776 com uma rapariga criada na freguesia, no lugar de Calvos.",
     "Do lugar de Paredes, em Beiriz. Uma filha, Maria Teresa Luísa, casou a 26/02/1805 com Manuel Fernandes, de Touguinhó.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 1829 (imagem 28), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "269": {
    "nome": "Romásia Joaquina",
-   "datas": "c. 20/12/1776",
+   "datas": "c. 20/12/1776; † 16/05/1829",
    "notas": [
+    "Morreu a 16 de maio de 1829, em Paredes, nove dias depois do filho José. Neste registo chamam-lhe Tomásia.",
     "Foi enjeitada: deixaram-na em bebé na Roda do Porto. Criou-a Sebastiana Tomé, mulher de Manuel Francisco, do lugar de Calvos, em Beiriz. Para casar, mostrou a certidão de batismo. Os pais são desconhecidos.",
     "Do lugar de Paredes, em Beiriz.",
     "Ligação muito provável: os nomes do casal e o lugar de Paredes batem certo com o batismo da neta, em 1846."
    ],
-   "fonte": "Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
+   "fonte": "Óbitos de Beiriz, 1829 (imagem 28), Arquivo Distrital do Porto; Casamentos de Beiriz, 20/12/1776 (imagem 8), Arquivo Distrital do Porto; Casamentos de Beiriz, 16/04/1814 (imagem 44), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "270": {
@@ -3527,9 +3541,10 @@ const DADOS = {
   "515": {
    "nome": "Leogarda",
    "notas": [
+    "Em 1861, no registo de óbito do neto Joaquim, o padre ainda escreveu «Leoguarda, solteira».",
     "De Santo Adrião de Macieira, no antigo termo de Barcelos. O registo diz que era solteira e não dá o nome do pai da criança."
    ],
-   "fonte": "batismo de Manuel, 1782, Beiriz (imagem 137)",
+   "fonte": "Óbitos de Beiriz, 1861, n.º 18 (imagem 96), Arquivo Distrital do Porto; batismo de Manuel, 1782, Beiriz (imagem 137)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
   "516": {
@@ -19380,6 +19395,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Batizado pela parteira",
+   "grau": "Provado",
+   "texto": "A 7 de setembro de 1857, em São Mamede de Infesta, morreu um bebé de José Nogueira e de Felizarda. Não houve tempo de o levar ao padre e foi a parteira que o batizou. O casal já tinha perdido Camila, também bebé, a 1 de janeiro de 1854. A menina ainda foi sepultada na igreja; o irmão já foi para o cemitério, que a freguesia começou a usar em 1855.",
+   "fonte": "Óbitos de São Mamede de Infesta, 1854 e 1857 (imagens 8, 30 e 31), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/fcaf0d4687ff44959f16adc873f6ca9e"
+  },
+  {
+   "titulo": "O armador e a mulher fizeram um só testamento",
+   "grau": "Provado",
+   "texto": "Manuel Gonçalves da Costa, armador da Quintã, em Beiriz, e a mulher, Maria Teresa, fizeram um testamento conjunto, de «mão comum». Ele morreu a 20 de julho de 1864, quase com 82 anos. Ela morreu a 11 de junho de 1866. Os filhos estavam todos casados.",
+   "fonte": "Óbitos de Beiriz, 1864, n.º 12, e 1866, n.º 7, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/62af6ae9d171456b9d9dd23878e7d243"
+  },
+  {
+   "titulo": "Três mortes em Paredes, em 1829",
+   "grau": "Muito provável",
+   "texto": "Na primavera e no verão de 1829, a casa dos Luís, em Paredes (Beiriz), perdeu três pessoas. José Luís morreu a 7 de maio, com 48 anos. A mãe, Romásia, a bebé da Roda do Porto, morreu nove dias depois. O pai, Manuel Luís, morreu de repente a 21 de agosto. As mortes estão provadas; que os três sejam desta família é muito provável. A viúva de José, Maria Teresa, viveu mais 33 anos.",
+   "fonte": "Óbitos de Beiriz, 1829 (imagem 28) e 1862, n.º 15, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/62af6ae9d171456b9d9dd23878e7d243"
+  },
   {
    "titulo": "O carpinteiro que morreu no hospital do Carmo",
    "grau": "Provado",
