@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Paranhos, 1832: uma granada do Cerco do Porto matou um carpinteiro e a filha, na freguesia dos nossos Ferreira.",
   "Ramo da bisavó Adelina: Manuel José dos Santos morreu em Lamas em 1817, e o vizinho João da Silva foi morto pelos franceses em 1809.",
   "Ramo da bisavó Adelina: a morte e o testamento de Eufrásia Maria, em 1840, e a morte de Manuel Ferreira, em Lamas, em 1854.",
   "Doze mortes novas em Beiriz e em São Mamede de Infesta, entre 1821 e 1866, e três histórias: as três mortes de 1829 em Paredes, o testamento conjunto do armador e o bebé batizado pela parteira.",
@@ -1764,7 +1765,7 @@ const DADOS = {
    "datas": "c. 29/11/1797",
    "notas": [
     "Ficou viúva a 6 de novembro de 1817.",
-    "Talvez seja ela a Maria Francisca, viúva, de 77 anos, de Lamas, que morreu a 27 de janeiro de 1854. O padre não sabia de quem era viúva, por isso fica por confirmar.",
+    "Muito provável: é a Maria Francisca, viúva, de 77 anos, de Lamas, que morreu a 27 de janeiro de 1854. O padre não sabia de quem era viúva, mas o nome, o lugar e a idade batem certo, e nos óbitos da freguesia de 1817 a 1850 não encontrei a morte dela.",
     "Do lugar de Lamas, em Paranhos. Era irmã de Custódia, casada em 1801, e de António João Cedreira, casado em 1804.",
     "Avó materna de José Ferreira dos Santos, segundo o casamento de 1860."
    ],
@@ -19404,6 +19405,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O Cerco do Porto entra em casa",
+   "grau": "Documentado",
+   "texto": "Em 1832, durante o Cerco do Porto, a guerra chegou a Paranhos, a freguesia dos nossos Ferreira de Lamas. No lugar Novo do Monte, um soldado de Infantaria 5 matou Bertolo António com um tiro, a 8 de novembro. A 9 de dezembro, uma granada matou Maria, filha do carpinteiro Manuel Álvares. O pai, ferido em casa por uma granada, morreu no mesmo dia no hospital do convento da Formiga. Não são nossos antepassados.",
+   "fonte": "Óbitos de Paranhos, 8/11/1832 e 9/12/1832, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bb93aa0d20b49df8babff9daa206fa9"
+  },
   {
    "titulo": "O vizinho de Lamas morto pelos franceses",
    "grau": "Documentado",
