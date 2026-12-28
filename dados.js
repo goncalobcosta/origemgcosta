@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Casais, Lousada: Damião Gomes foi batizado a 4 de abril de 1604 e teve pelo menos oito irmãos.",
   "Cristelos, Lousada: 12 pessoas novas, os pais e os avós de Gonçalo Gomes e de Catarina Pinta. Recuam até antes de 1629. Duas histórias novas.",
   "Ordem e Cristelos, Lousada: descobertas as mortes de Domingos José de Sampaio, dos sogros dele, e de Gonçalo Gomes e Catarina Pinta. Duas histórias novas.",
   "Cristelos, Lousada: os pais de André Fernandes e de Isabel Gomes Pinta, a morte dela em 1742 e duas histórias da casa da Barrada.",
@@ -554,6 +555,16 @@ const DADOS = {
   "3155": [
    "Maria (17/01/1635)",
    "Sebastião Pinto, estudante (27/10/1636 – 24/02/1656)"
+  ],
+  "6308": [
+   "Manuel (27/03/1605)",
+   "Baltasar (23/04/1608)",
+   "Catarina (05/04/1609)",
+   "Gaspar (25/03/1610)",
+   "Isabel (11/01/1612)",
+   "Paula (14/04/1613)",
+   "Ana (08/11/1614)",
+   "Anastácia (01/01/1617)"
   ],
   "6309": [
    "André Gonçalves (casou a 23/03/1641 com Ângela Pinta, morreu a 27/03/1695)"
@@ -15553,12 +15564,13 @@ const DADOS = {
   },
   "6308": {
    "nome": "Damião Gomes",
-   "datas": "† 05/06/1690",
+   "datas": "04/04/1604 † 05/06/1690",
    "notas": [
+    "Batizado em Casais, Lousada, a 4 de abril de 1604. Morreu com 86 anos.",
     "Vivia em Madrelhe, em Cristelos, Lousada. O herdeiro foi o filho, Gonçalo Gomes.",
     "Casou a 15 de abril de 1641. Os pais eram de Vila Nova, em Casais, Lousada."
    ],
-   "fonte": "Óbito em Cristelos, Lousada, 05/06/1690 (óbitos de 1590–1714, imagem 23); Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
+   "fonte": "Batismo em Casais, Lousada, 04/04/1604 (batismos de 1587–1729, imagem 15), Arquivo Distrital do Porto; Óbito em Cristelos, Lousada, 05/06/1690 (óbitos de 1590–1714, imagem 23); Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/ab2dd8683ff7432bbca8889ba0f196a9"
   },
   "6309": {
@@ -18236,7 +18248,7 @@ const DADOS = {
   "12616": {
    "nome": "Manuel Gomes",
    "notas": [
-    "Vivia em Vila Nova, em Casais, Lousada."
+    "Vivia em Vila Nova, em Casais, Lousada. Teve pelo menos nove filhos, entre 1604 e 1617."
    ],
    "fonte": "Casamento em Cristelos, Lousada, 15/04/1641 (casamentos de 1588–1714, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/42449937cc544d20aee568c96cee862e"
