@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo da bisavó Adelina: mais quatro antepassados, de Folgosa e Alfena. António Domingues enviuvou e voltou a casar em 1714; os pais dele devem ter casado em 1669.",
   "Ramo da bisavó Adelina: mais dez antepassados em São Pedro Fins e Alfena. O apelido Paiva veio de uma mulher, Catarina de Paiva.",
   "Ramo da bisavó Adelina: descobriu-se de onde vem o apelido Moreira de Paiva, com dois casamentos na Maia, em 1722 e 1748.",
   "Ramo da bisavó Adelina: mais oito antepassados em Leça do Balio e Águas Santas, e a origem do nome Marcelina Barbosa.",
@@ -3964,12 +3965,12 @@ const DADOS = {
   },
   "593": {
    "nome": "Isabel da Silva",
-   "datas": "c. 30/06/1748",
+   "datas": "n. 16/01/1722; c. 30/06/1748",
    "notas": [
     "No casamento, a família dela é do lugar de Arcos.",
     "Natural do lugar do Outeiro, em São Pedro Fins, na Maia."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
+   "fonte": "Batismos de São Pedro Fins, 18/01/1722, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de São Mamede de Infesta, 14/02/1798, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/905fb2f6a7e244c598f848b65b945711"
   },
   "594": {
@@ -6398,19 +6399,23 @@ const DADOS = {
   },
   "1186": {
    "nome": "António Domingues",
+   "datas": "c. 1.º 29/07/1700; c. 2.º 10/11/1714",
    "notas": [
+    "Era viúvo de Isabel André, de Arcos, quando casou em Folgosa com Isabel da Silva. Precisaram de dispensa da Igreja, porque ela era parente da primeira mulher.",
     "Em 1748, a família vivia no lugar de Arcos, em São Pedro Fins.",
     "Natural de São Vicente de Alfena, em Valongo. O segundo casamento do neto, em 1780, dá outro nome a este avô: Manuel da Silva."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Folgosa, 10/11/1714, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 29/07/1700, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1187": {
    "nome": "Isabel da Silva",
+   "datas": "c. 10/11/1714",
    "notas": [
+    "Da aldeia de Real, em Folgosa.",
     "Da freguesia do Salvador de Folgosa, na Maia."
    ],
-   "fonte": "Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Folgosa, 10/11/1714, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 30/06/1748, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1188": {
@@ -9897,6 +9902,42 @@ const DADOS = {
    ],
    "fonte": "Casamentos de São Pedro Fins, 19/08/1693, Arquivo Distrital do Porto; Casamentos de São Pedro Fins, 18/05/1722, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/afe2dcb27aec4a2d9b0b567afa7bac0c"
+  },
+  "2372": {
+   "nome": "Domingos Esteves",
+   "datas": "c. 16/09/1669",
+   "notas": [
+    "De Alfena, em Valongo. Em 1700 a família era da aldeia de Baguim, em Alfena.",
+    "A data do casamento é muito provável: os nomes e as terras batem certo, mas o assento não diz os pais dos noivos."
+   ],
+   "fonte": "Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
+  },
+  "2373": {
+   "nome": "Maria Antónia",
+   "datas": "c. 16/09/1669",
+   "notas": [
+    "Do lugar de Real, em Folgosa.",
+    "A data do casamento é muito provável: os nomes e as terras batem certo, mas o assento não diz os pais dos noivos."
+   ],
+   "fonte": "Casamentos de Folgosa, 10/11/1714 e 16/09/1669, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/eb86aa9422c64164aa37afc0a1e99648"
+  },
+  "2374": {
+   "nome": "Manuel João",
+   "notas": [
+    "Da aldeia de Real, em Folgosa. A filha Isabel casou em 1714."
+   ],
+   "fonte": "Casamentos de Folgosa, 10/11/1714, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/49867dd23597466782a1af27c4b1ba17"
+  },
+  "2375": {
+   "nome": "Maria Jorge",
+   "notas": [
+    "Da aldeia de Real, em Folgosa."
+   ],
+   "fonte": "Casamentos de Folgosa, 10/11/1714, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/49867dd23597466782a1af27c4b1ba17"
   },
   "2376": {
    "nome": "Mateus João",
