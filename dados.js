@@ -3428,7 +3428,7 @@ const DADOS = {
    "nome": "Miguel Gonçalves",
    "notas": [
     "Já tinha morrido em novembro de 1751.",
-    "Em 1781 vivia em Cadilhe, no sítio da Fontainha. Foi avô de Manuel (1781), José (1783) e Maria (1785).",
+    "A família era da Fontainha, em Cadilhe. Não chegou a conhecer os netos Manuel (1781), José (1783) e Maria (1785).",
     "Do lugar de Amorim, na Póvoa de Varzim.",
     "Muito provável: em Amorim houve dois casais Manuel Gonçalves e Mariana Martins. Este vivia no lugar de Amorim e teve lá uma filha Maria em 1785; o outro vivia em Mandim."
    ],
