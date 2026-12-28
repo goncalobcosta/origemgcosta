@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: mais 3 antepassados de Lordelo e Duas Igrejas, e a história de Tomé, batizado no dia de Natal.",
   "Ramo do bisavô Luís: datas de nascimento de 1619 a 1642, mais uma antepassada, Ana Manuel, e a história da noiva nove anos mais velha.",
   "Ramo do bisavô Luís: mais 7 antepassados de Duas Igrejas e Lordelo, Paredes, e a história de Gonçalo, batizado duas vezes.",
   "Ramo do bisavô Luís: mais 5 antepassados e uma história, a do pai e do filho que casaram com duas irmãs.",
@@ -11085,10 +11086,12 @@ const DADOS = {
   },
   "3078": {
    "nome": "Tomé Manuel",
+   "datas": "b. 25/12/1617",
    "notas": [
+    "Foi batizado no dia de Natal. Muito provável: não encontrei outro Tomé Manuel em Cerqueda, e uma filha de Gonçalo Manuel foi madrinha da primeira filha de Tomé que encontrei.",
     "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Os filhos dele foram padrinhos de vários netos."
    ],
-   "fonte": "Batismo de Maria, Lordelo, Paredes, 01/06/1642 (batismos 1593–1671, imagem 85), Arquivo Distrital do Porto; Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Batismo de Maria, Lordelo, Paredes, 01/06/1642 (batismos 1593–1671, imagem 85), Arquivo Distrital do Porto; Casamento de Gonçalo de Sousa e Maria Manuel, Lordelo, Paredes, 18/05/1670 (casamentos 1594–1670, imagem 46), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/e529288057274b4cb39506d3394e8710"
   },
   "3079": {
@@ -14400,6 +14403,24 @@ const DADOS = {
    "fonte": "Batismo de Catarina, Duas Igrejas, Paredes, 15/03/1624 (batismos 1588–1676, imagem 29), Arquivo Distrital do Porto; Batismo de Gaspar, irmão de Catarina, Duas Igrejas, Paredes, 18/03/1617 (batismos 1588–1676, imagem 25), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/689d3ed5cfb048f6851edb502c92eb8e"
   },
+  "6156": {
+   "nome": "Gonçalo Manuel",
+   "notas": [
+    "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Foi casado duas vezes: a primeira mulher chamava-se Maria Gonçalves.",
+    "Muito provável: não encontrei outro Tomé Manuel em Cerqueda, e uma filha de Gonçalo Manuel foi madrinha da primeira filha de Tomé que encontrei."
+   ],
+   "fonte": "Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Casamento de Gonçalo Manuel, filho, Lordelo, Paredes, 30/09/1629 (casamentos 1594–1670, imagem 27), Arquivo Distrital do Porto; Casamento de Pedro Belchior e Antónia Manuel, Lordelo, Paredes, 1657 (casamentos 1594–1670, imagem 41), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9b7f36cdacd849e780d1048a56256ddc"
+  },
+  "6157": {
+   "nome": "Maria André",
+   "notas": [
+    "Vivia no lugar de Cerqueda, em Lordelo, Paredes. Foi a segunda mulher de Gonçalo Manuel.",
+    "Muito provável: não encontrei outro Tomé Manuel em Cerqueda, e uma filha de Gonçalo Manuel foi madrinha da primeira filha de Tomé que encontrei."
+   ],
+   "fonte": "Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto; Casamento de Pedro Belchior e Antónia Manuel, Lordelo, Paredes, 1657 (casamentos 1594–1670, imagem 41), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9b7f36cdacd849e780d1048a56256ddc"
+  },
   "6168": {
    "nome": "Sebastião Dias",
    "notas": [
@@ -16702,6 +16723,15 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Leça do Balio, 1632, 28 de setembro, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 1659, 17 de novembro, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
+  },
+  "12308": {
+   "nome": "Belchior Dias",
+   "notas": [
+    "Vivia no lugar das Quintãs, em Duas Igrejas, Paredes, em 1603.",
+    "Muito provável: em 1603, o padrinho de um batismo foi Gaspar, filho de Belchior Dias, das Quintãs. Não encontrei lá outro Gaspar Dias dessa idade."
+   ],
+   "fonte": "Batismo de Gonçalo, filho de Manuel Gaspar, Duas Igrejas, Paredes, 08/06/1603 (batismos 1588–1676, imagem 12), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/689d3ed5cfb048f6851edb502c92eb8e"
   },
   "12816": {
    "nome": "Pero Freire",
@@ -19107,6 +19137,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O Natal em que o ano mudou uma semana mais cedo",
+   "grau": "Muito provável",
+   "texto": "Tomé Manuel foi batizado em Lordelo no dia de Natal. O padre escreveu «1618», mas o registo está ao lado de outros de dezembro de 1617. Não foi distração: alguns padres contavam o ano novo a partir do Natal, e não de 1 de janeiro.",
+   "fonte": "Batismo de Tomé, Lordelo, Paredes, dia de Natal de 1617 (batismos 1593–1671, imagem 48), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/9b7f36cdacd849e780d1048a56256ddc"
+  },
   {
    "titulo": "A noiva tinha 27 anos e o noivo 18",
    "grau": "Provado",
