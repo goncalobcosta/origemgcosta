@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: encontrados em Amorim os batismos de Luís João (1667) e, muito provavelmente, de Maria Francisca (1675).",
   "Ramo do bisavô Joaquim: a Maria Antónia, da Fontainha, em Amorim, terá sido batizada a 27/05/1649. Casou com 31 anos, com um rapaz de 20.",
   "Ramo do bisavô Joaquim: mais dois lugares em Beiriz, Manuel Pires e Catarina Pires, que em 1621 casaram três filhos em dois meses.",
   "Ramo do bisavô Joaquim: Francisca Martins terá sido batizada em Beiriz a 13 de maio de 1635. É a mãe dos quatro irmãos que morreram entre 1695 e 1697.",
@@ -5391,22 +5392,24 @@ const DADOS = {
   },
   "1037": {
    "nome": "Maria Francisca",
-   "datas": "c. 20/01/1709",
+   "datas": "bat. 13/06/1675; c. 20/01/1709",
    "notas": [
+    "Muito provável: foi batizada em Amorim a 13/06/1675. A madrinha foi a tia Isabel, irmã da mãe. Casou com 33 anos.",
     "Casou com um parente e precisou de licença.",
     "Do lugar de Travassos, em Amorim."
    ],
-   "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 13/06/1675, Arquivo Distrital do Porto; Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1038": {
    "nome": "Luís João",
-   "datas": "c. 19/01/1699",
+   "datas": "n. 13/11/1667; c. 19/01/1699",
    "notas": [
+    "Nasceu no lugar de Amorim a 13/11/1667 e foi batizado uma semana depois. A madrinha foi a tia Domingas, irmã do pai, ainda solteira. Casou com 31 anos.",
     "Casou em Beiriz, terra da noiva, a 19 de janeiro de 1699.",
     "Do lugar de Amorim. Já tinha morrido em setembro de 1729, quando casou outra filha."
    ],
-   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 20/11/1667, Arquivo Distrital do Porto; Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto; Casamentos de Amorim, 31/12/1733, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1039": {
@@ -8462,33 +8465,37 @@ const DADOS = {
   "2074": {
    "nome": "Manuel Francisco Caroto",
    "notas": [
+    "Teve também um filho Manuel, nascido em Travassos a 11/03/1670.",
     "Vivia em Travassos, em Amorim. Já tinha morrido em janeiro de 1709."
    ],
-   "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 15/03/1670, Arquivo Distrital do Porto; Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4b7de8b9eef04723b5a495da69e0a705"
   },
   "2075": {
    "nome": "Domingas Francisca",
    "notas": [
+    "Tinha uma irmã, Isabel, que em 1675 ainda era solteira.",
     "Vivia em Travassos, em Amorim. Era mãe da Maria Francisca."
    ],
-   "fonte": "Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 13/06/1675, Arquivo Distrital do Porto; Casamentos de Amorim, 20/01/1709, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/4b7de8b9eef04723b5a495da69e0a705"
   },
   "2076": {
    "nome": "Gonçalo João",
    "notas": [
+    "Vivia no lugar de Amorim. Batizou o Luís (1667), a Joana (1674) e a Francisca (1676). Tinha uma irmã, Domingas.",
     "Vivia em Amorim, na Póvoa de Varzim."
    ],
-   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 1667 a 1676, Arquivo Distrital do Porto; Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2077": {
    "nome": "Isabel João",
    "notas": [
+    "Vivia no lugar de Amorim. O padre esqueceu-se do nome dela no batismo do Luís e acrescentou-o no fim.",
     "Vivia em Amorim, na Póvoa de Varzim."
    ],
-   "fonte": "Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 1667 a 1676, Arquivo Distrital do Porto; Casamentos de Beiriz, 19/01/1699, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "2078": {
