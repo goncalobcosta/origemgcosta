@@ -6548,10 +6548,11 @@ const DADOS = {
   },
   "1203": {
    "nome": "Marcelina Barbosa",
+   "datas": "n. 07/08/1660",
    "notas": [
-    "Vivia no lugar da Fonte, em Custóias."
+    "Nasceu na quinta de Safiães, em Leça do Balio. A madrinha foi Ângela Barbosa, de Águas Santas, a terra da avó. Vivia no lugar da Fonte, em Custóias."
    ],
-   "fonte": "Batismos de Custóias, 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 7/08/1660, Arquivo Distrital do Porto; Batismos de Custóias, 27/03/1694, Arquivo Distrital do Porto; Casamentos de Custóias, 4/10/1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/b6c2584561c44efca04a2a32fb963b68"
   },
   "1204": {
@@ -6581,11 +6582,11 @@ const DADOS = {
   },
   "1207": {
    "nome": "Maria da Silva",
-   "datas": "c. 02/05/1692",
+   "datas": "n. 17/12/1657 (muito provável); c. 02/05/1692",
    "notas": [
     "Era do lugar de Araújo. Vivia em Gondivai, em Leça do Balio. Foi a primeira mulher de Domingos Gonçalves e morreu antes de março de 1718."
    ],
-   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 17/12/1657, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 18/03/1718, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/228ac4d931804a2792f0492308c0a8bf"
   },
   "1216": {
@@ -10007,6 +10008,7 @@ const DADOS = {
    "nome": "António Camelo",
    "datas": "c. 16/02/1659",
    "notas": [
+    "Em 1660 vivia na quinta de Safiães, em Leça do Balio.",
     "Tinha o nome do pai. O apelido Barbosa da filha vem da mãe dele."
    ],
    "fonte": "Casamentos de Custóias, 16/02/1659; Batismos de Custóias, 27/03/1694 (batismo do neto Gabriel), Arquivo Distrital do Porto",
@@ -10024,39 +10026,39 @@ const DADOS = {
   "2412": {
    "nome": "Gonçalo Gonçalves",
    "notas": [
-    "Vivia em Gondivai, em Leça do Balio. O primeiro nome está abreviado no livro.",
+    "Vivia em Gondivai, em Leça do Balio. Batizou Isabel em 1658 e Domingas em 1663.",
     "No mesmo dia casaram dois filhos: Domingos e Domingas de Sousa."
    ],
-   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 21/01/1658 e 11/11/1663, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2413": {
-   "nome": "Madalena Francisca",
+   "nome": "Margarida Francisca",
    "notas": [
-    "Vivia em Gondivai, em Leça do Balio."
+    "No batismo da filha Domingas, em 1663, o padre chama-lhe Margarida Gonçalves. Vivia em Gondivai, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Leça do Balio, 21/01/1658 e 11/11/1663, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2414": {
    "nome": "João Francisco",
-   "datas": "c. fim de 1648 (muito provável)",
+   "datas": "c. 07/12/1648",
    "notas": [
     "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
-    "Vivia no lugar de Araújo, em Leça do Balio.",
+    "Vivia no lugar de Araújo, em Leça do Balio, onde lhe nasceram filhos entre 1657 e 1664.",
     "No mesmo dia casaram dois filhos: Maria da Silva e Domingos de Seabra."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2415": {
    "nome": "Benta André",
-   "datas": "c. fim de 1648 (muito provável)",
+   "datas": "c. 07/12/1648",
    "notas": [
     "Os noivos eram parentes: tinham trisavós em comum e precisaram de licença do Papa.",
     "Vivia no lugar de Araújo, em Leça do Balio."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7/12/1648; Batismos de Leça do Balio, 1657 a 1664, Arquivo Distrital do Porto; Casamentos de Leça do Balio, 2/05/1692, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1d959d1cee5a42c5af11c3d082f31ebe"
   },
   "2440": {
@@ -13368,36 +13370,36 @@ const DADOS = {
    "nome": "Gaspar Francisco",
    "notas": [
     "Vivia no Outeiro de Real, em Leça do Balio.",
-    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+    "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4829": {
    "nome": "Maria Pires",
    "notas": [
     "Vivia no Outeiro de Real, em Leça do Balio.",
-    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+    "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4830": {
    "nome": "André Afonso",
    "notas": [
     "Vivia em Recarei de Baixo, em Leça do Balio.",
-    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+    "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4831": {
    "nome": "Catarina Antónia",
    "notas": [
     "Vivia em Recarei de Baixo, em Leça do Balio.",
-    "Ligação muito provável: assenta em o casal de 1648 ser o que depois vivia no lugar de Araújo."
+    "Ligação muito provável: os nomes do casal de 1648 são os mesmos do casal que vivia em Araújo em 1657."
    ],
-   "fonte": "Casamentos de Leça do Balio, 7 de outubro ou dezembro de 1648, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Leça do Balio, 7/12/1648, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/92fc2e39046446abae9f84d4697c714b"
   },
   "4880": {
