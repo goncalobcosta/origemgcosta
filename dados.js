@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Joaquim: mais oito antepassados, de Terroso, Bagunte, Regufe e Fraião. E a história de dois irmãos que casaram com duas irmãs em dois dias seguidos, em 1696.",
   "Correção no ramo do bisavô Joaquim: havia dois Joões de Azevedo em Fraião e estava na árvore o errado. Entram os avós do lugar da Ordem, em Terroso, e saem os de Mourilhe.",
   "João dos Santos, avô materno do bisavô Joaquim, nasceu no Porto a 11/02/1849. O batismo dá os quatro avós dele: dois de Beduído e dois de Campelo.",
   "Bisavô Joaquim: em Terroso, dois casamentos de 1693 e 1698 dão oito antepassados novos.",
@@ -9066,35 +9067,38 @@ const DADOS = {
   },
   "2090": {
    "nome": "Domingos de Azevedo",
+   "datas": "c. 15/09/1686",
    "notas": [
-    "Do lugar da Ordem, em Terroso."
+    "Do lugar da Ordem, em Terroso, onde casou a 15/09/1686."
    ],
-   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "2091": {
    "nome": "Ana Fernandes",
+   "datas": "c. 15/09/1686",
    "notas": [
-    "Do lugar da Ordem, em Terroso."
+    "Veio de Santa Maria de Bagunte, em Vila do Conde, e viveu no lugar da Ordem, em Terroso."
    ],
-   "fonte": "Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13); Casamentos de Terroso, 13/09/1722 (imagem 13), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c6006c8e64f64bc2a724cce9beda0470"
   },
   "2092": {
    "nome": "Manuel João",
-   "datas": "† antes de 14/12/1733",
+   "datas": "c. 17/05/1696; † antes de 14/12/1733",
    "notas": [
-    "Era de Fraião, em Beiriz. Foi testemunha no casamento do filho, em 1728."
+    "Veio da aldeia de Regufe, em Vila do Conde, e ficou a viver em Fraião, terra da mulher. Foi testemunha no casamento do filho, em 1728."
    ],
-   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 17/05/1696 (imagem 19); Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2093": {
    "nome": "Catarina de Azevedo",
+   "datas": "c. 17/05/1696",
    "notas": [
     "Vivia em Fraião, em Beiriz. Era viúva em dezembro de 1733."
    ],
-   "fonte": "Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Beiriz, 17/05/1696 (imagem 19); Casamentos de Beiriz, 09/02/1728 (imagem 13); Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/affe0c3374584cac9cb68b2df13b4c6c"
   },
   "2094": {
@@ -12419,6 +12423,71 @@ const DADOS = {
     "Do lugar de Paredes, em Beiriz."
    ],
    "fonte": "Batismos de Beiriz, 06/09/1672 e 20/11/1681, Arquivo Distrital do Porto; Óbitos de Beiriz, 28/05/1694, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/08/1673, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4180": {
+   "nome": "Mateus João",
+   "notas": [
+    "Do lugar da Ordem, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4181": {
+   "nome": "Isabel Gonçalves",
+   "notas": [
+    "Do lugar da Ordem, em Terroso."
+   ],
+   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4182": {
+   "nome": "António Fernandes",
+   "notas": [
+    "De Santa Maria de Bagunte, em Vila do Conde."
+   ],
+   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4183": {
+   "nome": "Maria Manuel",
+   "notas": [
+    "De Santa Maria de Bagunte, em Vila do Conde."
+   ],
+   "fonte": "Casamentos de Terroso, 15/09/1686 (imagem 13), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/42587093181c4c66b4818058f73ae579"
+  },
+  "4184": {
+   "nome": "António Gomes",
+   "notas": [
+    "Da aldeia de Regufe, em Vila do Conde. Dois filhos casaram em Beiriz com duas irmãs, em maio de 1696."
+   ],
+   "fonte": "Casamentos de Beiriz, 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4185": {
+   "nome": "Francisca João",
+   "notas": [
+    "Da aldeia de Regufe, em Vila do Conde."
+   ],
+   "fonte": "Casamentos de Beiriz, 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4186": {
+   "nome": "Manuel João",
+   "notas": [
+    "De Fraião, em Beiriz. Casou pelo menos três filhas: Maria em 1687, Francisca e Catarina em 1696."
+   ],
+   "fonte": "Casamentos de Beiriz, 11/05/1687 (imagem 14), 16/05/1696 (imagem 18) e 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "4187": {
+   "nome": "Maria Francisca",
+   "datas": "† antes de 17/05/1696",
+   "notas": [
+    "De Fraião, em Beiriz. Já tinha morrido quando casou a filha Catarina."
+   ],
+   "fonte": "Casamentos de Beiriz, 17/05/1696 (imagem 19), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4212": {
@@ -17179,6 +17248,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Dois irmãos, duas irmãs, dois dias",
+   "grau": "Provado",
+   "texto": "A 16 de maio de 1696, António Gomes, de Regufe, casou em Beiriz com Francisca de Azevedo. No dia seguinte, o irmão dele, Manuel João, casou com a irmã dela, Catarina. O Gonçalo descende do segundo casal.",
+   "fonte": "Casamentos de Beiriz, 16 e 17/05/1696 (imagens 18 e 19), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
   {
    "titulo": "Dois irmãos, duas irmãs, dois dias",
    "grau": "Provado",
