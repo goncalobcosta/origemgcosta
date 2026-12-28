@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Beiriz, 1750: o batismo de uma neta confirma os quatro avós do ramo de Fraião e Mourilhe.",
   "João dos Santos, avô materno do bisavô Joaquim, nasceu no Porto a 11/02/1849. O batismo dá os quatro avós dele: dois de Beduído e dois de Campelo.",
   "Bisavô Joaquim: em Terroso, dois casamentos de 1693 e 1698 dão oito antepassados novos.",
   "Bisavô Joaquim: apareceram dois casamentos procurados há muito, em Amorim (1733) e em Terroso (1708), e com eles seis antepassados novos.",
@@ -3544,10 +3545,11 @@ const DADOS = {
    "nome": "Antónia Manuel",
    "datas": "c. 14/12/1733",
    "notas": [
+    "Teve em Fraião, entre outros, a Ana (março de 1742), o Manuel (outubro de 1745) e a Antónia (abril de 1750).",
     "Casou em Amorim a 14/12/1733. Era do lugar de Mourilhe.",
     "Do lugar de Fraião, em Beiriz. Foi a primeira mulher de João de Azevedo e já tinha morrido em janeiro de 1779."
    ],
-   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto; Casamentos de Beiriz, 02/12/1783 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/597100b0460f4aa9b63a4e87049b3187"
   },
   "524": {
@@ -5713,9 +5715,10 @@ const DADOS = {
   "1044": {
    "nome": "Manuel João",
    "notas": [
+    "O batismo de uma neta, em abril de 1750, confirma-o como avô.",
     "Do lugar de Fraião, em Beiriz. Já tinha morrido em dezembro de 1733."
    ],
-   "fonte": "Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1045": {
@@ -5728,22 +5731,24 @@ const DADOS = {
   },
   "1046": {
    "nome": "Manuel António",
-   "datas": "c. 13/01/1698",
+   "datas": "c. 13/01/1698; † antes de maio de 1750",
    "notas": [
+    "Já tinha morrido em abril de 1750, quando se batizou a neta Antónia.",
     "Casou com a Maria em Terroso, a 13/01/1698.",
     "Do lugar de Mourilhe, em Amorim. Em 1736 foi testemunha no batismo de uma neta, em Beiriz."
    ],
-   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1047": {
    "nome": "Maria Manuel",
-   "datas": "c. 13/01/1698",
+   "datas": "c. 13/01/1698; † antes de maio de 1750",
    "notas": [
+    "Já tinha morrido em abril de 1750, quando se batizou a neta Antónia.",
     "Casou com o Manuel em Terroso, a 13/01/1698. Os pais eram de Terroso.",
     "Do lugar de Mourilhe, em Amorim."
    ],
-   "fonte": "Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Beiriz, abril de 1750 (imagem 139), Arquivo Distrital do Porto; Casamentos de Terroso, 13/01/1698 (imagem 19), Arquivo Distrital do Porto; Casamentos de Amorim, 14/12/1733 (imagem 16), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/07bc7dec6d6d432187f3a35556de6de5"
   },
   "1052": {
