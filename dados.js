@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Adriano: em Telões, a 3/11/1590, morreram no mesmo dia João Gonçalves e Isabel Pires. Dez semanas depois as duas famílias juntaram-se em dois casamentos. Há também as mortes de Francisca Dias (1642) e de Inácia Gomes (1643).",
   "Avó Arminda: a 15 de janeiro de 1591, em Telões, Amarante, pai e filho casaram no mesmo dia com duas irmãs, e descendemos dos dois casais. São mais seis lugares na árvore, e os batismos de Maria (1604) e de Paula da Fonseca (1601).",
   "Avó Arminda: oito antepassados novos em Telões, Amarante. São os pais de João Mendes, Belchior Mendes e Francisca da Fonseca, e mais duas gerações. Ligação muito provável. O lugar que líamos «Grã» chama-se afinal Era.",
   "Ramo da bisavó Adelina: Afonso Anes e Sabina Moreira, de Real, em Folgosa, na Maia, muito provavelmente os pais de Gonçalo Moreira.",
@@ -15141,11 +15142,12 @@ const DADOS = {
   "7608": {
    "nome": "Belchior Mendes",
    "notas": [
+    "Pode ser o Belchior Mendes, do Assento, que ficou viúvo de Maria da Costa a 29/11/1644. Nesse caso Francisca seria a segunda mulher.",
     "Muito provável, não certo: é a única família Mendes que encontrei no lugar do Assento entre 1652 e 1679.",
     "Vivia no lugar do Assento, em Telões, Amarante. O pároco abrevia o nome próprio.",
     "Teve pelo menos três filhos: João (1666), Manuel (1670) e António, que foi padrinho em 1679 e outra vez em 1704, de um sobrinho."
    ],
-   "fonte": "Batismos de João, 21/02/1666, e de Manuel, 21/01/1670, Telões, Amarante (batismos de 1652 a 1679, imagens 64 e 88), Arquivo Distrital do Porto",
+   "fonte": "Óbito de Maria da Costa em Telões, Amarante, 29/11/1644 (óbitos de 1616 a 1658, imagem 43), Arquivo Distrital do Porto; Batismos de João, 21/02/1666, e de Manuel, 21/01/1670, Telões, Amarante (batismos de 1652 a 1679, imagens 64 e 88), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/1287fc9ff0494c7e85d52429e4f18006"
   },
   "7609": {
@@ -17152,11 +17154,12 @@ const DADOS = {
   "15218": {
    "nome": "Pedro Duarte",
    "notas": [
+    "O óbito da sogra, de 1643, chama-lhe genro e diz que ela lhe deixou os bens por escritura.",
     "Casou a 12/01/1631, em Telões.",
     "Muito provável, não certo: depende do batismo de Francisca, de 1636.",
     "Vivia no lugar da Era, em Telões, Amarante. Teve pelo menos cinco filhos: Paula, António, Maria, Francisca e Pedro."
    ],
-   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "fonte": "Óbito de Inácia Gomes em Telões, Amarante, 7/11/1643 (óbitos de 1616 a 1658, imagem 40), Arquivo Distrital do Porto; Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "15219": {
@@ -18185,19 +18188,22 @@ const DADOS = {
   "30436": {
    "nome": "Isidro Duarte",
    "notas": [
+    "Já tinha morrido em dezembro de 1642. O óbito da mulher diz que morou no Salvador de Vila Garcia, também em Amarante. Os livros de lá só começam em 1657.",
     "Vivia no lugar do Casal, em Telões, Amarante.",
     "Muito provável, não certo: depende do batismo de Francisca, de 1636."
    ],
-   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "fonte": "Óbito de Francisca Dias em Telões, Amarante, 22/12/1642 (óbitos de 1616 a 1658, imagem 39), Arquivo Distrital do Porto; Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "30437": {
    "nome": "Francisca Dias",
+   "datas": "† 22/12/1642",
    "notas": [
+    "Morreu viúva a 22/12/1642, em Telões, sem testamento. O registo diz que o marido tinha morado em Vila Garcia, a freguesia vizinha.",
     "Vivia no lugar do Casal, em Telões, Amarante.",
     "Muito provável, não certo: depende do batismo de Francisca, de 1636."
    ],
-   "fonte": "Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Telões, Amarante, 22/12/1642 (óbitos de 1616 a 1658, imagem 39), Arquivo Distrital do Porto; Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "30438": {
@@ -18213,12 +18219,14 @@ const DADOS = {
   },
   "30439": {
    "nome": "Inácia Gomes",
+   "datas": "† 7/11/1643",
    "notas": [
+    "Morreu a 7/11/1643, quase 53 anos depois de casar. O pároco escreve que era «mentecapta», ou seja, já não estava no seu juízo. Não fez testamento porque já tinha disposto dos bens na escritura do genro, Pedro Duarte.",
     "Casou a 15/01/1591. A irmã Inês casou no mesmo dia com o sogro dela, Pedro da Fonseca, e ficou assim também madrasta do marido.",
     "Vivia no lugar da Era, em Telões, Amarante.",
     "Muito provável, não certo: depende do batismo de Francisca, de 1636."
    ],
-   "fonte": "casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto; Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Telões, Amarante, 7/11/1643 (óbitos de 1616 a 1658, imagem 40), Arquivo Distrital do Porto; casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto; Casamento de Pedro Duarte e Maria da Fonseca, 12/01/1631, Telões, Amarante (casamentos de 1622 a 1669, imagem 12), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2e2ae8fa277846f8bee047b7d8da1deb"
   },
   "33441": {
@@ -18443,22 +18451,26 @@ const DADOS = {
   },
   "60542": {
    "nome": "João Gonçalves",
+   "datas": "† 3/11/1590",
    "notas": [
+    "Morreu a 3/11/1590 e deixou testamento. Dez semanas depois as duas filhas casaram no mesmo dia.",
     "Era do lugar do Casal, em Telões, Amarante. Já tinha morrido em janeiro de 1591, quando as filhas Inês e Inácia casaram no mesmo dia.",
     "Muito provável, tal como a ligação dos netos. O registo de 1591 diz que as duas eram filhas da segunda mulher.",
     "É a mesma pessoa que aparece noutro lugar deste ramo: duas filhas dele casaram com um pai e com o filho dele, por isso entra duas vezes na árvore."
    ],
-   "fonte": "Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Telões, Amarante, 3/11/1590 (óbitos de 1590 a 1615, imagem 14), Arquivo Distrital do Porto; Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5ae0610f6e01425092633fe2f20a59dd"
   },
   "60543": {
    "nome": "Inês Gomes, a mãe",
+   "datas": "† 14/03/1622?",
    "notas": [
+    "Será a Inês Gomes, do Casal, que morreu a 14/03/1622 sem testamento. O registo não diz de quem era viúva, por isso não é certo.",
     "Foi a segunda mulher de João Gonçalves, do lugar do Casal, em Telões, Amarante. A filha Inês tinha o mesmo nome que ela.",
     "Muito provável, tal como a ligação dos netos.",
     "É a mesma pessoa que aparece noutro lugar deste ramo: duas filhas dela casaram com um pai e com o filho dele, por isso entra duas vezes na árvore."
    ],
-   "fonte": "Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Telões, Amarante, 14/03/1622 (óbitos de 1616 a 1658, imagem 10), Arquivo Distrital do Porto; Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5ae0610f6e01425092633fe2f20a59dd"
   },
   "60876": {
@@ -18473,31 +18485,37 @@ const DADOS = {
   },
   "60877": {
    "nome": "Isabel Pires",
+   "datas": "† 3/11/1590",
    "notas": [
+    "Morreu a 3/11/1590, no mesmo dia que João Gonçalves, o futuro sogro do filho dela. Só fez testamento de viva voz, «porque seu marido lha não quis deixar fazer».",
     "Foi a primeira mulher de Pedro da Fonseca, do lugar da Era, em Telões, Amarante. O registo de 1591 dá-a como mãe de Domingos.",
     "Muito provável, tal como a ligação dos netos."
    ],
-   "fonte": "Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Telões, Amarante, 3/11/1590 (óbitos de 1590 a 1615, imagem 14), Arquivo Distrital do Porto; Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5ae0610f6e01425092633fe2f20a59dd"
   },
   "60878": {
    "nome": "João Gonçalves",
+   "datas": "† 3/11/1590",
    "notas": [
+    "Morreu a 3/11/1590 e deixou testamento. Dez semanas depois as duas filhas casaram no mesmo dia.",
     "Era do lugar do Casal, em Telões, Amarante. Já tinha morrido em janeiro de 1591, quando as filhas Inês e Inácia casaram no mesmo dia.",
     "Muito provável, tal como a ligação dos netos. O registo de 1591 diz que as duas eram filhas da segunda mulher.",
     "É a mesma pessoa que aparece noutro lugar deste ramo: duas filhas dele casaram com um pai e com o filho dele, por isso entra duas vezes na árvore."
    ],
-   "fonte": "Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Telões, Amarante, 3/11/1590 (óbitos de 1590 a 1615, imagem 14), Arquivo Distrital do Porto; Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5ae0610f6e01425092633fe2f20a59dd"
   },
   "60879": {
    "nome": "Inês Gomes, a mãe",
+   "datas": "† 14/03/1622?",
    "notas": [
+    "Será a Inês Gomes, do Casal, que morreu a 14/03/1622 sem testamento. O registo não diz de quem era viúva, por isso não é certo.",
     "Foi a segunda mulher de João Gonçalves, do lugar do Casal, em Telões, Amarante. A filha Inês tinha o mesmo nome que ela.",
     "Muito provável, tal como a ligação dos netos.",
     "É a mesma pessoa que aparece noutro lugar deste ramo: duas filhas dela casaram com um pai e com o filho dele, por isso entra duas vezes na árvore."
    ],
-   "fonte": "Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
+   "fonte": "Óbito em Telões, Amarante, 14/03/1622 (óbitos de 1616 a 1658, imagem 10), Arquivo Distrital do Porto; Casamentos em Telões, Amarante, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/5ae0610f6e01425092633fe2f20a59dd"
   },
   "78622": {
@@ -18798,6 +18816,13 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Duas mortes no mesmo dia, dois casamentos dez semanas depois",
+   "grau": "Muito provável",
+   "texto": "A 3 de novembro de 1590 morreram em Telões João Gonçalves, do Casal, e Isabel Pires, mulher de Pedro da Fonseca, da Era. Ela só fez testamento de viva voz, «porque seu marido lha não quis deixar fazer». Dez semanas depois, a 15 de janeiro de 1591, o viúvo e o filho dele casaram com duas filhas de João Gonçalves. Os óbitos e os casamentos estão escritos nos livros; muito provável é a ligação das netas até nós.",
+   "fonte": "Óbito em Telões, Amarante, 3/11/1590 (óbitos de 1590 a 1615, imagem 14); casamentos em Telões, 15/01/1591 (casamentos de 1590 a 1623, imagens 26 a 28), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/7fb39c806e904000ab514d7388f3fb72"
+  },
   {
    "titulo": "Pai e filho casaram no mesmo dia com duas irmãs",
    "grau": "Muito provável",
