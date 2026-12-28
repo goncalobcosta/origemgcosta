@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavô Joaquim: apareceu o batismo de Manuel João, em Amorim, a 15 de fevereiro de 1683. A família de Fraião, em Beiriz, fica confirmada.",
   "Bisavô Joaquim: quatro irmãos de um antepassado de Beiriz morreram entre 1695 e 1697, um deles em Moçambique, depois de a nau em que voltava da Índia naufragar.",
   "Bisavô Joaquim: Maria Antónia, da Fontainha, ficou viúva poucos anos depois de casar e voltou a casar em 1686.",
   "Bisavô Joaquim: Maria Antónia nasceu na Aguçadoura, em Navais, a 11 de janeiro de 1689. O nome da aldeia estava mal lido no site e ficou corrigido.",
@@ -5353,12 +5354,13 @@ const DADOS = {
   },
   "1034": {
    "nome": "Manuel João",
-   "datas": "c. 13/02/1710",
+   "datas": "bat. 15/02/1683; c. 13/02/1710",
    "notas": [
+    "Foi batizado em Amorim a 15/02/1683. O padrinho foi o tio Bento João e a madrinha, Maria, uma filha de Pedro Fernandes, de Beiriz.",
     "Perdeu o pai muito pequeno, antes de abril de 1686, e teve padrasto.",
     "Da Fontainha, em Cadilhe, Amorim. Antes de casar esteve oito meses fora, em Santa Susana, no bispado de Coimbra, e teve de trazer papéis de lá."
    ],
-   "fonte": "Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 15/02/1683, Arquivo Distrital do Porto; Casamentos de Amorim, 10/04/1686, Arquivo Distrital do Porto; Casamentos de Amorim, 13/02/1710, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/9ba4bd0114e546aba014c5510a149481"
   },
   "1035": {
@@ -11439,11 +11441,12 @@ const DADOS = {
    "nome": "Pedro Fernandes",
    "datas": "c. 01/07/1657",
    "notas": [
+    "Em 1685, uma filha dele, de Fraião, foi madrinha de uma filha de Bento João, em Amorim. É o que liga esta família à de Fraião.",
     "Vivia na aldeia de Fraião, em Beiriz. Muito provável: morreu a 06/09/1703, sem testamento, e foi enterrado no adro da igreja.",
     "Entre 1695 e 1697 chegou-lhe a notícia da morte de quatro filhos: um em Moçambique, dois na Baía, no Brasil, e um em casa.",
     "Vivia em Beiriz. O casamento, a 1 de julho de 1657, é muito provável: é o único com estes dois nomes na freguesia, nesses anos."
    ],
-   "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
+   "fonte": "Batismos de Amorim, 01/07/1685, Arquivo Distrital do Porto; Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto; Casamentos de Beiriz, 01/07/1657, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
   },
   "4137": {
@@ -15774,8 +15777,8 @@ const DADOS = {
  "historias": [
   {
    "titulo": "O irmão que naufragou ao voltar da Índia",
-   "grau": "Muito provável",
-   "texto": "Em novembro de 1696, o abade de Beiriz recebeu uma carta. Joaquim, solteiro, filho de Pedro Fernandes e Francisca Martins, da aldeia de Fraião, vinha da Índia no ano anterior, na nau Nossa Senhora da Conceição, quando ela se afundou junto ao cabo Delgado, em Moçambique. Toda a gente se salvou. Joaquim ficou lá a trabalhar e lá morreu; muitos outros ficaram no hospital da terra. Ao mesmo tempo chegou uma certidão do Brasil: o irmão Domingos, carpinteiro, tinha morrido a 11 de outubro de 1695 no hospital da Baía. Em abril de 1697 morreu outro irmão, Pedro, em casa, e em maio soube-se que António morrera também na Baía. Eram irmãos do nosso Manuel João. A ligação assenta nos nomes dos pais e na freguesia.",
+   "grau": "Documentado",
+   "texto": "Em novembro de 1696, o abade de Beiriz recebeu uma carta. Joaquim, solteiro, filho de Pedro Fernandes e Francisca Martins, da aldeia de Fraião, vinha da Índia no ano anterior, na nau Nossa Senhora da Conceição, quando ela se afundou junto ao cabo Delgado, em Moçambique. Toda a gente se salvou. Joaquim ficou lá a trabalhar e lá morreu; muitos outros ficaram no hospital da terra. Ao mesmo tempo chegou uma certidão do Brasil: o irmão Domingos, carpinteiro, tinha morrido a 11 de outubro de 1695 no hospital da Baía. Em abril de 1697 morreu outro irmão, Pedro, em casa, e em maio soube-se que António morrera também na Baía. Eram irmãos do nosso Manuel João. A ligação confirma-se em Amorim: em 1685, uma filha de Pedro Fernandes, de Fraião, foi madrinha da filha de outro irmão, Bento.",
    "fonte": "Óbitos de Beiriz, 1687 a 1703, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/7677f811590b421fa8f3a2b9100a30fc"
   },
