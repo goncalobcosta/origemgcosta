@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Ramo do bisavô Luís: Fernando era o «Doutor» Fernando Álvares de Sousa, da quinta do Moinho Velho, e já temos os pais dele, o capitão Manuel Álvares de Sousa e Francisca Fernandes de Sousa.",
   "Carvalhosa, Paços de Ferreira: encontrado o batismo de Manuel Pinheiro, nascido a 7 de março de 1674.",
   "Ramo do bisavô Luís: casamento de 1697 em Carvalhosa, com mais 4 antepassados.",
   "Ramo do bisavô Luís: mais 4 antepassados de Carvalhosa, Paços de Ferreira, e a história de dois noivos que eram parentes duas vezes.",
@@ -4699,11 +4700,13 @@ const DADOS = {
   },
   "809": {
    "nome": "Maria Pinheiro de Sousa",
+   "datas": "bat. 20/06/1705",
    "notas": [
+    "Foi batizada em Carvalhosa a 20 de junho de 1705. O padre só escreveu o nome da mãe, solteira; o do pai aparece no casamento.",
     "Casou em Carvalhosa a 1 de outubro de 1732. Os pais não eram casados. Tinha vivido alguns anos em Raimonda.",
     "Vivia em Carvalhosa, Paços de Ferreira."
    ],
-   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
+   "fonte": "Batismo de Maria, Carvalhosa, Paços de Ferreira, 20/06/1705 (batismos 1703–1738, imagem 10), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto; Casamento em Raimonda, Paços de Ferreira, 4/05/1762 (casamentos de 1734 a 1827, imagens 26 e 27), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c1df8822f8e2411f8c94f3b2723fd8eb"
   },
   "810": {
@@ -7542,13 +7545,15 @@ const DADOS = {
    "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1618": {
-   "nome": "Fernando Álvares",
+   "nome": "Fernando Álvares de Sousa",
    "datas": "† antes de 10/1732",
    "notas": [
     "Vivia no lugar do Moinho Velho, em Carvalhosa, Paços de Ferreira. Não era casado com a mãe da filha Maria.",
-    "O apelido Álvares passou para o neto José. O nome próprio está em tinta sumida: Fernando é a leitura mais provável."
+    "Em 1710 o padre chama-lhe «Doutor» e diz que vivia na sua quinta do Moinho Velho. Assinava com uma grande rubrica.",
+    "Um irmão era o capitão João Álvares de Sousa. Outro era padre, o Dr. Manuel Álvares de Sousa, tesoureiro do mosteiro de Ferreira.",
+    "O apelido Álvares passou para o neto José."
    ],
-   "fonte": "Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "fonte": "Batismos de Carvalhosa, Paços de Ferreira, em que foi padrinho: 15/06/1708, 6/10/1710 e 1/02/1711 (batismos 1703–1738, imagens 23, 37 e 39), Arquivo Distrital do Porto; Casamento de João Pinheiro e Maria Pinheira, Carvalhosa, Paços de Ferreira, 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/c63722b51cd14b8cb5013b2311c9aede"
   },
   "1619": {
@@ -11324,6 +11329,25 @@ const DADOS = {
    ],
    "fonte": "Casamento de Manuel Pinheiro e Ângela Barbosa, Carvalhosa, Paços de Ferreira, 21/04/1697 (casamentos 1641–1702, imagem 48), Arquivo Distrital do Porto; casamentos das filhas Ana, 02/1699, e Joana, 03/1714, Carvalhosa (casamentos 1641–1702, imagem 50, e 1702–1731, imagem 21), Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/2225cbe2d9744a54ad46fc7cc0f87bf9"
+  },
+  "3236": {
+   "nome": "Manuel Álvares de Sousa",
+   "notas": [
+    "Era capitão e vivia no lugar do Moinho Velho, em Carvalhosa, Paços de Ferreira. A família também viveu em Friamunde, por volta de 1688.",
+    "A ligação faz-se pela filha Ana Maria: em 1705 é filha de Manuel Álvares, do Moinho Velho, e em 1708 é irmã de Fernando e do capitão João.",
+    "Outras filhas: Maria, batizada em 1683, Mariana e Joana, que casaram em 1704."
+   ],
+   "fonte": "Batismos de Carvalhosa, Paços de Ferreira: Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688 (batismos 1641–1703, imagens 64, 71 e 80); Manuel, 25/10/1705, e Manuel, 15/06/1708 (batismos 1703–1738, imagens 11 e 23); casamentos de Mariana, 26/10/1704, e Joana, 23/11/1704 (casamentos 1702–1731, imagem 5), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/74a5b64f927c4e4abd5bf0bba5dc7a5b"
+  },
+  "3237": {
+   "nome": "Francisca Fernandes de Sousa",
+   "notas": [
+    "Muito provável: é a mãe de Ana Maria, irmã de Fernando. O batismo de Fernando ainda não apareceu.",
+    "Um irmão ou cunhado, António de Sousa, era abade e foi padrinho da filha Maria em 1683."
+   ],
+   "fonte": "Batismos de Maria, 19/03/1683, Joana, 11/08/1686, e Ana Maria, 1688, Carvalhosa, Paços de Ferreira (batismos 1641–1703, imagens 64, 71 e 80), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/74a5b64f927c4e4abd5bf0bba5dc7a5b"
   },
   "3240": {
    "nome": "João Martins",
@@ -19260,6 +19284,20 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "Um desembargador na pia batismal",
+   "grau": "Provado",
+   "texto": "A 19 de março de 1683, o capitão Manuel Álvares de Sousa, do Moinho Velho, batizou a filha Maria. Os padrinhos foram o Dr. Afonso Teixeira, desembargador no Porto, e o abade António de Sousa, cunhado do pai.",
+   "fonte": "Batismo de Maria, Carvalhosa, Paços de Ferreira, 19/03/1683 (batismos 1641–1703, imagem 64), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/74a5b64f927c4e4abd5bf0bba5dc7a5b"
+  },
+  {
+   "titulo": "O doutor do Moinho Velho",
+   "grau": "Provado",
+   "texto": "Em 1705, em Carvalhosa, o padre batizou Maria, filha de uma mulher solteira, Catarina Pinheira, e não escreveu quem era o pai. Só no casamento dela, em 1732, aparece o nome: Fernando Álvares, do Moinho Velho. Era o «Doutor» Fernando Álvares de Sousa, com quinta própria, filho de um capitão, irmão de outro e de um padre também doutor. A filha ficou com o apelido Sousa.",
+   "fonte": "Batismos de Carvalhosa, Paços de Ferreira, 20/06/1705, 15/06/1708 e 6/10/1710 (batismos 1703–1738, imagens 10, 23 e 37), e casamento de 1/10/1732 (casamentos 1731–1765, imagem 4), Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/451e91a73a9e404aa4602740a94b2a92"
+  },
   {
    "titulo": "Dois casamentos em três meses",
    "grau": "Provado",
