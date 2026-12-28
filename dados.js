@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Mais 33 antepassados de Fajões e Cesar no ramo do bisavô Joaquim, e o nome de um pai que estava dado como incerto.",
   "O casamento de Manuel Francisco e Maria Francisca, da Baganha, a 14 de setembro de 1784, com mais dois antepassados.",
   "Ramo do bisavô Joaquim: entraram mais 11 antepassados de Fajões, de quatro casamentos entre 1789 e 1797, e corrigiu-se um nome que o padre tinha trocado.",
   "Ramo do bisavô Joaquim: mais oito antepassados, quatro de Fajões (provados) e quatro de Amorim (muito prováveis).",
@@ -2113,53 +2114,65 @@ const DADOS = {
   },
   "280": {
    "nome": "Manuel Ferreira",
+   "datas": "c. 07/1764",
    "notas": [
+    "Casou em julho de 1764. Um irmão dele, Caetano, casou em 1767 com Rosa, irmã da mulher.",
     "Do lugar da Torre, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "281": {
    "nome": "Maria da Silva",
+   "datas": "c. 07/1764",
    "notas": [
+    "Filha de pais não casados, casou em julho de 1764. O registo diz quem era o pai.",
     "Do lugar da Torre, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "282": {
    "nome": "António Francisco",
+   "datas": "c. 6/12/1774",
    "notas": [
+    "Casou a 6/12/1774, às onze da manhã. Só recebeu as bênçãos depois do Advento.",
     "O casamento do neto, em 1836, chama-lhe Manuel Moreira. Foi engano: os casamentos de duas filhas, em 1796 e 1797, dizem António Francisco.",
     "Do lugar do Cadaval, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 10/07/1797; Casamentos de Fajões, 5/09/1796, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 6/12/1774, Arquivo Distrital de Aveiro; Casamentos de Fajões, 10/07/1797; Casamentos de Fajões, 5/09/1796, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "283": {
    "nome": "Maria Correia",
+   "datas": "c. 6/12/1774",
    "notas": [
+    "Casou a 6/12/1774.",
     "Do lugar do Cadaval, em Fajões. A filha tinha o mesmo nome."
    ],
-   "fonte": "Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 6/12/1774, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "284": {
    "nome": "Domingos José de Bastos",
+   "datas": "c. 20/12/1771",
    "notas": [
+    "Casou a 20/12/1771 com uma viúva.",
     "Os pais eram de Azagães, em Carregosa.",
     "Do lugar de Casalmarinho, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "285": {
    "nome": "Tomásia Maria",
+   "datas": "c. 20/12/1771",
    "notas": [
-    "Uma Rosa Maria, filha dela e de José Francisco, casou em 1789. Tomásia terá sido casada duas vezes.",
+    "O nome completo era Tomásia Maria de Jesus.",
+    "Casou duas vezes: a 5/11/1754 com José Francisco, de São João da Madeira, e a 20/12/1771, já viúva, com Domingos José. Uma filha do primeiro casamento, Rosa Maria, casou em 1789.",
     "Do lugar de Casalmarinho, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 13/01/1789, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro; Casamentos de Fajões, 13/01/1789, Arquivo Distrital de Aveiro; Casamentos de Fajões, 27/10/1836, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/46a11c4de11a4b1c8ee03418223946bf"
   },
   "286": {
@@ -3244,28 +3257,40 @@ const DADOS = {
    "fonte": "Casamentos de Fajões, 10/07/1797, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
   },
+  "562": {
+   "nome": "Domingos Ferreira da Cruz",
+   "notas": [
+    "Do lugar da Cortinha Dama, em Fajões. Teve Maria com Domingas da Silva, solteira, e era casado com Micaela Maria.",
+    "Sabia assinar o nome: aparece várias vezes como testemunha."
+   ],
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
   "563": {
    "nome": "Domingas da Silva",
    "notas": [
-    "Solteira. Teve a filha Maria; o registo diz «avô incerto», por isso não se sabe quem era o pai."
+    "Era do lugar da Lavandeira.",
+    "Solteira. Teve a filha Maria. Um registo posterior diz «avô incerto», mas o casamento da filha, em 1764, dá o nome do pai: Domingos Ferreira da Cruz."
    ],
-   "fonte": "Casamentos de Fajões, 10/07/1797, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro; Casamentos de Fajões, 10/07/1797, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
   },
   "564": {
    "nome": "António Francisco",
    "notas": [
+    "Nasceu em Chave, Arouca. Ficou viúvo e voltou a casar a 4/02/1744, com Maria Dias.",
     "Do lugar das Moutas, em Fajões. O filho tinha o mesmo nome."
    ],
-   "fonte": "Casamentos de Fajões, 10/07/1797; Casamentos de Fajões, 5/09/1796, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 4/02/1744, Arquivo Distrital de Aveiro; Casamentos de Fajões, 10/07/1797; Casamentos de Fajões, 5/09/1796, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
   },
   "565": {
    "nome": "Maria Correia",
    "notas": [
+    "Morreu antes de fevereiro de 1744, quando o marido voltou a casar.",
     "Do lugar das Moutas, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 10/07/1797; Casamentos de Fajões, 5/09/1796, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 4/02/1744, Arquivo Distrital de Aveiro; Casamentos de Fajões, 10/07/1797; Casamentos de Fajões, 5/09/1796, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
   },
   "566": {
@@ -3328,21 +3353,24 @@ const DADOS = {
   },
   "574": {
    "nome": "José Francisco da Silva",
-   "datas": "m. 16/11/1799",
+   "datas": "c. 14/02/1763; m. 16/11/1799",
    "notas": [
+    "Casou a 14/02/1763.",
     "Morreu a 16/11/1799. Dez padres acompanharam o enterro, e ele tinha encarregado o filho Manuel de mandar rezar três ofícios de oito padres cada.",
     "Uma filha, Caetana, casou a 3/11/1793. Esse registo dá os avós dela.",
     "Do lugar da Baganha, em Fajões."
    ],
-   "fonte": "Óbitos de Fajões, 16/11/1799, Arquivo Distrital de Aveiro; Casamentos de Fajões, 3/11/1793, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro; Óbitos de Fajões, 16/11/1799, Arquivo Distrital de Aveiro; Casamentos de Fajões, 3/11/1793, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
   },
   "575": {
    "nome": "Maria Francisca de Almeida",
+   "datas": "c. 14/02/1763",
    "notas": [
+    "Casou a 14/02/1763.",
     "Do lugar da Baganha, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro; Casamentos de Fajões, 16/05/1808; Casamentos de Fajões, 1/10/1805, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/cd06f321c72d45918179ba2c7de144b6"
   },
   "578": {
@@ -4983,20 +5011,118 @@ const DADOS = {
    "fonte": "batismo de José, 1751, Beiriz (imagens 4 e 5)",
    "url": "https://digitarq.arquivos.pt/documentDetails/6dc358b665874292b9dbcbfcd037bf96"
   },
-  "1132": {
-   "nome": "António Fernandes",
+  "1120": {
+   "nome": "António Ferreira",
+   "notas": [
+    "Do lugar da Torre, em Fajões. Confirmado nos casamentos de vários netos, entre 1758 e 1774."
+   ],
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1121": {
+   "nome": "Isabel Francisca",
+   "notas": [
+    "Do lugar da Torre, em Fajões. A nora tinha o mesmo nome."
+   ],
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1122": {
+   "nome": "Baltasar Francisco",
+   "notas": [
+    "Do lugar de Passos, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1123": {
+   "nome": "Maria Martins",
+   "notas": [
+    "Do lugar de Passos, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1124": {
+   "nome": "Francisco Ferreira",
+   "notas": [
+    "Pai de Domingos Ferreira da Cruz."
+   ],
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1125": {
+   "nome": "Isabel da Cruz",
+   "notas": [
+    "O apelido Cruz passou dela para o filho."
+   ],
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1126": {
+   "nome": "Francisco da Silva",
    "notas": [
     "Do lugar da Lavandeira, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 11/09/1797, Arquivo Distrital de Aveiro",
-   "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
-  "1133": {
+  "1127": {
    "nome": "Maria Francisca",
    "notas": [
     "Do lugar da Lavandeira, em Fajões."
    ],
-   "fonte": "Casamentos de Fajões, 11/09/1797, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1128": {
+   "nome": "Domingos Francisco",
+   "notas": [
+    "De Chave, em Arouca, que era então do bispado de Lamego. Já tinha morrido em 1744."
+   ],
+   "fonte": "Casamentos de Fajões, 4/02/1744, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1129": {
+   "nome": "Maria Fernandes",
+   "notas": [
+    "De Chave, em Arouca. É o nome nos casamentos de 1744 e 1757; o de um neto, em 1774, chama-lhe Vitória Gonçalves."
+   ],
+   "fonte": "Casamentos de Fajões, 4/02/1744, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1130": {
+   "nome": "Domingos Correia",
+   "notas": [
+    "Do lugar das Moutas, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 4/02/1744, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1131": {
+   "nome": "Maria Francisca",
+   "notas": [
+    "Do lugar das Moutas, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 4/02/1744, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1132": {
+   "nome": "António Fernandes",
+   "notas": [
+    "O casamento da neta, em 1774, diz que a mulher era Maria Leite; o de 1797 diz Maria Francisca.",
+    "Do lugar da Lavandeira, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 6/12/1774, Arquivo Distrital de Aveiro; Casamentos de Fajões, 11/09/1797, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
+  },
+  "1133": {
+   "nome": "Maria Francisca (ou Maria Leite)",
+   "notas": [
+    "O casamento da neta, em 1774, chama-lhe Maria Leite. Pode ser a mesma pessoa ou outra mulher de António Fernandes.",
+    "Do lugar da Lavandeira, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 6/12/1774, Arquivo Distrital de Aveiro; Casamentos de Fajões, 11/09/1797, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
   },
   "1134": {
@@ -5015,20 +5141,90 @@ const DADOS = {
    "fonte": "Casamentos de Fajões, 11/09/1797, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/b90996836c154de28bc72fbc0bf13c29"
   },
+  "1136": {
+   "nome": "António Vaz",
+   "notas": [
+    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "De Azagães, em Carregosa."
+   ],
+   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1137": {
+   "nome": "Maria Tavares",
+   "notas": [
+    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "De Azagães, em Carregosa."
+   ],
+   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1138": {
+   "nome": "Francisco António",
+   "notas": [
+    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "De Azagães, em Carregosa."
+   ],
+   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1139": {
+   "nome": "Domingas de Bastos",
+   "notas": [
+    "Muito provável: o registo parece ter trocado os avós do pai com os da mãe, como fez com os da noiva. Pusemos cada casal do lado em que o apelido bate certo.",
+    "De Azagães, em Carregosa. O apelido Bastos terá vindo dela."
+   ],
+   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1140": {
+   "nome": "Domingos Correia",
+   "notas": [
+    "Do lugar da Torre, em Fajões. Confirmado no casamento de outra neta, a 19/01/1754."
+   ],
+   "fonte": "Casamentos de Fajões, 5/11/1754, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1141": {
+   "nome": "Isabel Rodrigues",
+   "notas": [
+    "Do lugar da Torre, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 5/11/1754, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1142": {
+   "nome": "Domingos António",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 5/11/1754, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "1143": {
+   "nome": "Francisca Manuel",
+   "notas": [
+    "Do lugar de Casalmarinho, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 5/11/1754, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
   "1146": {
    "nome": "Manuel Gomes",
    "notas": [
+    "Era criado em casa de Domingos Gomes, no lugar da Torre, quando nasceu a filha. Em 1756 morava na Baganha.",
     "De Fajões. Não era casado com Maria Correia, mas o registo diz que era o pai da filha dela."
    ],
-   "fonte": "Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 5/06/1756, Arquivo Distrital de Aveiro; Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/082ec79f84884953aa66b5facded023f"
   },
   "1147": {
    "nome": "Maria Correia",
    "notas": [
+    "Uma filha dela e de Manuel Gomes casou a 5/06/1756. Esse registo dá os avós dos dois lados.",
     "Do lugar da Lavandeira, em Fajões. Era solteira, tal como a filha viria a ser."
    ],
-   "fonte": "Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro",
+   "fonte": "Casamentos de Fajões, 5/06/1756, Arquivo Distrital de Aveiro; Casamentos de Fajões, 14/09/1784, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/082ec79f84884953aa66b5facded023f"
   },
   "1148": {
@@ -7461,6 +7657,102 @@ const DADOS = {
    ],
    "fonte": "casamento de António, 1704, Beiriz (imagem 25)",
    "url": "https://digitarq.arquivos.pt/documentDetails/827fc72e3bd749eca5bd75ddcc2dc7f3"
+  },
+  "2292": {
+   "nome": "Domingos Francisco da Cruz",
+   "notas": [
+    "Do lugar de Passos, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 5/06/1756, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2293": {
+   "nome": "Domingas de Pinho",
+   "notas": [
+    "Do lugar de Passos, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 5/06/1756, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2294": {
+   "nome": "Domingos Correia",
+   "notas": [
+    "Da Aldeia de Baixo, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 5/06/1756, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2295": {
+   "nome": "Catarina João",
+   "notas": [
+    "Da Aldeia de Baixo, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 5/06/1756, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2296": {
+   "nome": "Tomé Luís",
+   "notas": [
+    "Do lugar da Baganha, em Fajões. Confirmado no casamento de outro neto, em 1764."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2297": {
+   "nome": "Maria da Silva",
+   "notas": [
+    "Do lugar da Baganha. O apelido Silva passou dela para o filho."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2298": {
+   "nome": "António Francisco",
+   "notas": [
+    "Do lugar do Outeiro, em Cesar, Oliveira de Azeméis."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2299": {
+   "nome": "Maria Correia",
+   "notas": [
+    "Do lugar do Outeiro, em Cesar."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2300": {
+   "nome": "João Álvares",
+   "notas": [
+    "Do lugar da Gândara, em Cesar. Confirmado no casamento de outro filho, em 1744."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2301": {
+   "nome": "Joana Pereira",
+   "notas": [
+    "Do lugar da Gândara, em Cesar."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2302": {
+   "nome": "Gonçalo Fernandes",
+   "notas": [
+    "Não era casado com Isabel João, mas o registo diz que era o pai da filha dela."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2303": {
+   "nome": "Isabel João",
+   "notas": [
+    "Solteira, do lugar da Lavandeira, em Fajões."
+   ],
+   "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
   },
   "2384": {
    "nome": "Francisco Gomes",
@@ -12975,6 +13267,27 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "O criado e a filha de Maria Correia",
+   "grau": "Provado",
+   "texto": "Manuel Gomes era criado numa casa do lugar da Torre quando teve uma filha com Maria Correia, solteira. Não casaram, mas o padre escreveu o nome dele no casamento da filha, em 1756.",
+   "fonte": "Casamentos de Fajões, 5/06/1756, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  {
+   "titulo": "Casados, mas em casas separadas",
+   "grau": "Provado",
+   "texto": "Domingos José e Tomásia casaram a 20/12/1771, em pleno Advento. Como o tempo era proibido e ela era viúva, o padre não deu as bênçãos e mandou-os viver separados até o prazo acabar.",
+   "fonte": "Casamentos de Fajões, 20/12/1771, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  {
+   "titulo": "O avô incerto afinal tinha nome",
+   "grau": "Provado",
+   "texto": "Um registo de Fajões dizia que Maria da Silva era filha de «avô incerto». O casamento dela, em 1764, resolve: o pai era Domingos Ferreira da Cruz, um homem casado que vivia ali perto e sabia assinar.",
+   "fonte": "Casamentos de Fajões, julho de 1764, Arquivo Distrital de Aveiro",
+   "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
   {
    "titulo": "O criado de lavoura e a criada de servir",
    "grau": "Provado",
