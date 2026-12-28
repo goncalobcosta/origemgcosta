@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "27/12/2026",
  "novidades": [
+  "Bisavó Adelina: Joana da Costa, de Nevogilde, casou em 1698 e outra vez em 1702. Os pais dela casaram em 1654.",
   "Bisavó Adelina: três casamentos de 1703, 1718 e 1728 trouxeram mais oito antepassados, de Custóias, Guifões e Leça do Balio.",
   "Bisavô Joaquim: mais 11 antepassados em Beiriz e Amorim, com casamentos de 1681, 1657 e 1649, e a história de um pai com o nome em branco.",
   "Bisavô Joaquim: mais 6 antepassados da Fontainha, em Amorim, e de Navais, num casamento de 1710.",
@@ -5551,18 +5552,24 @@ const DADOS = {
   },
   "1190": {
    "nome": "António João",
+   "datas": "c. 1702",
    "notas": [
+    "O registo do casamento diz que era de São Mamede e filho de mãe solteira.",
+    "Casou a 22 de janeiro de 1702, em Aldoar.",
     "De São Martinho de Aldoar."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Aldoar, 22/01/1702, Arquivo Distrital do Porto; Casamentos de Aldoar, 22/01/1702, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1191": {
    "nome": "Joana da Costa",
+   "datas": "c. 1702",
    "notas": [
+    "Era viúva de Gonçalo João, de Aldoar, com quem casara a 21 de setembro de 1698, em Nevogilde, no Porto.",
+    "Casou a 22 de janeiro de 1702, em Aldoar.",
     "De São Martinho de Aldoar."
    ],
-   "fonte": "Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
+   "fonte": "Casamentos de Nevogilde, 21/09/1698, Arquivo Distrital do Porto; Casamentos de Aldoar, 22/01/1702, Arquivo Distrital do Porto; Casamentos de Custóias, 1/03/1772, Arquivo Distrital do Porto",
    "url": "https://digitarq.arquivos.pt/documentDetails/0c1fd1db6b8a44e1b9a08e0b0bc6270e"
   },
   "1192": {
@@ -8361,6 +8368,34 @@ const DADOS = {
    ],
    "fonte": "Casamentos de Fajões, 14/02/1763, Arquivo Distrital de Aveiro",
    "url": "https://digitarq.arquivos.pt/documentDetails/8bddb5c0f4ac450da2a35db381276adc"
+  },
+  "2381": {
+   "nome": "Margarida",
+   "notas": [
+    "Mãe solteira, de São Mamede. O registo de 1702 não diz o nome do pai do filho."
+   ],
+   "fonte": "Casamentos de Aldoar, 22/01/1702, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/d132f946e05f4e9d9723b772d51bc980"
+  },
+  "2382": {
+   "nome": "Agostinho Gonçalves",
+   "datas": "c. 1654",
+   "notas": [
+    "Casou em maio de 1654, em Nevogilde, no Porto.",
+    "Era de Lordelo do Ouro. Já estava viúvo em 1698."
+   ],
+   "fonte": "Casamentos de Nevogilde, maio de 1654 e 21/09/1698, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
+  },
+  "2383": {
+   "nome": "Maria André",
+   "datas": "c. 1654",
+   "notas": [
+    "Casou em maio de 1654. Era de Nevogilde, no Porto.",
+    "Morreu antes de setembro de 1698."
+   ],
+   "fonte": "Casamentos de Nevogilde, maio de 1654 e 21/09/1698, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/5c99f11674f4468b984e1aa2d6d7f250"
   },
   "2384": {
    "nome": "Francisco Gomes",
