@@ -1,6 +1,7 @@
 const DADOS = {
  "atualizado": "28/12/2026",
  "novidades": [
+  "Começaram as histórias geração a geração. Quatro novas dos bisavós: Pedro e Fernanda, Adelina, Luís e Emília, e Maria Amélia.",
   "Ramo do bisavô Luís: mais uma geração em Carvalhosa, com o casamento de Gonçalo Francisco e Marta Gonçalves, a 10 de maio de 1625.",
   "Ramo do bisavô Luís: encontrado o casamento de João Barbosa e Domingas Francisca, a 23 de dezembro de 1657, com os quatro pais.",
   "Ramo do bisavô Luís: Fernando era o «Doutor» Fernando Álvares de Sousa, da quinta do Moinho Velho, e já temos os pais dele, o capitão Manuel Álvares de Sousa e Francisca Fernandes de Sousa.",
@@ -19356,6 +19357,30 @@ const DADOS = {
   }
  ],
  "historias": [
+  {
+   "titulo": "A rua do serralheiro e da conserveira",
+   "grau": "Documentado",
+   "texto": "Quando a avó Maria nasceu, no fim de 1942, os pais viviam na Rua Conde Alto Mearim, em Matosinhos. O bisavô Pedro era serralheiro, de 28 anos. A bisavó Fernanda, de 23, trabalhava nas conservas de peixe. Uma das testemunhas do registo era um vizinho da mesma rua, António Joaquim Rodrigues, soldador. Pode ter sido soldador de latas de conserva, mas o registo não diz."
+  },
+  {
+   "titulo": "Catorze filhos em vinte anos",
+   "grau": "Provado",
+   "texto": "A bisavó Adelina cresceu numa casa cheia. A mãe, Ana, lavadeira no Telheiro, teve pelo menos catorze filhos: o primeiro, Domingos, em abril de 1883, e Adelina em janeiro de 1903. Dois rapazes chamaram-se António, um de 1894 e outro de 1899. Costumava repetir-se o nome quando o primeiro morria em pequeno, mas falta confirmar.",
+   "fonte": "batismos de São Mamede de Infesta, 1883 a 1903, Arquivo Distrital do Porto",
+   "url": "https://digitarq.arquivos.pt/documentDetails/79f01fb8a6be424897dc05546ac8fcd8"
+  },
+  {
+   "titulo": "Um casamento sem pressa",
+   "grau": "Documentado",
+   "texto": "Luís e Emília casaram a 9 de outubro de 1948. Ele tinha 39 anos e ela 31. A mãe dela tinha morrido em 1945 e o pai dele em fevereiro desse mesmo ano de 1948. Tiveram quatro filhos, e o segundo é o avô António."
+  },
+  {
+   "titulo": "As contas a lápis na cédula",
+   "grau": "Documentado",
+   "texto": "Na contracapa da cédula da bisavó Maria Amélia alguém fez contas a lápis: 1949 menos 1929. É a idade dela, 20 anos. A conta ficou mal feita e dá 1020. Por cima está escrito um nome, que parece ser Alfredo. Não sabemos quem era.",
+   "fonte": "cédula pessoal de Maria Amélia, 1929",
+   "url": "documentos/cedula-maria-amelia-1929.jpg"
+  },
   {
    "titulo": "Um desembargador na pia batismal",
    "grau": "Provado",
